@@ -45,8 +45,8 @@ For verification, `SHA256SUMS.txt` is also attached to the release page.
 
 | File | SHA-256 |
 | :--- | :--- |
-| `Atelier_Public.html` | `86410069fd75a777273a5a3506fe150971ac8c098c47810fe445961d3121f0c5` |
-| `Dimension-Atelier-i18n-web.zip` | `4312fda9c4c92942737537fb4c0012f62f502f4ef811c8e5d063f0b3bdd6eb14` |
+| `Atelier_Public.html` | `1abd88445926d78263f3ee1cd0f0d04927c3953493a4e1ea1c54f446b190eb2d` |
+| `Dimension-Atelier-i18n-web.zip` | `2e916027068695e56341caafdad00e6ded0d485f32defe66fc4f91afe9922a01` |
 
 ---
 
