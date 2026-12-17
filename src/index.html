@@ -1,0 +1,586 @@
+<!doctype html>
+
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="StarryYuki (@yukieko0623-rgb)" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <link rel="icon" href="data:," />
+    <title>次元工坊 v4.2.1 · 三端工作台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <label class="locale-switch"><span>界面语言</span><select id="uiLocale" aria-label="界面语言" data-original-options>
+        <option value="zh-CN">简中</option><option value="zh-TW">繁中</option><option value="en">EN</option><option value="ja">日本語</option><option value="ko">한국어</option>
+      </select></label>
+      <small id="languageIssue" hidden role="alert">语言包加载失败 / Language pack unavailable</small>
+      <div class="eyebrow">DIMENSION ATELIER / 04.2.1</div>
+      <h1>次元工坊</h1>
+      <p>v4.2.1 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
+      <div class="public-credit">
+        © 2026 StarryYuki ·
+        <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <nav id="nav">
+        <button class="active" data-tab="studio">✦ 生图控制台</button>
+        <button data-tab="gallery">历史画风图库</button>
+        <button data-tab="library">角色与画风</button>
+        <button data-tab="pools">选项池编辑</button>
+        <button data-tab="history">收藏 / 历史</button>
+        <button data-tab="settings">备份 / 帮助</button>
+      </nav>
+      <section id="studio" class="tab">
+        <div class="layout">
+          <div>
+            <div class="panel">
+              <div class="sectionhead">
+                <h2>01 画风</h2>
+                <span class="pill" id="count42" aria-live="polite"></span>
+              </div>
+              <div id="zones42" role="group" aria-label="画风分区" data-zone="all">
+                <button data-zone="all">
+                  全部
+                  <span></span>
+                </button>
+                <button data-zone="director">
+                  自由导演区
+                  <span></span>
+                </button>
+                <button data-zone="kit">
+                  精装版式区
+                  <span></span>
+                </button>
+              </div>
+              <div class="filterbar">
+                <input id="styleSearch" placeholder="搜索画风名称 / 关键词" aria-label="搜索画风" />
+                <select id="styleCategory" aria-label="画风分类"></select>
+              </div>
+              <div id="styles" class="choices"></div>
+              <div class="actions spaced">
+                <button id="stylePreset" class="small">套用当前画风的推荐参数</button>
+                <button id="viewStyleGallery" class="small">查看本画风全部例图</button>
+                <button id="copySourcePrompt" class="small" hidden>复制原始提示词 / 全抽卡池</button>
+              </div>
+              <p id="styleNote" class="muted spaced"></p>
+            </div>
+            <div class="panel">
+              <div class="sectionhead">
+                <h2>02 角色</h2>
+                <div class="actions">
+                  <button class="small" id="randomRole">随机单人</button>
+                  <button class="small" id="quickNewRole">＋新增角色</button>
+                </div>
+              </div>
+              <div id="roles" class="roles"></div>
+              <div class="checkboxline spaced">
+                <input type="checkbox" checked id="hasCharRef" />
+                <label for="hasCharRef">生图时附带角色参考图（精简角色描述，优先保画风）</label>
+              </div>
+              <div class="checkboxline spaced">
+                <input type="checkbox" id="useSignatureProp" />
+                <label for="useSignatureProp">随身标志道具（已有主道具时优先沿用）</label>
+              </div>
+              <p class="muted spaced">可多选；人数由角色名单自动决定。背景路人不计入主角人数。</p>
+              <p class="oc-notice">
+                内置示范角色为作者原创 OC（保留所有权利），仅限工坊内预览测试；商用、二改分发或挪作他用前请先通过「＋新增角色」或「自定义角色」替换为你的角色。
+              </p>
+            </div>
+            <div class="panel">
+              <div class="sectionhead">
+                <h2>03 随机参数</h2>
+                <button class="primary" id="reroll">⟳ 全部抽卡</button>
+              </div>
+              <section id="traits42" hidden></section>
+              <section id="pools41" hidden></section>
+              <div class="fields" id="fields"></div>
+              <div class="hint">
+                锁定后全抽不会改动该项；手动选择也会自动锁定。抽卡时尽量避免上一项，并筛除明显不合适的场景、动作与天气组合。
+              </div>
+            </div>
+            <div class="panel">
+              <div class="sectionhead"><h2>04 画幅与额外要求</h2></div>
+              <div class="fields">
+                <div>
+                  <label class="label" for="ratio">画幅</label>
+                  <select id="ratio">
+                    <option>9:16</option>
+                    <option>9:20</option>
+                    <option>3:4</option>
+                    <option>4:5</option>
+                    <option>1:1</option>
+                    <option>16:9</option>
+                    <option>4:3</option>
+                    <option>3:2</option>
+                    <option>2:3</option>
+                    <option>21:9</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="label" for="layout">用途</label>
+                  <select id="layout">
+                    <option value="normal">普通插画</option>
+                    <option value="lock">手机锁屏 · 上方40%留空</option>
+                    <option value="wide">环境氛围构图</option>
+                  </select>
+                </div>
+                <div class="wide">
+                  <label class="label" for="textmode">文字策略</label>
+                  <select id="textmode">
+                    <option value="none">不添加额外文字</option>
+                    <option value="theme">允许主题排版文字</option>
+                    <option value="exact">仅使用额外要求中指定的文字</option>
+                  </select>
+                </div>
+                <div class="wide">
+                  <label class="label" for="extra">额外要求（优先级最高）</label>
+                  <textarea
+                    id="extra"
+                    rows="3"
+                    placeholder="例如：米朵牵着艾露米的手；保留服装；背景更像真实iPhone照片……"
+                  ></textarea>
+                </div>
+                <div class="wide checkboxline">
+                  <input id="anti" type="checkbox" checked />
+                  <label for="anti">附加结构、人物一致性与背景限制</label>
+                </div>
+                <div class="wide checkboxline">
+                  <input id="hairHandSafe" type="checkbox" checked />
+                  <label for="hairHandSafe">
+                    顺发稳手模式（发束收束 / 避高危手势 / 自动补手部支点）
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="output">
+            <div class="panel">
+              <div class="sectionhead">
+                <h2>三端工作台</h2>
+                <span class="pill" id="summary"></span>
+              </div>
+              <div id="platforms4" role="group" aria-label="输出平台">
+                <button data-platform="gpt" aria-pressed="true">ChatGPT</button>
+                <button data-platform="nanobanana" aria-pressed="false">Nano Banana</button>
+                <button data-platform="mj" aria-pressed="false">Midjourney V9</button>
+              </div>
+              <div id="platformHint" role="note"></div>
+              <div class="actions">
+                <span id="outputLabel" class="muted">提示词输出语言</span>
+                <button id="outputAuto" type="button" class="small">自动</button>
+                <button id="zh" class="active small">中文</button>
+                <button id="en" class="small">English</button>
+                <button id="copy" class="primary small fill">复制完整提示词</button>
+              </div>
+              <textarea id="prompt" readonly aria-label="生成提示词"></textarea>
+              <div class="negative">
+                <label class="label" for="negative">负面提示词 · 单独参考，复制时已内联画风红线</label>
+                <textarea id="negative" readonly></textarea>
+              </div>
+              <div class="actions">
+                <button type="button" hidden id="generateMJ" class="small">生成 MJ 提示词</button>
+                <button class="fill" id="save">☆ 收藏当前组合</button>
+                <button class="fill" id="txt">导出 TXT</button>
+                <button class="primary fill" id="chat">复制并打开 ChatGPT ↗</button>
+              </div>
+              <div id="status" class="status" role="status" aria-live="polite"></div>
+              <p class="muted">
+                网页只负责提示词，不直接调用生图 API。参考图需在生图工具中另行上传；可在角色库下载。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="gallery" class="tab hidden">
+        <div class="panel">
+          <div class="sectionhead">
+            <div>
+              <h2>历史画风与例图档案</h2>
+              <p class="muted" id="galleryStats"></p>
+            </div>
+            <button id="galleryUpload" class="small">＋ 添加本地例图</button>
+            <input id="galleryFile" type="file" accept="image/*" hidden />
+          </div>
+          <div class="filterbar">
+            <input id="gallerySearch" placeholder="搜索例图、画风或文件名" />
+            <select id="galleryFilter"></select>
+          </div>
+          <p class="muted spaced" id="galleryHelp" data-original>
+            点击例图可放大查看。套用画风会切换提示词。历史资料与原始提示词保留原文。
+          </p>
+          <details class="analysis-panel">
+            <summary>文字画风分析与复现建议</summary>
+            <div id="textStudies"></div>
+          </details>
+          <div id="galleryGrid" class="galleryGrid spaced"></div>
+        </div>
+      </section>
+      <dialog id="mjDialog" aria-labelledby="mjTitle">
+        <div class="sectionhead">
+          <h2 id="mjTitle">Midjourney 提示词</h2>
+          <button type="button" class="small" id="closeMJ">关闭 ×</button>
+        </div>
+        <p class="muted spaced">
+          复制到 Midjourney 的 Imagine 输入框即可。可在此编辑，未翻译的自定义内容会保留原文。
+        </p>
+        <textarea
+          id="mjPrompt"
+          class="spaced"
+          rows="10"
+          lang="en"
+          aria-label="可编辑的 Midjourney 提示词"
+          spellcheck="false"
+        ></textarea>
+        <div class="actions spaced">
+          <button type="button" id="copyMJ" class="primary">复制 MJ 提示词</button>
+          <span id="mjStatus" role="status" aria-live="polite"></span>
+        </div>
+      </dialog>
+      <dialog id="imageDialog">
+        <div class="sectionhead">
+          <h3 id="imageTitle"></h3>
+          <button id="closeImage" class="small">关闭 ×</button>
+        </div>
+        <img loading="lazy" id="bigImage" alt="历史画风例图" />
+        <div id="studyNotes" class="panel spaced" hidden>
+          <h3>画风拆解与复现建议</h3>
+          <p id="studyAnalysis" class="spaced"></p>
+          <p id="studySuggestion" class="spaced"></p>
+        </div>
+        <div class="actions spaced">
+          <button class="primary" id="applyImageStyle">套用画风</button>
+          <button id="downloadImage">保存例图</button>
+          <button id="copyExamplePrompt" hidden>复制本图中英文提示词</button>
+        </div>
+      </dialog>
+      <section id="library" class="tab hidden">
+        <div class="panel">
+          <div class="sectionhead">
+            <h2>角色数据库</h2>
+            <button id="newRole" class="primary small">＋ 新增角色</button>
+          </div>
+          <div id="roleRecords"></div>
+          <div class="sep"></div>
+          <div id="roleEditor" class="editor"></div>
+        </div>
+        <div class="panel">
+          <div class="sectionhead">
+            <h2>画风数据库</h2>
+            <button id="newStyle" class="primary small">＋ 新增画风</button>
+          </div>
+          <div id="styleRecords"></div>
+          <div class="sep"></div>
+          <div id="styleEditor" class="editor"></div>
+        </div>
+      </section>
+      <section id="pools" class="tab hidden">
+        <div class="panel">
+          <div class="sectionhead">
+            <h2>自定义随机选项池</h2>
+            <button id="resetPools" class="small">恢复默认池</button>
+          </div>
+          <p class="muted">
+            每行一个选项，格式：中文 |
+            English。只填中文也可以，英文提示词会保留该中文。场景及时间标签由关键词推断。
+          </p>
+          <div id="poolEditors"></div>
+          <button class="primary spaced" id="savePools">保存全部选项池</button>
+          <div class="status" id="poolStatus"></div>
+        </div>
+      </section>
+      <section id="history" class="tab hidden">
+        <div class="panel">
+          <div class="sectionhead">
+            <h2>收藏组合</h2>
+            <span class="muted" id="favCount"></span>
+          </div>
+          <div id="favorites"></div>
+        </div>
+        <div class="panel">
+          <div class="sectionhead">
+            <h2>抽卡历史（最近30条）</h2>
+            <button class="small" id="clearHist">清空历史</button>
+          </div>
+          <div id="hist"></div>
+        </div>
+      </section>
+      <section id="settings" class="tab hidden">
+        <details class="panel rights" id="repository">
+          <summary>开源协议与 OC 版权声明</summary>
+          <p>
+            程序代码采用
+            <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU AGPL-3.0</a>
+            · © 2026 StarryYuki (@yukieko0623-rgb) ·
+            <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
+          </p>
+          <p>
+            画风档案与提示词库采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>
+            （署名、非商业性使用、相同方式共享）。
+          </p>
+          <p>
+            原创角色设定、头像、立绘、封面及实测生成图均由作者保留所有权利（All Rights
+            Reserved），仅限工坊内预览测试。其他用途请先替换为自有角色与素材。详见仓库 OC_RIGHTS.md。
+          </p>
+        </details>
+        <div class="panel">
+          <h2>备份与迁移</h2>
+          <p class="muted spaced">
+            本地浏览器自动保存角色、画风、选项池、收藏与当前配置。不同浏览器、文件路径或设备不一定共享本地数据，请定期导出
+            JSON 备份。
+          </p>
+          <div class="actions spaced">
+            <button class="primary" id="backup">导出完整 JSON</button>
+            <button id="restore">导入 JSON 备份</button>
+            <input type="file" accept=".json,application/json" id="importFile" hidden />
+          </div>
+          <div class="status" id="backupStatus"></div>
+        </div>
+        <div class="panel">
+          <h2>使用方法</h2>
+          <p class="spaced">
+            选择角色与画风 → 全部抽卡或手动选参数 → 复制提示词 → 在 ChatGPT
+            或其他生图工具中粘贴，上传角色参考图并生成。
+          </p>
+          <p class="spaced">
+            手机：把 HTML 文件保存在文件 App 或下载文件夹，使用支持本地 HTML 与 JavaScript
+            的浏览器打开。部分手机内置预览不执行脚本，可改用电脑浏览器，或使用支持本地网页的浏览器。无需联网即可抽卡、编辑和导出。
+          </p>
+          <p class="spaced">
+            在线版按需加载图片，离线版内嵌全部公开素材。自定义资料保存在当前浏览器内，请定期备份。
+          </p>
+          <button class="spaced" id="resetAll">恢复全部默认设置</button>
+        </div>
+      </section>
+      <div class="footer">
+        DIMENSION ATELIER · v4.2.1 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
+      </div>
+      <div class="public-credit footer-credit">
+        © 2026 StarryYuki (@yukieko0623-rgb) ·
+        <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
+      </div>
+    </main>
+
+    <dialog id="rq10-dialog">
+      <div class="rqa" style="justify-content: space-between; align-items: center">
+        <h2>RQ10A · 现实融合型Q版导演</h2>
+        <button id="rq10-close">关闭</button>
+      </div>
+      <p>
+        主：Q版次元街拍实景 /
+        站台陪伴；辅助：冷影晴光（仅光影）。四固定模块逐字节保留。新编译是静态兼容性候选，不代表成图已验收。
+      </p>
+      <div class="rqa">
+        <label>
+          <input type="checkbox" id="rq10-allow" />
+          授权主题睡衣换装
+        </label>
+        <label>
+          <input type="checkbox" id="rq10-experimental" />
+          允许实验项（C造型、历史接触配方）
+        </label>
+      </div>
+      <div class="rqpart">
+        <h3>1 · 原词回放</h3>
+        <select id="rq10-replay"></select>
+        <button id="rq10-runReplay">原样输出</button>
+        <p>历史评分随原词保留；实验项需显式授权。</p>
+      </div>
+      <div class="rqpart">
+        <h3>2 · 新导演编译</h3>
+        <p>
+          选择即锁定，留空联动随机（造型留空默认 A，B/C
+          需显式选择）。仅支持当前四场景、米朵/艾露米单人与双人、全身静态动作；暂不支持任意新场景、行走或复杂接触。
+        </p>
+        <div id="rq10-fields"></div>
+        <div class="rqa">
+          <input id="rq10-seed" placeholder="可复现选择种子" />
+          <button id="rq10-newSeed">换种子</button>
+          <label>
+            <input type="checkbox" id="rq10-avoid" checked />
+            近期20结构去重
+          </label>
+        </div>
+        <div class="rqa">
+          <button id="rq10-draw" class="primary">联动抽卡</button>
+          <button id="rq10-compile">按全部锁定编译</button>
+          <button id="rq10-lockResult">锁定本次结果</button>
+          <button id="rq10-unlock">全部解锁</button>
+          <button id="rq10-clearRecent">清除近期</button>
+        </div>
+      </div>
+      <p id="rq10-status" role="status"></p>
+      <pre id="rq10-result"></pre>
+      <textarea id="rq10-output" readonly placeholder="完整原词或新编译词"></textarea>
+      <div class="rqa">
+        <button id="rq10-copy">复制完整词</button>
+        <button id="rq10-download">下载 TXT</button>
+        <button id="rq10-favorite">收藏</button>
+      </div>
+      <div class="rqpart">
+        <h3>3 · RQ 收藏和备份</h3>
+        <div id="rq10-favorites"></div>
+        <div class="rqa">
+          <button id="rq10-export">导出 RQ 备份</button>
+          <button id="rq10-import">导入 RQ 备份</button>
+          <input type="file" id="rq10-file" accept="application/json,.json" hidden />
+        </div>
+      </div>
+      <div class="rqpart">
+        <h3>4 · 近期实际实验图库</h3>
+        <p>包含正向样本与已记录局部瑕疵样本，不代表所有图均无缺陷。</p>
+        <div id="rq10-gallery"></div>
+      </div>
+    </dialog>
+
+    <dialog id="rq10c-dialog">
+      <div class="wc-row" style="justify-content: space-between">
+        <h2>RQ10C · 全局衣装联动</h2>
+        <button id="rq10c-close">关闭</button>
+      </div>
+      <p>
+        复用工坊衣装资源，仅迁移服装设计，不改变完整RQ画风。新编译均为未生图验收候选。旧RQ10A原词回放入口保留。
+      </p>
+      <div class="wc-sec">
+        <h3>1 · 角色衣装</h3>
+        <p id="rq10c-count" class="wc-muted"></p>
+        <div class="wc-row">
+          <label>
+            <input id="rq10c-theme" type="checkbox" />
+            统一主题（两人同款设计，各自配色可选）
+          </label>
+          <label class="wc-field">
+            配色
+            <select id="rq10c-palette">
+              <option value="source">衣装原配色</option>
+              <option value="signature">角色代表色适配</option>
+            </select>
+          </label>
+        </div>
+        <label class="wc-field">
+          搜索衣装或来源（不会取消已锁定项）
+          <input id="rq10c-search" placeholder="例如：和服 / 针织 / phonePortal" />
+        </label>
+        <div class="wc-grid">
+          <div>
+            <label>
+              <input id="rq10c-auth-mido" type="checkbox" />
+              授权米朵换装
+            </label>
+            <label class="wc-field">
+              米朵衣装（选择即锁定）
+              <select id="rq10c-mido"></select>
+            </label>
+            <p class="wc-muted" id="rq10c-info-mido"></p>
+          </div>
+          <div>
+            <label>
+              <input id="rq10c-auth-elumi" type="checkbox" />
+              授权艾露米换装
+            </label>
+            <label class="wc-field">
+              艾露米衣装（选择即锁定）
+              <select id="rq10c-elumi"></select>
+            </label>
+            <p class="wc-muted" id="rq10c-info-elumi"></p>
+          </div>
+        </div>
+        <p class="wc-muted">
+          未授权角色只使用经典原设。统一主题不会覆盖任何已选衣装。额外帽饰、发型相关及未审计用户衣装仅手动选；不作为默认随机项。
+        </p>
+        <details>
+          <summary>新增自定义衣装 / 独立结构声明</summary>
+          <div class="wc-grid">
+            <label class="wc-field">
+              适用角色
+              <select id="rq10c-custom-scope">
+                <option value="both">两人共享</option>
+                <option value="mido">仅米朵</option>
+                <option value="elumi">仅艾露米</option>
+              </select>
+            </label>
+            <label class="wc-field">
+              衣装名称
+              <input id="rq10c-custom-name" maxlength="120" />
+            </label>
+          </div>
+          <label class="wc-field">
+            衣装描述（仅服装；单段文字）
+            <textarea
+              id="rq10c-custom-desc"
+              maxlength="1200"
+              placeholder="外套、内搭、裙裤、鞋、材质等"
+            ></textarea>
+          </label>
+          <label>
+            <input id="rq10c-custom-pocket" type="checkbox" />
+            我确认描述中包含两处真实可用的上衣口袋
+          </label>
+          <div class="wc-row">
+            <button id="rq10c-add">保存到RQ衣装库</button>
+            <button id="rq10c-refresh">刷新原工坊衣装</button>
+          </div>
+          <p class="wc-muted">自定义衣装仅手动选用；口袋信息为用户声明，非几何验证。</p>
+          <div id="rq10c-custom-list"></div>
+        </details>
+      </div>
+      <div class="wc-sec">
+        <h3>2 · 导演参数</h3>
+        <div id="rq10c-fields" class="wc-grid"></div>
+        <div class="wc-row">
+          <label>
+            <input type="checkbox" id="rq10c-exp" />
+            允许实验 C 造型
+          </label>
+          <label>
+            <input type="checkbox" id="rq10c-avoid" checked />
+            近期20结构去重
+          </label>
+        </div>
+        <label class="wc-field">
+          抽卡种子
+          <input id="rq10c-seed" maxlength="300" />
+        </label>
+        <div class="wc-row">
+          <button id="rq10c-seed-new">换种子</button>
+          <button class="primary" id="rq10c-draw">联动抽卡</button>
+          <button id="rq10c-compile">按锁定编译</button>
+          <button id="rq10c-lock">锁定本次结果</button>
+          <button id="rq10c-redress">仅重抽未锁衣装</button>
+          <button id="rq10c-unlock">全部解锁</button>
+          <button id="rq10c-clear">清除近期</button>
+        </div>
+        <p class="wc-muted">
+          仅重抽衣装：保留上一生成结果的全部导演参数，当前衣装锁及授权继续生效；若无结果或有冲突则拒绝。
+        </p>
+      </div>
+      <p role="status" id="rq10c-status"></p>
+      <pre id="rq10c-result"></pre>
+      <textarea readonly id="rq10c-output" placeholder="完整RQ提示词"></textarea>
+      <div class="wc-row">
+        <button id="rq10c-copy">复制全文</button>
+        <button id="rq10c-txt">下载 TXT</button>
+        <button id="rq10c-fav">收藏方案</button>
+      </div>
+      <div class="wc-sec">
+        <h3>3 · 衣装联动收藏与备份</h3>
+        <div id="rq10c-favs"></div>
+        <div class="wc-row">
+          <button id="rq10c-export">导出 RQ10C 备份</button>
+          <button id="rq10c-import">导入 RQ10C 备份</button>
+          <input hidden type="file" accept="application/json,.json" id="rq10c-file" />
+        </div>
+        <p class="wc-muted">
+          收藏保留导演参数与输出SHA256，原衣装被修改或删除时需重新选择；不会静默替换。完整工坊备份也保留本模块数据。
+        </p>
+      </div>
+      <details class="wc-sec">
+        <summary>原始衣装档案与排除项</summary>
+        <div id="rq10c-audit" class="wc-muted"></div>
+      </details>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

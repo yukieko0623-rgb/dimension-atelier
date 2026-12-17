@@ -1,0 +1,828 @@
+[
+  {
+    "id": "gothic",
+    "name": "黑暗浪漫哥特童话风",
+    "en": "Dark Romantic Gothic",
+    "z": "黑暗浪漫美术社论插画，哥特式童话封面，深钴蓝或午夜色背景，天鹅绒、蕾丝、古董金银花丝、深红玫瑰、苹果、巴洛克装饰、精致植物边界、戏剧性明暗，优雅圆形或不对称装饰构图，精细动漫人物。按场景转化为哥特童话意象。",
+    "e": "Dark romantic gothic fairy tale editorial illustration, deep cobalt or midnight background, velvet, lace, antique silver or gold filigree, crimson roses, apples, baroque ornament, intricate botanical borders, dramatic chiaroscuro, elegant circular or asymmetric composition, refined anime characters. Adapt scene into gothic storybook motifs.",
+    "neg": "flat dull lighting, modern sterile design, cheap plastic texture, photorealistic character, 3D render",
+    "profile": {
+      "scene": "古堡花园",
+      "camera": "高机位俯拍",
+      "shot": "三分之二身",
+      "light": "月光与雾气",
+      "mood": "神秘幻想"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "幻想与古典"
+  },
+  {
+    "id": "arcane",
+    "category": "幻想与古典",
+    "name": "星辉奥术魔法插画",
+    "en": "Luminous Arcane Fantasy",
+    "z": "电影式黑暗奇幻插图，复杂悬浮法杖或角色武器、发光核心、精雕宝石、奥术同心魔法环与几何符文、悬浮粒子、能量光轨。深午夜背景、角色主题配色、精细刺绣蕾丝和宝石，清晰手势，魔法道具与法阵纹样一致。",
+    "e": "Cinematic dark fantasy illustration, ornate floating signature magical weapon, glowing core, engraved gems, concentric arcane circles and geometric runes, particles and energy trails. Midnight backdrop, coordinated palette and intricate embroidered fabrics, clear hand gestures, matching magic geometry.",
+    "neg": "mundane flat lighting, cluttered hands, inconsistent magic geometry",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "星空奥术神殿",
+      "camera": "侧面抓拍",
+      "shot": "上半身",
+      "light": "奥术魔力发光",
+      "mood": "神秘幻想"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "spaceCandy",
+    "category": "幻想与古典",
+    "name": "糖果宇宙漂浮幻想",
+    "en": "Candy Galaxy Fantasy",
+    "z": "失重漂浮、糖果星系、果冻行星、彩色星星、全息光泽、霓虹洋红、青色、薰衣草，梦幻街机流行插图。角色姿势轻盈，服装可为超大粉彩连帽衫与全息面料；背景有明确空间层次和漂浮轨迹。",
+    "e": "Weightless floating, candy galaxies, jelly planets, colorful stars, holographic sheen, neon magenta, cyan and lavender, dreamy arcade pop fantasy. Light floating pose, optional oversized pastel hoodie and holographic fabric, coherent cosmic depth.",
+    "neg": "dull monochrome, heavy gritty realism, disconnected anatomy",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "糖果星系",
+      "camera": "动态抓拍",
+      "shot": "全身",
+      "light": "彩色电子屏幕柔光",
+      "mood": "浪漫梦幻"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "woodblock",
+    "category": "幻想与古典",
+    "name": "浮世绘与复古木版画",
+    "en": "Ukiyo-e Woodblock",
+    "z": "日式浮世绘、古典木版印刷，有限色盘，深蓝、米黄和朱红，清晰墨线、平面装饰、波浪/花卉/云纹、自然纸张纤维与套色印刷误差。保留角色轮廓与标志性配饰，古典纵向画轴构图。",
+    "e": "Japanese ukiyo-e woodblock print, limited indigo, cream and vermilion palette, expressive ink outlines, flat ornamental waves, flowers and clouds, paper fibers and subtle print registration. Preserve recognizable silhouette and accessories in classical print composition.",
+    "neg": "glossy digital gradients, photorealism, 3D, modern neon",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "古典花卉装饰版画",
+      "camera": "正面平面展示",
+      "shot": "全身",
+      "mood": "怀旧胶片感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "aquatic",
+    "category": "幻想与古典",
+    "name": "深海玻璃水晶幻想",
+    "en": "Aquatic Crystal Fantasy",
+    "z": "透明玻璃、水面折射、真实水下光束、漂浮花朵与气泡、蓝紫冷光与柔和暖色点缀。精致动漫人物置于鱼缸、水族馆或深海神殿，可按需采用人鱼造型，梦幻植物与珍珠、水晶装饰，通透层次。",
+    "e": "Transparent glass, water refraction, underwater light shafts, floating flowers and bubbles, blue-violet light with soft warm accents, refined anime characters in an aquarium or underwater shrine, optional mermaid silhouette, pearls and botanical fantasy.",
+    "neg": "opaque muddy water, dry lighting, incoherent refraction",
+    "source": "历史提示词及例图归纳",
+    "profile": {
+      "scene": "水下玻璃花园",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "水下折射光",
+      "mood": "浪漫梦幻"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "dessert",
+    "category": "幻想与古典",
+    "name": "巨型甜点微缩童话",
+    "en": "Miniature Dessert Wonderland",
+    "z": "日系可爱幻想，巨型草莓蛋糕、奶油、马卡龙、茶杯或透明甜品杯，角色与食物形成尺寸反差，糖果色柔和光，精致装饰、清晰形体、童话比例，背景可为甜品王国或简洁贴纸版面。",
+    "e": "Cute anime fantasy, gigantic strawberry cake, whipped cream, macarons, teacups or transparent parfait glass, scale contrast between character and sweets, soft candy-colored light, clear silhouettes and decorative details, storybook dessert world or simple sticker layout.",
+    "neg": "messy melted forms, realistic human photo, muddy colors",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "巨型甜点王国",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "柔和粉彩漫射光",
+      "mood": "浪漫梦幻"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "bridal",
+    "category": "幻想与古典",
+    "name": "古典哥特婚纱肖像",
+    "en": "Gothic Bridal Portrait",
+    "z": "柔和黑白配色与角色代表色、精致哥特新娘洛丽塔连衣裙、白蕾丝、黑缎蝴蝶结、玫瑰、珍珠、半透明面纱，优雅古典肖像与细致织物，背景柔和简洁。非婚纱主题可只采用古典礼服元素。",
+    "e": "Soft black-white palette with signature accents, gothic bridal lolita dress, white lace, black satin bows, roses, pearls, translucent veil, elegant classical portrait and detailed fabrics, restrained soft background. Adapt to formalwear when requested.",
+    "neg": "harsh neon, generic modern casual clothing, plastic fabrics",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "古典肖像摄影棚",
+      "camera": "第一人称平视",
+      "shot": "三分之二身",
+      "light": "柔和粉彩漫射光",
+      "mood": "冷峻优雅",
+      "outfit": "古典哥特礼服"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "mechanicalFairytale",
+    "name": "机械童话幻想",
+    "en": "Mechanical Fairytale Fantasy",
+    "category": "幻想与古典",
+    "z": "日系机械童话幻想插画，细腻清晰的深色线稿，精致赛璐璐硬边阴影，有限冷暖色块与局部细节排线，暖象牙白、浅蓝、深蓝搭配少量杏橙、宝石紫或角色代表色。将童话奇幻服饰与复古科技、机械魔法道具结合：星月图案、缎带、齿轮、金属扣件、机械扫帚或法杖、厚底运动靴等按需出现。夸张仰视广角、动态斜线构图、自然飘动发丝与布料，米白留白背景及少量有序碎片，活泼灵动。保留角色标志性发型、瞳色与头饰。",
+    "e": "Japanese mechanical fairytale anime illustration, clean fine dark linework, sharp cel shadows, restrained warm-cool color shapes with selective hatching. Warm ivory, pale blue and deep blue accented by apricot, jewel purple or signature colors. Combine whimsical magical fashion and retro machinery: celestial motifs, ribbons, gears, metal buckles, optional mechanical broom or staff and chunky sneakers. Dynamic low-angle wide-angle diagonal composition, flowing hair and fabric, ivory negative space and sparse arranged fragments. Preserve signature hair, eyes and accessories.",
+    "neg": "photorealistic character, excessive steampunk brown, chaotic gears, heavy metallic rendering, cluttered background, neon cyberpunk, thick oil paint, incorrect mechanical joints",
+    "source": "2026-11-26 文字研究图 · 反向归纳",
+    "profile": {
+      "scene": "象牙白机械幻想背景",
+      "camera": "超低机位广角仰拍",
+      "shot": "全身",
+      "light": "明快漫射光与硬边阴影",
+      "outfit": "复古机械魔法街头装",
+      "composition": "斜向飞行动感构图",
+      "mood": "活泼机械童话"
+    },
+    "raw": "【归纳画风提示词】\n日系机械童话幻想插画，细腻清晰的深色线稿，精致赛璐璐硬边阴影，有限冷暖色块与局部细节排线，暖象牙白、浅蓝、深蓝搭配少量杏橙、宝石紫或角色代表色。将童话奇幻服饰与复古科技、机械魔法道具结合：星月图案、缎带、齿轮、金属扣件、机械扫帚或法杖、厚底运动靴等按需出现。夸张仰视广角、动态斜线构图、自然飘动发丝与布料，米白留白背景及少量有序碎片，活泼灵动。保留角色标志性发型、瞳色与头饰。\n\n【参考构图复现建议（可替换角色、服饰和动作）】\n建议：挥手或乘机械扫帚飞行，鞋底与道具前伸；星月、猫形伙伴和机械零件可按角色调整。9:16。\n\n【Negative prompt / 负面提示词】\nphotorealistic character, excessive steampunk brown, chaotic gears, heavy metallic rendering, cluttered background, neon cyberpunk, thick oil paint, incorrect mechanical joints, bad anatomy, extra limbs, extra fingers, malformed hands, mixed character features, watermark, unwanted text",
+    "analysis": "细线稿与干净块面结合，衣物褶皱、星月饰品、厚底鞋和机械零件细节丰富；米白、浅蓝、深蓝配少量橙色与紫色点缀。仰拍、脚底近景及斜线动势表现飞行般的活力，留白与小碎片让画面不显拥挤。",
+    "suggestion": "建议：挥手或乘机械扫帚飞行，鞋底与道具前伸；星月、猫形伙伴和机械零件可按角色调整。9:16。",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "industrialPoetry",
+    "name": "废土机械诗意",
+    "en": "Industrial Mechanical Poetry",
+    "category": "幻想与古典",
+    "z": "日系半写实机械叙事插画，二维动漫人物保持清晰五官与自然发丝，细线稿结合块状半厚涂、节制的软硬边转换；大型机械采用可信结构、分层金属外壳、螺栓、接缝、液压关节、外露线缆、局部掉漆磨损与旧化纹理，避免无意义零件堆积。低至中饱和的褪色青绿、珊瑚橙、暖灰、象牙白与角色代表色；柔和自然漫射光、浅景深式绘画背景。侧面低机位电影构图，人与巨型机械形成尺度反差，以安静互动、日常修理或陪伴传达温柔叙事，而非激烈战斗。",
+    "e": "Japanese semi-realistic mechanical narrative illustration with clearly two-dimensional anime characters, fine selective linework, shape-based painterly cel rendering and controlled soft/hard edges. Believable large machinery with layered panels, bolts, seams, articulated joints, cables, chipped paint and wear; avoid meaningless greeble clutter. Muted teal, coral orange, warm gray and ivory coordinated with signature colors. Soft diffuse natural lighting, painted shallow-depth-of-field background, low-angle cinematic profile composition, striking human-to-machine scale contrast and quiet companionship or repair narrative.",
+    "neg": "photorealistic human, 3D character, neon cyberpunk, glossy pristine robot, pointless greebles, dense battle effects, oversaturated colors, excessive bloom, grim gore",
+    "source": "2026-11-26 文字研究图 · 反向归纳",
+    "profile": {
+      "scene": "废旧机械工坊与柔焦工业背景",
+      "camera": "低机位侧面叙事",
+      "shot": "环境远景",
+      "light": "阴天自然漫射光",
+      "outfit": "复古工装与护目镜",
+      "composition": "巨型机械与人物对望构图",
+      "mood": "温柔工业叙事"
+    },
+    "raw": "【归纳画风提示词】\n日系半写实机械叙事插画，二维动漫人物保持清晰五官与自然发丝，细线稿结合块状半厚涂、节制的软硬边转换；大型机械采用可信结构、分层金属外壳、螺栓、接缝、液压关节、外露线缆、局部掉漆磨损与旧化纹理，避免无意义零件堆积。低至中饱和的褪色青绿、珊瑚橙、暖灰、象牙白与角色代表色；柔和自然漫射光、浅景深式绘画背景。侧面低机位电影构图，人与巨型机械形成尺度反差，以安静互动、日常修理或陪伴传达温柔叙事，而非激烈战斗。\n\n【参考构图复现建议（可替换角色、服饰和动作）】\n建议：少女蹲下与巨型旧机器人对视，一只猫居于中间；也可替换为古代机械守护者与角色相遇。9:16。\n\n【Negative prompt / 负面提示词】\nphotorealistic human, 3D character, neon cyberpunk, glossy pristine robot, pointless greebles, dense battle effects, oversaturated colors, excessive bloom, grim gore, bad anatomy, extra limbs, extra fingers, malformed hands, mixed character features, watermark, unwanted text",
+    "analysis": "精细机械结构、漆面剥落、螺栓接缝、外露电缆与自然磨损；人物保留二维动漫特征，环境与机械用半写实块面与局部细绘呈现。褪色青绿、珊瑚橙、米白与暖灰构成复古工业色盘。侧面低机位、巨物和少女平视交流，猫位于两者之间，柔焦背景使叙事清晰。",
+    "suggestion": "建议：少女蹲下与巨型旧机器人对视，一只猫居于中间；也可替换为古代机械守护者与角色相遇。9:16。",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "crimsonShadowGothic",
+    "name": "绯红暗影 · 古典哥特花框",
+    "en": "Crimson Shadow Gothic",
+    "category": "幻想与古典",
+    "z": "日系暗黑浪漫哥特肖像，细线稿与粗粝块面半厚涂结合，酒红、玫瑰红、炭黑、旧金限定色盘，强烈明暗分区、磨损印刷颗粒和纸纹。古典金色细藤蔓、暗红玫瑰、条纹壁纸和剪影化暗影形成压迫的装饰层次。面部保留清晰神态，暗影为抽象的手形剪影或藤蔓，不遮挡关键辨识点，不表现伤害。",
+    "e": "Dark romantic Japanese Gothic portrait, fine ink with rough block-painted shading, limited wine red, rose, charcoal and antique gold palette, strong tonal separation, distressed print grain and paper texture. Ornate gold botanical flourishes, dark roses, striped wallpaper and graphic shadow silhouettes. Preserve clear facial identity; abstract hand-like shadows or vines are decorative, do not obscure key features or depict injury.",
+    "neg": "gore, injury, realistic horror, neon glow, plastic finish, random hands on character, excessive bloom",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "深红玫瑰与条纹壁纸",
+      "camera": "正面平面展示",
+      "shot": "上半身",
+      "light": "暗红漫射光与硬边暗影",
+      "mood": "古典暗黑浪漫",
+      "composition": "古典金色花框肖像",
+      "outfit": "原设服装加古典哥特饰边"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图6：酒红与黑色占据主导，旧金边框、玫瑰和条纹营造哥特装饰画；黑色手影是剪影化的叙事元素，粗粝纹理比光效更重要。\n\n【中文画风】\n日系暗黑浪漫哥特肖像，细线稿与粗粝块面半厚涂结合，酒红、玫瑰红、炭黑、旧金限定色盘，强烈明暗分区、磨损印刷颗粒和纸纹。古典金色细藤蔓、暗红玫瑰、条纹壁纸和剪影化暗影形成压迫的装饰层次。面部保留清晰神态，暗影为抽象的手形剪影或藤蔓，不遮挡关键辨识点，不表现伤害。\n\n【English style】\nDark romantic Japanese Gothic portrait, fine ink with rough block-painted shading, limited wine red, rose, charcoal and antique gold palette, strong tonal separation, distressed print grain and paper texture. Ornate gold botanical flourishes, dark roses, striped wallpaper and graphic shadow silhouettes. Preserve clear facial identity; abstract hand-like shadows or vines are decorative, do not obscure key features or depict injury.\n\n【参考构图与动作】\n正面胸像、冷静凝视；暗影以抽象剪纸手形或蔷薇藤蔓呈现，边框可保留。\n深红玫瑰与条纹壁纸；正面平面展示；上半身；暗红漫射光与硬边暗影；古典暗黑浪漫；古典金色花框肖像；原设服装加古典哥特饰边；安静凝视，抽象暗影环绕 / 双人古典哥特肖像；3:4\n\n【Negative prompt】\ngore, injury, realistic horror, neon glow, plastic finish, random hands on character, excessive bloom\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "amberMidnight",
+    "name": "琥珀午夜 · 古典墨线童话",
+    "en": "Amber Midnight Ink Tale",
+    "category": "幻想与古典",
+    "z": "日系古典童话墨线插画，深午夜蓝、炭黑、琥珀橙、暖象牙与少量橄榄灰的限定色盘，按角色代表色适当点缀。清晰流畅的细墨线与大片纯黑剪影，硬边平涂，少量细线刻画蕾丝、木家具、布料褶皱，避免厚重渐变。古董室内、月色窗户、暖色吊灯与猫咪等可选叙事道具；全身斜向动态，发丝与衣摆连贯舒展，安静而俏皮的夜间童话氛围。",
+    "e": "Japanese antique fairytale ink illustration, limited midnight blue, charcoal, amber, warm ivory and olive gray, with character signature accents. Fine flowing dark ink contours and broad black silhouettes, flat hard-edge shading, sparse detail lines for lace, wooden furniture and fabric folds, no heavy gradients. Optional antique room, moonlit window, amber pendant lamp and cat; dynamic full-body diagonal, flowing hair and fabric, whimsical quiet midnight mood.",
+    "neg": "photorealism, heavy oil paint, harsh neon, pastel wash, overly complex shading, excessive sparkles",
+    "source": "文字研究图归纳 · v2.5",
+    "profile": {
+      "scene": "古典午夜室内与月色窗户",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "琥珀吊灯与午夜蓝硬边阴影",
+      "mood": "俏皮古典夜间童话",
+      "composition": "裙摆与发丝斜向舒展构图",
+      "outfit": "古典长裙与荷叶边围裙"
+    },
+    "raw": "【画风归纳｜非原作者实际提示词】\n近黑与深青蓝的夜景，琥珀灯光和奶油白衣料；清晰墨线、硬边剪影、有限色盘，古典室内细节与舞动裙摆形成装饰性叙事。\n\n【中文画风】\n日系古典童话墨线插画，深午夜蓝、炭黑、琥珀橙、暖象牙与少量橄榄灰的限定色盘，按角色代表色适当点缀。清晰流畅的细墨线与大片纯黑剪影，硬边平涂，少量细线刻画蕾丝、木家具、布料褶皱，避免厚重渐变。古董室内、月色窗户、暖色吊灯与猫咪等可选叙事道具；全身斜向动态，发丝与衣摆连贯舒展，安静而俏皮的夜间童话氛围。\n\n【English style】\nJapanese antique fairytale ink illustration, limited midnight blue, charcoal, amber, warm ivory and olive gray, with character signature accents. Fine flowing dark ink contours and broad black silhouettes, flat hard-edge shading, sparse detail lines for lace, wooden furniture and fabric folds, no heavy gradients. Optional antique room, moonlit window, amber pendant lamp and cat; dynamic full-body diagonal, flowing hair and fabric, whimsical quiet midnight mood.\n\n【参考构图】\n古典房间里优雅伸懒腰或提裙转身，可选黑猫，9:16或2:3。\nGraceful stretch or skirt twirl in an antique room, optional black cat, vertical 2:3 or 9:16.\n\n【Negative prompt】\nphotorealism, heavy oil paint, harsh neon, pastel wash, overly complex shading, excessive sparkles, bad anatomy, extra limbs, extra fingers, malformed hands, duplicate characters, watermark\n\n保留角色原设身份、发型、发色、瞳色和标志配件。换装只覆盖服装。",
+    "analysis": "近黑与深青蓝的夜景，琥珀灯光和奶油白衣料；清晰墨线、硬边剪影、有限色盘，古典室内细节与舞动裙摆形成装饰性叙事。",
+    "suggestion": "古典房间里优雅伸懒腰或提裙转身，可选黑猫，9:16或2:3。",
+    "ratio": "2:3",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "moonSoftDream",
+    "name": "月白软光梦境",
+    "en": "Moonlit Soft Dream",
+    "category": "幻想与古典",
+    "z": "日系柔光梦幻插画，纤细低对比轮廓与柔边赛璐璐、轻水粉半厚涂结合，奶白、雾蓝、淡薰衣草灰与深午夜蓝形成明暗层次，半透明薄纱、轻盈布料和柔软发束，柔和冷色环境光与局部暖色点光源，低饱和细腮红，微弱光晕和空气感。人物保持二维动漫及原设识别特征；不要将画面洗成全白。",
+    "e": "Ethereal Japanese anime illustration, delicate low-contrast outlines, soft-edged cel shading with light gouache-like rendering, milky white, mist blue, lavender gray and midnight blue value contrast, translucent voile, airy fabric and soft hair masses, cool ambient light with optional warm practical lights, muted blush, subtle glow and atmospheric depth. Preserve 2D character identity, avoid washed-out whites.",
+    "neg": "harsh ink outlines, neon rainbow, hard specular plastic, excessive bloom, blown-out white, photorealistic character, 3D render",
+    "source": "文字研究图归纳 · v2.7 画风家族与分支",
+    "raw": "日系柔光梦幻插画，纤细低对比轮廓与柔边赛璐璐、轻水粉半厚涂结合，奶白、雾蓝、淡薰衣草灰与深午夜蓝形成明暗层次，半透明薄纱、轻盈布料和柔软发束，柔和冷色环境光与局部暖色点光源，低饱和细腮红，微弱光晕和空气感。人物保持二维动漫及原设识别特征；不要将画面洗成全白。\n\nEthereal Japanese anime illustration, delicate low-contrast outlines, soft-edged cel shading with light gouache-like rendering, milky white, mist blue, lavender gray and midnight blue value contrast, translucent voile, airy fabric and soft hair masses, cool ambient light with optional warm practical lights, muted blush, subtle glow and atmospheric depth. Preserve 2D character identity, avoid washed-out whites.\n\n深海水母幻想\n深靛蓝虚空、半透明月白水母与微小悬浮颗粒，宽松泡泡袖、薄纱裙摆与丝带漂浮，人物如在失重水下，柔软蓝紫边缘光；无需真实水下摄影或玻璃缸。\nDeep indigo void, translucent moon-white jellyfish and floating particles, billowy puff sleeves, gauzy skirt and floating ribbons, gentle weightless underwater pose and blue-violet rim light; no real underwater photograph or tank required.\n\n万圣节幽灵童话\n柔白幽灵兜帽、宽松荷叶边斗篷裙，蓝灰夜色与南瓜灯暖橙对照，门框形成前景，轻柔环境光、少量彩色糖果与手提糖果袋，温馨可爱，不恐怖。\nSoft white ghost hood and loose frilled cape dress, blue-gray night contrasted with warm orange jack-o-lantern light, doorway framing, gentle ambient light, a few colorful candies and a treat bag, cozy cute Halloween rather than horror.\n\nNegative prompt: harsh ink outlines, neon rainbow, hard specular plastic, excessive bloom, blown-out white, photorealistic character, 3D render",
+    "profile": {
+      "scene": "午夜蓝水母幻想空间",
+      "camera": "略高机位漂浮视角",
+      "shot": "全身",
+      "light": "水母月白柔光与蓝紫环境光",
+      "outfit": "月白薄纱泡泡袖童话裙",
+      "composition": "水母环绕漂浮构图",
+      "pose": "失重漂浮衣摆自然展开",
+      "mood": "空灵静谧梦境"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "cinemaPaintLight",
+    "name": "电影光影半厚涂",
+    "en": "Cinematic Painterly Light",
+    "category": "幻想与古典",
+    "z": "日系电影感叙事插画，以细线稿、概括性大色块与局部半厚涂塑形，明暗边缘有硬有软，环境整体色调统一，暖色主光与低饱和冷暗部构成色温对比，光照方向明确，发丝边缘透光、反射光和少量胶片颗粒。背景是有绘画笔触的环境而非实拍，构图围绕角色动作与光源展开，细节集中于脸、手和重要道具；保留原设角色外观。",
+    "e": "Cinematic Japanese narrative anime illustration, fine lines, broad simplified painterly color masses and selective semi-painted rendering, alternating hard and soft edges, cohesive environmental grading, warm key light versus muted cool shadows, coherent directional illumination, translucent hair rim light, bounce light and subtle film grain. Painted setting, not live photography. Frame character action around the light source, focus detail on face, hands and key props. Preserve character identity.",
+    "neg": "flat front lighting, unrelated light sources, oversaturated rainbow, excessive lens flare, muddy rendering, photorealistic character, 3D render",
+    "source": "文字研究图归纳 · v2.7 画风家族与分支",
+    "raw": "日系电影感叙事插画，以细线稿、概括性大色块与局部半厚涂塑形，明暗边缘有硬有软，环境整体色调统一，暖色主光与低饱和冷暗部构成色温对比，光照方向明确，发丝边缘透光、反射光和少量胶片颗粒。背景是有绘画笔触的环境而非实拍，构图围绕角色动作与光源展开，细节集中于脸、手和重要道具；保留原设角色外观。\n\nCinematic Japanese narrative anime illustration, fine lines, broad simplified painterly color masses and selective semi-painted rendering, alternating hard and soft edges, cohesive environmental grading, warm key light versus muted cool shadows, coherent directional illumination, translucent hair rim light, bounce light and subtle film grain. Painted setting, not live photography. Frame character action around the light source, focus detail on face, hands and key props. Preserve character identity.\n\n黄昏暖阳与生活纪实\n金黄色窗户逆光、赭橙边缘光与灰绿阴影，旧沙发、毛绒熊、书本与生活杂物用概括笔触绘出，人物侧坐整理丝带，块状光斑，少量自然镜头炫光；以舒适的完整家居服为默认。\nGolden window backlight, ochre-orange rim light and muted gray-green shadows, worn sofa, plush bear, books and everyday objects painted in broad strokes, seated character adjusting a ribbon, graphic light patches and restrained natural lens flare; comfortable full casual loungewear by default.\n\n暗夜仙女棒与花朵\n午夜深蓝背景，手中仙女棒是近距离暖金光源，细长火星轨迹与少量烟丝，脸颊和手指受暖光照亮，头发形成锐利暖粉光块，低对比冷暗部与胶片颗粒；手持一朵花并与火花保持自然距离。\nMidnight-blue painted background, handheld sparkler as a close warm golden key light, delicate spark trails and faint smoke, warm illuminated cheeks and fingers, sharp rose-gold hair light shapes, muted cool shadows and subtle film grain; hold a flower at a natural distance from sparks.\n\nNegative prompt: flat front lighting, unrelated light sources, oversaturated rainbow, excessive lens flare, muddy rendering, photorealistic character, 3D render",
+    "profile": {
+      "scene": "旧沙发与玩偶的黄昏窗边",
+      "camera": "侧前方平视抓拍",
+      "shot": "全身",
+      "light": "金色窗光逆光与灰绿暗部",
+      "outfit": "宽松衬衫与舒适完整家居服",
+      "composition": "窗光侧逆光叙事构图",
+      "pose": "侧坐沙发双腿自然交叠",
+      "mood": "暖阳下的安静生活"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ]
+    }
+  },
+  {
+    "id": "vintageRoseGothic223",
+    "name": "复古玫瑰哥特",
+    "en": "Vintage Rose Gothic",
+    "category": "幻想与古典",
+    "ratio": "3:4",
+    "z": "把画面画成一本久经翻阅的日式暗黑童话书的彩色插页。用断续而纤细的褐墨线描出衣褶、发丝与物件，薄薄罩染褪色水彩，让冷压纸的纤维和未着色的纸白透过颜料。以蒙尘的灰玫瑰粉铺底，酒红叠染于暗部，炭灰压住最深的轮廓，氧化古金只点亮细小花饰。人物带古董人偶的安静神情：轮廓纤巧，小巧的口鼻，瓷白处留纸，瞳孔以深色墨点收束。面部仍能辨认角色原有的五官。轮廓局部有水痕与轻微渗色，画幅边缘留少量油墨脱落、磨白和旧版套色偏移；脸与双手保持清楚。以大片沉静底色衬托少数蔷薇般的弯曲线条，让画面带着幽微、温柔而略显不安的童话感。",
+    "e": "Paint a color plate from a well-thumbed Japanese dark fairy-tale book. Draw strands of hair, fabric folds and objects in fine broken lines of brown ink. Glaze them in faded transparent watercolor so the fibers and bare white of cold-pressed paper show through. Lay down muted dusty rose, deepen shadow shapes with burgundy, reserve charcoal for the darkest contours, and touch tiny ornaments with tarnished antique gold. Give figures the still expression of antique dolls: delicate silhouettes, small mouths and noses, pale areas left as bare paper and pupils marked in dark ink. Keep each face recognizable. Let a few washes bloom across outlines; wear away a little ink at the margins and slightly misregister the old color plates, keeping faces and hands legible. Set a few curling, briar-like lines against broad quiet washes for a tender, faintly unsettling storybook mood.",
+    "negativeZh": "避免霓虹高饱和色、镜面塑料皮肤、写实三维人偶、纯黑矢量描边、厚重油画堆色、覆盖五官的污损，以及署名或水印。",
+    "neg": "neon saturation, mirror-gloss plastic skin, photorealistic 3D doll, pure black vector outlines, thick oil impasto, distressed marks obscuring facial features, signature, watermark",
+    "source": "v2.23 · 第一组提示词 · 暗黑童话 / 褪色水彩",
+    "example": {
+      "z": "把画面画成一本久经翻阅的日式暗黑童话书的彩色插页。用断续而纤细的褐墨线描出衣褶、发丝与物件，薄薄罩染褪色水彩，让冷压纸的纤维和未着色的纸白透过颜料。以蒙尘的灰玫瑰粉铺底，酒红叠染于暗部，炭灰压住最深的轮廓，氧化古金只点亮细小花饰。人物带古董人偶的安静神情：轮廓纤巧，小巧的口鼻，瓷白处留纸，瞳孔以深色墨点收束。面部仍能辨认角色原有的五官。轮廓局部有水痕与轻微渗色，画幅边缘留少量油墨脱落、磨白和旧版套色偏移；脸与双手保持清楚。以大片沉静底色衬托少数蔷薇般的弯曲线条，让画面带着幽微、温柔而略显不安的童话感。\n\n银灰短卷发、琥珀眼的装帧师穿靛蓝工作袍与亚麻围裙，在旧温室中侧身倾听。面前是一枚暗金压花书签。以铅窗格分隔中景，人物在左，右侧留白，边缘有两片干花瓣。\n\n避免霓虹高饱和色、镜面塑料皮肤、写实三维人偶、纯黑矢量描边、厚重油画堆色、覆盖五官的污损，以及署名或水印。",
+      "e": "Paint a color plate from a well-thumbed Japanese dark fairy-tale book. Draw strands of hair, fabric folds and objects in fine broken lines of brown ink. Glaze them in faded transparent watercolor so the fibers and bare white of cold-pressed paper show through. Lay down muted dusty rose, deepen shadow shapes with burgundy, reserve charcoal for the darkest contours, and touch tiny ornaments with tarnished antique gold. Give figures the still expression of antique dolls: delicate silhouettes, small mouths and noses, pale areas left as bare paper and pupils marked in dark ink. Keep each face recognizable. Let a few washes bloom across outlines; wear away a little ink at the margins and slightly misregister the old color plates, keeping faces and hands legible. Set a few curling, briar-like lines against broad quiet washes for a tender, faintly unsettling storybook mood.\n\nA bookbinder with short silver-gray curls and amber eyes wears an indigo work coat and linen apron. In an old greenhouse the bookbinder turns slightly to listen, an embossed antique-gold bookmark close by. Leaded panes divide the middle ground. Place the figure to the left and leave open paper on the right, with two dried petals at the margin.\n\nNegative prompt: neon saturation, mirror-gloss plastic skin, photorealistic 3D doll, pure black vector outlines, thick oil impasto, distressed marks obscuring facial features, signature, watermark"
+    },
+    "raw": "复古玫瑰哥特\n\n把画面画成一本久经翻阅的日式暗黑童话书的彩色插页。用断续而纤细的褐墨线描出衣褶、发丝与物件，薄薄罩染褪色水彩，让冷压纸的纤维和未着色的纸白透过颜料。以蒙尘的灰玫瑰粉铺底，酒红叠染于暗部，炭灰压住最深的轮廓，氧化古金只点亮细小花饰。人物带古董人偶的安静神情：轮廓纤巧，小巧的口鼻，瓷白处留纸，瞳孔以深色墨点收束。面部仍能辨认角色原有的五官。轮廓局部有水痕与轻微渗色，画幅边缘留少量油墨脱落、磨白和旧版套色偏移；脸与双手保持清楚。以大片沉静底色衬托少数蔷薇般的弯曲线条，让画面带着幽微、温柔而略显不安的童话感。\n\n银灰短卷发、琥珀眼的装帧师穿靛蓝工作袍与亚麻围裙，在旧温室中侧身倾听。面前是一枚暗金压花书签。以铅窗格分隔中景，人物在左，右侧留白，边缘有两片干花瓣。\n\n避免霓虹高饱和色、镜面塑料皮肤、写实三维人偶、纯黑矢量描边、厚重油画堆色、覆盖五官的污损，以及署名或水印。\n\nVintage Rose Gothic\n\nPaint a color plate from a well-thumbed Japanese dark fairy-tale book. Draw strands of hair, fabric folds and objects in fine broken lines of brown ink. Glaze them in faded transparent watercolor so the fibers and bare white of cold-pressed paper show through. Lay down muted dusty rose, deepen shadow shapes with burgundy, reserve charcoal for the darkest contours, and touch tiny ornaments with tarnished antique gold. Give figures the still expression of antique dolls: delicate silhouettes, small mouths and noses, pale areas left as bare paper and pupils marked in dark ink. Keep each face recognizable. Let a few washes bloom across outlines; wear away a little ink at the margins and slightly misregister the old color plates, keeping faces and hands legible. Set a few curling, briar-like lines against broad quiet washes for a tender, faintly unsettling storybook mood.\n\nA bookbinder with short silver-gray curls and amber eyes wears an indigo work coat and linen apron. In an old greenhouse the bookbinder turns slightly to listen, an embossed antique-gold bookmark close by. Leaded panes divide the middle ground. Place the figure to the left and leave open paper on the right, with two dried petals at the margin.\n\nNegative prompt: neon saturation, mirror-gloss plastic skin, photorealistic 3D doll, pure black vector outlines, thick oil impasto, distressed marks obscuring facial features, signature, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "celestial225",
+    "name": "星辉幻境·晶光幻想",
+    "en": "Celestial Crystal Fantasy",
+    "ratio": "3:4",
+    "category": "幻想与古典",
+    "z": "精细二维线稿、蓝紫白金色块、晶体折射、柔亮光晕、星环与云层空间、华丽衣褶和清晰人物轮廓。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Fine 2D linework, blue violet white and gold color planes, crystal refraction, luminous halos, layered celestial space, ornate fabric and readable silhouette. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "精细二维线稿、蓝紫白金色块、晶体折射、柔亮光晕、星环与云层空间、华丽衣褶和清晰人物轮廓。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nFine 2D linework, blue violet white and gold color planes, crystal refraction, luminous halos, layered celestial space, ornate fabric and readable silhouette. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "精细二维线稿、蓝紫白金色块、晶体折射、柔亮光晕、星环与云层空间、华丽衣褶和清晰人物轮廓。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Fine 2D linework, blue violet white and gold color planes, crystal refraction, luminous halos, layered celestial space, ornate fabric and readable silhouette. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "gothicOil225",
+    "name": "绯暮古典·哥特油绘",
+    "en": "Crimson Gothic Oil",
+    "ratio": "3:4",
+    "category": "幻想与古典",
+    "z": "粗粝古典油画碎色笔触、褪色玫瑰红、古铜金、深褐阴影，二次元五官与哑光颜料质感。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Broken classical oil brushwork, faded rose, antique bronze and deep brown shadows, anime facial features and matte pigment. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "粗粝古典油画碎色笔触、褪色玫瑰红、古铜金、深褐阴影，二次元五官与哑光颜料质感。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nBroken classical oil brushwork, faded rose, antique bronze and deep brown shadows, anime facial features and matte pigment. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "粗粝古典油画碎色笔触、褪色玫瑰红、古铜金、深褐阴影，二次元五官与哑光颜料质感。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Broken classical oil brushwork, faded rose, antique bronze and deep brown shadows, anime facial features and matte pigment. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "gothicCinema225",
+    "name": "赤暮残照·哥特映画",
+    "en": "Crimson Gothic Cinema",
+    "ratio": "3:4",
+    "category": "幻想与古典",
+    "z": "赤红烈焰逆光、深紫暗影、哥特空间、硬边与块面厚涂结合，戏剧性但面部清晰。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Crimson fiery backlight, deep violet shadows, Gothic spaces, hard edges with painterly planes, dramatic yet readable face. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "赤红烈焰逆光、深紫暗影、哥特空间、硬边与块面厚涂结合，戏剧性但面部清晰。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nCrimson fiery backlight, deep violet shadows, Gothic spaces, hard edges with painterly planes, dramatic yet readable face. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "赤红烈焰逆光、深紫暗影、哥特空间、硬边与块面厚涂结合，戏剧性但面部清晰。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Crimson fiery backlight, deep violet shadows, Gothic spaces, hard edges with painterly planes, dramatic yet readable face. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "surrealWonder228",
+    "name": "绮色幻境·超现实童话",
+    "en": "Chromatic Surreal Wonderland",
+    "category": "幻想与古典",
+    "ratio": "9:16",
+    "z": "日系复古幻想动画与人偶童话；细线和局部消隐轮廓，饱和不透明色面、硬边赛璐璐及少量柔亮过渡。青绿、天蓝、钴蓝、奶油白、鲜红、深紫黑形成互补撞色，长发以流畅大色面和明亮边缘表现。块状云层、层叠空间，允许悬浮、尺度错置和不可能路径，但局部接触与透视可信。重复图形有疏密节奏，前中后景清楚，鲜艳诡谲而浪漫。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Retro Japanese fantasy animation and doll-like fairy-tale art; fine or lost contours, saturated opaque color masses, hard cel shadows and selective luminous transitions. Teal, sky blue, cobalt, cream, scarlet and deep purple-black complementary contrasts; sweeping hair planes and bright edges. Layered block-shaped clouds and dream spaces allow levitation, scale shifts and impossible paths while local contact and perspective remain coherent. Rhythmic repetition, layered depth, vivid strange romance. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "灰泥色、写实摄影、普通美容柔光、杂乱装饰、3D、错误人体、签名、水印",
+    "neg": "muddy gray colors, photography, generic beauty fill, clutter, 3D, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "日系复古幻想动画与人偶童话；细线和局部消隐轮廓，饱和不透明色面、硬边赛璐璐及少量柔亮过渡。青绿、天蓝、钴蓝、奶油白、鲜红、深紫黑形成互补撞色，长发以流畅大色面和明亮边缘表现。块状云层、层叠空间，允许悬浮、尺度错置和不可能路径，但局部接触与透视可信。重复图形有疏密节奏，前中后景清楚，鲜艳诡谲而浪漫。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n灰泥色、写实摄影、普通美容柔光、杂乱装饰、3D、错误人体、签名、水印",
+      "e": "Retro Japanese fantasy animation and doll-like fairy-tale art; fine or lost contours, saturated opaque color masses, hard cel shadows and selective luminous transitions. Teal, sky blue, cobalt, cream, scarlet and deep purple-black complementary contrasts; sweeping hair planes and bright edges. Layered block-shaped clouds and dream spaces allow levitation, scale shifts and impossible paths while local contact and perspective remain coherent. Rhythmic repetition, layered depth, vivid strange romance. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nmuddy gray colors, photography, generic beauty fill, clutter, 3D, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "stainedGoth228",
+    "name": "彩窗哥特·平面幻想",
+    "en": "Stained Glass Gothic Fantasy",
+    "category": "幻想与古典",
+    "ratio": "9:16",
+    "z": "平面哥特幻想，彩窗镶嵌图形与童话漫画；简洁深色细线和大面积不透明纯色，极少硬边阴影，概括衣褶与人偶式动漫五官。煤黑、深灰褐结构配玫红、孔雀青、柠檬黄、奶油白。几何分割、尖拱与鲜明正负形，破碎错位建筑可选；局部亮白或暖黄发光剪影，轻微印刷颗粒。服从平面构成而非体积渲染。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Flat Gothic fantasy, stained-glass mosaic graphics and fairy-tale comics; simple dark fine outlines and broad opaque flat colors, sparse hard shadows, simplified folds and doll-like anime features. Coal black and gray-brown structures with magenta, peacock teal, lemon yellow and ivory. Geometric divisions, pointed arches, bold positive-negative shapes and optional fractured architecture; localized white or warm yellow luminous silhouettes, subtle print grain. Graphic flatness over volumetric rendering. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "写实体积光、柔渐变、摄影背景、塑料3D、复杂美容渲染、错误人体、签名、水印",
+    "neg": "volumetric realism, soft gradients, photographic background, plastic 3D, elaborate beauty rendering, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "平面哥特幻想，彩窗镶嵌图形与童话漫画；简洁深色细线和大面积不透明纯色，极少硬边阴影，概括衣褶与人偶式动漫五官。煤黑、深灰褐结构配玫红、孔雀青、柠檬黄、奶油白。几何分割、尖拱与鲜明正负形，破碎错位建筑可选；局部亮白或暖黄发光剪影，轻微印刷颗粒。服从平面构成而非体积渲染。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n写实体积光、柔渐变、摄影背景、塑料3D、复杂美容渲染、错误人体、签名、水印",
+      "e": "Flat Gothic fantasy, stained-glass mosaic graphics and fairy-tale comics; simple dark fine outlines and broad opaque flat colors, sparse hard shadows, simplified folds and doll-like anime features. Coal black and gray-brown structures with magenta, peacock teal, lemon yellow and ivory. Geometric divisions, pointed arches, bold positive-negative shapes and optional fractured architecture; localized white or warm yellow luminous silhouettes, subtle print grain. Graphic flatness over volumetric rendering. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nvolumetric realism, soft gradients, photographic background, plastic 3D, elaborate beauty rendering, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "operaNoir228",
+    "name": "残幕歌剧·古典暗绘",
+    "en": "Ruined Opera Noir",
+    "category": "幻想与古典",
+    "ratio": "9:16",
+    "z": "古典哥特叙事，精细建筑墨绘与暗黑舞台美术。深褐近黑线、细密顺向及交叉排线、哑光颜料色块；动漫人物五官清晰。酒红、古铜、焦褐、奶油白、深靛蓝，大面积暗部包围局部暖色戏剧聚光。精细雕刻、石材裂纹、织物、旧木与磨损；建筑框景、宏伟尺度、深远层次，人物可小。旧纸纹、版画颗粒，按需稀疏尘埃或飘纸。庄严华丽而衰败。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Classical Gothic narrative illustration, architectural pen drawing and dark stagecraft. Near-black brown contours, fine directional and cross-hatching, matte pigment planes and recognizable anime faces. Burgundy, antique bronze, burnt brown, ivory and midnight indigo; broad darkness around a localized warm theatrical spotlight. Carving, cracked stone, textiles, aged wood and wear; architectural framing, monumental scale, deep space, potentially small figures. Aged paper and engraving grain, occasional dust or drifting pages. Solemn, ornate, decaying. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "糖果色、美容补光、摄影背景、厚重油画、过量烟火、错误人体、签名、水印",
+    "neg": "candy colors, beauty fill, photographic background, thick oil impasto, excessive sparks, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "古典哥特叙事，精细建筑墨绘与暗黑舞台美术。深褐近黑线、细密顺向及交叉排线、哑光颜料色块；动漫人物五官清晰。酒红、古铜、焦褐、奶油白、深靛蓝，大面积暗部包围局部暖色戏剧聚光。精细雕刻、石材裂纹、织物、旧木与磨损；建筑框景、宏伟尺度、深远层次，人物可小。旧纸纹、版画颗粒，按需稀疏尘埃或飘纸。庄严华丽而衰败。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n糖果色、美容补光、摄影背景、厚重油画、过量烟火、错误人体、签名、水印",
+      "e": "Classical Gothic narrative illustration, architectural pen drawing and dark stagecraft. Near-black brown contours, fine directional and cross-hatching, matte pigment planes and recognizable anime faces. Burgundy, antique bronze, burnt brown, ivory and midnight indigo; broad darkness around a localized warm theatrical spotlight. Carving, cracked stone, textiles, aged wood and wear; architectural framing, monumental scale, deep space, potentially small figures. Aged paper and engraving grain, occasional dust or drifting pages. Solemn, ornate, decaying. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\ncandy colors, beauty fill, photographic background, thick oil impasto, excessive sparks, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "blackThorn228",
+    "name": "黑荆棘·哥特墨绘",
+    "en": "Black Thorn Gothic Ink",
+    "category": "幻想与古典",
+    "ratio": "9:16",
+    "z": "精细黑白哥特漫画与古典建筑线刻；锐利有粗细变化的黑墨线，顺向排线、交叉排线、大片浓黑，流畅长曲线组织衣褶、发丝、藤蔓与轮廓。墨黑、石墨、冷灰白，少量低饱和角色代表色；可用暗玫瑰红作局部锚点。面部深影可读。大块灰白留白衬密集建筑剪影，非对称构图、尺度反差及同向风动。冷峻优雅肃穆，不默认工业锈蚀。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Fine monochrome Gothic manga and classical architectural engraving; sharp variable black ink contours, directional and cross-hatching, dense black masses, flowing curves in folds, hair, vines and silhouettes. Ink black, graphite, cool gray-white, sparse muted character colors; optional dusty rose accent. Readable shadowed face. Broad pale negative space against dense architectural silhouettes, asymmetry, scale contrast and coherent wind. Austere elegance, not industrial rust by default. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "霓虹、工业锈污、粉彩柔光、光滑3D、满幅暖滤镜、错误人体、签名、水印",
+    "neg": "neon, industrial rust stains, pastel beauty light, smooth 3D, all-over warm filter, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "精细黑白哥特漫画与古典建筑线刻；锐利有粗细变化的黑墨线，顺向排线、交叉排线、大片浓黑，流畅长曲线组织衣褶、发丝、藤蔓与轮廓。墨黑、石墨、冷灰白，少量低饱和角色代表色；可用暗玫瑰红作局部锚点。面部深影可读。大块灰白留白衬密集建筑剪影，非对称构图、尺度反差及同向风动。冷峻优雅肃穆，不默认工业锈蚀。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n霓虹、工业锈污、粉彩柔光、光滑3D、满幅暖滤镜、错误人体、签名、水印",
+      "e": "Fine monochrome Gothic manga and classical architectural engraving; sharp variable black ink contours, directional and cross-hatching, dense black masses, flowing curves in folds, hair, vines and silhouettes. Ink black, graphite, cool gray-white, sparse muted character colors; optional dusty rose accent. Readable shadowed face. Broad pale negative space against dense architectural silhouettes, asymmetry, scale contrast and coherent wind. Austere elegance, not industrial rust by default. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nneon, industrial rust stains, pastel beauty light, smooth 3D, all-over warm filter, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "scarletInk228",
+    "name": "绯墨寓言·古纸版画",
+    "en": "Scarlet Ink Fable",
+    "category": "幻想与古典",
+    "ratio": "9:16",
+    "z": "钢笔寓言绘本、古典蚀刻版画；纤细自然深褐黑墨线，通过平行、交叉、弧形排线的方向与疏密塑造体积、羽毛、衣褶和倒影，而非柔光渐变。暖米色古纸、焦墨、朱红、珊瑚橙局部着色，细纸纤维和微粒。简洁动漫五官、修长比例、长发流线。大量留白、符号物件、重复形状和非对称构图，允许悬浮及象征尺度。安静浪漫、略忧郁。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Pen-and-ink fable book illustration and classical etching; fine organic dark brown-black ink, directional parallel, cross- and curved hatching model volume, feathers, folds and reflections rather than smooth shading. Warm ivory aged paper, burnt ink, selective vermilion and coral spot coloring, fine fibers and grain. Simple anime faces, elongated figures and flowing hair. Generous negative space, symbolic objects, repetition and asymmetry; optional levitation and symbolic scale. Quiet, romantic, melancholic. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "平滑矢量线、数字渐变、摄影背景、浓艳满幅着色、3D、错误人体、签名、水印",
+    "neg": "smooth vector lines, digital gradients, photographic backgrounds, full saturation, 3D, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "钢笔寓言绘本、古典蚀刻版画；纤细自然深褐黑墨线，通过平行、交叉、弧形排线的方向与疏密塑造体积、羽毛、衣褶和倒影，而非柔光渐变。暖米色古纸、焦墨、朱红、珊瑚橙局部着色，细纸纤维和微粒。简洁动漫五官、修长比例、长发流线。大量留白、符号物件、重复形状和非对称构图，允许悬浮及象征尺度。安静浪漫、略忧郁。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n平滑矢量线、数字渐变、摄影背景、浓艳满幅着色、3D、错误人体、签名、水印",
+      "e": "Pen-and-ink fable book illustration and classical etching; fine organic dark brown-black ink, directional parallel, cross- and curved hatching model volume, feathers, folds and reflections rather than smooth shading. Warm ivory aged paper, burnt ink, selective vermilion and coral spot coloring, fine fibers and grain. Simple anime faces, elongated figures and flowing hair. Generous negative space, symbolic objects, repetition and asymmetry; optional levitation and symbolic scale. Quiet, romantic, melancholic. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nsmooth vector lines, digital gradients, photographic backgrounds, full saturation, 3D, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "emberDream228",
+    "name": "幽烬幻梦·低照度幻想",
+    "en": "Emberlit Cosmic Reverie",
+    "category": "幻想与古典",
+    "ratio": "9:16",
+    "z": "低照度二维超现实幻想，低对比细线、暗色赛璐璐和局部柔和半厚涂，轮廓消隐于暗部。深靛蓝、暗紫、焦褐、幽青为底，琥珀橙或独立发光色只来自场景真实发光体。高密度微小光粒沿结构聚集、细光轨和柔雾散射，暗部保留可读轮廓，不强行提亮脸。巨大幻想机械、建筑或天象形成尺度和空间层次。幽静神秘，光源集中。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Low-key 2D surreal fantasy; low-contrast fine contours, dark cel masses and selective soft painting, lost edges in shadows. Deep indigo, violet, burnt brown and dark teal; amber or selected emissive color only from scene-motivated luminous objects. Dense tiny luminous particles grouped along structures, thin trails and soft atmospheric scattering; readable dark silhouettes without face fill. Monumental fantasy machinery, architecture or celestial forms establish scale and depth. Quiet mystery, concentrated light. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "明亮美容补光、全幅粉彩、普通赛博霓虹、死黑、3D、错误人体、签名、水印",
+    "neg": "bright beauty fill, all-over pastel, generic cyber neon, crushed black, 3D, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "低照度二维超现实幻想，低对比细线、暗色赛璐璐和局部柔和半厚涂，轮廓消隐于暗部。深靛蓝、暗紫、焦褐、幽青为底，琥珀橙或独立发光色只来自场景真实发光体。高密度微小光粒沿结构聚集、细光轨和柔雾散射，暗部保留可读轮廓，不强行提亮脸。巨大幻想机械、建筑或天象形成尺度和空间层次。幽静神秘，光源集中。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n明亮美容补光、全幅粉彩、普通赛博霓虹、死黑、3D、错误人体、签名、水印",
+      "e": "Low-key 2D surreal fantasy; low-contrast fine contours, dark cel masses and selective soft painting, lost edges in shadows. Deep indigo, violet, burnt brown and dark teal; amber or selected emissive color only from scene-motivated luminous objects. Dense tiny luminous particles grouped along structures, thin trails and soft atmospheric scattering; readable dark silhouettes without face fill. Monumental fantasy machinery, architecture or celestial forms establish scale and depth. Quiet mystery, concentrated light. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nbright beauty fill, all-over pastel, generic cyber neon, crushed black, 3D, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "inkWaterUmbrella",
+    "name": "墨水撑伞·斑驳碎光古风",
+    "en": "Ink Water Parasol",
+    "category": "幻想与古典",
+    "aspect": "2:3",
+    "ratio": "2:3",
+    "z": "东亚古典唯美韩系半厚涂动漫插画，融合极细锐利线稿与锐利硬边平涂块面笔触。极高角度鸟瞰俯拍视角，呈强烈上大下小透视：半透明竹骨油纸伞与人物头肩占据上半画幅，旋转舒展的素面丝绸裙摆向下急剧收窄至极暗墨色浅水中轻点的一只绣鞋，足尖激起图形化同心涟漪与飞溅水花，四角由低垂盛开的淡白花枝框景。强烈顶逆光穿透伞面与花叶，在素面无印花丝绸长裙上切出清晰锐利的硬边几何碎光斑（平头笔触切块，绝非柔焦喷枪渐变），极暗水面与限定主题色形成强烈明暗反差。",
+    "e": "Atmospheric East Asian classical Korean-style anime semi-impasto illustration combining ultra-fine razor-sharp linework with crisp hard-edged graphic painterly shapes. Extreme high-angle bird's-eye top-down perspective with strong foreshortening: a tilted translucent bamboo-ribbed oiled-paper umbrella and shoulders fill the upper frame, while a flowing plain unpatterned silk skirt tapers down to one embroidered shoe tapping near-black shallow water, creating stylized concentric ripples and splashes, framed by overhanging white blossoms. Strong overhead backlighting casts sharp hard-edged dappled light blocks across plain silk drapery. Delicate doll-like face with pointed chin, porcelain skin, rosy under-eye blush, fine radial upper and lower eyelashes, low-saturation misty glass irises, and warm orange-red backlit ear rim glow.",
+    "neg": "soft airbrushed gradients, intricate dress embroidery patterns, bright daylight background, eye-level angle, high-saturation glossy moe eyes, 3D CGI render, messy tangled hair strands",
+    "facialOverride": {
+      "zh": "精致微尖下巴的空灵韩系人偶五官：瓷白通透肌肤、下眼睑与卧蚕处微醺淡粉红晕、极淡小嘴、根根分明的纤长放射状上下睫毛，将角色原瞳色重绘为浅淡通透的低饱和雾感玻璃琉璃瞳，逆光耳廓边缘透出暖橘红透光。",
+      "en": "A delicate Korean doll face with a tapered chin, luminous porcelain skin, pale pink beneath the lower lids, tiny pale lips, long individually defined radial upper and lower lashes, misty translucent glass irises in a muted version of the original hue and warm orange light through the ear rims."
+    },
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "outfit",
+        "expression",
+        "action"
+      ]
+    },
+    "source": "v4.1 · #02",
+    "coverTitle": "撑伞米朵",
+    "raw": "东亚古典唯美韩系半厚涂动漫插画，融合极细锐利线稿与锐利硬边平涂块面笔触。极高角度鸟瞰俯拍视角，呈强烈上大下小透视：半透明竹骨油纸伞与人物头肩占据上半画幅，旋转舒展的素面丝绸裙摆向下急剧收窄至极暗墨色浅水中轻点的一只绣鞋，足尖激起图形化同心涟漪与飞溅水花，四角由低垂盛开的淡白花枝框景。强烈顶逆光穿透伞面与花叶，在素面无印花丝绸长裙上切出清晰锐利的硬边几何碎光斑（平头笔触切块，绝非柔焦喷枪渐变），极暗水面与限定主题色形成强烈明暗反差。\n\n精致微尖下巴的空灵韩系人偶五官：瓷白通透肌肤、下眼睑与卧蚕处微醺淡粉红晕、极淡小嘴、根根分明的纤长放射状上下睫毛，将角色原瞳色重绘为浅淡通透的低饱和雾感玻璃琉璃瞳，逆光耳廓边缘透出暖橘红透光。\n\nAtmospheric East Asian classical Korean-style anime semi-impasto illustration combining ultra-fine razor-sharp linework with crisp hard-edged graphic painterly shapes. Extreme high-angle bird's-eye top-down perspective with strong foreshortening: a tilted translucent bamboo-ribbed oiled-paper umbrella and shoulders fill the upper frame, while a flowing plain unpatterned silk skirt tapers down to one embroidered shoe tapping near-black shallow water, creating stylized concentric ripples and splashes, framed by overhanging white blossoms. Strong overhead backlighting casts sharp hard-edged dappled light blocks across plain silk drapery. Delicate doll-like face with pointed chin, porcelain skin, rosy under-eye blush, fine radial upper and lower eyelashes, low-saturation misty glass irises, and warm orange-red backlit ear rim glow.\n\nNegative: soft airbrushed gradients, intricate dress embroidery patterns, bright daylight background, eye-level angle, high-saturation glossy moe eyes, 3D CGI render, messy tangled hair strands",
+    "zone": "kit"
+  },
+  {
+    "id": "dessertPlateFlatlay",
+    "name": "甜品瓷盘·俯拍美食拟人",
+    "en": "Patisserie Flat Lay",
+    "category": "幻想与古典",
+    "aspect": "3:4",
+    "ratio": "3:4",
+    "z": "日系华丽甜品美学动漫插画，融合极细干净的深褐黑漫画线稿、通透赛璐璐平涂与局部高光泽美食半厚涂。90度垂直鸟瞰俯拍膝上三分之二身紧裁切构图：人物半卧于一只巨大的复古雕花白瓷甜品盘中央，超大瓷盘的左右边缘自然溢出并被画框裁断，人物头肩、吃甜品近景动作与蓬松甜品裙摆饱满占据画面主体，裙摆与双膝在底边自然截断；宽大顺滑的发束呈放射状铺展在瓷盘表面并延伸出画框。画面四角以不对称的俯拍静物方式错落点缀被画框边缘半裁切的大尺寸鲜果、甜品、奶油与银质餐具。高调明亮的干净白色顶光在光滑瓷盘上投下紧贴边缘的清透冷浅接触阴影，呈现“肌肤清爽哑光、甜品水果油亮高光”的诱人材质反差。",
+    "e": "Ornate Japanese patisserie-aesthetic anime illustration combining ultra-fine clean dark-brown manga linework, luminous cel shading, and selective high-gloss appetizing semi-impasto rendering. Strict 90-degree top-down flat-lay knees-up tight crop: the character reclines in the center of a giant scalloped white porcelain dessert plate whose left and right rims bleed off and get cropped by the frame edges, with smooth broad hair locks fanning out radially and a voluminous dessert-textured skirt cropped naturally at the bottom edge. Four corners asymmetrically garnished with large partially-cropped fresh fruits, pastries, cream, and silver cutlery. High-key bright white overhead light casts crisp cool-tinted contact shadows onto glossy porcelain, contrasting matte porcelain skin against juicy glossy glazes and crisp glossy hair highlight bands. Doll-like sweet anime face with under-eye peach blush, winged upper lashes, fine spiky lower lashes, and crystal-clear jewel eyes.",
+    "neg": "full body tiny figure, complete uncropped plate, symmetrical sticker layout, halo ring, low-key dark lighting, muddy shadows, side eye-level angle, 3D CGI render, messy tangled hair, extra fingers",
+    "facialOverride": {
+      "zh": "精致偏幼态的甜系人偶漫画五官：微尖小巧下巴、极微小鼻点、极白冷调瓷感肌肤、紧贴下眼睑的柔和蜜桃粉腮红、眼尾微翘的浓密上睫毛、清晰根根分明的细碎下睫毛，以及晶莹糖霜玻璃质感大眼，发顶带自然流畅的亮色发丝高光带。",
+      "en": "Sweet manga doll features with a petite pointed chin, a tiny nose dot, cool white porcelain skin, peach blush just below the eyes, thick upswept upper lashes and distinct fine lower lashes, large sugar-glass eyes and flowing bands of light across the crown of the hair."
+    },
+    "meta": {
+      "medium": "cel_semi",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "expression",
+        "outfit"
+      ]
+    },
+    "source": "v4.1 · #04",
+    "coverTitle": "可丽饼艾露米",
+    "raw": "日系华丽甜品美学动漫插画，融合极细干净的深褐黑漫画线稿、通透赛璐璐平涂与局部高光泽美食半厚涂。90度垂直鸟瞰俯拍膝上三分之二身紧裁切构图：人物半卧于一只巨大的复古雕花白瓷甜品盘中央，超大瓷盘的左右边缘自然溢出并被画框裁断，人物头肩、吃甜品近景动作与蓬松甜品裙摆饱满占据画面主体，裙摆与双膝在底边自然截断；宽大顺滑的发束呈放射状铺展在瓷盘表面并延伸出画框。画面四角以不对称的俯拍静物方式错落点缀被画框边缘半裁切的大尺寸鲜果、甜品、奶油与银质餐具。高调明亮的干净白色顶光在光滑瓷盘上投下紧贴边缘的清透冷浅接触阴影，呈现“肌肤清爽哑光、甜品水果油亮高光”的诱人材质反差。\n\n精致偏幼态的甜系人偶漫画五官：微尖小巧下巴、极微小鼻点、极白冷调瓷感肌肤、紧贴下眼睑的柔和蜜桃粉腮红、眼尾微翘的浓密上睫毛、清晰根根分明的细碎下睫毛，以及晶莹糖霜玻璃质感大眼，发顶带自然流畅的亮色发丝高光带。\n\nOrnate Japanese patisserie-aesthetic anime illustration combining ultra-fine clean dark-brown manga linework, luminous cel shading, and selective high-gloss appetizing semi-impasto rendering. Strict 90-degree top-down flat-lay knees-up tight crop: the character reclines in the center of a giant scalloped white porcelain dessert plate whose left and right rims bleed off and get cropped by the frame edges, with smooth broad hair locks fanning out radially and a voluminous dessert-textured skirt cropped naturally at the bottom edge. Four corners asymmetrically garnished with large partially-cropped fresh fruits, pastries, cream, and silver cutlery. High-key bright white overhead light casts crisp cool-tinted contact shadows onto glossy porcelain, contrasting matte porcelain skin against juicy glossy glazes and crisp glossy hair highlight bands. Doll-like sweet anime face with under-eye peach blush, winged upper lashes, fine spiky lower lashes, and crystal-clear jewel eyes.\n\nNegative: full body tiny figure, complete uncropped plate, symmetrical sticker layout, halo ring, low-key dark lighting, muddy shadows, side eye-level angle, 3D CGI render, messy tangled hair, extra fingers",
+    "zone": "kit"
+  },
+  {
+    "id": "crystalSpecimenGlitch",
+    "name": "黑底琉璃·霜花故障标本",
+    "en": "Crystal Specimen",
+    "category": "幻想与古典",
+    "aspect": "2:3",
+    "ratio": "2:3",
+    "z": "空灵华丽的暗黑美学半厚涂数码插画，融合极细微柔和的轮廓刻画与高精度透明材质渲染。绝对纯黑的虚空背景将高调清透的人物主体剧烈衬托出来。画面核心融合标本美学与数字折射：带有细密网状叶脉与蕾丝纹理的半透明琉璃蝶翼、银白毛绒感霜花蓟草头饰、轻盈透明的欧根纱荷叶薄纱衣料，以及前景与发间漂浮的晶莹水滴与碎水晶（带轻微景深虚化）；在透明翼膜、水晶切面与发梢局部点缀锐利的彩虹棱镜色散光斑与克制的数字像素故障（Glitch）条纹。角色标志配饰无缝转化为半透明欧根纱或晶莹琉璃材质，整体静谧圣洁、脆弱精致、充满高定暗黑童话艺术海报质感。",
+    "e": "Ethereal dark-aesthetic anime semi-impasto illustration combining delicate fine contours with hyper-detailed translucent material rendering against a stark pitch-black void background. High-key pearl white and cool frosted translucent tones pop dramatically against pitch black. Richly adorned with gossamer veined lace-like crystal butterfly wings, frosted silver feathery thistle blossoms, airy sheer organza ruffles, and floating clear water droplets and crystal shards with shallow depth-of-field bokeh. Selectively accented across wings and edges with sharp prismatic rainbow dispersion and restrained horizontal digital pixel-glitch mosaic fragments. Signature character accessories are reimagined in translucent organza or crystal glass. Fragile doll-like face with porcelain skin, soft rosy crimson blush tinted tightly along upper and lower eyelids, ultra-fine long eyelashes, glossy pale lips, and translucent downcast glass eyes.",
+    "neg": "bright daylight background, cluttered scenery, flat cel shading, thick black comic outlines, muddy dark skin, harsh 3D plastic CGI, messy tangled wire-like hair, cartoon chibi proportions, oversaturated neon glow",
+    "facialOverride": {
+      "zh": "精致脆弱的东方人偶半厚涂五官：极白冷调瓷感肌肤、精致微翘鼻尖与淡粉润泽小嘴、紧贴上下眼睑晕染的柔和微醺绯红眼妆、根根分明的极细纤长微霜感上下睫毛，以及浅淡通透的玻璃质感垂眸双瞳。",
+      "en": "Delicate East Asian doll features in semi-impasto, cool porcelain skin, a subtly upturned nose, dewy pale pink lips, soft crimson tint along both eyelids, individually defined frosty upper and lower lashes and pale downcast translucent glass eyes."
+    },
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "expression",
+        "camera"
+      ]
+    },
+    "source": "v4.1 · #05",
+    "coverTitle": "冰蓝晶翼艾露米",
+    "raw": "空灵华丽的暗黑美学半厚涂数码插画，融合极细微柔和的轮廓刻画与高精度透明材质渲染。绝对纯黑的虚空背景将高调清透的人物主体剧烈衬托出来。画面核心融合标本美学与数字折射：带有细密网状叶脉与蕾丝纹理的半透明琉璃蝶翼、银白毛绒感霜花蓟草头饰、轻盈透明的欧根纱荷叶薄纱衣料，以及前景与发间漂浮的晶莹水滴与碎水晶（带轻微景深虚化）；在透明翼膜、水晶切面与发梢局部点缀锐利的彩虹棱镜色散光斑与克制的数字像素故障（Glitch）条纹。角色标志配饰无缝转化为半透明欧根纱或晶莹琉璃材质，整体静谧圣洁、脆弱精致、充满高定暗黑童话艺术海报质感。\n\n精致脆弱的东方人偶半厚涂五官：极白冷调瓷感肌肤、精致微翘鼻尖与淡粉润泽小嘴、紧贴上下眼睑晕染的柔和微醺绯红眼妆、根根分明的极细纤长微霜感上下睫毛，以及浅淡通透的玻璃质感垂眸双瞳。\n\nEthereal dark-aesthetic anime semi-impasto illustration combining delicate fine contours with hyper-detailed translucent material rendering against a stark pitch-black void background. High-key pearl white and cool frosted translucent tones pop dramatically against pitch black. Richly adorned with gossamer veined lace-like crystal butterfly wings, frosted silver feathery thistle blossoms, airy sheer organza ruffles, and floating clear water droplets and crystal shards with shallow depth-of-field bokeh. Selectively accented across wings and edges with sharp prismatic rainbow dispersion and restrained horizontal digital pixel-glitch mosaic fragments. Signature character accessories are reimagined in translucent organza or crystal glass. Fragile doll-like face with porcelain skin, soft rosy crimson blush tinted tightly along upper and lower eyelids, ultra-fine long eyelashes, glossy pale lips, and translucent downcast glass eyes.\n\nNegative: bright daylight background, cluttered scenery, flat cel shading, thick black comic outlines, muddy dark skin, harsh 3D plastic CGI, messy tangled wire-like hair, cartoon chibi proportions, oversaturated neon glow",
+    "zone": "kit"
+  }
+]

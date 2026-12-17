@@ -1,0 +1,115 @@
+[
+  {
+    "id": "characterKawaiiPopPoster",
+    "name": "个性图形·萌系角色海报",
+    "en": "Character-driven Kawaii Pop Poster",
+    "category": "平面设计与手绘",
+    "ratio": "3:4",
+    "z": "日系萌系变形插画（デフォルメイラスト），融合 Kawaii Pop、Japanese Indie Illustration、VOCALOID Pop Art、Sticker Art 与日系同人插画美学。强调绘画与平面设计结合，以概括造型、有弹性轮廓、彩色线稿、几何五官、简洁不透明平涂和大胆配色建立独立视觉识别度。主动舍弃不必要的细节，不以渲染精度衡量质量。\n人物约3～4.5头身，可按构图调整：宽大圆润头部、纵向压缩的脸、短下巴、紧凑躯干、圆润弹性四肢；允许适度夸张透视、局部形变，保留角色气质，避免过度幼态化。深葡萄紫、梅紫、蓝紫或与固有色协调的深色手绘线，外轮廓较重，内部结构线更细且低对比，粗细随转折和遮挡变化，少量自然起伏或断线，不使用统一纯黑矢量线或凌乱草稿。\n眼睛为核心：圆润纵眼、半睁矩形眼、低垂眼或弧形闭眼按性格选择；粗重上眼睑，弱化下眼睑与睫毛细节，虹膜用2～4层横向纯色色块、弱化瞳孔、简洁圆形/椭圆/几何缺口高光，保留角色固有瞳色与必要辨识符号（例如星空眼可概括为少量星形高光）。眉毛简线，鼻子极简或省略，小巧几何嘴；腮红可选。头发优先整体剪影和原有发型，概括为宽大发束、三角或弧形刘海和弹性发尾，几何条形、菱形或闪电高光，不画密集发丝。\n保持角色原有服装结构、配色与标志饰品，复杂装饰用简明图形概括；仅保留说明姿态和遮挡的少量衣褶，使用三角或弧形硬边阴影，弱化写实材质。配色依角色建立主色、辅助色及少量强调色，可采用糖果色、灰彩、深色、粉彩、异色高光或大胆撞色，不强制固定色盘，不用浑浊混色。Simple Cel Shading / Graphic Flat Coloring：大面积固有色，单层硬边阴影、少量装饰高光，每主要结构约2～3种颜色；只允许极少局部渐变（腮红或背景），不靠渐变塑造体积。即使严肃或忧郁主题仍保持简洁平涂。\n背景采用非人物贴纸拼贴和图形海报语言，依主题选用不规则色块、圆角几何、弯曲色带、非拟人化星花爱心、网点、棋盘格、条纹、抽象符号、与人设相关静物、负空间或简化环境。装饰大小、疏密、方向和颜色有节奏；可极简也可高密度，不堆无关物件，不遮挡脸部，不产生第二个人物视觉中心。轻微数字手绘颗粒、复古印刷网点、纸纹和不规则边缘可选，纹理不承担写实塑造。",
+    "e": "Japanese kawaii deformed illustration blending Japanese indie illustration, Kawaii Pop, VOCALOID pop art, sticker art and doujin aesthetics. Combine graphic design with economical hand-drawn shapes, elastic silhouettes, colored outlines, geometric facial features, opaque flat colors and bold color design. Deliberately omit unnecessary detail; visual quality comes from shape, composition and palette rather than rendering complexity.\nUse approximately 3–4.5 heads in body height, adaptable to the composition: a wide rounded head, compressed face, short chin, compact torso and rounded elastic limbs. Optional expressive foreshortening and stylized distortion must preserve the character's distinct personality. Use deep grape, plum, indigo or locally coordinated colored outlines, heavier exterior contours, thinner low-contrast internal lines, subtle hand-drawn irregularity and purposeful line-weight changes. Avoid uniform black vector outlines or messy sketch lines.\nEyes are a defining graphic element. Select rounded vertical eyes, half-lidded geometric eyes, downcast eyes or curved closed eyes as appropriate. Strong upper lids, minimal lower lids and geometric lashes; irises formed from two to four horizontal flat-color bands, simplified pupils and small circular, elliptical or geometric highlights. Preserve the original eye color and signature symbols (starry eyes may use a few simplified star highlights). Use simple eyebrows, minimal nose and small graphic mouth; blush is optional. Preserve the original hair silhouette, simplified into broad directional locks and elastic curves, with geometric strip, diamond or lightning-shaped highlights instead of dense individual strands.\nPreserve original clothing structure, colors and iconic accessories; simplify elaborate decoration into readable graphic shapes. Use only essential folds and hard-edged shadows; avoid realistic fabric and metal rendering. Build a character-specific main palette, secondary colors and a few accents: candy colors, muted pastels, dark palettes or bold complementary contrasts are all possible. Simple cel shading and graphic flat coloring: large opaque local-color shapes, one hard-edged shadow layer, sparse decorative highlights, typically two or three colors per major form. Very limited local gradients for blush or background design only; never use gradients to model overall volume. Keep flat rendering even for somber or mysterious themes.\nBuild a graphic poster background from non-character sticker shapes, abstract geometry, curved ribbons, stars, flowers, hearts, halftone dots, checks, stripes, relevant still-life objects, negative space or simplified environmental motifs. Choose only elements that serve the character's theme; arrange scale, spacing, direction and color rhythm around a single focal figure. Backgrounds may be sparse or richly layered without clutter or facial occlusion. Optional subtle paper grain, vintage halftone and hand-drawn edge irregularities add print character without realistic material modeling.",
+    "negativeZh": "generic commercial anime rendering, ultra-detailed cel shading, complex gemstone irises, realistic anatomy, dense hair strands, elaborate fabric folds, excessive polishing, realistic materials, glossy skin, plastic texture, 3D render, cinematic lighting, volumetric light, ambient occlusion, photographic depth of field, large gradients, bloom, pointless particles, duplicate characters, extra subjects, text, watermark.",
+    "neg": "generic commercial anime rendering, ultra-detailed cel shading, complex gemstone irises, realistic anatomy, dense hair strands, elaborate fabric folds, excessive polishing, realistic materials, glossy skin, plastic texture, 3D render, cinematic lighting, volumetric light, ambient occlusion, photographic depth of field, large gradients, bloom, pointless particles, duplicate characters, extra subjects, text, watermark.",
+    "source": "v3.03 用户确认",
+    "hard303": true,
+    "verified303": true,
+    "hardZh303": "单角色、单实例、单主体，完全无文字。不得增加其他人物、拟人化生物、同一角色的迷你版、Q版卫星、玩偶、悬浮头像、独立身体局部、镜像、倒影、照片、屏幕、剪影、残像、克隆、重复拼贴、多姿势、多表情或分镜。非人物图形不得拥有五官或独立人格。无标题、姓名、字母、汉字、假名、数字、Logo、模拟文字、签名、水印。该规则优先于任何装饰、随机题材和拼贴设计。原设服装保留，除用户后续明确授权换装外不得修改。",
+    "hardEn303": "Exactly one character instance and one unified subject; entirely text-free. No additional figures, anthropomorphic companions, miniature copies, chibi satellites, character dolls, floating heads, detached body parts, mirrors or reflections of the character, portraits, screens, silhouettes, afterimages, clones, repeated poses, expression sheets or comic panels. No faces on decorative objects. No text, letters, numbers, logos, pseudo-writing, signatures or watermarks. These constraints override all decorative and random-scene instructions. Keep original clothing unless explicitly authorized otherwise.",
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective",
+        "grain"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "pastelGouache303",
+    "name": "粉彩叠色·柔绘颜料",
+    "en": "Pastel Gouache Anime Illustration",
+    "category": "平面设计与手绘",
+    "ratio": "3:4",
+    "z": "精致日系手绘动漫插画，融合不透明水彩、水粉颜料和细腻数字颜料笔刷。中细深紫灰、深蓝灰或固有色协调彩线，轻盈弹性，外轮廓与内线有轻重变化，极少颜料边缘颗粒。接近正常偏萌日系比例，自然肩颈与完整人体结构，精致漫画眼型、细睫毛、两至四层虹膜色彩、克制高光及细微过渡。流畅大中型发束、细长弧线、不规则片状颜料高光。水粉不透明块面、不规则硬边阴影、局部半透明叠色、自然颜料浓淡；纸面颗粒细微不均匀，主要附着在颜料，皮肤相对洁净。清透柔和不浑浊的色彩依角色和主题选择。背景可简洁也可完整绘景，使用相同颜料语言。",
+    "e": "Refined Japanese hand-painted anime, opaque gouache and fine digital pigment brushes. Medium-fine plum-gray, blue-gray or locally colored outlines, flowing elastic contours, differentiated line weights, minimal pigment granulation at edges. Near-normal cute anime proportions, natural neck and shoulders, detailed manga eyes, fine lashes, two to four iris tones and restrained highlights. Flowing medium and broad hair locks, irregular paint-like highlights. Opaque gouache blocks, irregular hard-edged shadows, selective translucent layering, slight variations in pigment density. Fine uneven grain mainly in pigment, relatively clean skin. Clear soft colors selected for character and theme, simple or fully painted backgrounds in the same medium.",
+    "negativeZh": "coarse crayon outlines, diagonal wax rubbing, pencil hatching, uniform noise filter, children’s book proportions, oversized chibi head, geometric eyes, warm sepia filter, photorealism, heavy rendering, 3D, volumetric light, text, watermark",
+    "neg": "coarse crayon outlines, diagonal wax rubbing, pencil hatching, uniform noise filter, children’s book proportions, oversized chibi head, geometric eyes, warm sepia filter, photorealism, heavy rendering, 3D, volumetric light, text, watermark",
+    "source": "v3.03 用户确认",
+    "hard303": false,
+    "verified303": true,
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "undergroundAnimation303",
+    "name": "怪诞广角·地下动画",
+    "en": "Underground Animated Cinema",
+    "category": "平面设计与手绘",
+    "ratio": "3:4",
+    "z": "独立二维动画短片与实验分镜，概括有力度的轮廓，深色彩线或少线造型，完整灰化土色块、硬边阴影、少量手绘笔触，大面积深暗环境与局部强调色。角色表情和姿态可漫画式变形，前景尺度、鱼眼和夸张透视按动作选用；空间和道具参与视觉叙事，不固定危险动作或道具。",
+    "e": "Independent 2D animated short and experimental storyboard aesthetics, forceful economical silhouettes, dark colored or sparse lines, muted earthy blocks, hard-edged shadows and selective hand-painted strokes. Broad dark spaces and selective character accents. Expressive animation poses; exaggerated foreground scale, fisheye or perspective when appropriate to the event. Environment and props support the story, not mandatory weapons or actions.",
+    "negativeZh": "generic polished anime, 3D, gratuitous lens distortion, illegible silhouettes, watermark, text",
+    "neg": "generic polished anime, 3D, gratuitous lens distortion, illegible silhouettes, watermark, text",
+    "source": "v3.03 参考图候选，待生图验收",
+    "hard303": false,
+    "verified303": false,
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "chromaPop303",
+    "name": "撞色幻彩·时尚波普",
+    "en": "Chromatic Fashion Pop",
+    "category": "平面设计与手绘",
+    "ratio": "3:4",
+    "z": "现代日系二维时尚波普，清晰彩色细线、概括发束、硬边赛璐璐和不规则碎色笔触。高饱和大色块与互补撞色，局部异色边缘，清楚的人物剪影；人物和背景信息概括，焦点材质可选择性精细化，玻璃或晶体按实际道具呈现碎彩折射。纯色或简洁图形背景，配色随人物与主题，不固定眼镜或饮料。",
+    "e": "Modern Japanese 2D fashion pop, clean colored lines, economical hair shapes, hard cel shadows and irregular painterly accents. Large saturated blocks, complementary contrasts and selective colored edges; strong readable silhouette. Simplify character and background information while selectively refining focal materials, including spectral refraction where glass or crystal actually occurs. Solid or graphic backdrop; palette adapts to subject and theme, no obligatory sunglasses or drink.",
+    "negativeZh": "muddy colors, uniform detail, gratuitous rainbow glow, photorealism, 3D, watermark, text",
+    "neg": "muddy colors, uniform detail, gratuitous rainbow glow, photorealism, 3D, watermark, text",
+    "source": "v3.03 参考图候选，待生图验收",
+    "hard303": false,
+    "verified303": false,
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

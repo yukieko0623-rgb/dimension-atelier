@@ -1,0 +1,500 @@
+[
+  {
+    "id": "story",
+    "name": "奶油粉彩治愈绘本风",
+    "en": "Creamy Pastel Storybook",
+    "z": "日系治愈系童话绘本插画，纤细略不规则的深蓝灰手绘线稿，低饱和马卡龙色，奶油粉彩，简约平涂，少量块状阴影，轻微纸张水粉质感，简化背景，大面积留白，安静温暖的叙事氛围，精致而不过度渲染。",
+    "e": "Cozy Japanese anime picture book illustration, delicate organic dark blue-gray ink linework, muted macaron pastels, creamy palette, soft flat coloring, minimal block shadows, subtle gouache paper grain, simplified background, generous negative space, peaceful warm storytelling, restrained detail.",
+    "neg": "photorealism, 3D render, heavy rendering, harsh lighting, oversaturation, glossy plastic skin, complex background",
+    "profile": {
+      "scene": "雪地",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "柔和粉彩漫射光",
+      "mood": "温馨治愈"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "category": "绘本与手作"
+  },
+  {
+    "id": "xmas",
+    "category": "绘本与手作",
+    "name": "复古圣诞贺卡贴纸",
+    "en": "Vintage Christmas Card",
+    "z": "奶油色纸张、红白格纹边框、蕾丝、粗白贴纸描边；圣诞树、冬青、串灯、拐杖糖、姜饼、礼盒、铃铛、飘雪。精细日系人物，温暖红白配色，节日服装可选，贺卡标题仅按要求添加。",
+    "e": "Cream paper, red-white tartan borders, lace, white sticker outlines, Christmas tree, holly, string lights, candy canes, gingerbread, gifts, bells and falling snow. Refined anime character, cozy holiday palette, optional requested greeting typography.",
+    "neg": "dark horror, excessive photorealism, cluttered illegible lettering",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "圣诞集市",
+      "camera": "第一人称平视",
+      "shot": "三分之二身",
+      "light": "室内暖色灯光",
+      "outfit": "节日主题换装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "papercraft",
+    "category": "绘本与手作",
+    "name": "立体弹出式纸艺绘本",
+    "en": "Pop-up Paper Storybook",
+    "z": "经典儿童绘本，透明水彩与彩色铅笔、圆润可爱轮廓。真实展开的立体书跨页，纸张裁切、折叠、V形机关、插片、阶梯结构、叠放阴影，纸艺角色和场景由实际纸片构成。斜上方拍摄完整书本与层次，保留纸纹和手工感。",
+    "e": "Classic children’s picture book, transparent watercolor and colored pencil, rounded cute silhouettes. Physical open pop-up book spread with realistic die-cut paper, folds, V-fold mechanisms, tabs, stepped structures and layered shadows. Three-quarter overhead product view of the complete book, tactile paper texture.",
+    "neg": "flat digital page only, impossible unsupported floating paper, plastic CGI",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "童话立体书跨页",
+      "camera": "斜上方产品摄影",
+      "shot": "完整作品构图",
+      "light": "室内自然窗光",
+      "mood": "温馨治愈"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "zakka",
+    "category": "绘本与手作",
+    "name": "复古杂货房 × 密集绘本",
+    "en": "Retro Zakka Room",
+    "z": "日系复古杂货绘本，细致手绘线条、柔和复古红粉或奶油蓝色、密集但有秩序的日常物件，古董电话、玩偶、书籍、蝴蝶结、蕾丝、茶具、装饰墙纸。全身或中景，环境与服装统一主题，温馨怀旧印刷质感。",
+    "e": "Retro Japanese zakka storybook illustration, delicate hand-drawn outlines, muted vintage pink or creamy blue, densely arranged yet readable everyday objects, antique phones, plush toys, books, bows, lace, tea sets and patterned wallpaper. Coordinated room and character, nostalgic printed texture.",
+    "neg": "minimal empty background, photorealistic skin, harsh neon",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "复古杂货房",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "室内暖色灯光",
+      "mood": "怀旧胶片感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "lofi",
+    "category": "绘本与手作",
+    "name": "Lo-fi 极简限定色动画",
+    "en": "Lo-fi Indie Anime",
+    "z": "日系独立动画插画、极简赛璐璐平涂、漫画线稿、限定色调，深墨黑、灰紫、灰粉或角色代表色，纯色负空间，一至两层硬边阴影，极少渐变高光。沙发、耳机、吉他、黑胶、录音设备等低调日常，独立音乐封面感。",
+    "e": "Japanese indie anime illustration, minimalist cel flat coloring, limited palette, ink outlines, deep black, muted lavender and pink or signature character colors. One or two hard-edge shadow tones, sparse highlights, large negative space, quiet music-room or album-cover atmosphere.",
+    "neg": "photorealism, 3D, heavy painting, complex lighting, watercolor",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "黑胶音乐房",
+      "camera": "第一人称平视",
+      "shot": "上半身",
+      "light": "低调单色室内光",
+      "mood": "安静独处"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "indie",
+    "category": "绘本与手作",
+    "name": "日系独立动画细墨线平涂",
+    "en": "Neo-Retro Indie Ink",
+    "z": "日系独立动画插画、细墨水线稿、极简平涂、低饱和图形美学、新复古动画。灰调、角色代表色、少量硬边阴影、线条留有手绘感；日常场景简化为清晰形状，不使用繁复厚涂。",
+    "e": "Japanese indie anime illustration, fine ink line art, minimal flat colors, muted graphic aesthetic, neo-retro anime. Restrained palette with signature colors, sparse hard-edge shadows, lightly organic lines, simplified readable everyday shapes.",
+    "neg": "heavy rendering, glossy photorealism, excessive gradient, complex effects",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "复古书店",
+      "camera": "侧面抓拍",
+      "shot": "上半身",
+      "light": "室内自然窗光"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "watercolor",
+    "category": "绘本与手作",
+    "name": "秋日水彩铅笔文艺风",
+    "en": "Autumn Watercolor Pencil",
+    "z": "日系清新透明水彩、柔和铅笔线稿、低饱和复古文艺色，暖米色和秋日赭色。纸张颗粒、自然晕染、松散线稿，大面积留白，人物与环境轮廓柔和；安静的生活片段，避免复杂硬光与数字厚涂。",
+    "e": "Fresh Japanese watercolor illustration, soft pencil lines, transparent washes, muted nostalgic warm beige and autumn ochre. Tactile paper grain, soft pigment bleeding, loose sketch, spacious negative space, gentle everyday atmosphere.",
+    "neg": "hard glossy highlights, heavy digital rendering, 3D, saturated neon",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "秋日街角",
+      "camera": "第一人称平视",
+      "shot": "三分之二身",
+      "light": "午后斑驳阳光",
+      "mood": "温馨治愈"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "doodle",
+    "category": "绘本与手作",
+    "name": "粗黑线蜡笔马克笔涂鸦",
+    "en": "Crayon Marker Doodle",
+    "z": "日系手绘数字涂鸦，Q版或简化人物比例，粗黑不规则线条，蜡笔和马克笔颗粒，松散大色块、漏涂白隙和随手画的斜向笔触，纯白背景、少量彩色点缀，保留角色识别特征而非精细渲染。",
+    "e": "Loose Japanese chibi doodle, thick irregular black lines, crayon and marker grain, broad imperfect color blocks, white gaps and diagonal scribbles, plain white background with sparse colored accents, recognizable character identity rather than polished rendering.",
+    "neg": "clean vector perfection, elaborate lighting, photorealism, detailed gradients",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "纯白涂鸦纸面",
+      "camera": "正面平面展示",
+      "shot": "上半身",
+      "mood": "轻松有趣"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective",
+        "grain"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "sketch",
+    "category": "绘本与手作",
+    "name": "古纸铅笔素描档案",
+    "en": "Antique Pencil Sketch",
+    "z": "细密铅笔排线、炭笔和淡墨、古旧纸张纤维、边缘磨损与自然褐变、手绘哥特花卉或建筑线稿，人物精细但保留草稿感，低饱和单色或少量代表色，像古董手稿中的角色肖像。",
+    "e": "Fine pencil hatching, charcoal and light ink, aged paper fibers, worn edges and sepia patina, hand-drawn gothic botanical or architectural motifs, refined yet sketch-like portrait, near monochrome or sparse signature colors.",
+    "neg": "full glossy color, digital neon, plastic shading",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "古董手稿纸页",
+      "camera": "正面平面展示",
+      "shot": "上半身",
+      "mood": "怀旧胶片感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "snowMinimal",
+    "name": "雪日简笔 · 巨型萌物陪伴",
+    "en": "Minimal Snow Companion",
+    "category": "绘本与手作",
+    "z": "轻盈日系简笔绘本，细而有弹性的深色线稿，线条留有手绘感，淡桃粉、象牙白、灰薄荷、淡蓝紫的低对比平涂，局部简洁硬边阴影，极少高光。简单圆形巨型萌物或雪雕与小人物形成大小对比；大面积纯色留白、雪花小点、轻量地面轮廓。人物自然可爱，服装褶皱简化，不追求细密渲染。",
+    "e": "Airy minimal Japanese picture-book illustration, thin lively dark hand-drawn lines, soft peach, ivory, muted mint and lavender-blue flat colors, sparse hard-edged shadows, minimal highlights. Huge rounded cute snow creature or sculpture beside the character, generous solid negative space, tiny snowfall dots and simple ground shapes. Natural cute proportions, simplified clothing folds.",
+    "neg": "dense background, heavy shading, glossy highlights, realistic textures, excessive decoration",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "浅桃色留白雪地与巨型雪雕",
+      "camera": "低机位侧面叙事",
+      "shot": "全身",
+      "light": "柔和均匀棚拍式绘画光",
+      "mood": "安静雪日陪伴",
+      "composition": "巨型萌物与人物尺度对比",
+      "outfit": "柔软针织冬日穿搭"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图4：极简浅粉背景，青灰巨型雪雕和小人物的体积对比，细线和单层色块表达宁静。\n\n【中文画风】\n轻盈日系简笔绘本，细而有弹性的深色线稿，线条留有手绘感，淡桃粉、象牙白、灰薄荷、淡蓝紫的低对比平涂，局部简洁硬边阴影，极少高光。简单圆形巨型萌物或雪雕与小人物形成大小对比；大面积纯色留白、雪花小点、轻量地面轮廓。人物自然可爱，服装褶皱简化，不追求细密渲染。\n\n【English style】\nAiry minimal Japanese picture-book illustration, thin lively dark hand-drawn lines, soft peach, ivory, muted mint and lavender-blue flat colors, sparse hard-edged shadows, minimal highlights. Huge rounded cute snow creature or sculpture beside the character, generous solid negative space, tiny snowfall dots and simple ground shapes. Natural cute proportions, simplified clothing folds.\n\n【参考构图与动作】\n人物坐在雪地，抬头看雪雕或巨型软萌伙伴；角色不必变成Q版。\n浅桃色留白雪地与巨型雪雕；低机位侧面叙事；全身；柔和均匀棚拍式绘画光；安静雪日陪伴；巨型萌物与人物尺度对比；柔软针织冬日穿搭；坐在巨型雪雕旁抬头 / 并肩坐在巨型雪雕旁；3:4\n\n【Negative prompt】\ndense background, heavy shading, glossy highlights, realistic textures, excessive decoration\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "snowWatercolor",
+    "name": "奶油雪境 · 纸纹水彩童话",
+    "en": "Cream Snow Watercolor",
+    "category": "绘本与手作",
+    "z": "细腻日系水彩童话绘本，极细浅紫灰铅笔线稿，半透明水彩分层与纸纤维颗粒，奶油白、浅桃粉、淡薰衣草和粉蓝色，柔和低对比，留白高光。服饰和发丝保留清晰细节但边缘柔软，少量金色星形装饰。雪地、柔软巨型玩偶或雪雕、雪点、冬日枝叶构成温柔场景；光效如淡淡颜料晕染，不使用数字强发光。",
+    "e": "Delicate Japanese watercolor fairytale picture book, very fine lavender-gray pencil contours, translucent watercolor layers and visible paper fibers, cream, pale peach, lavender and powder blue, soft low contrast and reserved paper highlights. Detailed but soft-edged hair and fabric, restrained golden stars. Snow, huge soft plush companion or sculpture, scattered snow dots and winter branches. Pigment washes rather than digital bloom.",
+    "neg": "bold black outlines, neon, hard glossy rendering, harsh shadows, oversaturation, heavy oil paint",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "奶油色雪地与巨型毛绒伙伴",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "柔和粉彩漫射光",
+      "mood": "温柔冬日绘本",
+      "composition": "巨型萌物与人物尺度对比",
+      "outfit": "原设服装加冬日围巾"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图5：纸纹、浅彩和极细线条带来柔软的手工质感；艾露米与巨大白熊伙伴形成温暖的冬季童话。\n\n【中文画风】\n细腻日系水彩童话绘本，极细浅紫灰铅笔线稿，半透明水彩分层与纸纤维颗粒，奶油白、浅桃粉、淡薰衣草和粉蓝色，柔和低对比，留白高光。服饰和发丝保留清晰细节但边缘柔软，少量金色星形装饰。雪地、柔软巨型玩偶或雪雕、雪点、冬日枝叶构成温柔场景；光效如淡淡颜料晕染，不使用数字强发光。\n\n【English style】\nDelicate Japanese watercolor fairytale picture book, very fine lavender-gray pencil contours, translucent watercolor layers and visible paper fibers, cream, pale peach, lavender and powder blue, soft low contrast and reserved paper highlights. Detailed but soft-edged hair and fabric, restrained golden stars. Snow, huge soft plush companion or sculpture, scattered snow dots and winter branches. Pigment washes rather than digital bloom.\n\n【参考构图与动作】\n雪地坐姿、双手捧小星星或雪花；巨大动物可选择白熊、兔子或角色主题玩偶。\n奶油色雪地与巨型毛绒伙伴；第一人称平视；全身；柔和粉彩漫射光；温柔冬日绘本；巨型萌物与人物尺度对比；原设服装加冬日围巾；双手捧小星星 / 一起捧着星星看雪；3:4\n\n【Negative prompt】\nbold black outlines, neon, hard glossy rendering, harsh shadows, oversaturation, heavy oil paint\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "creamChibi",
+    "name": "奶油灰粉呆萌Q版",
+    "en": "Creamy Muted Chibi",
+    "category": "绘本与手作",
+    "z": "日系手绘呆萌Q版，约二至三头身或大头头像，圆润简化五官，半睁眼、小嘴、浅淡腮红；奶白、灰黑、灰粉与角色代表色的低饱和色盘，松散不规则笔触，少量水粉式色块和简化阴影，纯白留白背景，保留标志发型、瞳色、配饰的简化轮廓。可爱慵懒而非精细常比例。",
+    "e": "Japanese hand-painted sleepy chibi, two-to-three-head-tall proportions or oversized portrait, rounded simplified face, half-lidded eyes, tiny mouth and soft blush; muted cream, charcoal gray, dusty pink and signature character colors, organic brush lines, minimal gouache-like color blocks and shadows, clean white negative space. Simplify but preserve signature hair, iris hue and accessories.",
+    "neg": "realistic anatomy proportions, tiny detailed pores, complex background, sharp glossy rendering, saturated neon, 3D figure",
+    "source": "文字研究图归纳 · v2.7 画风家族与分支",
+    "raw": "日系手绘呆萌Q版，约二至三头身或大头头像，圆润简化五官，半睁眼、小嘴、浅淡腮红；奶白、灰黑、灰粉与角色代表色的低饱和色盘，松散不规则笔触，少量水粉式色块和简化阴影，纯白留白背景，保留标志发型、瞳色、配饰的简化轮廓。可爱慵懒而非精细常比例。\n\nJapanese hand-painted sleepy chibi, two-to-three-head-tall proportions or oversized portrait, rounded simplified face, half-lidded eyes, tiny mouth and soft blush; muted cream, charcoal gray, dusty pink and signature character colors, organic brush lines, minimal gouache-like color blocks and shadows, clean white negative space. Simplify but preserve signature hair, iris hue and accessories.\n\n慵懒半睁眼头像\n白背景大头近景，灰粉配色、松散铅笔或水粉色块，简化半睁眼，微小猫嘴，脸颊淡粉，少量发饰亮面色块。\nWhite-background oversized head portrait, muted gray-pink palette, loose pencil or gouache blocks, simplified half-lidded eyes, tiny catlike mouth, blush and small glossy accessory color shapes.\n\n粗笔触料理小人\n粗细不均的灰色笔刷边缘、大片奶油色与灰白色平涂，简化厨师帽与围裙，托盘上的小蛋糕，几乎无复杂纹理，保留可识别的原角色特征。\nUneven gray brush edges, broad cream and off-white flat fills, simplified chef hat and apron, small cake on a tray, almost no complex texture, retain recognizable original character features.\n\nNegative prompt: realistic anatomy proportions, tiny detailed pores, complex background, sharp glossy rendering, saturated neon, 3D figure",
+    "profile": {
+      "scene": "奶白纯色留白背景",
+      "camera": "正面微俯头像",
+      "shot": "Q版大头头像",
+      "light": "柔和平涂与浅灰阴影",
+      "outfit": "简化原设服装与小巧发饰",
+      "composition": "中心大头头像构图",
+      "pose": "大头Q版自然姿势",
+      "mood": "奶油色慵懒呆萌"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "softPixelChibi",
+    "name": "低饱和像素萌系",
+    "en": "Soft Pastel Pixel Chibi",
+    "category": "绘本与手作",
+    "z": "日系极简像素Q版插画，低分辨率像素网格感、阶梯状轮廓、大块方形像素和有限色盘，奶白、淡灰蓝、炭黑、暖米与淡粉，极少阴影级数；二头身，半睁矩形眼、小嘴、粉色腮红，保留简化的角色标志性发型、头饰和瞳色，以白色留白背景呈现。边缘清晰，整体轻柔淡彩，不用真实模糊代替像素结构。",
+    "e": "Minimal Japanese pixel-art chibi, low-resolution pixel-grid aesthetic, deliberate stair-stepped silhouettes, large square pixel clusters, limited cream, pale blue-gray, charcoal, warm beige and blush palette, minimal shading levels; two-head-tall proportions, half-lidded rectangular eyes, tiny mouth, preserve simplified signature hair, accessories and iris hue, isolated on white. Crisp intentional pixels, no blur masquerading as pixels.",
+    "neg": "smooth vector curves, realistic proportions, high-detail painterly textures, subpixel blur, dense scenery, 3D render",
+    "source": "文字研究图归纳 · v2.7 画风家族与分支",
+    "raw": "日系极简像素Q版插画，低分辨率像素网格感、阶梯状轮廓、大块方形像素和有限色盘，奶白、淡灰蓝、炭黑、暖米与淡粉，极少阴影级数；二头身，半睁矩形眼、小嘴、粉色腮红，保留简化的角色标志性发型、头饰和瞳色，以白色留白背景呈现。边缘清晰，整体轻柔淡彩，不用真实模糊代替像素结构。\n\nMinimal Japanese pixel-art chibi, low-resolution pixel-grid aesthetic, deliberate stair-stepped silhouettes, large square pixel clusters, limited cream, pale blue-gray, charcoal, warm beige and blush palette, minimal shading levels; two-head-tall proportions, half-lidded rectangular eyes, tiny mouth, preserve simplified signature hair, accessories and iris hue, isolated on white. Crisp intentional pixels, no blur masquerading as pixels.\n\n玩偶抱抱像素图\n大头二头身像素小人，抱着暖米色毛绒熊坐着，方块化手脚与面部，有限浅蓝灰和炭黑色块，白色干净留白，保持像素边缘。\nTwo-head-tall pixel chibi sitting with a warm beige teddy bear, blocky hands, feet and face, limited pale blue-gray and charcoal shapes, clean white negative space and crisp pixel edges.\n\nNegative prompt: smooth vector curves, realistic proportions, high-detail painterly textures, subpixel blur, dense scenery, 3D render",
+    "profile": {
+      "scene": "纯白像素小人留白背景",
+      "camera": "正面平视像素头像视角",
+      "shot": "Q版全身小人",
+      "light": "像素两至三级明暗色块",
+      "outfit": "像素化经典原设服装",
+      "composition": "中心小人抱玩偶构图",
+      "pose": "二头身坐姿",
+      "mood": "淡彩像素呆萌"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "pixel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "creamWarmClose",
+    "name": "奶油暖灰·萌系近摄",
+    "en": "Creamy Warm Sketch Anime",
+    "category": "绘本与手作",
+    "z": "萌系日系二维动漫近摄，纤细暖灰棕色手绘轮廓、圆润大眼、小鼻尖和小嘴，柔和弥散粉色腮红，简洁发束和块状发丝高光。奶油白、暖杏、灰棕和淡桃粉的低饱和柔和赛璐璐，轻水粉笔触；局部角色代表色作为衣装焦点。自然俯视与近摄透视，背景简约绘画化，不模仿手机截图。 仅使用角色参考锁定原有发型、发色、瞳色、五官、体型与标志配饰，实际选定的服装和场景优先，保持二维动漫。",
+    "e": "Cute Japanese 2D anime close-up with fine warm taupe hand-drawn outlines, round expressive eyes, tiny nose and mouth, diffused pink blush, simplified hair groups and blocky hair highlights. Cream, warm apricot, taupe and peach muted soft cel shading, faint gouache texture, signature color accents in clothing. Natural overhead close perspective and simple illustrated backgrounds; no phone screenshot UI. Use only the character reference for identity, signature hairstyle, hair and iris colors, facial features, proportions and accessories. Follow selected outfits and scenes; keep 2D anime.",
+    "neg": "photorealism, 3D rendering, glossy plastic, copied character, phone UI, watermark, copied signature",
+    "source": "文字研究 · v2.18 画风归纳",
+    "raw": "【归纳中文】\n萌系日系二维动漫近摄，纤细暖灰棕色手绘轮廓、圆润大眼、小鼻尖和小嘴，柔和弥散粉色腮红，简洁发束和块状发丝高光。奶油白、暖杏、灰棕和淡桃粉的低饱和柔和赛璐璐，轻水粉笔触；局部角色代表色作为衣装焦点。自然俯视与近摄透视，背景简约绘画化，不模仿手机截图。 仅使用角色参考锁定原有发型、发色、瞳色、五官、体型与标志配饰，实际选定的服装和场景优先，保持二维动漫。\n【English】\nCute Japanese 2D anime close-up with fine warm taupe hand-drawn outlines, round expressive eyes, tiny nose and mouth, diffused pink blush, simplified hair groups and blocky hair highlights. Cream, warm apricot, taupe and peach muted soft cel shading, faint gouache texture, signature color accents in clothing. Natural overhead close perspective and simple illustrated backgrounds; no phone screenshot UI. Use only the character reference for identity, signature hairstyle, hair and iris colors, facial features, proportions and accessories. Follow selected outfits and scenes; keep 2D anime.",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "mintHalftoneLife",
+    "name": "薄荷网点·生活速写",
+    "en": "Mint Halftone Slice-of-Life Sketch",
+    "category": "绘本与手作",
+    "z": "日系独立生活漫画，纤细断续深灰墨线、松散手绘速写、简化动漫五官与柔软姿态。纸白和浅蓝灰留白，薄荷、淡粉与角色代表色局部平涂，规则漫画半色调网点、少量竖排线；家具以线稿及局部网点表达材质，简化透视，清爽轻盈，避免真实光照与过度渲染。 仅使用角色参考锁定原有发型、发色、瞳色、五官、体型与标志配饰，实际选定的服装和场景优先，保持二维动漫。",
+    "e": "Japanese indie slice-of-life manga, fine broken charcoal outlines, relaxed sketch lines, simplified anime faces and soft poses. Paper-white and pale blue-gray negative space, mint and pale pink accents adapted to signature colors, regular manga halftone dots and sparse vertical hatching; furniture largely linework with selective tones, simplified perspective, airy and light, no realistic lighting or over-rendering. Use only the character reference for identity, signature hairstyle, hair and iris colors, facial features, proportions and accessories. Follow selected outfits and scenes; keep 2D anime.",
+    "neg": "photorealism, 3D rendering, glossy plastic, copied character, phone UI, watermark, copied signature",
+    "source": "文字研究 · v2.18 画风归纳",
+    "raw": "【归纳中文】\n日系独立生活漫画，纤细断续深灰墨线、松散手绘速写、简化动漫五官与柔软姿态。纸白和浅蓝灰留白，薄荷、淡粉与角色代表色局部平涂，规则漫画半色调网点、少量竖排线；家具以线稿及局部网点表达材质，简化透视，清爽轻盈，避免真实光照与过度渲染。 仅使用角色参考锁定原有发型、发色、瞳色、五官、体型与标志配饰，实际选定的服装和场景优先，保持二维动漫。\n【English】\nJapanese indie slice-of-life manga, fine broken charcoal outlines, relaxed sketch lines, simplified anime faces and soft poses. Paper-white and pale blue-gray negative space, mint and pale pink accents adapted to signature colors, regular manga halftone dots and sparse vertical hatching; furniture largely linework with selective tones, simplified perspective, airy and light, no realistic lighting or over-rendering. Use only the character reference for identity, signature hairstyle, hair and iris colors, facial features, proportions and accessories. Follow selected outfits and scenes; keep 2D anime.",
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "linelessCreamAvatar",
+    "name": "无描边奶油Q版头像",
+    "en": "Cream Paper Chibi",
+    "category": "绘本与手作",
+    "aspect": "1:1",
+    "ratio": "1:1",
+    "z": "日系纯色块剪纸式无描边奶油 Q 版头像插画，彻底抛弃参考图轮廓线稿，完全依靠相邻哑光色块的边缘界定形体、零勾线。暖奶油米白纯色背景，低对比暖调哑光配色，仅在颈下、衣领与宽大发束交界处保留极简扁平投影，色块表面均匀覆盖细腻复古纸面斑驳微颗粒。人物肩部与流动的宽大发束自然延伸至画面底边，满幅构图、不悬浮截断。",
+    "e": "Japanese lineless creamy chibi avatar illustration constructed purely from crisp matte flat color blocks, discarding all reference linework and defining forms solely by clean color edges. Oversized round head with narrow shoulders, thick flat dark-brown upper lash lines, pure matte two-tone flat round irises, tiny double-dot cheek blush, minimalist line mouth, omit nose dot. Solid warm cream-ivory background, cohesive low-contrast warm matte palette with subtle vintage speckled paper grain, minimal flat shadows only under chin and collar. Shoulders and smooth broad hair locks extend naturally to the bottom edge for a full-bleed framing.",
+    "neg": "dark outlines, colored linework, ink outlines, glossy anime eye highlights, nose dot, complex gradients, 3D render, photorealism, detailed background, floating bust cut-off",
+    "facialOverride": {
+      "zh": "大圆头窄肩 Q 版胸像比例，标志性厚实深棕紫平直上眼线、纯哑光双色扁平圆瞳（上半深色、下半浅色，纯哑光纸面质感）、脸颊双点小腮红与极简线条小嘴，省略鼻点。",
+      "en": "An oversized round head above narrow shoulders in chibi bust proportions, thick straight dark plum-brown upper lashes, round two-tone matte paper irises with darker upper halves and lighter lower halves, double-dot blush, a tiny line mouth and a smooth nose plane."
+    },
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "expression"
+      ]
+    },
+    "source": "v4.1 · #01",
+    "coverTitle": "生气歪头米朵",
+    "raw": "日系纯色块剪纸式无描边奶油 Q 版头像插画，彻底抛弃参考图轮廓线稿，完全依靠相邻哑光色块的边缘界定形体、零勾线。暖奶油米白纯色背景，低对比暖调哑光配色，仅在颈下、衣领与宽大发束交界处保留极简扁平投影，色块表面均匀覆盖细腻复古纸面斑驳微颗粒。人物肩部与流动的宽大发束自然延伸至画面底边，满幅构图、不悬浮截断。\n\n大圆头窄肩 Q 版胸像比例，标志性厚实深棕紫平直上眼线、纯哑光双色扁平圆瞳（上半深色、下半浅色，纯哑光纸面质感）、脸颊双点小腮红与极简线条小嘴，省略鼻点。\n\nJapanese lineless creamy chibi avatar illustration constructed purely from crisp matte flat color blocks, discarding all reference linework and defining forms solely by clean color edges. Oversized round head with narrow shoulders, thick flat dark-brown upper lash lines, pure matte two-tone flat round irises, tiny double-dot cheek blush, minimalist line mouth, omit nose dot. Solid warm cream-ivory background, cohesive low-contrast warm matte palette with subtle vintage speckled paper grain, minimal flat shadows only under chin and collar. Shoulders and smooth broad hair locks extend naturally to the bottom edge for a full-bleed framing.\n\nNegative: dark outlines, colored linework, ink outlines, glossy anime eye highlights, nose dot, complex gradients, 3D render, photorealism, detailed background, floating bust cut-off",
+    "zone": "kit"
+  }
+]

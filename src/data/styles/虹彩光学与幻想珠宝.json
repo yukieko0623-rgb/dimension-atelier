@@ -1,0 +1,28 @@
+[
+  {
+    "id": "jewelGaze220",
+    "name": "晶瞳圣饰·虹彩珠辉",
+    "en": "Iridescent Jewel Gaze Anime",
+    "category": "虹彩光学与幻想珠宝",
+    "z": "精密日系线稿、半厚涂与硬边高光，高密度晶体切面反射与虹彩焦散，局部锐利星芒、细密睫毛和发丝；宝石高光集中，脸部仍清晰，原有瞳色为主体，折射不改写星空眼或其他标志纹样。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Detailed anime contours, selective semi-painted rendering, sharp jewel highlights, crystalline facets, iridescent caustics, fine lashes and hair, selective star glints; keep facial features readable and original iris hue and signature patterns intact. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "rainbow iris replacement, obscured face, indiscriminate bloom, plastic skin, 3D, photorealistic face, copied signature, copied watermark",
+    "ratio": "3:4",
+    "source": "v2.20 · 088 · 文字研究图视觉倒推",
+    "raw": "精密日系线稿、半厚涂与硬边高光，高密度晶体切面反射与虹彩焦散，局部锐利星芒、细密睫毛和发丝；宝石高光集中，脸部仍清晰，原有瞳色为主体，折射不改写星空眼或其他标志纹样。\n\nDetailed anime contours, selective semi-painted rendering, sharp jewel highlights, crystalline facets, iridescent caustics, fine lashes and hair, selective star glints; keep facial features readable and original iris hue and signature patterns intact.\nNegative: rainbow iris replacement, obscured face, indiscriminate bloom, plastic skin, 3D, photorealistic face",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

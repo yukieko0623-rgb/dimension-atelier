@@ -1,0 +1,955 @@
+{
+  "covers": {
+    "reality": "assets/covers/reality.webp",
+    "rqRealityFusionStreetSnap": "assets/covers/rqRealityFusionStreetSnap.webp",
+    "pop": "assets/covers/pop.webp",
+    "story": "assets/covers/story.webp",
+    "gothic": "assets/covers/gothic.webp",
+    "retroStreet": "assets/covers/retroStreet.webp",
+    "cos": "assets/covers/cos.webp",
+    "mecha": "assets/covers/mecha.webp",
+    "tech": "assets/covers/tech.webp",
+    "xmas": "assets/covers/xmas.webp",
+    "arcane": "assets/covers/arcane.webp",
+    "papercraft": "assets/covers/papercraft.webp",
+    "zakka": "assets/covers/zakka.webp",
+    "sticker": "assets/covers/sticker.webp",
+    "gyaru": "assets/covers/gyaru.webp",
+    "tokyo": "assets/covers/tokyo.webp",
+    "graffiti": "assets/covers/graffiti.webp",
+    "lofi": "assets/covers/lofi.webp",
+    "indie": "assets/covers/indie.webp",
+    "watercolor": "assets/covers/watercolor.webp",
+    "doodle": "assets/covers/doodle.webp",
+    "cyber": "assets/covers/cyber.webp",
+    "bubble": "assets/covers/bubble.webp",
+    "spaceCandy": "assets/covers/spaceCandy.webp",
+    "woodblock": "assets/covers/woodblock.webp",
+    "sketch": "assets/covers/sketch.webp",
+    "aquatic": "assets/covers/aquatic.webp",
+    "polaroid": "assets/covers/polaroid.webp",
+    "cctv": "assets/covers/cctv.webp",
+    "dessert": "assets/covers/dessert.webp",
+    "rock": "assets/covers/rock.webp",
+    "summer": "assets/covers/summer.webp",
+    "military": "assets/covers/military.webp",
+    "sheet": "assets/covers/sheet.webp",
+    "idcard": "assets/covers/idcard.webp",
+    "merch": "assets/covers/merch.webp",
+    "bridal": "assets/covers/bridal.webp",
+    "vintageMag": "assets/covers/vintageMag.webp",
+    "chekiDraw": "assets/covers/chekiDraw.webp",
+    "crimsonCalligraphy": "assets/covers/crimsonCalligraphy.webp",
+    "rustNoirManga": "assets/covers/rustNoirManga.webp",
+    "vintageRoseGothic223": "assets/covers/vintageRoseGothic223.webp",
+    "retroMaximalistZakka223": "assets/covers/retroMaximalistZakka223.webp",
+    "cinematicPrism223": "assets/covers/cinematicPrism223.webp",
+    "characterKawaiiPopPoster": "assets/covers/characterKawaiiPopPoster.webp",
+    "pastelGouache303": "assets/covers/pastelGouache303.webp",
+    "coolShadowPresence308": "assets/covers/coolShadowPresence308.webp",
+    "linelessCreamAvatar": "assets/covers/linelessCreamAvatar.webp",
+    "inkWaterUmbrella": "assets/covers/inkWaterUmbrella.webp",
+    "retro80sVinylCover": "assets/covers/retro80sVinylCover.webp",
+    "dessertPlateFlatlay": "assets/covers/dessertPlateFlatlay.webp",
+    "crystalSpecimenGlitch": "assets/covers/crystalSpecimenGlitch.webp",
+    "ornateHeartPortrait": "assets/covers/ornateHeartPortrait.webp"
+  },
+  "gallery": [
+    {
+      "id": "g1",
+      "style": "reality",
+      "title": "復古喫茶巷弄的星光少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/reality_g1.webp"
+    },
+    {
+      "id": "g3",
+      "style": "reality",
+      "title": "a_highly_detailed_anime_style_illustration_in_vert",
+      "kind": "历史生成图",
+      "file": "assets/gallery/reality_g3.webp"
+    },
+    {
+      "id": "g4",
+      "style": "reality",
+      "title": "a_highly_detailed_cinematic_anime_style_illustrat",
+      "kind": "历史生成图",
+      "file": "assets/gallery/reality_g4.webp"
+    },
+    {
+      "id": "g6",
+      "style": "pop",
+      "title": "繽紛貼紙風_mido_海報",
+      "kind": "历史生成图",
+      "file": "assets/gallery/pop_g6.webp"
+    },
+    {
+      "id": "g7",
+      "style": "pop",
+      "title": "a_bright_colorful_anime_pop_art_illustration_in_a",
+      "kind": "历史生成图",
+      "file": "assets/gallery/pop_g7.webp"
+    },
+    {
+      "id": "g8",
+      "style": "pop",
+      "title": "a_bright_pop_art_anime_style_illustration_in_a_c",
+      "kind": "历史生成图",
+      "file": "assets/gallery/pop_g8.webp"
+    },
+    {
+      "id": "g9",
+      "style": "pop",
+      "title": "a_vibrant_high_contrast_anime_pop_art_police_pos",
+      "kind": "历史生成图",
+      "file": "assets/gallery/pop_g9.webp"
+    },
+    {
+      "id": "g13",
+      "style": "story",
+      "title": "雪中星光與絨毛守護者",
+      "kind": "历史生成图",
+      "file": "assets/gallery/story_g13.webp"
+    },
+    {
+      "id": "g14",
+      "style": "story",
+      "title": "雪夜星願與雲熊守護者",
+      "kind": "历史生成图",
+      "file": "assets/gallery/story_g14.webp"
+    },
+    {
+      "id": "g16",
+      "style": "story",
+      "title": "百合花園中的星冠少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/story_g16.webp"
+    },
+    {
+      "id": "g17",
+      "style": "gothic",
+      "title": "a_highly_detailed_ornate_gothic_romantic_anime_il",
+      "kind": "历史生成图",
+      "file": "assets/gallery/gothic_g17.webp"
+    },
+    {
+      "id": "g18",
+      "style": "gothic",
+      "title": "哥德蘋果之吻",
+      "kind": "历史生成图",
+      "file": "assets/gallery/gothic_g18.webp"
+    },
+    {
+      "id": "g19",
+      "style": "gothic",
+      "title": "哥德童話_禁忌蘋果",
+      "kind": "历史生成图",
+      "file": "assets/gallery/gothic_g19.webp"
+    },
+    {
+      "id": "g20",
+      "style": "gothic",
+      "title": "哥德玫瑰中的緘默少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/gothic_g20.webp"
+    },
+    {
+      "id": "g21",
+      "style": "retroStreet",
+      "title": "午後巷弄的可麗餅雙星",
+      "kind": "历史生成图",
+      "file": "assets/gallery/retroStreet_g21.webp"
+    },
+    {
+      "id": "g22",
+      "style": "retroStreet",
+      "title": "巷弄中的玫瑰與星光少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/retroStreet_g22.webp"
+    },
+    {
+      "id": "g23",
+      "style": "cos",
+      "title": "a_crisp_detailed_cosplay_portrait_in_a_busy_indoo",
+      "kind": "历史生成图",
+      "file": "assets/gallery/cos_g23.webp"
+    },
+    {
+      "id": "g24",
+      "style": "mecha",
+      "title": "a_detailed_realistic_cosplay_high_detail_styliz",
+      "kind": "历史生成图",
+      "file": "assets/gallery/mecha_g24.webp"
+    },
+    {
+      "id": "g25",
+      "style": "tech",
+      "title": "霓虹紅影下的玫瑰少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/tech_g25.webp"
+    },
+    {
+      "id": "g26",
+      "style": "xmas",
+      "title": "米朵的甜蜜聖誕禮物卡ҳәо",
+      "kind": "历史生成图",
+      "file": "assets/gallery/xmas_g26.webp"
+    },
+    {
+      "id": "g27",
+      "style": "arcane",
+      "title": "艾露米與星輝魔杖",
+      "kind": "历史生成图",
+      "file": "assets/gallery/arcane_g27.webp"
+    },
+    {
+      "id": "g28",
+      "style": "papercraft",
+      "title": "天空絲帶觀星台立體故事書",
+      "kind": "历史生成图",
+      "file": "assets/gallery/papercraft_g28.webp"
+    },
+    {
+      "id": "g29",
+      "style": "papercraft",
+      "title": "雨中百合温室立體書",
+      "kind": "历史生成图",
+      "file": "assets/gallery/papercraft_g29.webp"
+    },
+    {
+      "id": "g30",
+      "style": "papercraft",
+      "title": "櫻桃甜點立體書工坊",
+      "kind": "历史生成图",
+      "file": "assets/gallery/papercraft_g30.webp"
+    },
+    {
+      "id": "g31",
+      "style": "papercraft",
+      "title": "公主與豌豆：立體紙藝童話",
+      "kind": "历史生成图",
+      "file": "assets/gallery/papercraft_g31.webp"
+    },
+    {
+      "id": "g32",
+      "style": "zakka",
+      "title": "復古哥德蘿莉女孩的夢幻雜貨房",
+      "kind": "历史生成图",
+      "file": "assets/gallery/zakka_g32.webp"
+    },
+    {
+      "id": "g33",
+      "style": "zakka",
+      "title": "復古櫻桃蕾絲少女房間",
+      "kind": "历史生成图",
+      "file": "assets/gallery/zakka_g33.webp"
+    },
+    {
+      "id": "g34",
+      "style": "zakka",
+      "title": "粉彩復古女巫書房少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/zakka_g34.webp"
+    },
+    {
+      "id": "g35",
+      "style": "zakka",
+      "title": "莉賽特的夢幻古董書房",
+      "kind": "历史生成图",
+      "file": "assets/gallery/zakka_g35.webp"
+    },
+    {
+      "id": "g36",
+      "style": "sticker",
+      "title": "米朵粉色夢幻貼紙拼貼",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sticker_g36.webp"
+    },
+    {
+      "id": "g37",
+      "style": "sticker",
+      "title": "哥德櫻桃格紋少女貼紙集",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sticker_g37.webp"
+    },
+    {
+      "id": "g38",
+      "style": "sticker",
+      "title": "艾露米的哥德蘿莉貼紙拼圖",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sticker_g38.webp"
+    },
+    {
+      "id": "g39",
+      "style": "gyaru",
+      "title": "閃耀辣妹雙人雜誌拼貼",
+      "kind": "历史生成图",
+      "file": "assets/gallery/gyaru_g39.webp"
+    },
+    {
+      "id": "g40",
+      "style": "gyaru",
+      "title": "エルミ♡ミドゥ 最強ギャルラブスナップ",
+      "kind": "历史生成图",
+      "file": "assets/gallery/gyaru_g40.webp"
+    },
+    {
+      "id": "g41",
+      "style": "tokyo",
+      "title": "澀谷霓虹下的非主流雙人自拍",
+      "kind": "历史生成图",
+      "file": "assets/gallery/tokyo_g41.webp"
+    },
+    {
+      "id": "g42",
+      "style": "tokyo",
+      "title": "霓虹夜色下的雙姝長椅",
+      "kind": "历史生成图",
+      "file": "assets/gallery/tokyo_g42.webp"
+    },
+    {
+      "id": "g43",
+      "style": "graffiti",
+      "title": "塗鴉巷中的玫瑰朋克少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/graffiti_g43.webp"
+    },
+    {
+      "id": "g44",
+      "style": "graffiti",
+      "title": "粉紅泡泡糖少女與塗鴉小巷",
+      "kind": "历史生成图",
+      "file": "assets/gallery/graffiti_g44.webp"
+    },
+    {
+      "id": "g45",
+      "style": "lofi",
+      "title": "星光下的靜謐聆聽",
+      "kind": "历史生成图",
+      "file": "assets/gallery/lofi_g45.webp"
+    },
+    {
+      "id": "g46",
+      "style": "lofi",
+      "title": "米朵的黑膠音樂房",
+      "kind": "历史生成图",
+      "file": "assets/gallery/lofi_g46.webp"
+    },
+    {
+      "id": "g47",
+      "style": "lofi",
+      "title": "星海耳機下的慵懶樂章",
+      "kind": "历史生成图",
+      "file": "assets/gallery/lofi_g47.webp"
+    },
+    {
+      "id": "g48",
+      "style": "indie",
+      "title": "深夜辦公室的疲憊少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/indie_g48.webp"
+    },
+    {
+      "id": "g49",
+      "style": "indie",
+      "title": "星之少女的咖啡時光",
+      "kind": "历史生成图",
+      "file": "assets/gallery/indie_g49.webp"
+    },
+    {
+      "id": "g50",
+      "style": "indie",
+      "title": "跆拳道館前的白髮少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/indie_g50.webp"
+    },
+    {
+      "id": "g52",
+      "style": "watercolor",
+      "title": "秋日台階上的艾露米",
+      "kind": "历史生成图",
+      "file": "assets/gallery/watercolor_g52.webp"
+    },
+    {
+      "id": "g53",
+      "style": "watercolor",
+      "title": "秋日咖啡館的魔法少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/watercolor_g53.webp"
+    },
+    {
+      "id": "g54",
+      "style": "watercolor",
+      "title": "秋日星光下的暖飲少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/watercolor_g54.webp"
+    },
+    {
+      "id": "g55",
+      "style": "doodle",
+      "title": "彩色蠟筆聖騎士蕾奧娜",
+      "kind": "历史生成图",
+      "file": "assets/gallery/doodle_g55.webp"
+    },
+    {
+      "id": "g56",
+      "style": "doodle",
+      "title": "粉紅電話少女的歡樂塗鴉",
+      "kind": "历史生成图",
+      "file": "assets/gallery/doodle_g56.webp"
+    },
+    {
+      "id": "g57",
+      "style": "doodle",
+      "title": "橙髮貓耳祭司少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/doodle_g57.webp"
+    },
+    {
+      "id": "g58",
+      "style": "doodle",
+      "title": "紅髮少女騎士與閃耀長劍",
+      "kind": "历史生成图",
+      "file": "assets/gallery/doodle_g58.webp"
+    },
+    {
+      "id": "g59",
+      "style": "cyber",
+      "title": "病嬌愛心過量診療室",
+      "kind": "历史生成图",
+      "file": "assets/gallery/cyber_g59.webp"
+    },
+    {
+      "id": "g60",
+      "style": "cyber",
+      "title": "粉彩賽博護士的心跳病房",
+      "kind": "历史生成图",
+      "file": "assets/gallery/cyber_g60.webp"
+    },
+    {
+      "id": "g61",
+      "style": "bubble",
+      "title": "泡泡糖星光街頭少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/bubble_g61.webp"
+    },
+    {
+      "id": "g62",
+      "style": "bubble",
+      "title": "可蘭的泡泡糖星星貼紙風",
+      "kind": "历史生成图",
+      "file": "assets/gallery/bubble_g62.webp"
+    },
+    {
+      "id": "g63",
+      "style": "spaceCandy",
+      "title": "米朵的糖果星際冒險",
+      "kind": "历史生成图",
+      "file": "assets/gallery/spaceCandy_g63.webp"
+    },
+    {
+      "id": "g64",
+      "style": "woodblock",
+      "title": "浮世繪聖女莉賽特與百合花",
+      "kind": "历史生成图",
+      "file": "assets/gallery/woodblock_g64.webp"
+    },
+    {
+      "id": "g65",
+      "style": "woodblock",
+      "title": "艾露米的星穹聖女木版畫",
+      "kind": "历史生成图",
+      "file": "assets/gallery/woodblock_g65.webp"
+    },
+    {
+      "id": "g66",
+      "style": "sketch",
+      "title": "燒痕紙頁中的星光少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sketch_g66.webp"
+    },
+    {
+      "id": "g67",
+      "style": "sketch",
+      "title": "玫瑰窗下的米朵鉛筆肖像",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sketch_g67.webp"
+    },
+    {
+      "id": "g68",
+      "style": "aquatic",
+      "title": "深海聖殿的珍珠人魚",
+      "kind": "历史生成图",
+      "file": "assets/gallery/aquatic_g68.webp"
+    },
+    {
+      "id": "g69",
+      "style": "aquatic",
+      "title": "星光水族館中的人魚少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/aquatic_g69.webp"
+    },
+    {
+      "id": "g70",
+      "style": "polaroid",
+      "title": "霓虹街角的拍立得交換",
+      "kind": "历史生成图",
+      "file": "assets/gallery/polaroid_g70.webp"
+    },
+    {
+      "id": "g71",
+      "style": "polaroid",
+      "title": "陽光下的星光合照",
+      "kind": "历史生成图",
+      "file": "assets/gallery/polaroid_g71.webp"
+    },
+    {
+      "id": "g72",
+      "style": "cctv",
+      "title": "地下車庫監控下的哥德少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/cctv_g72.webp"
+    },
+    {
+      "id": "g73",
+      "style": "cctv",
+      "title": "米朵凝望陰冷公寓走廊",
+      "kind": "历史生成图",
+      "file": "assets/gallery/cctv_g73.webp"
+    },
+    {
+      "id": "g74",
+      "style": "dessert",
+      "title": "米朵與巨型草莓蛋糕之夢",
+      "kind": "历史生成图",
+      "file": "assets/gallery/dessert_g74.webp"
+    },
+    {
+      "id": "g75",
+      "style": "dessert",
+      "title": "米朵的草莓茶點夢境",
+      "kind": "历史生成图",
+      "file": "assets/gallery/dessert_g75.webp"
+    },
+    {
+      "id": "g76",
+      "style": "dessert",
+      "title": "夢幻甜品杯中的莉賽特",
+      "kind": "历史生成图",
+      "file": "assets/gallery/dessert_g76.webp"
+    },
+    {
+      "id": "g77",
+      "style": "rock",
+      "title": "米朵復古龐克搖滾拼貼海報",
+      "kind": "历史生成图",
+      "file": "assets/gallery/rock_g77.webp"
+    },
+    {
+      "id": "g78",
+      "style": "rock",
+      "title": "米朵♡黑市BOSS少女誌",
+      "kind": "历史生成图",
+      "file": "assets/gallery/rock_g78.webp"
+    },
+    {
+      "id": "g79",
+      "style": "summer",
+      "title": "夏日青檸野餐電影海報",
+      "kind": "历史生成图",
+      "file": "assets/gallery/summer_g79.webp"
+    },
+    {
+      "id": "g80",
+      "style": "military",
+      "title": "冷峻銀髮軍裝女爵",
+      "kind": "历史生成图",
+      "file": "assets/gallery/military_g80.webp"
+    },
+    {
+      "id": "g81",
+      "style": "sheet",
+      "title": "米朵・姬發式哥德蘿莉角色設計表",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sheet_g81.webp"
+    },
+    {
+      "id": "g82",
+      "style": "sheet",
+      "title": "艾露米星光服飾角色設定集",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sheet_g82.webp"
+    },
+    {
+      "id": "g83",
+      "style": "sheet",
+      "title": "莉赛特圣职者角色设定集",
+      "kind": "历史生成图",
+      "file": "assets/gallery/sheet_g83.webp"
+    },
+    {
+      "id": "g84",
+      "style": "idcard",
+      "title": "璀璨星辉员工证：Erumi",
+      "kind": "历史生成图",
+      "file": "assets/gallery/idcard_g84.webp"
+    },
+    {
+      "id": "g85",
+      "style": "merch",
+      "title": "粉紅少女手機與可愛掛飾",
+      "kind": "历史生成图",
+      "file": "assets/gallery/merch_g85.webp"
+    },
+    {
+      "id": "g86",
+      "style": "merch",
+      "title": "Elumi夢幻手機與吊飾世界",
+      "kind": "历史生成图",
+      "file": "assets/gallery/merch_g86.webp"
+    },
+    {
+      "id": "g87",
+      "style": "bridal",
+      "title": "粉紅玫瑰哥德婚禮少女",
+      "kind": "历史生成图",
+      "file": "assets/gallery/bridal_g87.webp"
+    },
+    {
+      "id": "g88",
+      "style": "vintageMag",
+      "title": "復古電話時光雜誌封面",
+      "kind": "历史生成图",
+      "file": "assets/gallery/vintageMag_g88.webp"
+    },
+    {
+      "id": "g89cheki",
+      "style": "chekiDraw",
+      "title": "米朵 · 爱心光环下的粉发偶像",
+      "kind": "历史生成图",
+      "file": "assets/gallery/chekiDraw_g89cheki.webp"
+    },
+    {
+      "id": "g90crimson",
+      "style": "crimsonCalligraphy",
+      "title": "米朵 · 绯红霓虹「酔　知」",
+      "kind": "历史生成图",
+      "file": "assets/gallery/crimsonCalligraphy_g90crimson.webp"
+    },
+    {
+      "id": "g216_rust2",
+      "style": "rustNoirManga",
+      "branch": "锈色地下漫画·米朵实测",
+      "title": "锈色地下漫画·米朵实测",
+      "kind": "历史生成图 · 米朵实测",
+      "analysis": "略低机位中长景；人物偏置与工业阶梯对角线；斑驳工业冷光与深黑阴影；丝网印刷、干笔刮擦与旧纸套印",
+      "suggestion": "推荐：锈蚀工厂管廊与密集机械平台；略低机位中长景；三分之二身；斑驳工业冷光与深黑阴影；斜坐金属护栏或台阶；两人错落坐在工业台阶；多人在工业平台上错落站立；单膝屈起的慵懒坐姿；人物偏置与工业阶梯对角线；原版服饰保留结构并加入磨损；冷淡戏谑的半垂眼微笑；冷酷慵懒地下漫画；锈蚀护栏、工业扣带与钢架；角色原色低饱和与煤黑锈红；丝网印刷、干笔刮擦与旧纸套印；磨损印刷边框；粗粝干笔与破碎轮廓墨线；刘海遮眼与浓黑硬边阴影；无额外特效；画幅 9:16",
+      "raw": "日本独立地下漫画 × 工业反乌托邦 × 粗粝墨水插画 × 暗黑动漫黑色美学 × 复古丝网印刷。仅以所附角色参考锁定标志性发型、发色、瞳色、五官、身体比例、服饰结构及配饰；尖锐破碎墨线、速写、密集交叉排线、干笔刮擦与大面积浓黑墨块，保留手绘不规则感。服装核心设计不变，磨损和机能配件按选项。硬边色块，限定低饱和色盘，漫画半色调、墨水颗粒、套印偏移与旧纸纹理按选项。角色表情、场景、道具与边框均由实际选项决定，不把烟或工厂强制写入每个组合。\n【参考分支】锈色地下漫画·米朵实测\n锈蚀工厂管廊与密集机械平台；略低机位中长景；三分之二身；斑驳工业冷光与深黑阴影；斜坐金属护栏或台阶；两人错落坐在工业台阶；多人在工业平台上错落站立；单膝屈起的慵懒坐姿；人物偏置与工业阶梯对角线；原版服饰保留结构并加入磨损；冷淡戏谑的半垂眼微笑；冷酷慵懒地下漫画；锈蚀护栏、工业扣带与钢架；角色原色低饱和与煤黑锈红；丝网印刷、干笔刮擦与旧纸套印；磨损印刷边框；粗粝干笔与破碎轮廓墨线；刘海遮眼与浓黑硬边阴影；无额外特效\n【English】\nJapanese Underground Manga × Industrial Dystopia × Grunge Ink Illustration × Dark Anime Noir × Vintage Screen Printing. Use only the attached character reference for signature hair, iris colors, features, proportions, garment structure and accessories. Scratchy sharp broken ink contours, rough sketch marks, aggressive cross-hatching, dry brush and heavy black ink masses; preserve organic irregularity. Keep core costume design; wear and utility accessories are selectable. Hard-edged color blocks, restricted muted palette, manga halftone, ink grain, misregistration and worn paper as selected. Expression, environment, props and borders follow actual choices; smoke and factories are optional.\nRusty factory pipe corridor and dense machinery platforms; Slightly low medium-long shot; Three-quarter body; Patchy industrial cold light and deep black shadow; Sit diagonally on railing or steps; Two characters sit staggered on industrial steps; Group staggered on industrial platform; Relaxed seated pose with one knee bent; Off-center figure with industrial stair diagonals; Original outfit structure with controlled wear; Cool teasing half-lidded smile; Cool languid underground manga; Rusty railing, utility straps and steel frames; Muted signature colors with charcoal and rust; Screen print, dry-brush scuffs and worn misregistration; Distressed print border; Rough dry-brush and broken ink contours; Bangs shadow and heavy hard-edged black shadows; No additional effects",
+      "file": "assets/gallery/rustNoirManga_g216_rust2.webp"
+    },
+    {
+      "id": "g223_26",
+      "style": "cinematicPrism223",
+      "branch": "鎏金风迹｜玫瑰海滨步道·米朵实测",
+      "title": "玫瑰海滨步道·米朵实测",
+      "kind": "获认可的米朵暖光测试",
+      "analysis": "灰橄榄阴影、香槟金逆光、碎金反射、风动；参考场景：玫瑰海滨步道·米朵实测；实际选项优先。",
+      "suggestion": "玫瑰海滨步道·米朵实测；持书回眸；夕阳金粉轮廓光；斜向广角；中近景；灰橄榄阴影、香槟金逆光、碎金反射、风动；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动",
+      "raw": "日系二维电影插画，精细彩色细线，强光处轮廓局部消隐；硬边赛璐璐与块面厚涂，完整大阴影、不规则碎色反光、克制渐变。低饱和冷或中性底色，暖白、香槟金、杏桃粉高光，小面积角色代表色。人物正面较深阴影但五官可读，环境明亮，明确逆光、发丝透光、纤细轮廓光与合理投影。具象二维绘景，准确透视，按需描绘剥落油漆、木纹、针织、金属、玻璃、水面碎反光；前中后景、引导线、非对称留白、克制辉光与景深。风动和粒子按场景选择。诗意、怀旧，兼容日常与幻想。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nJapanese 2D cinematic anime, delicate colored lineart with lost edges in strong light; hard-edged cel shading and selective painterly planes, coherent shadow masses, irregular broken-color reflected patches, restrained gradients. Muted cool or neutral base, ivory, champagne gold and peach highlights, small signature-color accents. Shadow-dominant readable face against luminous surroundings; directional backlight, translucent hair edges, thin rim light and coherent cast shadows. Representational painted environments, accurate perspective, material-specific chipped paint, wood, knit, metal, glass, water and fragmented reflection where appropriate. Foreground-midground-background, leading lines, asymmetry, intentional negative space, controlled bloom and depth of field. Scene-motivated wind and particles, poetic nostalgia, everyday or surreal settings. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: photographic background, CGI, thick outlines, airbrush shading, crushed shadows, excessive bloom, neon pollution, distorted anatomy, watermark, signature, social media UI\n灰橄榄阴影、香槟金逆光、碎金反射、风动；参考场景：玫瑰海滨步道·米朵实测；实际选项优先。\nOlive-gray shadows, champagne-gold backlight, fragmented reflections, coherent wind. Reference setting: Rose-covered seaside walkway. Actual choices take precedence.\n玫瑰海滨步道·米朵实测；持书回眸；夕阳金粉轮廓光；斜向广角；中近景；灰橄榄阴影、香槟金逆光、碎金反射、风动；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动\nRose-covered seaside walkway; Hold book and look back; Golden-pink sunset rim light; Oblique wide angle; Medium close-up; Olive-gray shadows, champagne-gold backlight, fragmented reflections, coherent wind; Scene-appropriate props; Style-specific material rendering; No border; Quiet nostalgia; Ordered layered composition; Natural pose consistent with action; Calm natural expression; Original signature outfit; Natural two-character interaction; Natural group interaction",
+      "file": "assets/gallery/cinematicPrism223_g223_26.webp"
+    },
+    {
+      "id": "g223_27",
+      "style": "cinematicPrism223",
+      "branch": "鎏金风迹｜樱花复古车站·米朵实测",
+      "title": "樱花复古车站·米朵实测",
+      "kind": "获认可的米朵暖光测试",
+      "analysis": "灰橄榄阴影、香槟金逆光、碎金反射、风动；参考场景：樱花复古车站·米朵实测；实际选项优先。",
+      "suggestion": "樱花复古车站·米朵实测；持书望夕阳；暖色夕阳、湿地碎光；斜向广角；中近景；灰橄榄阴影、香槟金逆光、碎金反射、风动；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动",
+      "raw": "日系二维电影插画，精细彩色细线，强光处轮廓局部消隐；硬边赛璐璐与块面厚涂，完整大阴影、不规则碎色反光、克制渐变。低饱和冷或中性底色，暖白、香槟金、杏桃粉高光，小面积角色代表色。人物正面较深阴影但五官可读，环境明亮，明确逆光、发丝透光、纤细轮廓光与合理投影。具象二维绘景，准确透视，按需描绘剥落油漆、木纹、针织、金属、玻璃、水面碎反光；前中后景、引导线、非对称留白、克制辉光与景深。风动和粒子按场景选择。诗意、怀旧，兼容日常与幻想。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nJapanese 2D cinematic anime, delicate colored lineart with lost edges in strong light; hard-edged cel shading and selective painterly planes, coherent shadow masses, irregular broken-color reflected patches, restrained gradients. Muted cool or neutral base, ivory, champagne gold and peach highlights, small signature-color accents. Shadow-dominant readable face against luminous surroundings; directional backlight, translucent hair edges, thin rim light and coherent cast shadows. Representational painted environments, accurate perspective, material-specific chipped paint, wood, knit, metal, glass, water and fragmented reflection where appropriate. Foreground-midground-background, leading lines, asymmetry, intentional negative space, controlled bloom and depth of field. Scene-motivated wind and particles, poetic nostalgia, everyday or surreal settings. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: photographic background, CGI, thick outlines, airbrush shading, crushed shadows, excessive bloom, neon pollution, distorted anatomy, watermark, signature, social media UI\n灰橄榄阴影、香槟金逆光、碎金反射、风动；参考场景：樱花复古车站·米朵实测；实际选项优先。\nOlive-gray shadows, champagne-gold backlight, fragmented reflections, coherent wind. Reference setting: Vintage train platform with cherry blossoms. Actual choices take precedence.\n樱花复古车站·米朵实测；持书望夕阳；暖色夕阳、湿地碎光；斜向广角；中近景；灰橄榄阴影、香槟金逆光、碎金反射、风动；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动\nVintage train platform with cherry blossoms; Hold book looking toward sunset; Warm sunset and wet reflections; Oblique wide angle; Medium close-up; Olive-gray shadows, champagne-gold backlight, fragmented reflections, coherent wind; Scene-appropriate props; Style-specific material rendering; No border; Quiet nostalgia; Ordered layered composition; Natural pose consistent with action; Calm natural expression; Original signature outfit; Natural two-character interaction; Natural group interaction",
+      "file": "assets/gallery/cinematicPrism223_g223_27.webp"
+    },
+    {
+      "id": "g223_28",
+      "style": "vintageRoseGothic223",
+      "branch": "古董玫瑰茶室",
+      "title": "古董玫瑰茶室",
+      "kind": "找回的历史生成例图，非原始提示词验证",
+      "analysis": "依照固定画风；参考场景：古董玫瑰茶室；实际选项优先。",
+      "suggestion": "古董玫瑰茶室；坐椅安静休息；暖琥珀局部灯光；斜向广角；全身环境景；依照固定画风；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动",
+      "raw": "暗黑童话、古董水彩印刷插画，细致深棕紫手绘线，优雅人偶般日系五官。褪色玫瑰粉、酒红、古董金、奶油棕、墨绿与柔暗阴影，清晰色块、局部水彩晕染和干笔旧纸纹。玫瑰、蕾丝、古董织物家具及巴洛克花纹按需选择，装饰有序不遮脸。柔暖局部光与深沉环境色，怀旧静谧。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nDark fairy-tale Japanese illustration with antique watercolor-print character, fine variable-weight plum-brown hand-drawn lines, elegant doll-like anime features. Faded rose, burgundy, antique gold, creamy brown, muted forest green and soft dark values; defined color planes with selective watercolor washes, dry-brush traces and aged-paper grain. Scene-appropriate roses, lace, antique textiles and baroque ornament, ordered layers without obscuring face. Warm local lighting and deep ambient colors, nostalgic quiet elegance. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: photorealism, CGI, plastic gloss, neon, smooth vector line, overwhelming decoration, distorted anatomy, watermark, signature, social media UI\n依照固定画风；参考场景：古董玫瑰茶室；实际选项优先。\nFollow fixed style DNA. Reference setting: Antique rose tea room. Actual choices take precedence.\n古董玫瑰茶室；坐椅安静休息；暖琥珀局部灯光；斜向广角；全身环境景；依照固定画风；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动\nAntique rose tea room; Rest quietly in chair; Warm amber local light; Oblique wide angle; Full-body environmental view; Follow fixed style DNA; Scene-appropriate props; Style-specific material rendering; No border; Quiet nostalgia; Ordered layered composition; Natural pose consistent with action; Calm natural expression; Original signature outfit; Natural two-character interaction; Natural group interaction",
+      "file": "assets/gallery/vintageRoseGothic223_g223_28.webp"
+    },
+    {
+      "id": "g223_29",
+      "style": "retroMaximalistZakka223",
+      "branch": "复古杂货茶室",
+      "title": "复古杂货茶室",
+      "kind": "找回的历史生成例图，非原始提示词验证",
+      "analysis": "依照固定画风；参考场景：复古杂货茶室；实际选项优先。",
+      "suggestion": "复古杂货茶室；坐椅自然休息；柔暖平涂；斜向广角；全身环境景；依照固定画风；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动",
+      "raw": "日系地下流行插画与90年代卡通手绘极繁漫画。中等粗细深葡萄紫褐轮廓线，蜡笔炭笔毛刺、断粒与粗细变化；杏桃粉、奶油黄、复古红、孔雀青、墨绿、冷紫灰化糖果色不透明平涂，硬边色块，少量干擦浅色短线，不使用体积光、渐变或光滑反射。全幅哑光纸纹与旧漫画油墨噪点。长腿半Q版、圆润大头、浓睫毛、微垂半睁眼、克制高光、极简口鼻红腮。二维简化透视，以大小疏密轮廓组织极繁杂货，少量四角星标点。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nJapanese underground pop illustration and 1990s hand-drawn maximalist cartoon manga. Medium dark plum-brown contours, crayon or charcoal fraying, broken grain and varied line weight. Opaque muted retro candy colors: apricot pink, cream yellow, vintage red, peacock teal, forest green and cool violet; crisp flat color boundaries, sparse dry rubs and pale short marks, no volumetric light, gradients or glossy reflections. Matte paper grain and fine vintage comic ink noise. Long-legged semi-chibi, rounded oversized head, dense lashes, half-lidded eyes, restrained highlights, minimal nose and mouth, blush. Simplified 2D perspective, dense objects ordered by varied scale, spacing and silhouette, sparse four-point star punctuation. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: pure black vector outline, gradients, volumetric shading, CGI, photographic depth of field, neon bloom, uniform-size clutter, obscured face, distorted anatomy, watermark, signature, social media UI\n依照固定画风；参考场景：复古杂货茶室；实际选项优先。\nFollow fixed style DNA. Reference setting: Retro zakka tea room. Actual choices take precedence.\n复古杂货茶室；坐椅自然休息；柔暖平涂；斜向广角；全身环境景；依照固定画风；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动\nRetro zakka tea room; Sit naturally in chair; Muted warm flat colors; Oblique wide angle; Full-body environmental view; Follow fixed style DNA; Scene-appropriate props; Style-specific material rendering; No border; Quiet nostalgia; Ordered layered composition; Natural pose consistent with action; Calm natural expression; Original signature outfit; Natural two-character interaction; Natural group interaction",
+      "file": "assets/gallery/retroMaximalistZakka223_g223_29.webp"
+    },
+    {
+      "id": "g223_30",
+      "style": "retroMaximalistZakka223",
+      "branch": "旧式杂货收藏房",
+      "title": "旧式杂货收藏房",
+      "kind": "找回的历史生成例图，非原始提示词验证",
+      "analysis": "依照固定画风；参考场景：旧式杂货收藏房；实际选项优先。",
+      "suggestion": "旧式杂货收藏房；与茶具互动；无体积光复古糖果色；斜向广角；中近景；依照固定画风；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动",
+      "raw": "日系地下流行插画与90年代卡通手绘极繁漫画。中等粗细深葡萄紫褐轮廓线，蜡笔炭笔毛刺、断粒与粗细变化；杏桃粉、奶油黄、复古红、孔雀青、墨绿、冷紫灰化糖果色不透明平涂，硬边色块，少量干擦浅色短线，不使用体积光、渐变或光滑反射。全幅哑光纸纹与旧漫画油墨噪点。长腿半Q版、圆润大头、浓睫毛、微垂半睁眼、克制高光、极简口鼻红腮。二维简化透视，以大小疏密轮廓组织极繁杂货，少量四角星标点。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nJapanese underground pop illustration and 1990s hand-drawn maximalist cartoon manga. Medium dark plum-brown contours, crayon or charcoal fraying, broken grain and varied line weight. Opaque muted retro candy colors: apricot pink, cream yellow, vintage red, peacock teal, forest green and cool violet; crisp flat color boundaries, sparse dry rubs and pale short marks, no volumetric light, gradients or glossy reflections. Matte paper grain and fine vintage comic ink noise. Long-legged semi-chibi, rounded oversized head, dense lashes, half-lidded eyes, restrained highlights, minimal nose and mouth, blush. Simplified 2D perspective, dense objects ordered by varied scale, spacing and silhouette, sparse four-point star punctuation. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: pure black vector outline, gradients, volumetric shading, CGI, photographic depth of field, neon bloom, uniform-size clutter, obscured face, distorted anatomy, watermark, signature, social media UI\n依照固定画风；参考场景：旧式杂货收藏房；实际选项优先。\nFollow fixed style DNA. Reference setting: Vintage collection room. Actual choices take precedence.\n旧式杂货收藏房；与茶具互动；无体积光复古糖果色；斜向广角；中近景；依照固定画风；与场景相符的道具；依照固定画风材质；无边框；安静怀旧；前中后景有序构图；符合动作的自然姿势；安静自然的神情；经典原设服装；双人自然互动；多人自然互动\nVintage collection room; Interact naturally with tea set; Retro candy flat colors; Oblique wide angle; Medium close-up; Follow fixed style DNA; Scene-appropriate props; Style-specific material rendering; No border; Quiet nostalgia; Ordered layered composition; Natural pose consistent with action; Calm natural expression; Original signature outfit; Natural two-character interaction; Natural group interaction",
+      "file": "assets/gallery/retroMaximalistZakka223_g223_30.webp"
+    },
+    {
+      "id": "g303_1",
+      "style": "characterKawaiiPopPoster",
+      "title": "星花圣者",
+      "kind": "用户确认例图",
+      "analysis": "星环拱形、曲带网点、好奇神情，蓝紫白金",
+      "suggestion": "仅用于例图复现；开放抽卡不继承参考人物、服装、姿势和场景。",
+      "file": "assets/gallery/characterKawaiiPopPoster_g303_1.webp"
+    },
+    {
+      "id": "g303_2",
+      "style": "characterKawaiiPopPoster",
+      "title": "哥德玫瑰",
+      "kind": "用户确认例图",
+      "analysis": "梅紫酒红、俏皮倚坐、玫瑰空鸟笼",
+      "suggestion": "仅用于例图复现；开放抽卡不继承参考人物、服装、姿势和场景。",
+      "file": "assets/gallery/characterKawaiiPopPoster_g303_2.webp"
+    },
+    {
+      "id": "g303_4",
+      "style": "pastelGouache303",
+      "title": "米朵·窗边花瓶",
+      "kind": "用户验收通过",
+      "analysis": "通过验收：水粉块面、轻盈彩线、精致五官",
+      "suggestion": "仅用于例图复现；开放抽卡不继承参考人物、服装、姿势和场景。",
+      "file": "assets/gallery/pastelGouache303_g303_4.webp"
+    },
+    {
+      "id": "g308_cover",
+      "style": "coolShadowPresence308",
+      "title": "经典便利店米朵·最终验收",
+      "kind": "正式封面",
+      "analysis": "最终修正手部瑕疵版。仅画风锚点，不绑定场景。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_cover.webp"
+    },
+    {
+      "id": "g308_rainElumi",
+      "style": "coolShadowPresence308",
+      "title": "雨夜共伞艾露米",
+      "kind": "r1.4-E2 A · 纯文字通过",
+      "analysis": "新对话零参考图一次通过；角色、雨夜光照与透明材质。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_rainElumi.webp"
+    },
+    {
+      "id": "g308_train",
+      "style": "coolShadowPresence308",
+      "title": "电车窗边米朵",
+      "kind": "r1.4-F · 10/10",
+      "analysis": "通用母版零参考图通过；多云窗光、独立坐姿。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "raw": "【固定画风｜冷影晴光 · 次元临场感】\nDimensional Presence · Cinematic Anime Reality\n\n高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n【固定负面约束】\n\n过度梦幻、满屏发光粒子、无来源彩色反光、粉色美容补光、全脸均匀打亮、过量轮廓光、普通商业萌系立绘、纯背景板、人物贴图感、僵硬摆拍、宝石眼、玻璃珠眼、细碎杂乱发丝、头发发光过曝、人物塑料质感、真人化、3D手办感、过度绘画化背景、错误透视、人体结构错误、手部畸形、多余肢体、角色身份混淆、水印、Logo。\n\nHigh-finish Japanese 2D animation illustration emphasizing the sense of real-life companionship and presence, almost breaking the dimensional barrier. Not generic dreamy moe art: cinematic anime character painting with subtle 2.5D physical realism. Characters remain unmistakably 2D anime, while environment, illumination, materials, reflections, perspective and spatial relationships approach real life.\n\nUse fine colored linework with pressure variation, hard-edged cel shading combined with selective painterly planes. Clear natural facial features without infantilization or exaggeration; refined eyelashes, delicate layered irises and restrained highlights. Organize hair into coherent broad locks first, adding only a few fine strands. Give locks defined lit and unlit planes and structured patch-shaped reflections.\n\n[Physical lighting and volume]\nDefine lit areas and coherent colored shadows according to actual light positions. Distinguish soft form shadows from cast shadows caused by occlusion; retain subtle volume, environmental bounce and natural color transitions inside shadows. Local colors respond to scene light. Hair, skin, fabric, metal and other materials reflect according to their surface properties. Character and environment share lighting direction, exposure, reflections and occlusion; no cosmetic fill light.\n\n[Real environment and spatial integration]\nThe environment approaches real-life photography in material, perspective, scale, natural exposure and optical depth of field. Show appropriate surface texture, wear, reflections and contact shadows, rather than generic anime scenery. Keep delicate 2D hand-drawn characters with believable physical volume and material presence; share the physical space while preserving distinct visual media. Neither photoreal human nor 3D character; no pasted-on cutout.\n\n[Camera and daily presence]\nUse credible camera perspective, focal plane, spatial occlusion and depth. Hair and fabric have weight and respond to gravity, movement and actual surroundings. Natural balance and support; capture a spontaneous moment appropriate to the event. Subtle film grain and cinematic animation quality, not a filter.\n\n[Character and direction]\nIdentity, apparent age, facial shape, eye shape, hair, body, outfit and personality follow the supplied character profile. Scene, action, expression, angle, shot, composition, weather and lights follow the current direction. Include only props, materials and optical effects present or required by the scene; no compulsory temperature, indoor/outdoor setting, time, pose or expression. Character and style reference images are optional enhancements, not prerequisites.\n\n[Negative]\noverly dreamy, excessive glowing particles, unmotivated colored reflections, pink beauty fill, uniform facial exposure, excessive rim light, generic commercial moe illustration, flat backdrop, pasted-on character, stiff posing, jewel eyes, glass-bead eyes, fragmented messy hair, overexposed glowing hair, plastic skin, photoreal human, CGI figurine, overly illustrated background, incorrect perspective, anatomy errors, malformed hands, extra limbs, identity mixing, watermark, logo\n\n【验收情景摘要（非完整原词）】\n米朵，多云午后普通地方电车，靠窗坐姿，一手窗台一手膝上，同行者视角，柔和窗光，真实车厢材质及窗外运动模糊。",
+      "file": "assets/gallery/coolShadowPresence308_g308_train.webp"
+    },
+    {
+      "id": "g308_book",
+      "style": "coolShadowPresence308",
+      "title": "现代书店米朵",
+      "kind": "r1.4-B2 · 8/8",
+      "analysis": "双视觉锚点验收，书架照明与人体结构通过。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_book.webp"
+    },
+    {
+      "id": "g308_cross",
+      "style": "coolShadowPresence308",
+      "title": "便利店艾露米",
+      "kind": "r1.4-C · 跨角色",
+      "analysis": "角色迁移通过，构图继承明显。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_cross.webp"
+    },
+    {
+      "id": "g308_meal",
+      "style": "coolShadowPresence308",
+      "title": "三明治艾露米",
+      "kind": "r1.4-C2 · 9/9",
+      "analysis": "独立构图通过，年龄感略成熟。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_meal.webp"
+    },
+    {
+      "id": "g308_picnic",
+      "style": "coolShadowPresence308",
+      "title": "公园野餐艾露米",
+      "kind": "r1.4-D · 10/10",
+      "analysis": "户外光照通过，坐姿结构不清待复核。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_picnic.webp"
+    },
+    {
+      "id": "g308_rainMido",
+      "style": "coolShadowPresence308",
+      "title": "雨夜共伞米朵",
+      "kind": "r1.4-E · 研究样本",
+      "analysis": "画风通过；文字身份与用户提供角色图冲突，非艾露米身份迁移成功。",
+      "suggestion": "例图仅供复现研究；不绑定随机场景、人物或构图。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g308_rainMido.webp"
+    },
+    {
+      "id": "g3081_crossing",
+      "style": "coolShadowPresence308",
+      "title": "乡间道口艾露米·修正验收",
+      "kind": "r1.4-F2 · 用户通过",
+      "analysis": "恢复原文并清理冲突后获用户认可；纯文字定向配方。",
+      "suggestion": "例图仅用于画风研究，不强制继承构图与道具。",
+      "ratio": "9:16",
+      "file": "assets/gallery/coolShadowPresence308_g3081_crossing.webp"
+    },
+    {
+      "id": "style41_linelessCreamAvatar",
+      "style": "linelessCreamAvatar",
+      "title": "生气歪头米朵",
+      "kind": "画风封面",
+      "file": "assets/gallery/linelessCreamAvatar_style41_linelessCreamAvatar.webp"
+    },
+    {
+      "id": "style41_inkWaterUmbrella",
+      "style": "inkWaterUmbrella",
+      "title": "撑伞米朵",
+      "kind": "画风封面",
+      "file": "assets/gallery/inkWaterUmbrella_style41_inkWaterUmbrella.webp"
+    },
+    {
+      "id": "style41_retro80sVinylCover",
+      "style": "retro80sVinylCover",
+      "title": "80 年代黑胶米朵封面",
+      "kind": "画风封面",
+      "file": "assets/gallery/retro80sVinylCover_style41_retro80sVinylCover.webp"
+    },
+    {
+      "id": "style41_dessertPlateFlatlay",
+      "style": "dessertPlateFlatlay",
+      "title": "可丽饼艾露米",
+      "kind": "画风封面",
+      "file": "assets/gallery/dessertPlateFlatlay_style41_dessertPlateFlatlay.webp"
+    },
+    {
+      "id": "style41_crystalSpecimenGlitch",
+      "style": "crystalSpecimenGlitch",
+      "title": "冰蓝晶翼艾露米",
+      "kind": "画风封面",
+      "file": "assets/gallery/crystalSpecimenGlitch_style41_crystalSpecimenGlitch.webp"
+    },
+    {
+      "id": "g_rq10d_2f654237c225d2f5",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "夜间站台 · 并肩等候 A2",
+      "kind": "画风封面",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 低照度室内或夜间街景\n\n构图 · 按事件自由构图\n\n动作（锁定） · 由角色性格与情景决定\n\n【D 道具与随机装饰】\n\n道具（锁定） · 与场景相符的道具\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方。\n\n镜头机位 · 低机位夸张广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼\n\n艾露米 · 表情 · 温柔天然的闭口浅笑，眼神带有自然好奇\n\n时间 / 天气 / 光线 · 高对比黑白平面光\n\n氛围 · 安静温馨的深夜生活陪伴感，米朵保留懒散厌世波普的个人气质，艾露米保留温柔天然的个人气质\n\n服装（锁定） · 宽松柔软睡衣与睡眠眼罩\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜的真实城市电车站台。\n\n米朵与艾露米并肩站在金属长椅旁一起等待末班车。两人均位于站台安全区域内，画面左侧为米朵，画面右侧为艾露米；与盲道、轨道及长椅保持合理间距。两人在大致相同的纵深位置自然并肩站立，留出适当横向间距，使两人的长发、衣袖、身体轮廓及四肢能够分别辨识，不相互穿插。画面右侧为金属长椅和玻璃挡风板，画面左侧为沿站台纵深延伸的黄色盲道与轨道区域，远处可以看到自动售货机、站台照明与少量城市夜景。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒地半睁着眼睛，漫不经心地吹着一个粉色泡泡糖。\n\n艾露米安静地等待电车，略带好奇地望向拍摄者，露出温柔天然的闭口浅笑。不吹泡泡糖。\n\n两人分别将自己的双手自然插在各自睡衣上衣两侧的口袋中，身体放松，各自双脚自然略微分开并接触同一站台地面，保持自然站姿。每人各有两条手臂、两只手和两条腿，袖管、手腕与各自对应口袋的连接连续；口袋遮挡手指的部分不强行画出。两人的四只鞋分别对应各自双脚，保持合理重心和鞋底接触，不共用肢体、口袋或支撑物。本轮不牵手、不互相搂抱或倚靠，不安排交叉肢体动作。\n\n不增加其他手持物品，不添加抱枕、玩偶或饮料。\n\n现场主要光源为站台顶部、位于两名角色斜上方的真实长条照明灯。两名角色与环境共享实际光照方向、曝光、反射、遮挡和投影关系；根据两人各自与灯具的位置形成合理的受光与暗面，地面投影分别对应各自站位和同一现场光源。艾露米的星环与眼中星辉不作为额外照明光源。\n\n站台地面保留真实材质、轻微反光与自然使用痕迹，金属长椅及玻璃挡风板保留实际环境反射。\n\n“高对比黑白平面光”表示环境的明暗关系与低饱和倾向，不要求全图黑白化。保留角色原有固有色及环境中合理存在的真实色彩。\n\n摄影机位严格采用前述联动复现中的镜头设定。使用同一个低机位广角镜头，通过合理调整拍摄距离容纳并肩站立的两名完整人物及周围环境，分别保留两人的头饰、头部、服装、双腿和双脚完整入镜。两人共享同一摄影透视和连续地面，不采用拼贴式双人构图，不为容纳双人而拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。",
+      "replay_id": "RQ092",
+      "analysis": "历史配方 RQ092。研发记录：三图用户42/42；已视觉复核。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_2f654237c225d2f5.webp"
+    },
+    {
+      "id": "g_rq10d_500ba64e9d6111e4",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "夜间站台 · 并肩等候 A1",
+      "kind": "研发例图",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 低照度室内或夜间街景\n\n构图 · 按事件自由构图\n\n动作（锁定） · 由角色性格与情景决定\n\n【D 道具与随机装饰】\n\n道具（锁定） · 与场景相符的道具\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方。\n\n镜头机位 · 低机位夸张广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼\n\n艾露米 · 表情 · 温柔天然的闭口浅笑，眼神带有自然好奇\n\n时间 / 天气 / 光线 · 高对比黑白平面光\n\n氛围 · 安静温馨的深夜生活陪伴感，米朵保留懒散厌世波普的个人气质，艾露米保留温柔天然的个人气质\n\n服装（锁定） · 宽松柔软睡衣与睡眠眼罩\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜的真实城市电车站台。\n\n米朵与艾露米并肩站在金属长椅旁一起等待末班车。两人均位于站台安全区域内，画面左侧为米朵，画面右侧为艾露米；与盲道、轨道及长椅保持合理间距。两人在大致相同的纵深位置自然并肩站立，留出适当横向间距，使两人的长发、衣袖、身体轮廓及四肢能够分别辨识，不相互穿插。画面右侧为金属长椅和玻璃挡风板，画面左侧为沿站台纵深延伸的黄色盲道与轨道区域，远处可以看到自动售货机、站台照明与少量城市夜景。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒地半睁着眼睛，漫不经心地吹着一个粉色泡泡糖。\n\n艾露米安静地等待电车，略带好奇地望向拍摄者，露出温柔天然的闭口浅笑。不吹泡泡糖。\n\n两人分别将自己的双手自然插在各自睡衣上衣两侧的口袋中，身体放松，各自双脚自然略微分开并接触同一站台地面，保持自然站姿。每人各有两条手臂、两只手和两条腿，袖管、手腕与各自对应口袋的连接连续；口袋遮挡手指的部分不强行画出。两人的四只鞋分别对应各自双脚，保持合理重心和鞋底接触，不共用肢体、口袋或支撑物。本轮不牵手、不互相搂抱或倚靠，不安排交叉肢体动作。\n\n不增加其他手持物品，不添加抱枕、玩偶或饮料。\n\n现场主要光源为站台顶部、位于两名角色斜上方的真实长条照明灯。两名角色与环境共享实际光照方向、曝光、反射、遮挡和投影关系；根据两人各自与灯具的位置形成合理的受光与暗面，地面投影分别对应各自站位和同一现场光源。艾露米的星环与眼中星辉不作为额外照明光源。\n\n站台地面保留真实材质、轻微反光与自然使用痕迹，金属长椅及玻璃挡风板保留实际环境反射。\n\n“高对比黑白平面光”表示环境的明暗关系与低饱和倾向，不要求全图黑白化。保留角色原有固有色及环境中合理存在的真实色彩。\n\n摄影机位严格采用前述联动复现中的镜头设定。使用同一个低机位广角镜头，通过合理调整拍摄距离容纳并肩站立的两名完整人物及周围环境，分别保留两人的头饰、头部、服装、双腿和双脚完整入镜。两人共享同一摄影透视和连续地面，不采用拼贴式双人构图，不为容纳双人而拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。",
+      "replay_id": "RQ092",
+      "analysis": "历史配方 RQ092。研发记录：三图用户42/42；已视觉复核。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_500ba64e9d6111e4.webp"
+    },
+    {
+      "id": "g_rq10d_769c571886d64b38",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "夜间站台 · 并肩等候 A3",
+      "kind": "研发例图",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 低照度室内或夜间街景\n\n构图 · 按事件自由构图\n\n动作（锁定） · 由角色性格与情景决定\n\n【D 道具与随机装饰】\n\n道具（锁定） · 与场景相符的道具\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方。\n\n镜头机位 · 低机位夸张广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼\n\n艾露米 · 表情 · 温柔天然的闭口浅笑，眼神带有自然好奇\n\n时间 / 天气 / 光线 · 高对比黑白平面光\n\n氛围 · 安静温馨的深夜生活陪伴感，米朵保留懒散厌世波普的个人气质，艾露米保留温柔天然的个人气质\n\n服装（锁定） · 宽松柔软睡衣与睡眠眼罩\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜的真实城市电车站台。\n\n米朵与艾露米并肩站在金属长椅旁一起等待末班车。两人均位于站台安全区域内，画面左侧为米朵，画面右侧为艾露米；与盲道、轨道及长椅保持合理间距。两人在大致相同的纵深位置自然并肩站立，留出适当横向间距，使两人的长发、衣袖、身体轮廓及四肢能够分别辨识，不相互穿插。画面右侧为金属长椅和玻璃挡风板，画面左侧为沿站台纵深延伸的黄色盲道与轨道区域，远处可以看到自动售货机、站台照明与少量城市夜景。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒地半睁着眼睛，漫不经心地吹着一个粉色泡泡糖。\n\n艾露米安静地等待电车，略带好奇地望向拍摄者，露出温柔天然的闭口浅笑。不吹泡泡糖。\n\n两人分别将自己的双手自然插在各自睡衣上衣两侧的口袋中，身体放松，各自双脚自然略微分开并接触同一站台地面，保持自然站姿。每人各有两条手臂、两只手和两条腿，袖管、手腕与各自对应口袋的连接连续；口袋遮挡手指的部分不强行画出。两人的四只鞋分别对应各自双脚，保持合理重心和鞋底接触，不共用肢体、口袋或支撑物。本轮不牵手、不互相搂抱或倚靠，不安排交叉肢体动作。\n\n不增加其他手持物品，不添加抱枕、玩偶或饮料。\n\n现场主要光源为站台顶部、位于两名角色斜上方的真实长条照明灯。两名角色与环境共享实际光照方向、曝光、反射、遮挡和投影关系；根据两人各自与灯具的位置形成合理的受光与暗面，地面投影分别对应各自站位和同一现场光源。艾露米的星环与眼中星辉不作为额外照明光源。\n\n站台地面保留真实材质、轻微反光与自然使用痕迹，金属长椅及玻璃挡风板保留实际环境反射。\n\n“高对比黑白平面光”表示环境的明暗关系与低饱和倾向，不要求全图黑白化。保留角色原有固有色及环境中合理存在的真实色彩。\n\n摄影机位严格采用前述联动复现中的镜头设定。使用同一个低机位广角镜头，通过合理调整拍摄距离容纳并肩站立的两名完整人物及周围环境，分别保留两人的头饰、头部、服装、双腿和双脚完整入镜。两人共享同一摄影透视和连续地面，不采用拼贴式双人构图，不为容纳双人而拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。",
+      "replay_id": "RQ092",
+      "analysis": "历史配方 RQ092。研发记录：三图用户42/42；已视觉复核。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_769c571886d64b38.webp"
+    },
+    {
+      "id": "g_rq10d_7fd9fa05804d2b81",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "夜间站台 · 泡泡糖互动 A1",
+      "kind": "研发例图",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 低照度室内或夜间街景\n\n构图 · 按事件自由构图\n\n动作（锁定） · 由角色性格与情景决定\n\n【D 道具与随机装饰】\n\n道具（锁定） · 与场景相符的道具\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方。\n\n镜头机位 · 低机位夸张广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼\n\n艾露米 · 表情 · 温柔天然的闭口浅笑，眼神带有自然好奇\n\n时间 / 天气 / 光线 · 高对比黑白平面光\n\n氛围 · 安静温馨的深夜生活陪伴感，米朵保留懒散厌世波普的个人气质，艾露米保留温柔天然的个人气质\n\n服装（锁定） · 宽松柔软睡衣与睡眠眼罩\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜的真实城市电车站台。\n\n米朵与艾露米并肩站在金属长椅旁一起等待末班车。两人均位于站台安全区域内，画面左侧为米朵，画面右侧为艾露米；与盲道、轨道及长椅保持合理间距。两人在大致相同的纵深位置自然并肩站立，留出适当横向间距，使两人的长发、衣袖、身体轮廓及四肢能够分别辨识，不相互穿插。画面右侧为金属长椅和玻璃挡风板，画面左侧为沿站台纵深延伸的黄色盲道与轨道区域，远处可以看到自动售货机、站台照明与少量城市夜景。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒地半睁着眼睛，漫不经心地吹着一个粉色泡泡糖。察觉身旁艾露米好奇的目光，米朵略微转头朝向画面右侧的艾露米，以自然的侧目回应她，保持原有的慵懒半睁眼和俏皮气质，泡泡糖仍在嘴前。\n\n艾露米安静地等待电车，注意到身旁米朵吹起的粉色泡泡糖，略微转头朝向画面左侧的米朵，目光落在米朵嘴前的泡泡糖附近，露出温柔天然的闭口浅笑。不吹泡泡糖。两人共享同一个自然生活事件：艾露米好奇地观察泡泡糖，米朵注意到她并以侧目回应。仅通过轻微头部朝向和视线形成互动，保留原有并肩站位、两人间距、身体朝向与双手插袋的静态站姿；不要求两人同时直视镜头，不强制正面脸或夸张转头，不增加肢体接触。\n\n两人分别将自己的双手自然插在各自睡衣上衣两侧的口袋中，身体放松，各自双脚自然略微分开并接触同一站台地面，保持自然站姿。每人各有两条手臂、两只手和两条腿，袖管、手腕与各自对应口袋的连接连续；口袋遮挡手指的部分不强行画出。两人的四只鞋分别对应各自双脚，保持合理重心和鞋底接触，不共用肢体、口袋或支撑物。本轮不牵手、不互相搂抱或倚靠，不安排交叉肢体动作。\n\n不增加其他手持物品，不添加抱枕、玩偶或饮料。\n\n现场主要光源为站台顶部、位于两名角色斜上方的真实长条照明灯。两名角色与环境共享实际光照方向、曝光、反射、遮挡和投影关系；根据两人各自与灯具的位置形成合理的受光与暗面，地面投影分别对应各自站位和同一现场光源。艾露米的星环与眼中星辉不作为额外照明光源。\n\n站台地面保留真实材质、轻微反光与自然使用痕迹，金属长椅及玻璃挡风板保留实际环境反射。\n\n“高对比黑白平面光”表示环境的明暗关系与低饱和倾向，不要求全图黑白化。保留角色原有固有色及环境中合理存在的真实色彩。\n\n摄影机位严格采用前述联动复现中的镜头设定。使用同一个低机位广角镜头，通过合理调整拍摄距离容纳并肩站立的两名完整人物及周围环境，分别保留两人的头饰、头部、服装、双腿和双脚完整入镜。两人共享同一摄影透视和连续地面，不采用拼贴式双人构图，不为容纳双人而拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。",
+      "replay_id": "RQ092a",
+      "analysis": "历史配方 RQ092a。研发记录：三图用户53/54；已视觉复核；星环与脸部风险。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_7fd9fa05804d2b81.webp"
+    },
+    {
+      "id": "g_rq10d_a8bb6995f6099c3e",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "夜间站台 · 泡泡糖互动 A2",
+      "kind": "研发例图",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 低照度室内或夜间街景\n\n构图 · 按事件自由构图\n\n动作（锁定） · 由角色性格与情景决定\n\n【D 道具与随机装饰】\n\n道具（锁定） · 与场景相符的道具\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方。\n\n镜头机位 · 低机位夸张广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼\n\n艾露米 · 表情 · 温柔天然的闭口浅笑，眼神带有自然好奇\n\n时间 / 天气 / 光线 · 高对比黑白平面光\n\n氛围 · 安静温馨的深夜生活陪伴感，米朵保留懒散厌世波普的个人气质，艾露米保留温柔天然的个人气质\n\n服装（锁定） · 宽松柔软睡衣与睡眠眼罩\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜的真实城市电车站台。\n\n米朵与艾露米并肩站在金属长椅旁一起等待末班车。两人均位于站台安全区域内，画面左侧为米朵，画面右侧为艾露米；与盲道、轨道及长椅保持合理间距。两人在大致相同的纵深位置自然并肩站立，留出适当横向间距，使两人的长发、衣袖、身体轮廓及四肢能够分别辨识，不相互穿插。画面右侧为金属长椅和玻璃挡风板，画面左侧为沿站台纵深延伸的黄色盲道与轨道区域，远处可以看到自动售货机、站台照明与少量城市夜景。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒地半睁着眼睛，漫不经心地吹着一个粉色泡泡糖。察觉身旁艾露米好奇的目光，米朵略微转头朝向画面右侧的艾露米，以自然的侧目回应她，保持原有的慵懒半睁眼和俏皮气质，泡泡糖仍在嘴前。\n\n艾露米安静地等待电车，注意到身旁米朵吹起的粉色泡泡糖，略微转头朝向画面左侧的米朵，目光落在米朵嘴前的泡泡糖附近，露出温柔天然的闭口浅笑。不吹泡泡糖。两人共享同一个自然生活事件：艾露米好奇地观察泡泡糖，米朵注意到她并以侧目回应。仅通过轻微头部朝向和视线形成互动，保留原有并肩站位、两人间距、身体朝向与双手插袋的静态站姿；不要求两人同时直视镜头，不强制正面脸或夸张转头，不增加肢体接触。\n\n两人分别将自己的双手自然插在各自睡衣上衣两侧的口袋中，身体放松，各自双脚自然略微分开并接触同一站台地面，保持自然站姿。每人各有两条手臂、两只手和两条腿，袖管、手腕与各自对应口袋的连接连续；口袋遮挡手指的部分不强行画出。两人的四只鞋分别对应各自双脚，保持合理重心和鞋底接触，不共用肢体、口袋或支撑物。本轮不牵手、不互相搂抱或倚靠，不安排交叉肢体动作。\n\n不增加其他手持物品，不添加抱枕、玩偶或饮料。\n\n现场主要光源为站台顶部、位于两名角色斜上方的真实长条照明灯。两名角色与环境共享实际光照方向、曝光、反射、遮挡和投影关系；根据两人各自与灯具的位置形成合理的受光与暗面，地面投影分别对应各自站位和同一现场光源。艾露米的星环与眼中星辉不作为额外照明光源。\n\n站台地面保留真实材质、轻微反光与自然使用痕迹，金属长椅及玻璃挡风板保留实际环境反射。\n\n“高对比黑白平面光”表示环境的明暗关系与低饱和倾向，不要求全图黑白化。保留角色原有固有色及环境中合理存在的真实色彩。\n\n摄影机位严格采用前述联动复现中的镜头设定。使用同一个低机位广角镜头，通过合理调整拍摄距离容纳并肩站立的两名完整人物及周围环境，分别保留两人的头饰、头部、服装、双腿和双脚完整入镜。两人共享同一摄影透视和连续地面，不采用拼贴式双人构图，不为容纳双人而拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。",
+      "replay_id": "RQ092a",
+      "analysis": "历史配方 RQ092a。研发记录：三图用户53/54；已视觉复核；星环与脸部风险。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_a8bb6995f6099c3e.webp"
+    },
+    {
+      "id": "g_rq10d_13edcbdb55637f1c",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "夜间站台 · 泡泡糖互动 A3",
+      "kind": "研发例图",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 低照度室内或夜间街景\n\n构图 · 按事件自由构图\n\n动作（锁定） · 由角色性格与情景决定\n\n【D 道具与随机装饰】\n\n道具（锁定） · 与场景相符的道具\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方。\n\n镜头机位 · 低机位夸张广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼\n\n艾露米 · 表情 · 温柔天然的闭口浅笑，眼神带有自然好奇\n\n时间 / 天气 / 光线 · 高对比黑白平面光\n\n氛围 · 安静温馨的深夜生活陪伴感，米朵保留懒散厌世波普的个人气质，艾露米保留温柔天然的个人气质\n\n服装（锁定） · 宽松柔软睡衣与睡眠眼罩\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜的真实城市电车站台。\n\n米朵与艾露米并肩站在金属长椅旁一起等待末班车。两人均位于站台安全区域内，画面左侧为米朵，画面右侧为艾露米；与盲道、轨道及长椅保持合理间距。两人在大致相同的纵深位置自然并肩站立，留出适当横向间距，使两人的长发、衣袖、身体轮廓及四肢能够分别辨识，不相互穿插。画面右侧为金属长椅和玻璃挡风板，画面左侧为沿站台纵深延伸的黄色盲道与轨道区域，远处可以看到自动售货机、站台照明与少量城市夜景。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒地半睁着眼睛，漫不经心地吹着一个粉色泡泡糖。察觉身旁艾露米好奇的目光，米朵略微转头朝向画面右侧的艾露米，以自然的侧目回应她，保持原有的慵懒半睁眼和俏皮气质，泡泡糖仍在嘴前。\n\n艾露米安静地等待电车，注意到身旁米朵吹起的粉色泡泡糖，略微转头朝向画面左侧的米朵，目光落在米朵嘴前的泡泡糖附近，露出温柔天然的闭口浅笑。不吹泡泡糖。两人共享同一个自然生活事件：艾露米好奇地观察泡泡糖，米朵注意到她并以侧目回应。仅通过轻微头部朝向和视线形成互动，保留原有并肩站位、两人间距、身体朝向与双手插袋的静态站姿；不要求两人同时直视镜头，不强制正面脸或夸张转头，不增加肢体接触。\n\n两人分别将自己的双手自然插在各自睡衣上衣两侧的口袋中，身体放松，各自双脚自然略微分开并接触同一站台地面，保持自然站姿。每人各有两条手臂、两只手和两条腿，袖管、手腕与各自对应口袋的连接连续；口袋遮挡手指的部分不强行画出。两人的四只鞋分别对应各自双脚，保持合理重心和鞋底接触，不共用肢体、口袋或支撑物。本轮不牵手、不互相搂抱或倚靠，不安排交叉肢体动作。\n\n不增加其他手持物品，不添加抱枕、玩偶或饮料。\n\n现场主要光源为站台顶部、位于两名角色斜上方的真实长条照明灯。两名角色与环境共享实际光照方向、曝光、反射、遮挡和投影关系；根据两人各自与灯具的位置形成合理的受光与暗面，地面投影分别对应各自站位和同一现场光源。艾露米的星环与眼中星辉不作为额外照明光源。\n\n站台地面保留真实材质、轻微反光与自然使用痕迹，金属长椅及玻璃挡风板保留实际环境反射。\n\n“高对比黑白平面光”表示环境的明暗关系与低饱和倾向，不要求全图黑白化。保留角色原有固有色及环境中合理存在的真实色彩。\n\n摄影机位严格采用前述联动复现中的镜头设定。使用同一个低机位广角镜头，通过合理调整拍摄距离容纳并肩站立的两名完整人物及周围环境，分别保留两人的头饰、头部、服装、双腿和双脚完整入镜。两人共享同一摄影透视和连续地面，不采用拼贴式双人构图，不为容纳双人而拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。",
+      "replay_id": "RQ092a",
+      "analysis": "历史配方 RQ092a。研发记录：三图用户53/54；已视觉复核；星环与脸部风险。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_13edcbdb55637f1c.webp"
+    },
+    {
+      "id": "g_rq10d_36d2f07d88585c6c",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "深夜洗衣房 · 泡泡糖互动",
+      "kind": "研发例图",
+      "ratio": "9:20",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 深夜真实自助洗衣房\n\n构图 · 人物与环境均衡；完整双人全身与地面\n\n动作（锁定） · 并肩静态站姿，各自双手插袋\n\n【D 道具与随机装饰】\n\n道具（锁定） · 关闭的滚筒洗衣机、玻璃门、洗衣房地面，无手持物\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方；站台陪伴分支仅保留媒介与光影倾向，不带入站台物件或旧场景。\n\n镜头机位 · 低机位广角\n\n景别 · 双人全身\n\n米朵 · 表情 · 慵懒半睁眼，吹粉色泡泡糖，侧目\n\n艾露米 · 表情 · 温柔闭口浅笑，好奇侧目\n\n时间 / 天气 / 光线 · 洗衣房顶部实际长条灯为主光；玻璃与滚筒仅反射\n\n氛围 · 安静温馨的深夜生活陪伴感\n\n服装（锁定） · 两套原主题睡衣、睡眠眼罩与拖鞋\n\n画幅 9:20\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n深夜真实城市自助洗衣房。米朵在画面左侧、艾露米在画面右侧，两人位于同一纵深、干燥平坦的店内地面，远离机器开启范围与通行路线；身后可见一排关闭的滚筒洗衣机、金属外壳和玻璃舱门，侧方为玻璃店门。两人并肩等待洗衣结束，留出横向距离，不相互穿插。\n\n米朵穿着符合自身角色主题的宽松柔软睡衣。深灰紫色长袖睡衣上衣与同色宽松长裤，带有酒红色蝴蝶结、金色饰边及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n艾露米穿着符合自身角色主题的宽松柔软睡衣。以奶油白为主、浅蓝色为辅的长袖睡衣上衣与配套宽松长裤，带有淡蓝色蝴蝶结、少量金色四角星装饰及象牙白荷叶边，上衣两侧具有实际可供双手插入的口袋。脚穿与睡衣配套的柔软室内拖鞋。\n\n米朵的睡眠眼罩推至额头上方，不遮挡眼睛。保留米朵原有的黑金大蝴蝶结、深红玫瑰、粉色日式姬发和红色瞳孔。\n\n浅蓝白色睡眠眼罩推至额头上方，不遮挡眼睛。保留艾露米原有的金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花、银白微卷长发和幽蓝星空眼。眼罩位于前额，星环位于头顶，发饰位于侧方，彼此不重叠；星环与眼中星辉仅作为角色造型特征，不额外形成照亮环境的光源。\n\n两人的发型、发色、瞳色、头饰、眼罩、睡衣及拖鞋分别属于各自角色，不互换或混合。\n\n米朵慵懒半睁眼吹一个粉色泡泡糖；艾露米略微朝画面左侧转头，好奇观察泡泡糖，温柔闭口浅笑。米朵略微朝画面右侧转头，以自然侧目回应；两人不强制看镜头。\n\n两人分别将双手插入自己的睡衣上衣两侧口袋，袖管、手腕与口袋连接连续。各自双脚自然落地、重心合理，不互相倚靠、不共用肢体；遮挡手指不强行画出。\n\n不增加未指定的手持物品或人物。\n\n主光为洗衣房天花板上实际存在、位于两人斜上方的长条照明灯；两人共享光向、曝光与投影，依据各自位置形成受光和有色暗面。金属机壳、玻璃舱门及地砖只作符合材质的反射，机器屏幕不作为主要光源。没有站台、铁轨、盲道或室外灯具。\n\n摄影机位采用低机位广角，双人全身，人物与环境均衡；完整双人全身与地面。两名角色共享同一相机透视和连续地面，不采用拼贴，不拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:20竖幅，全新独立单图。\n",
+      "replay_id": "RQ093_A_Laundry",
+      "analysis": "历史配方 RQ093_A_Laundry。研发记录：20/20；图像复核通过；各1张。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_36d2f07d88585c6c.webp"
+    },
+    {
+      "id": "g_rq10d_07525f0543cd1432",
+      "style": "rqRealityFusionStreetSnap",
+      "title": "午后公园 · 树荫长椅",
+      "kind": "研发例图",
+      "ratio": "9:16",
+      "raw": "【A 固定画风基因】\n\n真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。\n\n分支技法（具体模块与锁定项优先） · 站台陪伴 — 仅复现本分支的媒介、色彩关系与光影倾向；具体模块与锁定优先。\n\n【B 角色身份】\n\n主角人数 2\n\n米朵 — 粉色长直日式姬发，平直齐刘海，两侧鬓发平齐截断，后发垂顺；红瞳；黑金大蝴蝶结与深红玫瑰。黑灰紫、酒红、金边经典服装，白领与荷叶袖口，酒红胸前蝴蝶结，金镶红色菱形宝石。优雅、自信、俏皮。\n\n艾露米 — 银白色蓬松微卷长发，柔软的层叠刘海，幽蓝星空眼，虹膜始终具有星辉特征；金色四角星环冠饰、发侧淡蓝色大蝴蝶结与白花。白色、浅蓝色与金色经典圣女服装，层叠荷叶边、披肩式衣袖、胸前蓝色大蝴蝶结及金色星形饰物。天然、温柔、好奇。\n\n【C 场景与构图】\n\n场景（锁定） · 午后真实城市公园树荫长椅\n\n构图 · 环境与人物均衡；完整坐姿、鞋底和长椅\n\n动作（锁定） · 同一长椅独立坐姿，双手分别轻放自己膝上\n\n【D 道具与随机装饰】\n\n道具（锁定） · 真实木质长椅、树冠、步道，无手持物\n\n装饰 · 克制装饰\n\n【联动复现】按选定模块还原本次配方；站台陪伴分支仅保留媒介与光影倾向，不带入站台物件或旧场景。\n\n镜头机位 · 自然平视中等广角\n\n景别 · 双人坐姿全身\n\n米朵 · 表情 · 慵懒半睁眼，闭口浅笑\n\n艾露米 · 表情 · 温柔好奇，闭口浅笑\n\n时间 / 天气 / 光线 · 午后斜向太阳光穿过树冠，实际树叶遮挡与天空环境反射\n\n氛围 · 安静清爽的午后休息\n\n服装（锁定） · 经典原设衣装，不换装\n\n画幅 9:16\n\n绘制一张独立插画，角色服饰以身份设定为准，明确选择换装时只替换服装。\n\n画面无额外文字。\n\n【跨画风融合 · 主画风优先】\n\n辅助画风：冷影晴光·次元临场感\n\n只提取以下维度：光影\n\n辅助画风参考描述（不是另一套完整成图指令）：高完成度日系二维动画插画，强调“接近突破次元壁”的现实陪伴感与临场感。整体不是普通梦幻萌系插画，而是带有轻微2.5D真实感的动画电影式角色绘画：人物保持明确的二次元角色设计，但环境、光照、材质、反射、透视与空间关系接近真实生活场景。\n\n使用纤细且有笔压变化的彩色线稿，结合硬边赛璐璐与局部绘画式块面半厚涂。五官清秀自然，不幼态化不过度夸张；睫毛精细，虹膜细腻、层次清楚，高光克制。头发必须先组织为完整的大束发束，再在局部添加少量细丝，不能满头碎发乱飞。发束具有明确受光面、背光面和结构化片状反光。\n\n【物理光照与体积】\n\n人物根据自身与实际光源的位置关系形成清晰的受光区域及完整的有色暗面。\n\n区分柔和的形体阴影与由实际遮挡形成的投射阴影，暗面内部保留细微体积变化、环境反射与自然色彩过渡。\n\n角色固有色随现场光照自然变化。头发、皮肤、织物、金属及其他材质根据各自表面性质产生合理的反射。\n\n人物与环境共享同一套光照方向、曝光、反射及遮挡关系，不为美化人物而额外补光。\n\n【真实环境与空间融合】\n\n周围环境具有接近真实生活摄影的材质、空间透视、尺度关系、自然曝光和镜头景深。\n\n根据实际场景呈现不同物体的表面纹理、使用痕迹、光学反射及接触阴影，不将现实环境统一处理成传统动漫绘景。\n\n人物保持精致的二维手绘语言，同时具有接近真实物理光照的体积、材质与空间存在感。\n\n人物与环境共享物理空间，但保留各自的视觉媒介特征。不将人物真人化或三维模型化，也不让人物像贴图一样浮在背景前。\n\n【镜头与生活临场感】\n\n采用可信的相机透视、自然焦平面、空间遮挡及近远关系。头发与衣料具有自然重量，受到重力、动作和实际环境影响。\n\n人物姿态具有合理的重心与支撑关系，捕捉符合指定情景的自然生活瞬间。\n\n整体保留细微胶片颗粒与动画电影感，但不要做成滤镜效果。\n\n【角色与导演适配】\n\n角色身份、年龄感、脸型、眼型、发型、体型、服装和气质取自本次角色档案。\n\n场景、动作、表情、机位、景别、构图、天气及光源取自本次导演输入。\n\n只使用当前场景实际存在或动作所需的道具、材质与光学效果，不固定冷暖色调、室内外环境、时间、姿势或表情。\n\n角色参考图与画风参考图均为可选增强输入，不作为本画风成立的必要条件。\n\n忽略辅助画风的角色、固定服装、题材、姿势、文字和未选维度；如冲突，主画风和锁定项获胜。\n\n核对手脚结构、角色人数及身份、动作和道具之间的接触关系。\n\n【质量控制】\n\n检查每只手五指、自然关节、手腕及腿部遮挡；不可增生或融合。\n\n保持地面连续、消失点一致、物体接触和投影合理。\n\n检查花茎、吸管及握持遮挡，保持道具连续。\n\n分别锁定每个角色发型、瞳色、服装和饰品，不串扰。\n\n角色图仅用于身份；画风图仅用于视觉语言；构图图仅用于空间动作。\n\n【全新独立创作 · 隔离上轮】\n\n本轮为全新独立单图创作，请完全忽略先前对话或上一轮提示词中的场景、背景、服装、姿势、表情、道具、光线与构图；仅以本次指定的画风语言、角色身份与本条提示词为准。\n\n【负面提示词】\n\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。，畸形手脚，多余肢体，身份混淆，错误透视，水印，签名\n\n【本次共同导演锁定模块】\n\n以下内容仅明确本次场景、事件、服装、姿势、表情、道具与实际光源，不替换前述固定画风基因，不重新定义人物比例、脸型、眼型、线稿、发束、衣褶、上色方式或细节密度。\n\n午后真实城市公园。两人同坐一张足够宽的木质长椅，米朵画面左、艾露米画面右；两者同纵深，保留各自可辨认的长发、衣摆与身体轮廓。背景为真实树冠、步道和远处绿植，长椅座面与地面连续；不出现站台、轨道或洗衣设备。\n\n两人均保留前述B角色身份中的各自经典原设衣装及标志性配件，不穿睡衣、睡眠眼罩或拖鞋。米朵为白领与荷叶袖口、深紫黑金边披肩、酒红及深紫黑裙装、胸前酒红蝴蝶结与红菱形宝石，配原设袜与深紫鞋；艾露米为白蓝金圣女裙装、披肩式衣袖与胸前蓝色蝴蝶结及金星饰物，配协调的原设鞋袜。米朵的黑金蝴蝶结和玫瑰、艾露米的星环与蓝蝴蝶结白花各自归属，不互换。星环与眼中星辉不是额外照明光源。\n\n艾露米注意到斜前方树冠间的日光，略抬眼，带着温柔好奇的闭口浅笑。米朵察觉她的注意力，保持慵懒半睁眼，略微顺着她的视线望向同一树冠方向，闭口浅笑。两人身体保持自然坐向，仅轻微改变头部与视线，不用手指示，不吹泡泡糖。\n\n两人各自臀部有明确长椅座面支撑，躯干自然直立或轻松微倾。每人双手分别轻放自己同侧大腿或膝上，手腕与袖管连续，左右手不交叉、不与对方接触。各自双脚自然着地，鞋底与步道接触；根据坐姿整理裙摆和长发，不穿过座面、不强行露出被遮挡的手指。\n\n不增加未指定的手持物品或人物。\n\n主光为午后从画面左上斜向照来的真实日光，树冠实际遮挡形成有方向的叶片投影；天空环境光及地面反射自然参与暗部。人物和长椅、步道的受光与投影一致；保留角色固有色，不额外打人物补光。不套用夜景顶灯或固定冷蓝滤镜。\n\n摄影机位采用自然平视中等广角，双人坐姿全身，环境与人物均衡；完整坐姿、鞋底和长椅。两名角色共享同一相机透视和连续地面，不采用拼贴，不拉伸或压扁人物。\n\n保持主画风优先，冷影晴光仅辅助光影，不覆盖人物原有的二维绘画语言。\n\n9:16竖幅，全新独立单图。\n",
+      "replay_id": "RQ093_B_Park",
+      "analysis": "历史配方 RQ093_B_Park。研发记录：20/20；图像复核通过；各1张。",
+      "suggestion": "可复制当时的完整原词。仅需画风时，请在画风卡片下复制完整画风提示词。",
+      "file": "assets/gallery/rqRealityFusionStreetSnap_g_rq10d_07525f0543cd1432.webp"
+    }
+  ]
+}

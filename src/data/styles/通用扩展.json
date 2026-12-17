@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ligne",
+    "category": "通用扩展",
+    "name": "法式清线漫画",
+    "en": "French Ligne Claire",
+    "z": "法式清线漫画，均匀干净的轮廓线、明确封闭色块、极少排线和阴影，可信的简化建筑与日常道具，清晰叙事构图。",
+    "e": "French ligne claire comic, clean consistent outlines, enclosed flat colors, minimal hatching or shading, simplified but believable settings and clear storytelling.",
+    "neg": "heavy painterly rendering, muddy lines, CGI",
+    "source": "历史风格名称恢复，未找到对应例图",
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "nouveau",
+    "category": "通用扩展",
+    "name": "新艺术运动装饰海报",
+    "en": "Art Nouveau Ornament",
+    "z": "新艺术运动装饰插画，流动植物曲线、优雅轮廓、圆形光环、细密花卉边框、古典海报排版、有限复古色盘、金色装饰线。",
+    "e": "Art Nouveau ornamental illustration, flowing botanical curves, elegant silhouettes, circular halos, intricate floral borders, antique poster composition, limited vintage palette and gold ornamental lines.",
+    "neg": "sterile minimal geometry, random text, CGI",
+    "source": "历史风格名称恢复，未找到对应例图",
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "lacquer",
+    "category": "通用扩展",
+    "name": "古典漆艺金箔装饰",
+    "en": "Lacquer and Gold Leaf",
+    "z": "古典漆艺插画，深色漆面、细金线、金箔和贝母般的光泽，简化装饰性人物、精细植物或云纹、限定深红黑金色盘，平面构图与手工纹理。",
+    "e": "Classical lacquer-art illustration, deep lacquer surfaces, fine gold lines, gold leaf and mother-of-pearl-like iridescence, stylized ornamental figures, fine botanical or cloud motifs, restrained black-red-gold palette and handcrafted texture.",
+    "neg": "plastic 3D, realistic photographic portrait, busy modern gradients",
+    "source": "历史风格名称恢复，未找到对应例图",
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "custom",
+    "category": "通用扩展",
+    "name": "自由画风 / 完全自定义",
+    "en": "Freeform Custom Style",
+    "z": "不强制任何既有画风，严格遵循用户指定的绘画媒介、人物设定、背景、镜头、色彩及构图。",
+    "e": "No predefined visual style; follow the user’s explicit medium, character, setting, camera, palette and composition.",
+    "neg": "",
+    "source": "通用新增",
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

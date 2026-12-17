@@ -1,0 +1,2659 @@
+{
+  "version": 1,
+  "source_counts": {
+    "outfit": 131,
+    "candyOutfit": 5,
+    "presence3081_outfit": 3,
+    "detail210_phonePortalY2K_costume": 7,
+    "detail211_phonePortalGirls_costume": 6
+  },
+  "branch_count": 184,
+  "style_count": 143,
+  "entries": [
+    {
+      "id": "pool_6c9a67f49dde8f63c3b42df8",
+      "name": "经典原设服装",
+      "description": "经典原设服装",
+      "en": "Classic signature outfit",
+      "sources": [
+        "pool:outfit",
+        "pool:presence3081_outfit",
+        "branch:prismCleanPortrait/ref1219",
+        "branch:prismCleanPortrait/ref2219",
+        "branch:prismCleanPortrait/ref3219",
+        "branch:prismCleanPortrait/ref4219",
+        "branch:pastelPrintPortrait/ref5219",
+        "branch:mutedBotanicalPortrait/ref7219",
+        "branch:mutedBotanicalPortrait/ref8219",
+        "branch:mutedBotanicalPortrait/ref9219",
+        "branch:floralMinimal220/p220_1",
+        "branch:floralMinimal220/p220_2",
+        "branch:floralMinimal220/p220_3",
+        "branch:floralMinimal220/p220_4",
+        "branch:seasideCinema220/p220_5",
+        "branch:seasideCinema220/p220_6",
+        "branch:jewelGaze220/p220_7",
+        "branch:jewelGaze220/p220_8",
+        "branch:neonSigil220/p220_9",
+        "branch:neonSigil220/p220_10",
+        "branch:chapelStory220/p220_11",
+        "branch:chapelStory220/p220_12",
+        "branch:deskCollection220/p220_13",
+        "branch:deskCollection220/p220_14",
+        "branch:candySticker220/p220_15",
+        "branch:candySticker220/p220_16",
+        "branch:gothicFlat220/p220_17",
+        "branch:gothicFlat220/p220_18",
+        "branch:orbitalDivinity221/p222_1222",
+        "branch:orbitalDivinity221/p222_2222",
+        "branch:orbitalDivinity221/p222_3222",
+        "branch:poeticVista221/p222_4222",
+        "branch:poeticVista221/p222_5222",
+        "branch:poeticVista221/p222_6222",
+        "branch:quietArchitecture221/p222_7222",
+        "branch:quietArchitecture221/p222_8222",
+        "branch:quietArchitecture221/p222_9222",
+        "branch:personalInterior221/p222_10222",
+        "branch:personalInterior221/p222_11222",
+        "branch:personalInterior221/p222_12222",
+        "branch:retroPhonePop221/p222_13222",
+        "branch:retroPhonePop221/p222_14222",
+        "branch:retroPhonePop221/p222_15222",
+        "branch:vintageRoseGothic223/p223_28",
+        "branch:retroMaximalistZakka223/p223_29",
+        "branch:retroMaximalistZakka223/p223_30",
+        "branch:cinematicPrism223/p223_4",
+        "branch:cinematicPrism223/p223_5",
+        "branch:cinematicPrism223/p223_6",
+        "branch:cinematicPrism223/p223_7",
+        "branch:cinematicPrism223/p223_8",
+        "branch:cinematicPrism223/p223_9",
+        "branch:cinematicPrism223/p223_10",
+        "branch:cinematicPrism223/p223_11",
+        "branch:cinematicPrism223/p223_12",
+        "branch:cinematicPrism223/p223_13",
+        "branch:cinematicPrism223/p223_14",
+        "branch:cinematicPrism223/p223_15",
+        "branch:cinematicPrism223/p223_16",
+        "branch:cinematicPrism223/p223_17",
+        "branch:cinematicPrism223/p223_18",
+        "branch:cinematicPrism223/p223_19",
+        "branch:cinematicPrism223/p223_20",
+        "branch:cinematicPrism223/p223_21",
+        "branch:cinematicPrism223/p223_22",
+        "branch:cinematicPrism223/p223_23",
+        "branch:cinematicPrism223/p223_24",
+        "branch:cinematicPrism223/p223_25",
+        "branch:cinematicPrism223/p223_26",
+        "branch:cinematicPrism223/p223_27",
+        "branch:amberSoft223/p223_1",
+        "branch:amberSoft223/p223_2",
+        "branch:amberSoft223/p223_3"
+      ],
+      "kind": "policy",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "由经典原设、主题联动或自定义衣装入口处理；不作为具体衣装抽取",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_39198b375456b5cb495efa3b",
+      "name": "原设风格冬装",
+      "description": "原设风格冬装",
+      "en": "Winter outfit inspired by original costume",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_14644e66b0d2d5cfc22e50b0",
+      "name": "原设风格夏装",
+      "description": "原设风格夏装",
+      "en": "Summer outfit inspired by original costume",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_5e347840c46be22415d8e017",
+      "name": "现代休闲装",
+      "description": "现代休闲装",
+      "en": "Modern casual outfit",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_b8e9c651ed61ff4572b98a50",
+      "name": "日式浴衣",
+      "description": "日式浴衣",
+      "en": "Japanese yukata",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_d8d339dec2d62905afbe00a7",
+      "name": "现代潮流装",
+      "description": "现代潮流装",
+      "en": "Modern streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:gyaru",
+        "style:graffiti",
+        "style:bubble",
+        "style:rock"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_065e3a32902511617a66a646",
+      "name": "现代科技风服装",
+      "description": "现代科技风服装",
+      "en": "Modern techwear",
+      "sources": [
+        "pool:outfit",
+        "style:tech"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_4a8abbbc15dc2bdc2f1716d8",
+      "name": "节日主题换装",
+      "description": "节日主题换装",
+      "en": "Festive costume",
+      "sources": [
+        "pool:outfit",
+        "style:xmas"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_2713c693ed76798a531b7814",
+      "name": "地雷系 / 甜酷街头装",
+      "description": "地雷系 / 甜酷街头装",
+      "en": "Jirai Kei / sweet punk streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:tokyo"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_9eccceec7e779cbc2de96094",
+      "name": "赛博主题服装",
+      "description": "赛博主题服装",
+      "en": "Cyber-themed outfit",
+      "sources": [
+        "pool:outfit",
+        "style:cyber"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_2537763f2e2afcc3a548eb3e",
+      "name": "古典军装礼服",
+      "description": "古典军装礼服",
+      "en": "Classical military-inspired formalwear",
+      "sources": [
+        "pool:outfit",
+        "style:military"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_557e6a18dcc9b91a1b856bf4",
+      "name": "古典哥特礼服",
+      "description": "古典哥特礼服",
+      "en": "Classical gothic formalwear",
+      "sources": [
+        "pool:outfit",
+        "style:bridal"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_c28ab0b5fa4ebfa670194341",
+      "name": "奇幻魔法礼服",
+      "description": "奇幻魔法礼服",
+      "en": "Fantasy magical attire",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_07fc5b65956015a733fdf7e5",
+      "name": "机械化原设服饰",
+      "description": "机械化原设服饰",
+      "en": "Mechanical reinterpretation of signature outfit",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_2686a78af22ff758d94c40aa",
+      "name": "运动服",
+      "description": "运动服",
+      "en": "Sportswear",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_9892b2efd8ad1283dc88f0d8",
+      "name": "自定义服饰，见额外要求",
+      "description": "自定义服饰，见额外要求",
+      "en": "Custom outfit per additional requirements",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "policy",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "由经典原设、主题联动或自定义衣装入口处理；不作为具体衣装抽取",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_54896f03a54d933b21400226",
+      "name": "蓝橙复古街头装",
+      "description": "蓝橙复古街头装",
+      "en": "Retro blue-orange streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:blueOrangeEditorial"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_76ef5d9fb173ed3190a80f82",
+      "name": "极简蓝橙撞色街头装",
+      "description": "极简蓝橙撞色街头装",
+      "en": "Minimal blue-orange color-block streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:minimalFashionBlocks"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_30d91929330afe9044938fe5",
+      "name": "复古学院针织与蕾丝穿搭",
+      "description": "复古学院针织与蕾丝穿搭",
+      "en": "Vintage collegiate knit and lace outfit",
+      "sources": [
+        "pool:outfit",
+        "style:vintageWardrobeEditorial"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_a7bff0044ed8957cab2d017a",
+      "name": "复古机械魔法街头装",
+      "description": "复古机械魔法街头装",
+      "en": "Retro mechanical magical streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:mechanicalFairytale"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_5d751bc543f2829c35a04a51",
+      "name": "复古工装与护目镜",
+      "description": "复古工装与护目镜",
+      "en": "Vintage workwear and goggles",
+      "sources": [
+        "pool:outfit",
+        "style:industrialPoetry"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_3a4d86ef763de0d7e223643a",
+      "name": "亮粉女仆甜心裙",
+      "description": "亮粉女仆甜心裙",
+      "en": "Hot-pink maid sweetheart dress",
+      "sources": [
+        "pool:outfit",
+        "style:paperDollSticker"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_a39e83244314106b63896bf2",
+      "name": "软萌Y2K针织与毛绒帽",
+      "description": "软萌Y2K针织与毛绒帽",
+      "en": "Soft Y2K knitwear with fluffy hat",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_37673fec64d286ae9f4a38c0",
+      "name": "紫黑偶像朋克短裙",
+      "description": "紫黑偶像朋克短裙",
+      "en": "Purple-black idol punk mini outfit",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_0f0c8b06d6b77633be6d0159",
+      "name": "爱心和风袴裙混搭",
+      "description": "爱心和风袴裙混搭",
+      "en": "Heart-pattern kimono and hakama mix",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_85aabbdcb7c1fc1f7053e4f0",
+      "name": "黑白棋盘格街头装",
+      "description": "黑白棋盘格街头装",
+      "en": "Black-and-white checker streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:monoPopPoster"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_2d831502aa7be01fc76da564",
+      "name": "超大蝴蝶结与厚底帆布鞋",
+      "description": "超大蝴蝶结与厚底帆布鞋",
+      "en": "Oversized bow with platform canvas sneakers",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_21bc3ec7bc9ec5a65f04ac2c",
+      "name": "学院街头混搭与宽松袜套",
+      "description": "学院街头混搭与宽松袜套",
+      "en": "Collegiate streetwear with loose leg warmers",
+      "sources": [
+        "pool:outfit",
+        "style:pixelPopSchool"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_329174a5bb69dbedbc2d5e7e",
+      "name": "莓果格纹花卉潮流装",
+      "description": "莓果格纹花卉潮流装",
+      "en": "Berry gingham floral fashion",
+      "sources": [
+        "pool:outfit",
+        "style:berryPop"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_bd3f05c2e3e317a01a9f55cb",
+      "name": "新中式盘扣街头装",
+      "description": "新中式盘扣街头装",
+      "en": "Chinese-inspired frog-closure streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:chinesePixelPop"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_6e87490404b672cdbfe9fb1a",
+      "name": "柔软针织冬日穿搭",
+      "description": "柔软针织冬日穿搭",
+      "en": "Soft knitted winter outfit",
+      "sources": [
+        "pool:outfit",
+        "style:snowMinimal"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_299f9954e0e709bd7b55d26a",
+      "name": "原设服装加冬日围巾",
+      "description": "原设服装加冬日围巾",
+      "en": "Original costume with winter scarf",
+      "sources": [
+        "pool:outfit",
+        "style:snowWatercolor"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_5a833a7751fb8e9ffdbbe066",
+      "name": "原设服装加古典哥特饰边",
+      "description": "原设服装加古典哥特饰边",
+      "en": "Original outfit with classical Gothic trim",
+      "sources": [
+        "pool:outfit",
+        "style:crimsonShadowGothic"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_063b6cfa537271172bae9946",
+      "name": "黑色地雷系与冷银配饰",
+      "description": "黑色地雷系与冷银配饰",
+      "en": "Black Jirai-kei fashion with silver accessories",
+      "sources": [
+        "pool:outfit",
+        "style:silverJirai"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_1dde2fb5c6bb4641a91259ec",
+      "name": "暗色高领与银戒指",
+      "description": "暗色高领与银戒指",
+      "en": "Dark high neck and silver rings",
+      "sources": [
+        "pool:outfit",
+        "style:noirInk"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_48de688cab95aa97087b3130",
+      "name": "暗色现代潮流装",
+      "description": "暗色现代潮流装",
+      "en": "Dark contemporary streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:psychedelicPaint"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_5b34623b3e85911fc47d6f04",
+      "name": "黑色或角色代表色宝石潮流装",
+      "description": "黑色或角色代表色宝石潮流装",
+      "en": "Black or character-color gemstone streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:violetGem"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_4a6840a96dae4a7c96dbb309",
+      "name": "宽松单色街头装",
+      "description": "宽松单色街头装",
+      "en": "Relaxed monochrome streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:cobaltInk"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_ffc97b326a4cfd0d9fd15212",
+      "name": "复古街头外套与围巾",
+      "description": "复古街头外套与围巾",
+      "en": "Retro street jacket and scarf",
+      "sources": [
+        "pool:outfit",
+        "style:nightScreenprint"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_3bfd34d19c64042c04c83923",
+      "name": "清爽夏日旅行装",
+      "description": "清爽夏日旅行装",
+      "en": "Light summer travel outfit",
+      "sources": [
+        "pool:outfit",
+        "style:sunsetTravel"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_3d1f29ef1579c53eb2bbc121",
+      "name": "古典长裙与荷叶边围裙",
+      "description": "古典长裙与荷叶边围裙",
+      "en": "Antique long dress with ruffled apron",
+      "sources": [
+        "pool:outfit",
+        "style:amberMidnight"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_1f55b4077a9f6ac02197cbe1",
+      "name": "原宿糖果饰品与深色潮流装",
+      "description": "原宿糖果饰品与深色潮流装",
+      "en": "Harajuku candy accessories and dark streetwear",
+      "sources": [
+        "pool:outfit",
+        "style:decoraMacro"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_5242cb637584ceb3d3b96815",
+      "name": "天使恶魔主题街头装（保留原设头饰）",
+      "description": "天使恶魔主题街头装，仅服装图案，不添加翅膀、角或改变种族特征；保留原设头饰",
+      "en": "Angel/devil themed streetwear, oversized jacket and chunky sneakers, optional costume wings/horns; preserve signature accessories",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "显式选择时仅迁移衣物；已去除发型、种族或头饰改变"
+    },
+    {
+      "id": "pool_5f4370099b14b3012b062503",
+      "name": "虹彩墨镜与宽松马卡龙开衫",
+      "description": "虹彩墨镜与宽松马卡龙开衫",
+      "en": "Gradient sunglasses, loose macaron cardigan, casual streetwear",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_c8745b35df26dc6558a3d7ea",
+      "name": "宽松破洞针织衫与墨镜",
+      "description": "宽松破洞针织衫与墨镜",
+      "en": "Oversized distressed knit sweater and sunglasses",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_9334ae2eba50986d7807cd6a",
+      "name": "黑色宽松外套与松领带格裙",
+      "description": "黑色宽松外套与松领带格裙",
+      "en": "Oversized black jacket, loose tie and plaid skirt",
+      "sources": [
+        "pool:outfit",
+        "branch:mutedEmotion/r1",
+        "style:mutedEmotion"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_aa6463aa635a916e360f684b",
+      "name": "宽松深灰连帽衫与细框眼镜",
+      "description": "宽松深灰连帽衫与细框眼镜",
+      "en": "Oversized charcoal hoodie with thin glasses",
+      "sources": [
+        "pool:outfit",
+        "branch:mutedEmotion/r2"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_5524193d2be72a651ec2fbac",
+      "name": "亚文化黑外套白衬衫与十字项链",
+      "description": "亚文化黑外套白衬衫与十字项链",
+      "en": "Dark alternative jacket, white shirt and cross necklace",
+      "sources": [
+        "pool:outfit",
+        "branch:mutedEmotion/r3"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_22cf1d8935e69dc1fd164f2f",
+      "name": "月白薄纱泡泡袖童话裙",
+      "description": "月白薄纱泡泡袖童话裙",
+      "en": "Moon-white gauzy puff-sleeve fairy dress",
+      "sources": [
+        "pool:outfit",
+        "branch:moonSoftDream/r4",
+        "style:moonSoftDream"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_c6a895d6239d352c6e15d99b",
+      "name": "宽松衬衫与舒适完整家居服",
+      "description": "宽松衬衫与舒适完整家居服",
+      "en": "Loose shirt and comfortable full loungewear",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/r5",
+        "style:cinemaPaintLight"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "家居睡衣",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风",
+      "scene": [
+        "station",
+        "laundry"
+      ]
+    },
+    {
+      "id": "pool_5380517397cf928985545bbc",
+      "name": "白色幽灵兜帽荷叶边斗篷裙",
+      "description": "白色幽灵兜帽荷叶边斗篷裙",
+      "en": "White ghost hood and frilled cape dress",
+      "sources": [
+        "pool:outfit",
+        "branch:moonSoftDream/r6"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_0b5c447f0241e8afe7c3f6a9",
+      "name": "简化原设服装与小巧发饰",
+      "description": "简化原设服装的衣物结构，保留原有全部标志头饰",
+      "en": "Simplified signature outfit and small accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:creamChibi/r7",
+        "style:creamChibi"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "显式选择时仅迁移衣物；已去除发型、种族或头饰改变；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_8910331c7652ce4027952f83",
+      "name": "像素化经典原设服装",
+      "description": "像素化经典原设服装",
+      "en": "Pixelized classic signature outfit",
+      "sources": [
+        "pool:outfit",
+        "branch:softPixelChibi/r8",
+        "style:softPixelChibi"
+      ],
+      "kind": "blocked",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "像素化是绘画媒介，不是独立衣装",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_1f12b0da9e2251994820002b",
+      "name": "简化厨师帽围裙与原设头饰",
+      "description": "简化厨师帽围裙与原设头饰",
+      "en": "Simplified chef hat, apron and signature head accessory",
+      "sources": [
+        "pool:outfit",
+        "branch:creamChibi/r9"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_e5ccbd7a8a95914e5bd9a6b5",
+      "name": "原设配色的优雅节日装",
+      "description": "原设配色的优雅节日装",
+      "en": "Elegant festive outfit in signature colors",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/r10"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_9d7c8de63aec0b5bf53664af",
+      "name": "桃粉护士洛丽塔裙与哥特十字帽",
+      "description": "桃粉护士洛丽塔裙与哥特十字帽",
+      "en": "Peach-pink nurse lolita dress with a gothic cross cap",
+      "sources": [
+        "pool:outfit",
+        "branch:medStickerGoth/m1",
+        "style:medStickerGoth"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_8e0cc188ad6ee16b635036fa",
+      "name": "蓝白熊耳护士裙与医疗饰件",
+      "description": "蓝白熊耳护士裙与医疗饰件",
+      "en": "Blue-white bear-ear nurse dress with medical accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:medStickerGoth/m2"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_d6ce0a70d8854bed7e17935f",
+      "name": "紫白蕾丝护士裙与头巾",
+      "description": "紫白蕾丝护士裙与头巾",
+      "en": "Violet-white lace nurse dress with a headpiece",
+      "sources": [
+        "pool:outfit",
+        "branch:medStickerGoth/m3"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_45b5ad58b7cf8fafc993e876",
+      "name": "全息虹彩欧根纱礼裙与透明厚底靴",
+      "description": "全息虹彩欧根纱礼裙与透明厚底靴",
+      "en": "Holographic iridescent organza dress with transparent platform boots",
+      "sources": [
+        "pool:outfit",
+        "branch:holoCandyDream/h1",
+        "style:holoCandyDream"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_ef56701b898d191769b0e615",
+      "name": "猫耳帽像素T恤与斜挎机能包",
+      "description": "猫耳帽像素T恤与斜挎机能包",
+      "en": "Cat-ear cap, pixel tee and utility crossbody bag",
+      "sources": [
+        "pool:outfit",
+        "branch:catcapStreet/c1",
+        "style:catcapStreet"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_28c275e11055171aa5ea7508",
+      "name": "猫耳帽机能T恤与背带配饰",
+      "description": "猫耳帽机能T恤与背带配饰",
+      "en": "Cat-ear cap, utility tee and harness-style straps",
+      "sources": [
+        "pool:outfit",
+        "branch:catcapStreet/c2"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_a84a24c77968ea56ffbe18e1",
+      "name": "蓝色连帽外套叠穿衬衫领带",
+      "description": "蓝色连帽外套叠穿衬衫领带",
+      "en": "Blue hoodie layered over shirt and tie",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp1",
+        "style:phonePortalY2K"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_55f1dc17baddb8290bb9fabf",
+      "name": "蓝白水手服",
+      "description": "蓝白水手服",
+      "en": "Blue-and-white sailor uniform",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp2",
+        "branch:phonePortalGirls/清爽校园跃出",
+        "style:phonePortalGirls"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_473fd41dac265940c649aa11",
+      "name": "粉色双马尾偶像蕾丝裙",
+      "description": "粉色偶像蕾丝裙",
+      "en": "Pink twintail idol lace dress",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp3",
+        "branch:phonePortalGirls/偶像甜妹邀约"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "显式选择时仅迁移衣物；已去除发型、种族或头饰改变"
+    },
+    {
+      "id": "pool_95dbd6ebb8a5696827324f7c",
+      "name": "淡粉Y2K短T与迷你裙",
+      "description": "淡粉Y2K短T与迷你裙",
+      "en": "Pale-pink Y2K tee and mini skirt",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp4",
+        "branch:phonePortalGirls/轻糖Y2K双马尾"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_49ffb6f3cb77ff710df3a80b",
+      "name": "粉白甜酷蓬裙",
+      "description": "粉白甜酷蓬裙",
+      "en": "Pink-white sweet-cool puffed dress",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp5",
+        "branch:phonePortalGirls/粉白偶像前冲"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_cfcb5ee4a7663931c107fa17",
+      "name": "蓝灰学院西装背心领带",
+      "description": "蓝灰学院西装背心领带",
+      "en": "Blue-gray academy blazer vest and tie",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp6",
+        "branch:phonePortalGirls/危险聊天病娇"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_8b6c2f222886c691ebc483c0",
+      "name": "草莓巧克力洛丽塔裙",
+      "description": "草莓巧克力洛丽塔裙",
+      "en": "Strawberry chocolate lolita dress",
+      "sources": [
+        "pool:outfit",
+        "branch:phonePortalY2K/pp7",
+        "branch:phonePortalGirls/草莓甜点手机跃出"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_68837dcecb8782717a8db38f",
+      "name": "浅蓝短袖休闲上衣",
+      "description": "浅蓝短袖休闲上衣",
+      "en": "Light blue short-sleeved casual top",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px1",
+        "style:retroPixelLife"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_4b4ba5f19aa7e622edd9e192",
+      "name": "紫色印花休闲T恤",
+      "description": "紫色印花休闲T恤",
+      "en": "Purple graphic casual T-shirt",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px2"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_20da45c3157172e352972192",
+      "name": "青蓝针织开衫与荷叶边衬衫",
+      "description": "青蓝针织开衫与荷叶边衬衫",
+      "en": "Teal knit cardigan with ruffled blouse",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px3"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_6a6bc005de63e980b8e19402",
+      "name": "浅蓝宽松短袖与腕带",
+      "description": "浅蓝宽松短袖与腕带",
+      "en": "Loose light-blue tee and wristbands",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px4"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_6129aac64a32f2747c8246e7",
+      "name": "宽松蓝色针织外套与运动鞋",
+      "description": "宽松蓝色针织外套与运动鞋",
+      "en": "Loose blue knit outerwear and sneakers",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px5"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_b7994a972b13c643bca1c35d",
+      "name": "宽松针织衫叠穿衬衫与格裙",
+      "description": "宽松针织衫叠穿衬衫与格裙",
+      "en": "Oversized knit over shirt and plaid skirt",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px6"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_a261159469d0fd9da2c0e877",
+      "name": "宽松青蓝连帽衫与居家袜",
+      "description": "宽松青蓝连帽衫与居家袜",
+      "en": "Loose teal hoodie and cozy socks",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px7"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "家居睡衣",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择",
+      "scene": [
+        "station",
+        "laundry"
+      ]
+    },
+    {
+      "id": "pool_9f8a183b93e62f97143666b2",
+      "name": "宽松柔软睡衣与睡眠眼罩",
+      "description": "宽松柔软睡衣与睡眠眼罩",
+      "en": "Loose soft pajamas and sleep mask",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px8"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "家居睡衣",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风",
+      "scene": [
+        "station",
+        "laundry"
+      ]
+    },
+    {
+      "id": "pool_0d03eaaea77bdde7f0f54666",
+      "name": "深蓝连帽外套叠穿领结衬衫",
+      "description": "深蓝连帽外套叠穿领结衬衫",
+      "en": "Deep blue hoodie over bow-collar shirt",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px9"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_39713938a18052f665bc207f",
+      "name": "暗色印花T恤叠穿宽松长袖",
+      "description": "暗色印花T恤叠穿宽松长袖",
+      "en": "Dark graphic tee layered over loose long sleeves",
+      "sources": [
+        "pool:outfit",
+        "branch:retroPixelLife/px10"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_497a8e10a38044ccee9caa4f",
+      "name": "防寒户外外套与针织帽",
+      "description": "防寒户外外套与针织帽",
+      "en": "Insulated outdoor jackets and knit hats",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip1"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_5bd6069c33c277bbdeb46801",
+      "name": "抓绒外套与羽绒服",
+      "description": "抓绒外套与羽绒服",
+      "en": "Fleece jackets and down coats",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip2"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_abbdb896109a4ebe9139a752",
+      "name": "针织毛衣、粗针围巾与户外风衣",
+      "description": "针织毛衣、粗针围巾与户外风衣",
+      "en": "Knit sweater, chunky scarf and outdoor coat",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip3"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_7637ae78f38ad6c29109f3a4",
+      "name": "保暖登山服、围巾与背包",
+      "description": "保暖登山服、围巾与背包",
+      "en": "Warm hiking jackets, scarf and backpack",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip4"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_b58621e4aa87235a21ad0471",
+      "name": "保暖羽绒服、抓绒与户外裤",
+      "description": "保暖羽绒服、抓绒与户外裤",
+      "en": "Down jackets, fleece and outdoor trousers",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip5"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_e3063a530490dc1f233e6038",
+      "name": "羽绒服、厚针织围巾与保暖帽",
+      "description": "羽绒服、厚针织围巾与保暖帽",
+      "en": "Down jacket, thick knitted scarf and warm hat",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip6"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_55d364c49f6ad9393bd87ab2",
+      "name": "登山羽绒服、登山包与手套",
+      "description": "登山羽绒服、登山包与手套",
+      "en": "Hiking down jacket, backpack and gloves",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip7"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_d110f5640ca5e69be65cb9d1",
+      "name": "羽绒服与高领保暖围巾",
+      "description": "羽绒服与高领保暖围巾",
+      "en": "Down jacket and high warm scarf",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip8"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_aeff3cadac97f953c7c91ee7",
+      "name": "保暖羽绒服与户外围巾",
+      "description": "保暖羽绒服与户外围巾",
+      "en": "Warm down jackets and outdoor scarves",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip9"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_c62d709e82f98db40b794ea2",
+      "name": "原版服饰保留结构并加入磨损",
+      "description": "原版服饰保留结构并加入磨损",
+      "en": "Original outfit structure with controlled wear",
+      "sources": [
+        "pool:outfit",
+        "branch:rustNoirManga/rust1",
+        "branch:rustNoirManga/rust2"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_401696334bc669ef72d9de9d",
+      "name": "保留参考图原版服饰",
+      "description": "保留参考图原版服饰",
+      "en": "Keep original reference outfit",
+      "sources": [
+        "pool:outfit",
+        "branch:moonSoftDream/celestialJewels218",
+        "branch:cinemaPaintLight/trip1",
+        "branch:cinemaPaintLight/trip2",
+        "branch:cinemaPaintLight/trip3",
+        "branch:cinemaPaintLight/trip4",
+        "branch:cinemaPaintLight/trip5",
+        "branch:cinemaPaintLight/trip6",
+        "branch:cinemaPaintLight/trip7",
+        "branch:cinemaPaintLight/trip8",
+        "branch:cinemaPaintLight/trip9",
+        "branch:cinemaPaintLight/transit218",
+        "branch:rustNoirManga/rust1",
+        "branch:rustNoirManga/rust2",
+        "branch:creamWarmClose/warmClose218",
+        "branch:mintHalftoneLife/mintSofa218",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection",
+        "branch:orbitalDivinity221/p222_1222",
+        "branch:orbitalDivinity221/p222_2222",
+        "branch:orbitalDivinity221/p222_3222",
+        "branch:poeticVista221/p222_4222",
+        "branch:poeticVista221/p222_5222",
+        "branch:poeticVista221/p222_6222",
+        "branch:quietArchitecture221/p222_7222",
+        "branch:quietArchitecture221/p222_8222",
+        "branch:quietArchitecture221/p222_9222",
+        "branch:personalInterior221/p222_10222",
+        "branch:personalInterior221/p222_11222",
+        "branch:personalInterior221/p222_12222",
+        "branch:retroPhonePop221/p222_13222",
+        "branch:retroPhonePop221/p222_14222",
+        "branch:retroPhonePop221/p222_15222"
+      ],
+      "kind": "policy",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "由经典原设、主题联动或自定义衣装入口处理；不作为具体衣装抽取",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_ec73ce6fd65a13c1b9041876",
+      "name": "轻度废土机能改装但保留标志配饰",
+      "description": "轻度废土机能改装但保留标志配饰",
+      "en": "Subtle wasteland utility styling with signature accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:rustNoirManga/rust1",
+        "branch:rustNoirManga/rust2"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_820eb06dffd27a6a87f6de90",
+      "name": "冬季便服按角色配色设计",
+      "description": "冬季便服按角色配色设计",
+      "en": "Winter casual outfit in character palette",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/trip1",
+        "branch:cinemaPaintLight/trip2",
+        "branch:cinemaPaintLight/trip3",
+        "branch:cinemaPaintLight/trip4",
+        "branch:cinemaPaintLight/trip5",
+        "branch:cinemaPaintLight/trip6",
+        "branch:cinemaPaintLight/trip7",
+        "branch:cinemaPaintLight/trip8",
+        "branch:cinemaPaintLight/trip9"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_15a08b21de9a34cde862fc83",
+      "name": "黑红立领盘扣新中式服装配红外套",
+      "description": "黑红立领盘扣新中式服装配红外套",
+      "en": "Black-and-red mandarin-collar frog-button outfit with red jacket",
+      "sources": [
+        "pool:outfit",
+        "branch:creamWarmClose/warmClose218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_a46cd5bc05116db0740fc084",
+      "name": "奶油色针织日常服饰",
+      "description": "奶油色针织日常服饰",
+      "en": "Cream knit casual outfit",
+      "sources": [
+        "pool:outfit",
+        "branch:creamWarmClose/warmClose218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_84952fdfc4022be9120a9269",
+      "name": "宽松日常居家服",
+      "description": "宽松日常居家服",
+      "en": "Loose casual lounge outfit",
+      "sources": [
+        "pool:outfit",
+        "branch:mintHalftoneLife/mintSofa218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "家居睡衣",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风",
+      "scene": [
+        "station",
+        "laundry"
+      ]
+    },
+    {
+      "id": "pool_c4408fc514abfa6d19570787",
+      "name": "简化原设服装与舒适袜子",
+      "description": "简化原设服装与舒适袜子",
+      "en": "Simplified signature costume and cozy socks",
+      "sources": [
+        "pool:outfit",
+        "branch:mintHalftoneLife/mintSofa218"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_73b4085df2892a3a7a097ec4",
+      "name": "珍珠白古典蕾丝礼服",
+      "description": "珍珠白古典蕾丝礼服",
+      "en": "Pearl-white antique lace dress",
+      "sources": [
+        "pool:outfit",
+        "branch:moonSoftDream/celestialJewels218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_3dbdded5895ae3e435938976",
+      "name": "月白银灰礼仪服装",
+      "description": "月白银灰礼仪服装",
+      "en": "Moon-white and silver-gray ceremonial attire",
+      "sources": [
+        "pool:outfit",
+        "branch:moonSoftDream/celestialJewels218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_81db07cb9746424ecf84f856",
+      "name": "衬衫针织背心与得体格纹裙",
+      "description": "衬衫针织背心与得体格纹裙",
+      "en": "Shirt, knitted vest and modest plaid skirt",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/transit218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_6be98e425cad20f1e56319d1",
+      "name": "角色配色通勤外套与长裤",
+      "description": "角色配色通勤外套与长裤",
+      "en": "Signature-color commuter jacket and trousers",
+      "sources": [
+        "pool:outfit",
+        "branch:cinemaPaintLight/transit218"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_7e2b730bb262e24b82f0a62a",
+      "name": "浅色宽松针织外套叠穿暗T",
+      "description": "浅色宽松针织外套叠穿暗T",
+      "en": "Light oversized cardigan over dark tee",
+      "sources": [
+        "pool:outfit",
+        "branch:prismCleanPortrait/ref1219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_a6e361dec5e6dc93af5d3a6c",
+      "name": "奶油针织开衫与薄荷内搭",
+      "description": "奶油针织开衫与薄荷内搭",
+      "en": "Cream cardigan over mint blouse",
+      "sources": [
+        "pool:outfit",
+        "branch:prismCleanPortrait/ref2219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_e0bd831779ffd160e4116d81",
+      "name": "黑色针织外套与白色蕾丝领",
+      "description": "黑色针织外套与白色蕾丝领",
+      "en": "Black cardigan and white lace collar",
+      "sources": [
+        "pool:outfit",
+        "branch:prismCleanPortrait/ref3219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_432f487d0bc1317270d9a1fc",
+      "name": "黑粉撞色连帽外套与白T",
+      "description": "黑粉撞色连帽外套与白T",
+      "en": "Black-pink hoodie over white tee",
+      "sources": [
+        "pool:outfit",
+        "branch:prismCleanPortrait/ref4219"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_4b590cba975ea6dc81e4fa59",
+      "name": "珊瑚红针织开衫与白领衬衫",
+      "description": "珊瑚红针织开衫与白领衬衫",
+      "en": "Coral-red cardigan over white collared shirt",
+      "sources": [
+        "pool:outfit",
+        "branch:pastelPrintPortrait/ref5219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_75b69ecc1d09cf7887275287",
+      "name": "奶白荷叶边长袖洋装",
+      "description": "奶白荷叶边长袖洋装",
+      "en": "Ivory ruffled long-sleeve dress",
+      "sources": [
+        "pool:outfit",
+        "branch:mutedBotanicalPortrait/ref7219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_3259bf4251449a1a19f35031",
+      "name": "雾蓝荷叶边连衣裙",
+      "description": "雾蓝荷叶边连衣裙",
+      "en": "Dusty blue ruffle dress",
+      "sources": [
+        "pool:outfit",
+        "branch:mutedBotanicalPortrait/ref8219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_e2f1c5898292d8adb37fe5d3",
+      "name": "白色细蕾丝上衣",
+      "description": "白色细蕾丝上衣",
+      "en": "White fine lace blouse",
+      "sources": [
+        "pool:outfit",
+        "branch:mutedBotanicalPortrait/ref9219"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_32ccfd70ee9c458705ab7e6f",
+      "name": "荷叶边古典少女装",
+      "description": "荷叶边古典少女装",
+      "en": "Classical ruffled shoujo dress",
+      "sources": [
+        "pool:outfit",
+        "branch:floralMinimal220/p220_1",
+        "branch:floralMinimal220/p220_2",
+        "branch:floralMinimal220/p220_3",
+        "branch:floralMinimal220/p220_4"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_3102b48f5c3c9a8621997da8",
+      "name": "夏日休闲衬衫与短裤",
+      "description": "夏日休闲衬衫与短裤",
+      "en": "Summer casual shirt and shorts",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/p220_5"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_ece0734dff7cae43d692a26a",
+      "name": "针织高领与深色外套",
+      "description": "针织高领与深色外套",
+      "en": "Knit turtleneck and dark coat",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/p220_6"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_8ee838f8e810aa6f0652dab4",
+      "name": "珠宝蕾丝古典洋装",
+      "description": "珠宝蕾丝古典洋装",
+      "en": "Jeweled lace classical dress",
+      "sources": [
+        "pool:outfit",
+        "branch:jewelGaze220/p220_7",
+        "branch:jewelGaze220/p220_8"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_cde0943c3873efa53aa8fa30",
+      "name": "装饰花纹宽袖和风装",
+      "description": "装饰花纹宽袖和风装",
+      "en": "Ornate patterned wide-sleeve outfit",
+      "sources": [
+        "pool:outfit",
+        "branch:neonSigil220/p220_9",
+        "branch:neonSigil220/p220_10"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_76768f6e72276325608fb3c4",
+      "name": "粉色针织开衫与格纹裙",
+      "description": "粉色针织开衫与格纹裙",
+      "en": "Pink cardigan and plaid skirt",
+      "sources": [
+        "pool:outfit",
+        "branch:deskCollection220/p220_13",
+        "branch:deskCollection220/p220_14"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_d66894df7a1277fa732c443a",
+      "name": "白色荷叶边衬衫与深色裙",
+      "description": "白色荷叶边衬衫与深色裙",
+      "en": "White ruffled blouse and dark skirt",
+      "sources": [
+        "pool:outfit",
+        "branch:candySticker220/p220_15"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_88ddfbbde8f45b33312f92db",
+      "name": "蓝白荷叶边哥特装",
+      "description": "蓝白荷叶边哥特装",
+      "en": "Blue-white ruffled gothic outfit",
+      "sources": [
+        "pool:outfit",
+        "branch:gothicFlat220/p220_17"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_1a21bc8075cf77da0162e4d5",
+      "name": "暗色街头衬衫与领带",
+      "description": "暗色街头衬衫与领带",
+      "en": "Dark streetwear shirt and tie",
+      "sources": [
+        "pool:outfit",
+        "branch:gothicFlat220/p220_18"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_b88c0a793f75ba36c8d8fbff",
+      "name": "原设服装加轻便外套",
+      "description": "原设服装加轻便外套",
+      "en": "Original outfit with a light jacket",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_3b2ea4280ef987cc8f6e256b",
+      "name": "夏日休闲服·保留标志配件",
+      "description": "夏日休闲服·保留标志配件",
+      "en": "Summer casual wear with signature accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_858a753534703849f585e9db",
+      "name": "冬日针织与大衣·保留标志配件",
+      "description": "冬日针织与大衣·保留标志配件",
+      "en": "Winter knitwear and coat with signature accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "冬日户外",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；当前场景未明确寒冷天气，仅手动选用"
+    },
+    {
+      "id": "pool_0e96908d7c6cb4ffabc8bae8",
+      "name": "都市旅行服·保留标志配件",
+      "description": "都市旅行服·保留标志配件",
+      "en": "Urban travel outfit with signature accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "日常旅行",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_661318fc395e2ab25733fa30",
+      "name": "传统和服·原色配饰",
+      "description": "传统和服·原色配饰",
+      "en": "Traditional kimono with signature color accessories",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_7e0e3aace940f8bf11402cd3",
+      "name": "幻想轻纱叠层·得体覆盖",
+      "description": "幻想轻纱叠层·得体覆盖",
+      "en": "Modestly covered layered fantasy fabrics",
+      "sources": [
+        "pool:outfit",
+        "branch:seasideCinema220/prism_transit",
+        "branch:seasideCinema220/prism_street",
+        "branch:seasideCinema220/prism_summer",
+        "branch:seasideCinema220/prism_gravity",
+        "branch:seasideCinema220/prism_reflection"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_4223b80bd723797cf8e8d220",
+      "name": "场景适配换装",
+      "description": "场景适配换装",
+      "en": "Scene-appropriate wardrobe change",
+      "sources": [
+        "pool:outfit",
+        "branch:vintageRoseGothic223/p223_28",
+        "branch:retroMaximalistZakka223/p223_29",
+        "branch:retroMaximalistZakka223/p223_30",
+        "branch:cinematicPrism223/p223_4",
+        "branch:cinematicPrism223/p223_5",
+        "branch:cinematicPrism223/p223_6",
+        "branch:cinematicPrism223/p223_7",
+        "branch:cinematicPrism223/p223_8",
+        "branch:cinematicPrism223/p223_9",
+        "branch:cinematicPrism223/p223_10",
+        "branch:cinematicPrism223/p223_11",
+        "branch:cinematicPrism223/p223_12",
+        "branch:cinematicPrism223/p223_13",
+        "branch:cinematicPrism223/p223_14",
+        "branch:cinematicPrism223/p223_15",
+        "branch:cinematicPrism223/p223_16",
+        "branch:cinematicPrism223/p223_17",
+        "branch:cinematicPrism223/p223_18",
+        "branch:cinematicPrism223/p223_19",
+        "branch:cinematicPrism223/p223_20",
+        "branch:cinematicPrism223/p223_21",
+        "branch:cinematicPrism223/p223_22",
+        "branch:cinematicPrism223/p223_23",
+        "branch:cinematicPrism223/p223_24",
+        "branch:cinematicPrism223/p223_25",
+        "branch:cinematicPrism223/p223_26",
+        "branch:cinematicPrism223/p223_27",
+        "branch:amberSoft223/p223_1",
+        "branch:amberSoft223/p223_2",
+        "branch:amberSoft223/p223_3"
+      ],
+      "kind": "policy",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "由经典原设、主题联动或自定义衣装入口处理；不作为具体衣装抽取",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_ceb0479491626dcee33ec428",
+      "name": "月星夜空洋装",
+      "description": "月星夜空洋装",
+      "en": "Moon-and-star night dress",
+      "sources": [
+        "pool:outfit",
+        "style:ornateHeartPortrait"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_eab362d77a900c6ccd66c642",
+      "name": "奶油蝴蝶结吊带裙",
+      "description": "奶油蝴蝶结吊带裙",
+      "en": "Cream bow slip dress",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_af568db79ebd2f6831bd1947",
+      "name": "浅蓝荷叶边连衣裙",
+      "description": "浅蓝荷叶边连衣裙",
+      "en": "Pale-blue ruffle dress",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_70d45ccd7d654cd85416726f",
+      "name": "修女式哥特束腰裙",
+      "description": "修女式哥特束腰裙",
+      "en": "Nun-inspired gothic corset dress",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_613adb4e093ac1c2443ab256",
+      "name": "薰衣草爱心链条裙",
+      "description": "薰衣草爱心链条裙",
+      "en": "Lavender heart-chain dress",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_0bcddf9132db2e7c6fcc44cc",
+      "name": "薄荷粉双马尾女仆装",
+      "description": "薄荷粉女仆装",
+      "en": "Mint-and-pink twin-tail maid outfit",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "显式选择时仅迁移衣物；已去除发型、种族或头饰改变"
+    },
+    {
+      "id": "pool_0f8f2a09f982f236b638bff8",
+      "name": "黑粉古典女仆裙",
+      "description": "黑粉古典女仆裙",
+      "en": "Black-and-pink classical maid dress",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_aba44d592f948f5a60c683ae",
+      "name": "蜜桃花饰公主裙",
+      "description": "蜜桃花饰公主裙",
+      "en": "Peach floral princess dress",
+      "sources": [
+        "pool:outfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_31196dfaaf0c909575b3b034",
+      "name": "新中式潮流装：红黑撞色、盘扣、金边宽袖",
+      "description": "新中式潮流装：红黑撞色、盘扣、金边宽袖",
+      "en": "modern Chinese-inspired street fashion, red-black color blocks, frog closures, gold trim and wide sleeves",
+      "sources": [
+        "pool:candyOutfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "传统与新中式",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_1731681083f7eea2cd91098b",
+      "name": "原设服装＋糖果色配饰",
+      "description": "原设服装＋糖果色配饰",
+      "en": "original character costume with candy-colored accessories",
+      "sources": [
+        "pool:candyOutfit"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_112eba59a81da51e42d0d40b",
+      "name": "原宿Decora街头装：彩色叠穿、宽松T恤",
+      "description": "原宿Decora街头装：彩色叠穿、宽松T恤",
+      "en": "Harajuku Decora streetwear, colorful layering and oversized graphic T-shirt",
+      "sources": [
+        "pool:candyOutfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_21e53c39121bdee682a29c6c",
+      "name": "Y2K甜酷装：短外套、彩色内搭、金属扣",
+      "description": "Y2K甜酷装：短外套、彩色内搭、金属扣",
+      "en": "Y2K sweet-cool fashion, cropped jacket, colorful inner layer and metal buckles",
+      "sources": [
+        "pool:candyOutfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_6ec74fb30f07023aea4f8d26",
+      "name": "糖果色运动街头装：宽松夹克与撞色衣袖",
+      "description": "糖果色运动街头装：宽松夹克与撞色衣袖",
+      "en": "candy-colored sporty streetwear, loose jacket and contrasting sleeves",
+      "sources": [
+        "pool:candyOutfit"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "运动与机能",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_43dc951f914dbec2b4d95b33",
+      "name": "授权情景适配换装",
+      "description": "授权情景适配换装",
+      "en": "Authorized scene-appropriate wardrobe change",
+      "sources": [
+        "pool:presence3081_outfit"
+      ],
+      "kind": "policy",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "由经典原设、主题联动或自定义衣装入口处理；不作为具体衣装抽取",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_39b043fbbb2c6054a0853932",
+      "name": "授权原创款式换装",
+      "description": "授权原创款式换装",
+      "en": "Authorized original wardrobe design",
+      "sources": [
+        "pool:presence3081_outfit"
+      ],
+      "kind": "policy",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "由经典原设、主题联动或自定义衣装入口处理；不作为具体衣装抽取",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_82ec26c19f0db8d2ef438163",
+      "name": "蓝色连帽校服叠穿",
+      "description": "蓝色连帽校服叠穿",
+      "en": "Blue hoodie school-layering outfit",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume"
+      ],
+      "kind": "garment",
+      "random": false,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风；存在额外饰品或造型适配，手动选择"
+    },
+    {
+      "id": "pool_f9300a3976b1f86a7b303afa",
+      "name": "冰蓝水手制服",
+      "description": "冰蓝水手制服",
+      "en": "Icy blue sailor uniform",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume",
+        "pool:detail211_phonePortalGirls_costume"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_5a5ef69a3d1e36c727bbc508",
+      "name": "粉黑偶像蕾丝短裙",
+      "description": "粉黑偶像蕾丝短裙",
+      "en": "Pink-black idol lace mini dress",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume",
+        "pool:detail211_phonePortalGirls_costume"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_5b62407e6e6d5b0c191697d7",
+      "name": "淡粉Y2K露指套休闲装",
+      "description": "淡粉Y2K露指套休闲装",
+      "en": "Pale-pink Y2K casual outfit with fingerless sleeves",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume",
+        "pool:detail211_phonePortalGirls_costume"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "潮流街头",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_4b086d5183cffcf618cf443c",
+      "name": "粉白甜酷蓬蓬裙",
+      "description": "粉白甜酷蓬蓬裙",
+      "en": "Pink-white sweet-cool puff dress",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume",
+        "pool:detail211_phonePortalGirls_costume"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "其他",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_62054fa0c1d3b75112981b00",
+      "name": "蓝灰病娇学院装",
+      "description": "蓝灰病娇学院装",
+      "en": "Blue-gray yandere academy outfit",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume",
+        "pool:detail211_phonePortalGirls_costume"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "学院",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    },
+    {
+      "id": "pool_e6be32941487b7d91103a049",
+      "name": "草莓巧克力甜品洛裙",
+      "description": "草莓巧克力甜品洛裙",
+      "en": "Strawberry-chocolate dessert lolita dress",
+      "sources": [
+        "pool:detail210_phonePortalY2K_costume",
+        "pool:detail211_phonePortalGirls_costume"
+      ],
+      "kind": "garment",
+      "random": true,
+      "pockets": false,
+      "scope": "both",
+      "category": "古典与主题",
+      "restriction": "",
+      "note": "仅迁移衣装设计，不继承来源画风"
+    }
+  ]
+}

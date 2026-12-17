@@ -1,0 +1,435 @@
+[
+  {
+    "id": "summerStreet225",
+    "name": "盛夏色浪·都市街拍",
+    "en": "Summer Chromatic Street",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "细彩线、硬边赛璐璐与碎色反光；蔚蓝天空、白云、钴蓝投影与局部高饱和商业色；具象二维都市透视、人群前景遮挡、透明材质折射。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Fine colored outlines, hard cel shading and broken reflected color patches; azure sky, white clouds, cobalt shadows and selective saturated commercial accents; painted urban perspective, layered crowds and transparent refraction. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "细彩线、硬边赛璐璐与碎色反光；蔚蓝天空、白云、钴蓝投影与局部高饱和商业色；具象二维都市透视、人群前景遮挡、透明材质折射。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nFine colored outlines, hard cel shading and broken reflected color patches; azure sky, white clouds, cobalt shadows and selective saturated commercial accents; painted urban perspective, layered crowds and transparent refraction. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "细彩线、硬边赛璐璐与碎色反光；蔚蓝天空、白云、钴蓝投影与局部高饱和商业色；具象二维都市透视、人群前景遮挡、透明材质折射。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Fine colored outlines, hard cel shading and broken reflected color patches; azure sky, white clouds, cobalt shadows and selective saturated commercial accents; painted urban perspective, layered crowds and transparent refraction. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "quietNight225",
+    "name": "静夜柔影·生活映画",
+    "en": "Intimate Softlight",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "细深色线、柔和局部过渡、暖肤冷靛蓝环境、织物细节与克制散景，安静生活感。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Fine dark lines, selective soft transitions, warm skin against indigo surroundings, fabric detail and restrained bokeh, intimate everyday mood. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "细深色线、柔和局部过渡、暖肤冷靛蓝环境、织物细节与克制散景，安静生活感。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nFine dark lines, selective soft transitions, warm skin against indigo surroundings, fabric detail and restrained bokeh, intimate everyday mood. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "细深色线、柔和局部过渡、暖肤冷靛蓝环境、织物细节与克制散景，安静生活感。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Fine dark lines, selective soft transitions, warm skin against indigo surroundings, fabric detail and restrained bokeh, intimate everyday mood. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "spotInk225",
+    "name": "双色网点漫画",
+    "en": "Spot Color Ink Manga",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "粗细变化墨线、干笔、交叉排线、黑墨块、象牙纸与单一高饱和专色；规则圆形网点、动态裁切。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Variable ink contours, dry strokes, crosshatching, solid ink, ivory paper and one saturated spot color; circular screentones and dynamic cropping. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "粗细变化墨线、干笔、交叉排线、黑墨块、象牙纸与单一高饱和专色；规则圆形网点、动态裁切。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nVariable ink contours, dry strokes, crosshatching, solid ink, ivory paper and one saturated spot color; circular screentones and dynamic cropping. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "粗细变化墨线、干笔、交叉排线、黑墨块、象牙纸与单一高饱和专色；规则圆形网点、动态裁切。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Variable ink contours, dry strokes, crosshatching, solid ink, ivory paper and one saturated spot color; circular screentones and dynamic cropping. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "popEditorial225",
+    "name": "波普拼贴潮刊",
+    "en": "Pop Editorial Collage",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "复古漫画墨线、不透明平涂、有限撞色、网点与印刷纸感；大特写与小人物贴纸的尺度对比，文字可选。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Retro manga ink, opaque flat color, limited contrasting palette, halftone and print paper; oversized portrait and small sticker figure, optional typography. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "复古漫画墨线、不透明平涂、有限撞色、网点与印刷纸感；大特写与小人物贴纸的尺度对比，文字可选。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nRetro manga ink, opaque flat color, limited contrasting palette, halftone and print paper; oversized portrait and small sticker figure, optional typography. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "复古漫画墨线、不透明平涂、有限撞色、网点与印刷纸感；大特写与小人物贴纸的尺度对比，文字可选。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Retro manga ink, opaque flat color, limited contrasting palette, halftone and print paper; oversized portrait and small sticker figure, optional typography. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "snowCompanion225",
+    "name": "雪夜柔光·陪伴摄影",
+    "en": "Snowlight Companion",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "二维细线人物、柔和赛璐璐、冷蓝雪景与暖金路灯、真实摄影材质、自然景深和接触阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Fine-lined 2D character, soft cel shading, cool snowy environment and warm street lamps, photographic materials, natural depth of field and contact shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "二维细线人物、柔和赛璐璐、冷蓝雪景与暖金路灯、真实摄影材质、自然景深和接触阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nFine-lined 2D character, soft cel shading, cool snowy environment and warm street lamps, photographic materials, natural depth of field and contact shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "二维细线人物、柔和赛璐璐、冷蓝雪景与暖金路灯、真实摄影材质、自然景深和接触阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Fine-lined 2D character, soft cel shading, cool snowy environment and warm street lamps, photographic materials, natural depth of field and contact shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "noirLounge225",
+    "name": "暗夜冷影·都市映画",
+    "en": "Noir Lounge Anime",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "低饱和深紫灰蓝、局部暖灯、硬边阴影与细线、暗部保留可读性，室内电影构图与真实空间关系。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Muted plum and slate blue, localized warm lamps, hard shadows and fine outlines, readable dark values, cinematic interiors and coherent spatial relationships. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "低饱和深紫灰蓝、局部暖灯、硬边阴影与细线、暗部保留可读性，室内电影构图与真实空间关系。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nMuted plum and slate blue, localized warm lamps, hard shadows and fine outlines, readable dark values, cinematic interiors and coherent spatial relationships. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "低饱和深紫灰蓝、局部暖灯、硬边阴影与细线、暗部保留可读性，室内电影构图与真实空间关系。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Muted plum and slate blue, localized warm lamps, hard shadows and fine outlines, readable dark values, cinematic interiors and coherent spatial relationships. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "roseGlass225",
+    "name": "花影暖光·温室映画",
+    "en": "Rose Glass Cinema",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "细腻二维五官、细发丝、暖粉金逆光、玻璃水珠与花叶透光、局部柔和过渡、层次丰富的具象环境。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Delicate 2D facial features, fine hair, warm rose-gold backlight, glass droplets and translucent foliage, selective soft transitions and layered representational environment. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "细腻二维五官、细发丝、暖粉金逆光、玻璃水珠与花叶透光、局部柔和过渡、层次丰富的具象环境。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nDelicate 2D facial features, fine hair, warm rose-gold backlight, glass droplets and translucent foliage, selective soft transitions and layered representational environment. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "细腻二维五官、细发丝、暖粉金逆光、玻璃水珠与花叶透光、局部柔和过渡、层次丰富的具象环境。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Delicate 2D facial features, fine hair, warm rose-gold backlight, glass droplets and translucent foliage, selective soft transitions and layered representational environment. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "sunset225",
+    "name": "暮焰剪影",
+    "en": "Sunset Silhouette",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "二维人物与摄影式背景，深蓝天空与橙金暮光，自然曝光、柔和上色、真实接触阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "2D character with photographic environment, deep blue sky and golden orange dusk, natural exposure, soft coloring and contact shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "二维人物与摄影式背景，深蓝天空与橙金暮光，自然曝光、柔和上色、真实接触阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n2D character with photographic environment, deep blue sky and golden orange dusk, natural exposure, soft coloring and contact shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "二维人物与摄影式背景，深蓝天空与橙金暮光，自然曝光、柔和上色、真实接触阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "2D character with photographic environment, deep blue sky and golden orange dusk, natural exposure, soft coloring and contact shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "flowerInk225",
+    "name": "花语·原生手绘版",
+    "en": "Floral Native Ink",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "随性粗细墨线、极简不透明平涂、局部排线、纯色留白、自然植物穿插，简约五官。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Loose variable ink lines, minimal opaque flat color, selective hatching, solid negative space, natural botanical framing and simple facial features. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "随性粗细墨线、极简不透明平涂、局部排线、纯色留白、自然植物穿插，简约五官。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nLoose variable ink lines, minimal opaque flat color, selective hatching, solid negative space, natural botanical framing and simple facial features. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "随性粗细墨线、极简不透明平涂、局部排线、纯色留白、自然植物穿插，简约五官。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Loose variable ink lines, minimal opaque flat color, selective hatching, solid negative space, natural botanical framing and simple facial features. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "flowerFine225",
+    "name": "花语·精致花语版",
+    "en": "Refined Floral Anime",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "精细线稿、轻度赛璐璐阴影、柔和粉蓝配色、精致花卉框景和纯色留白。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Fine outlines, light cel shadows, soft pink and blue palette, detailed botanical framing and solid negative space. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "精细线稿、轻度赛璐璐阴影、柔和粉蓝配色、精致花卉框景和纯色留白。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nFine outlines, light cel shadows, soft pink and blue palette, detailed botanical framing and solid negative space. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "精细线稿、轻度赛璐璐阴影、柔和粉蓝配色、精致花卉框景和纯色留白。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Fine outlines, light cel shadows, soft pink and blue palette, detailed botanical framing and solid negative space. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "geometry225",
+    "name": "炽色几何·波普动画",
+    "en": "Geometric Pop Animation",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "光滑粗黑轮廓、纯色平涂、锐利几何阴影、玫红亮黄深紫撞色、强透视建筑；无纸纹。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。 禁止蜡笔、纸纹、渐变、厚涂。",
+    "e": "Smooth bold black contours, solid flat fills, sharp geometric shadows, magenta yellow and deep violet contrasts, strong architectural perspective; no paper grain. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority. No crayon, paper grain, gradients or impasto.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "光滑粗黑轮廓、纯色平涂、锐利几何阴影、玫红亮黄深紫撞色、强透视建筑；无纸纹。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。 禁止蜡笔、纸纹、渐变、厚涂。\nSmooth bold black contours, solid flat fills, sharp geometric shadows, magenta yellow and deep violet contrasts, strong architectural perspective; no paper grain. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority. No crayon, paper grain, gradients or impasto.",
+    "example": {
+      "z": "光滑粗黑轮廓、纯色平涂、锐利几何阴影、玫红亮黄深紫撞色、强透视建筑；无纸纹。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。 禁止蜡笔、纸纹、渐变、厚涂。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Smooth bold black contours, solid flat fills, sharp geometric shadows, magenta yellow and deep violet contrasts, strong architectural perspective; no paper grain. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority. No crayon, paper grain, gradients or impasto.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "crayon225",
+    "name": "糖果蜡笔·复古波普",
+    "en": "Candy Crayon Pop",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "粗糙蜡笔轮廓与颗粒涂抹、复古糖果撞色、平面卡通形状、手绘阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Rough crayon contours and granular strokes, retro candy contrasts, flat cartoon shapes and hand-drawn shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "粗糙蜡笔轮廓与颗粒涂抹、复古糖果撞色、平面卡通形状、手绘阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nRough crayon contours and granular strokes, retro candy contrasts, flat cartoon shapes and hand-drawn shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "粗糙蜡笔轮廓与颗粒涂抹、复古糖果撞色、平面卡通形状、手绘阴影。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Rough crayon contours and granular strokes, retro candy contrasts, flat cartoon shapes and hand-drawn shadows. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "rain225",
+    "name": "雨夜拾光·低机位映画",
+    "en": "Rainy Ground Cinema",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "低对比灰褐细线、灰化硬边平涂、冷青暖橙反射，摄影化湿路、真实倒影、自然散景；低机位可选。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Low-contrast gray-brown fine lines, muted hard cel fills, cyan and orange reflections, photographic wet pavement, coherent reflections and optical bokeh; low angle optional. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "低对比灰褐细线、灰化硬边平涂、冷青暖橙反射，摄影化湿路、真实倒影、自然散景；低机位可选。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nLow-contrast gray-brown fine lines, muted hard cel fills, cyan and orange reflections, photographic wet pavement, coherent reflections and optical bokeh; low angle optional. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "低对比灰褐细线、灰化硬边平涂、冷青暖橙反射，摄影化湿路、真实倒影、自然散景；低机位可选。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Low-contrast gray-brown fine lines, muted hard cel fills, cyan and orange reflections, photographic wet pavement, coherent reflections and optical bokeh; low angle optional. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "marker225",
+    "name": "元气墨彩·手绘漫画",
+    "en": "Energetic Ink Marker",
+    "ratio": "3:4",
+    "category": "都市与生活",
+    "z": "弹性深葡萄黑墨线、自然收笔、概括马克笔平涂、硬边阴影、白色发丝高光、动态半Q版与情绪符号。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。",
+    "e": "Elastic dark plum ink contours, tapered strokes, broad marker fills, hard shadows, irregular white hair highlights, dynamic semi-chibi and expressive symbols. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "neg": "Avoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition.",
+    "negativeZh": "避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+    "source": "v2.25 本轮视觉归档（部分验收映射待核）",
+    "raw": "弹性深葡萄黑墨线、自然收笔、概括马克笔平涂、硬边阴影、白色发丝高光、动态半Q版与情绪符号。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\nElastic dark plum ink contours, tapered strokes, broad marker fills, hard shadows, irregular white hair highlights, dynamic semi-chibi and expressive symbols. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.",
+    "example": {
+      "z": "弹性深葡萄黑墨线、自然收笔、概括马克笔平涂、硬边阴影、白色发丝高光、动态半Q版与情绪符号。 角色身份、服装、场景、动作、镜头及装饰独立；明确选择优先。\n避免角色串扰、错误手指与关节、断裂道具、错误透视、遮脸杂物、署名水印；不得复制参考人物或默认继承参考构图。",
+      "e": "Elastic dark plum ink contours, tapered strokes, broad marker fills, hard shadows, irregular white hair highlights, dynamic semi-chibi and expressive symbols. Character identity, wardrobe, setting, action, camera and decoration are independent; explicit choices take priority.\nAvoid identity leakage, malformed fingers or joints, broken props, incoherent perspective, face-obscuring clutter, signatures and watermarks; never copy reference subjects or automatically inherit reference composition."
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

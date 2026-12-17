@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ornateHeartPortrait",
+    "category": "装饰肖像",
+    "name": "蕾丝心框肖像",
+    "en": "Ornate Heart-Frame Portrait",
+    "source": "2026-11-26 新参考图整合 · 蕾丝心框肖像",
+    "ratio": "2:3",
+    "z": "精致清透的现代日系独立时尚插画（梦幻游丝彩线 × 亚文化洛丽塔平面装饰海报）。彻底抛弃现代手游半厚涂立体光影、粗黑填色轮廓、复古泛黄脏旧滤镜与 3D 金属浮雕边框；全图采用极细如游丝的彩色线稿勾勒（肌肤与手指用柔和极浅的玫瑰茶褐细线，发丝、蕾丝与服饰用贴合角色主色调的极细灰调彩线），搭配干净通透的柔雾哑光淡彩平涂与透明水彩感局部微晕染，肤色呈清爽冷调瓷白，整体覆盖细腻纸张颗粒、色彩低饱和且通透高级。配色随角色发色与服饰主色调自动协调为清透柔雾同色系。画面中央是一枚由多层极细手绘蕾丝、精致花边、小珍珠吊坠与飘逸丝带构成的修长平面心形画框（上下系轻盈蝴蝶结与精致心形水晶挂饰）；心框内部为干净纯粹的低饱和柔雾纯色底（仅稀疏点缀极细白色四角星芒，严禁画写实星空云彩或立体风景）；心框外部为清爽的暖雾浅白纸面底色，飘散纤细丝带与小爱心。人物置于心框中央形成优雅破框穿插：头饰与发束轻盈跃出心框上缘，纤细修长的双手优雅抬至脸侧微翘指尖或轻搭心框下缘蕾丝边，空灵、华丽、轻盈且极具复古手绘梦幻感。",
+    "e": "Delicate, luminous modern Japanese indie fashion illustration (dreamy fine colored-ink linework × ethereal Lolita flat decorative poster). Completely avoid heavy mobile-game semi-impasto shading, thick black outlines, yellowed vintage grunge filters, or 3D metallic embossed frames. Rendered with gossamer-thin colored line art (soft pale rose-brown fine lines for skin and fingers; delicate muted colored lines harmonizing with the character's palette for hair, lace, and attire), paired with clean matte pastel flat washes and subtle transparent watercolor blush tints on cool porcelain-white skin, finished with fine paper grain. Palette harmonizes naturally in low-saturation pastel tones matching the character's signature colors. Centered around an elongated flat hand-drawn heart frame woven from multi-layered fine lace, pearl drops, and flowing ribbons with delicate bows and crystal charms at top and bottom; the frame interior is a pure, clean solid misty pastel color dotted sparingly with tiny hand-drawn white four-point stars (no realistic starry skies, clouds, or 3D scenery); the outer backdrop is crisp soft off-white paper scattered with dainty ribbons and tiny hearts. The character breaks the frame gracefully, with hair ornaments rising over the upper edge and slender hands poised delicately near the face or resting lightly along the lower lace rim.",
+    "facialOverride": {
+      "zh": "采用自然协调的腰上纤细少女半身比例：头部小巧精致（头宽约占心框内宽三分之一），脖颈保持自然正常的纤细长度、头肩衔接舒适紧凑（严禁拉长颈部），肩线秀气柔美，手臂与手指修长优雅。五官小巧克制、清冷梦幻：眼睛横向略宽、大小适中、上眼睑慵懒微垂带有一丝半睁微醺的唯美时尚人偶神态，虹膜呈低饱和柔雾清透质感并点缀极简星点微光，配轻盈纤细微翘的细碎睫毛；极淡极细的眉毛自然隐约藏在轻盈蓬松的细丝空气齐刘海后方；下眼睑与双颊晕染柔和淡蜜桃粉雾腮红，省略鼻梁，配有极小安静微抿的精致小嘴。",
+      "en": "Natural, graceful waist-up slender silhouette with a delicately sized head (about one-third of the heart frame's inner width), natural normal neck length with comfortable compact head-to-shoulder proportion (never elongated), dainty shoulders, and slender graceful hands and fingers. Refined, dreamy ethereal doll-like features: moderately sized horizontally gentle eyes with softly half-lidded dreamy upper eyelids, low-saturation translucent misty irises with tiny minimal starlight glints, and wispy delicate upturned lashes; very faint fine eyebrows softly tucked behind airy finely-stranded bangs; soft peach-pink misty blush under the lower eyelids and across the cheeks, omitted nose bridge, and a tiny quiet delicately closed mouth."
+    },
+    "nbStyle": {
+      "zh": "请彻底抛弃参考图的常规赛璐璐立绘上色、亮面发丝高光块、深黑轮廓线与标准萌系大眼，将整幅作品完全重绘为极度轻盈通透的日系手绘彩铅感游丝细线梦幻插画（绘制单张独立插画，严禁生成三视图）。全图线稿采用极细、轻盈、富有手绘呼吸感的淡玫瑰茶褐与低饱和灰调彩色游丝细线，呈现出精细透明水彩与哑光粉彩淡染的柔雾纸面质感，覆盖细腻纸张颗粒，肤色冷调瓷白，配色随角色主色调柔和统一为低饱和清透柔雾色系。发丝表面充满轻盈蓬松的手绘碎发丝与柔和雾感淡彩，服饰与心形画框缀满繁复轻盈的极细手绘白色蕾丝、细珍珠吊坠与飘逸丝带；心框内部为干净纯粹的低饱和柔雾纯色底并点缀极细白色小星芒，心框外侧为清爽浅雾白纸面纯底并飘散细丝带与小爱心。人物在心框中央自然破框穿插，头身与脖颈比例自然协调、头肩衔接舒适紧凑，散发空灵华丽的复古手绘梦幻气息。",
+      "en": "Completely transform the reference character into an airy, luminous Japanese hand-drawn colored-pencil and gossamer fine-line dreamy fashion illustration, replacing standard cel-shaded glossy anime rendering and dark black outlines (single standalone illustration, never a turnaround sheet). Drawn with ultra-fine, breathable colored gossamer lines—pale rose-taupe for porcelain skin and slender fingers, muted harmonious colored lines for hair and intricate lace—colored with delicate transparent watercolor and matte pastel misty washes over fine paper grain in a cohesive low-saturation pastel palette matching the character's theme. Hair is rendered with wispy, airy hand-drawn strands and soft misty color rather than glossy specular bands; attire and the elongated flat heart frame feature intricate hand-drawn white lace ruffles, delicate pearl drops, and flowing ribbons. The heart frame interior is a clean solid misty pastel hue with sparse tiny hand-drawn white star sparkles, set against a crisp pale off-white paper exterior with dainty floating ribbons and tiny hearts. Natural waist-up proportions with normal neck length and compact shoulder-to-head balance, breaking the frame gracefully with poised hands."
+    },
+    "neg": "heavy semi-impasto, glossy mobile game card, thick black outlines, 3D metallic gold frame, embossed relief border, realistic starry night sky, volumetric clouds, airbrushed 3D shading, glossy hair specular bands, elongated giraffe neck, overly long neck, chibi big head, thick cartoon lips, yellowed grunge filter, heavy crosshatching",
+    "laceVersion": 421,
+    "profile": {
+      "scene": "月星蕾丝心框",
+      "camera": "正面居中平视",
+      "shot": "半身",
+      "light": "柔和纸面平光",
+      "mood": "梦幻收藏徽章感",
+      "outfit": "月星夜空洋装",
+      "composition": "对称心形边框徽章构图"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "floralMinimal220",
+    "name": "雾青粉花·极简线描少女",
+    "en": "Muted Floral Minimal Line Anime",
+    "category": "植物花语与极简插画",
+    "z": "纤细略松弛深灰或灰蓝线稿，奶白留白，雾青、鼠尾草绿、灰蓝与樱粉低饱和平涂，少量轻浅硬边阴影和细线腮红，花瓣及叶片以简洁轮廓表现，克制的少女装饰插画。花饰可选，默认完整面部；半脸裁切仅在明确选用时允许。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Delicate loose gray-blue ink lines, ivory negative space, muted sage, dusty teal, pale blue and blush pink matte flat colors, sparse light cel shadows, fine blush hatching, simple botanical contours, restrained shoujo decorative illustration. Floral ornaments optional; show complete face by default, half-face crop only when explicitly chosen. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "heavy painting, thick outlines, neon, photorealism, 3D, glossy gradients, excessive clutter, copied signature, copied watermark",
+    "ratio": "2:3",
+    "source": "v2.20 · 086 · 文字研究图视觉倒推",
+    "raw": "纤细略松弛深灰或灰蓝线稿，奶白留白，雾青、鼠尾草绿、灰蓝与樱粉低饱和平涂，少量轻浅硬边阴影和细线腮红，花瓣及叶片以简洁轮廓表现，克制的少女装饰插画。花饰可选，默认完整面部；半脸裁切仅在明确选用时允许。\n\nDelicate loose gray-blue ink lines, ivory negative space, muted sage, dusty teal, pale blue and blush pink matte flat colors, sparse light cel shadows, fine blush hatching, simple botanical contours, restrained shoujo decorative illustration. Floral ornaments optional; show complete face by default, half-face crop only when explicitly chosen.\nNegative: heavy painting, thick outlines, neon, photorealism, 3D, glossy gradients, excessive clutter",
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

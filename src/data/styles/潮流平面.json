@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "pop",
+    "name": "糖果色漫画波普风",
+    "en": "Candy Pop Comic",
+    "z": "日系萌系波普艺术插画，美式漫画与复古流行文化，糖果粉、亮天蓝、柠檬黄撞色，漫画网点、棋盘格、闪电、星星、贴纸拼贴、粗白描边，精细赛璐璐与局部半厚涂，光泽发丝，清晰五官，动态广角透视。背景为平面化漫画设计，按指定场景转化为图标或图形元素；允许少量主题漫画字样。",
+    "e": "Japanese kawaii anime pop art, American comic elements, retro pop culture, candy pink, cyan blue and lemon yellow color blocking, halftone dots, checkerboards, lightning, stars, sticker collage and thick white sticker outlines. Refined cel shading, glossy hair and dynamic wide-angle perspective. Flat graphic background, translate scene into graphic icons; optional short thematic comic lettering.",
+    "neg": "photorealistic background, muted colors, heavy oil painting, dull colors, 3D render",
+    "profile": {
+      "scene": "街机贴纸海报",
+      "camera": "极高角度广角俯拍",
+      "shot": "上半身",
+      "light": "柔和粉彩漫射光",
+      "mood": "轻松有趣"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "category": "潮流平面"
+  },
+  {
+    "id": "tech",
+    "category": "潮流平面",
+    "name": "绯红霓虹科技风海报",
+    "en": "Crimson Neon Techwear",
+    "z": "黑与绯红高对比，动态侧视回眸，红色皮革肩带、黑色科技风夹克、金属扣与银饰；深绯红磨损砖墙、洋红雾霾、锐利白色边缘光。可选巨大角状书法或霓虹字体，文字由用户指定；横向海报构图。",
+    "e": "High-contrast black and crimson anime techwear editorial, dynamic side view, red leather straps, cropped black tech jacket, metal buckles and silver accessories, distressed crimson brick wall, magenta haze, sharp white rim light. Optional large angular neon calligraphy only as specified.",
+    "neg": "pastel washed-out colors, low contrast, random misspelled text",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "霓虹摄影棚",
+      "camera": "侧面抓拍",
+      "shot": "上半身",
+      "light": "红色霓虹与白色轮廓光",
+      "outfit": "现代科技风服装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "sticker",
+    "category": "潮流平面",
+    "name": "角色贴纸拼贴册",
+    "en": "Character Sticker Collage",
+    "z": "日系软萌角色插画与贴纸拼贴，奶油/粉彩或角色代表色，粗白色贴纸边缘，中心主角色，周围安排同角色小表情、配件、甜点、服饰和符号，排版紧凑但留出轮廓间距，类似贴纸包或手账。小贴纸中的重复角色是设计元素，不是额外主角。",
+    "e": "Kawaii anime character sticker sheet, creamy or signature palette, bold white die-cut outlines, central character with smaller expressions, accessories, sweets, costume motifs and icons. Compact scrapbook composition with clear spacing. Intentional repeated chibi stickers are decorative, not extra main characters.",
+    "neg": "photographic background, messy overlapping outlines, accidental duplicated main subject",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "白色手账贴纸版面",
+      "camera": "正面平面展示",
+      "shot": "完整作品构图",
+      "mood": "轻松有趣"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "duplicate",
+        "perspective"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "gyaru",
+    "category": "潮流平面",
+    "name": "辣妹双人杂志拼贴",
+    "en": "Gyaru Magazine Collage",
+    "z": "日系辣妹杂志、Y2K、闪亮贴纸、粉色豹纹、手写日文字、照片框与星星爱心；高饱和粉红与柔和闪光，动态近景与俏皮合照，服装按需求可转化为辣妹潮流风。排版如时尚杂志封面，文字仅按用户指定。",
+    "e": "Japanese gyaru fashion magazine, Y2K, glitter stickers, pink leopard pattern, handwritten decorative lettering, photo frames, stars and hearts, dynamic close-up, playful snapshot energy. Optional gyaru styling; editorial cover layout with only requested text.",
+    "neg": "sterile minimal layout, dull colors, illegible excessive text",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "潮流杂志封面",
+      "camera": "广角自拍",
+      "shot": "三分之二身",
+      "mood": "轻松有趣",
+      "outfit": "现代潮流装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "graffiti",
+    "category": "潮流平面",
+    "name": "复古街头涂鸦朋克",
+    "en": "Grunge Graffiti Punk",
+    "z": "低饱和粉红、炭灰、褪色米色，粗糙油墨、刮擦纹理、街头墙面涂鸦、贴纸与撕裂海报，动漫角色采用块状阴影、锐利线稿，叛逆街头时尚和随性姿态，复古杂志或街拍构图。",
+    "e": "Muted dusty pink, charcoal and faded cream, rough ink, distressed print texture, graffiti walls, stickers and torn posters. Anime character with block shading and sharp linework, rebellious streetwear, casual pose, vintage editorial framing.",
+    "neg": "glossy pristine surfaces, bright candy palette, smooth CGI",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "涂鸦街巷",
+      "camera": "低机位仰拍",
+      "shot": "三分之二身",
+      "light": "阴天自然漫射光",
+      "outfit": "现代潮流装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "cyber",
+    "category": "潮流平面",
+    "name": "粉彩赛博电子诊疗室",
+    "en": "Pastel Cyber Y2K",
+    "z": "粉紫、冰蓝、亮粉电子梦幻美学，赛博 Y2K、透明显示屏、心形图标、像素UI、星星、线缆与医疗/实验室主题装饰，精细萌系人物，柔光、高密度装饰和明亮粉彩。服装可按指定变为赛博制服，非强制。",
+    "e": "Pastel cyber Y2K anime illustration, lavender, icy blue and pink, transparent screens, heart icons, pixel UI, stars, cables and playful futuristic laboratory or clinic motifs, refined cute characters, soft glow and dense decorative layout. Optional cyber uniform as specified.",
+    "neg": "gritty monochrome, harsh realism, random garbled UI text",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "粉彩未来实验室",
+      "camera": "第一人称平视",
+      "shot": "三分之二身",
+      "light": "彩色电子屏幕柔光",
+      "mood": "浪漫梦幻",
+      "outfit": "赛博主题服装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "bubble",
+    "category": "潮流平面",
+    "name": "泡泡糖星星街机海报",
+    "en": "Bubblegum Arcade Pop",
+    "z": "糖果粉与角色代表色、泡泡糖、星星、粗白贴纸、漫画网点、复古街机图标、Y2K 潮流排版。夸张广角与近景，人物吹泡泡或俏皮互动，背景以平面图形和流行文字装饰。",
+    "e": "Bubblegum pink and signature colors, bubblegum bubbles, stars, bold white sticker borders, halftone dots, retro arcade icons and Y2K typography, exaggerated wide-angle close-ups, playful pose, flat graphic design.",
+    "neg": "muted dark fantasy, realistic background, overcomplicated shading",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "街机贴纸海报",
+      "camera": "极高角度广角俯拍",
+      "shot": "面部特写",
+      "mood": "轻松有趣",
+      "outfit": "现代潮流装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "rock",
+    "category": "潮流平面",
+    "name": "复古朋克摇滚杂志",
+    "en": "Retro Punk Rock Editorial",
+    "z": "复古摇滚杂志封面、黑红奶油撞色、撕纸拼贴、粗犷排版、丝网印刷网点、旧报纸颗粒，角色采用锐利动漫线稿与硬边阴影，朋克时装、舞台或摇滚音乐主题。标题按用户指定。",
+    "e": "Retro punk rock magazine cover, black-red-cream color blocks, torn-paper collage, bold typography, screen-print halftone and vintage newsprint texture, sharp anime linework, hard-edged shadows, punk styling and music motifs. Only specified title text.",
+    "neg": "clean corporate typography, smooth CGI, washed-out contrast",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "摇滚杂志封面",
+      "camera": "低机位仰拍",
+      "shot": "三分之二身",
+      "mood": "都市潮流",
+      "outfit": "现代潮流装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "summer",
+    "category": "潮流平面",
+    "name": "夏日青春电影海报",
+    "en": "Summer Youth Film Poster",
+    "z": "夏日清新柠檬绿、天空蓝、自然阳光，日系青春动漫电影海报，真实或写实自然风景与明亮人物，胶片感、轻快的野餐或海边日常，分区式海报版面、留白，文字只按指定加入。",
+    "e": "Fresh summer lime green and sky blue, Japanese youth anime film poster, natural sunlight, photographic or realistic landscape with bright anime figures, light film grain, picnic or seaside moments, editorial poster layout and negative space. Text only if specified.",
+    "neg": "dark gothic palette, cluttered text, gloomy lighting",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "草地野餐",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "午后斑驳阳光",
+      "mood": "清新自然"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ]
+    }
+  },
+  {
+    "id": "vintageMag",
+    "category": "潮流平面",
+    "name": "暖棕复古摄影杂志",
+    "en": "Warm Vintage Editorial",
+    "z": "复古时装杂志封面，暖棕、焦糖、奶油色与柔和胶片颗粒，古董电话、旧书、蕾丝、复古室内布景，日系精细人物与电影式自然光，斜向构图，标题和栏目文字按用户指定。",
+    "e": "Vintage fashion magazine cover, warm caramel brown and cream, soft film grain, antique telephone, old books, lace, nostalgic interiors, refined anime character and natural cinematic lighting, diagonal editorial composition. Title and captions only if requested.",
+    "neg": "cold sterile digital design, saturated neon, random typography",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "复古杂货房",
+      "camera": "高机位俯拍",
+      "shot": "三分之二身",
+      "light": "室内暖色灯光",
+      "mood": "怀旧胶片感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "crimsonCalligraphy",
+    "name": "绯红霓虹 · 赛博书法海报",
+    "en": "Crimson Neon Calligraphy",
+    "category": "潮流平面",
+    "z": "solo，上半身，1.5::动态侧视图，回头看肩后::，微微低下的下巴，冷漠的表情，一只手拉下窄框墨镜，黑色无袖高领， asymmetric 红色皮革肩带，短款黑色科技风夹克，金属扣，松散悬挂的肩带，银色配饰，1.8::文字“酔　知”，横向日文书法::，1.5::两个超大醒目的汉字，从左到右阅读顺序，字母间宽阔的间隙::，角色居中于间隙中，粗壮的棱角笔触字体，深绯红色字母内部，细白色霓虹描边，强烈的红色外发光，深绯红色墙壁，微弱的砖块图案，磨损纹理，深洋红色雾霾，饱和的红色环境照明，锐利的白色边缘照明，黑暗的晕影，深邃的黑色阴影，黑与绯红色调，宽横构图",
+    "e": "solo, upper body, dynamic side view, looking back over shoulder, slightly lowered chin, indifferent expression, one hand pulling down narrow-frame sunglasses, black sleeveless turtleneck, asymmetric red leather shoulder straps, cropped black techwear jacket, metal buckles, loosely hanging straps, silver accessories, exact horizontal Japanese calligraphy “酔　知”, two oversized bold characters in left-to-right order, wide gap between characters, subject centered in gap, thick angular brush strokes, deep crimson interiors, thin white neon outlines, strong red outer glow, deep crimson wall, faint brick pattern, worn texture, deep magenta haze, saturated red ambient light, sharp white rim lighting, dark vignette, deep black shadows, black and crimson palette, wide horizontal composition",
+    "neg": "extra text, misspelled kanji, obscured face, illegible lettering, live-action character, 3D character",
+    "source": "2026-11-26 原提示词 · 固定构图",
+    "profile": {},
+    "raw": "solo，上半身，1.5::动态侧视图，回头看肩后::，微微低下的下巴，冷漠的表情，一只手拉下窄框墨镜，黑色无袖高领， asymmetric 红色皮革肩带，短款黑色科技风夹克，金属扣，松散悬挂的肩带，银色配饰，1.8::文字“酔　知”，横向日文书法::，1.5::两个超大醒目的汉字，从左到右阅读顺序，字母间宽阔的间隙::，角色居中于间隙中，粗壮的棱角笔触字体，深绯红色字母内部，细白色霓虹描边，强烈的红色外发光，深绯红色墙壁，微弱的砖块图案，磨损纹理，深洋红色雾霾，饱和的红色环境照明，锐利的白色边缘照明，黑暗的晕影，深邃的黑色阴影，黑与绯红色调，宽横构图",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "strict_raw",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "candyDecora",
+    "name": "糖果波普 · 原宿装饰系",
+    "en": "Candy Pop / Harajuku Decora",
+    "category": "潮流平面",
+    "z": "日系潮流动漫插画，Candy Pop 波普艺术 × 原宿 Decora 装饰系时尚 × 轻量 Y2K。高饱和纯色背景，大面积平涂与强烈明暗色块对比，细致清晰的深色漫画线稿，局部彩色描边，线条自然有粗细变化。精致的硬边赛璐璐阴影，一至两层块状阴影，少量锐利的图形高光，避免复杂渐变与厚涂。圆润可爱的五官，富有表现力的眼睛，保留角色原本瞳色，在瞳孔内部加入同色系多层几何纹理、环状折射、糖果宝石般的反光；不可改变标志性星空眼等特征。头发用连贯大束与少量自然细发表现。糖果色饰品集中在头部和手腕，饰品采用清晰图形与亮面色块，保留原角色标志性发型、发饰与配色。主体近距离半身特写，手与道具在前景，略带广角透视，平面化纯色背景，不需要复杂场景。漫画化表情、圆润的蒸汽或小情绪符号，画面鲜艳、俏皮、精致、清爽；细节集中在眼睛、配饰和动作。",
+    "e": "Japanese contemporary anime fashion illustration, candy pop art, Harajuku Decora fashion and subtle Y2K aesthetics. Vivid solid-color background, strong graphic color blocking, crisp refined dark manga ink linework with subtle colored contours and natural line-weight variation. Clean hard-edged cel shading, one or two block shadow layers, sparse sharp graphic highlights, no heavy rendering or complex gradients. Cute rounded features and expressive jewel-candy eyes with layered geometric facets, concentric patterns and graphic reflections in the original character eye color; preserve iconic starry eyes where present. Coherent hair masses with selective flowing strands. Concentrate colorful accessories around the head and wrists, retain signature hairstyle, ornaments and character colors. Intimate half-body portrait, hands and prop prominent in foreground, mild wide-angle perspective, flat solid background. Playful manga expressions, stylized rounded steam or small emotion symbols, bright polished graphic aesthetic; detail concentrated on eyes, accessories and gesture.",
+    "neg": "photorealism, 3D render, painterly heavy rendering, muddy desaturated colors, excessive gradients, excessive bloom, complex scenery, dense random stickers, excessive hair strands, plastic skin, altered eye color, altered hairstyle, obscured face, oversize props hiding face, fused fingers",
+    "source": "2026-11-26 文字研究图归纳 · 专用抽卡",
+    "profile": {},
+    "raw": "【画风归纳｜来自文字研究图，并非原始生成词】\n日系潮流动漫插画，Candy Pop 波普艺术 × 原宿 Decora 装饰系时尚 × 轻量 Y2K。高饱和纯色背景，大面积平涂与强烈明暗色块对比，细致清晰的深色漫画线稿，局部彩色描边，线条自然有粗细变化。精致的硬边赛璐璐阴影，一至两层块状阴影，少量锐利的图形高光，避免复杂渐变与厚涂。圆润可爱的五官，富有表现力的眼睛，保留角色原本瞳色，在瞳孔内部加入同色系多层几何纹理、环状折射、糖果宝石般的反光；不可改变标志性星空眼等特征。头发用连贯大束与少量自然细发表现。糖果色饰品集中在头部和手腕，饰品采用清晰图形与亮面色块，保留原角色标志性发型、发饰与配色。主体近距离半身特写，手与道具在前景，略带广角透视，平面化纯色背景，不需要复杂场景。漫画化表情、圆润的蒸汽或小情绪符号，画面鲜艳、俏皮、精致、清爽；细节集中在眼睛、配饰和动作。\n【角色】保持发型、发色、瞳色、五官、标志饰品；新增配饰不能遮挡识别点。\n【参考构图】鲜红纯色背景，心形墨镜置于头顶，彩色星心发夹与糖果珠手链，新中式红黑盘扣宽袖服装，双手捧着热腾腾的大包子，鼓起脸颊，圆润漫画蒸汽，正面近景。2:3 竖图，无文字。\n【Negative prompt】\nphotorealism, 3D render, painterly heavy rendering, muddy desaturated colors, excessive gradients, excessive bloom, complex scenery, dense random stickers, excessive hair strands, plastic skin, altered eye color, altered hairstyle, obscured face, oversize props hiding face, fused fingers\n\n【可选抽卡池】\ncandyBg：\n・鲜红纯色背景 | vivid scarlet solid background\n・泡泡糖粉纯色背景 | bubblegum pink solid background\n・汽水蓝纯色背景 | bright soda cyan solid background\n・柠檬黄纯色背景 | lemon yellow solid background\n・葡萄紫纯色背景 | vivid grape purple solid background\n・薄荷绿纯色背景 | bright mint green solid background\ncandyAct：\n・双手捧大包子，鼓脸小口吃，圆润漫画蒸汽 | holding a large steamed bun with both hands, puffed cheeks, taking a small bite, rounded manga steam clouds\n・双手捧奶茶，含吸管，满足微笑 | holding bubble tea with both hands, sipping through a straw, content smile\n・一手拿草莓甜甜圈，俏皮眨眼 | holding a strawberry donut in one hand, playful wink\n・捧草莓蛋糕，惊喜睁大眼睛 | holding strawberry shortcake, delighted wide-eyed expression\n・一手拿棒棒糖，另一手比V | holding a lollipop in one hand, other hand making a V sign\n・吹粉红泡泡糖，手指靠近脸颊 | blowing a pink bubblegum bubble, finger near cheek\n・手捧热可可，柔和微笑，漫画蒸汽 | holding a mug of hot cocoa, gentle smile, graphic steam\n・一手举冰淇淋，开心微笑 | holding an ice cream cone in one hand, cheerful smile\ncandyAccessories：\n・心形墨镜置于头顶＋彩色星心发夹＋糖果珠手链 | heart-shaped sunglasses perched on head, colorful star and heart hair clips, candy bead bracelets\n・彩色蝴蝶结发夹＋花朵耳饰＋彩珠项链 | colorful bow hairclips, flower earrings, candy bead necklace\n・星形墨镜置于头顶＋塑料星星吊饰＋彩色手链 | star-shaped sunglasses on head, plastic star charms, colorful bracelets\n・彩虹发夹＋心形耳饰＋彩珠手链 | rainbow hair clips, heart earrings, candy bead bracelets\n・轻量糖果饰品，原设头饰优先 | minimal candy accessories, prioritize original signature headpieces\ncandyOutfit：\n・新中式潮流装：红黑撞色、盘扣、金边宽袖 | modern Chinese-inspired street fashion, red-black color blocks, frog closures, gold trim and wide sleeves\n・原设服装＋糖果色配饰 | original character costume with candy-colored accessories\n・原宿Decora街头装：彩色叠穿、宽松T恤 | Harajuku Decora streetwear, colorful layering and oversized graphic T-shirt\n・Y2K甜酷装：短外套、彩色内搭、金属扣 | Y2K sweet-cool fashion, cropped jacket, colorful inner layer and metal buckles\n・糖果色运动街头装：宽松夹克与撞色衣袖 | candy-colored sporty streetwear, loose jacket and contrasting sleeves\ncandyShot：\n・正面近景，胸部以上，手和食物在前景 | frontal close-up, chest up, hands and food in foreground\n・微侧脸半身特写，轻微广角 | three-quarter close half-body portrait, mild wide angle\n・轻微俯拍，面部与双手特写 | slight high-angle close-up of face and hands\n・正面半身，中心海报构图 | frontal half-body centered poster composition",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "blueOrangeEditorial",
+    "name": "蓝橙复古街拍",
+    "en": "Blue Orange Retro Street Editorial",
+    "category": "潮流平面",
+    "z": "复古日系街头时尚动漫插画，极细且清晰的蓝灰或深色漫画线稿，建筑、布料褶皱和少量细发线具有精密手绘质感；干净平涂、硬边赛璐璐阴影、清晰块状投影，少量精细排线与自然反光。限定冷蓝灰、暖米白、杏橙的低至中饱和复古色盘，保留角色标志性色，背景与换装配色协调。时尚宽松街头装、撞色运动鞋、可选墨镜及金属饰品；夸张高角度广角透视、近大远小、动感构图，工业街角采用细线条漫画背景而非摄影。清爽复古、轻松有型，保留人物原有发型、瞳色及配饰。",
+    "e": "Retro Japanese anime streetwear editorial, intricate thin blue-gray or dark ink linework on architecture, fabric folds and selected hair strands; clean flat fills, crisp cel shadows, graphic cast shadows, subtle hatching and natural reflections. Restrained blue-gray, warm ivory and apricot-orange palette coordinated with signature character colors. Oversized streetwear, color-block sneakers, optional sunglasses and metallic jewelry; dramatic high-angle wide-angle foreshortening, detailed illustrated industrial street setting, clean vintage fashion mood. Preserve signature hair, eyes and accessories.",
+    "neg": "photographic background, thick black outlines, neon rainbow palette, airbrushed gradients, heavy oil paint, 3D render, excessive texture, warped face, fisheye anatomy",
+    "source": "2026-11-26 文字研究图 · 反向归纳",
+    "profile": {
+      "scene": "工业通风设备街角",
+      "camera": "极高角度广角俯拍",
+      "shot": "全身",
+      "light": "硬边日光与蓝灰投影",
+      "outfit": "蓝橙复古街头装",
+      "composition": "俯拍纵深构图",
+      "mood": "街头时装抓拍"
+    },
+    "raw": "【归纳画风提示词】\n复古日系街头时尚动漫插画，极细且清晰的蓝灰或深色漫画线稿，建筑、布料褶皱和少量细发线具有精密手绘质感；干净平涂、硬边赛璐璐阴影、清晰块状投影，少量精细排线与自然反光。限定冷蓝灰、暖米白、杏橙的低至中饱和复古色盘，保留角色标志性色，背景与换装配色协调。时尚宽松街头装、撞色运动鞋、可选墨镜及金属饰品；夸张高角度广角透视、近大远小、动感构图，工业街角采用细线条漫画背景而非摄影。清爽复古、轻松有型，保留人物原有发型、瞳色及配饰。\n\n【参考构图复现建议（可替换角色、服饰和动作）】\n建议：单人蹲坐抱膝，抬头看镜头；旁边可有一只猫；头顶墨镜可选，不覆盖眼睛或原有头饰。9:16。\n\n【Negative prompt / 负面提示词】\nphotographic background, thick black outlines, neon rainbow palette, airbrushed gradients, heavy oil paint, 3D render, excessive texture, warped face, fisheye anatomy, bad anatomy, extra limbs, extra fingers, malformed hands, mixed character features, watermark, unwanted text",
+    "analysis": "细密均匀的深蓝灰线稿，线条尤其集中在发丝、布料褶皱、工业风建筑与通风设备；硬边平涂及清晰投影，低饱和蓝灰、暖米白和杏橙为主。近大远小的高角度广角使脸和墨镜突出，鞋子、地砖和猫形成纵深。",
+    "suggestion": "建议：单人蹲坐抱膝，抬头看镜头；旁边可有一只猫；头顶墨镜可选，不覆盖眼睛或原有头饰。9:16。",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "minimalFashionBlocks",
+    "name": "极简潮流色块",
+    "en": "Minimal Fashion Color Blocks",
+    "category": "潮流平面",
+    "z": "日系极简潮流时装插画，近乎无描边，以大面积纯色、硬边阴影与高光留白塑造人体、服装和鞋；轮廓准确、边缘干净，少量必要细节，避免繁复线稿和渐变。白或暖白背景，大量负空间，限定钴蓝、天蓝、杏橙、珊瑚粉和暖白色盘，保留角色标志性发色瞳色。现代街头时装、运动鞋、宽松单品、个性饰品，超低机位广角仰拍，前景与远处人物尺度错落；高亮日光，平面时尚大片气质。",
+    "e": "Minimalist Japanese fashion illustration, nearly lineless graphic silhouettes constructed from large flat shapes, sharp shadows and reserved white highlights. Clean accurate contour, few selective details, no elaborate gradients. White or warm-white negative space, limited cobalt blue, sky blue, apricot, coral and ivory palette, preserve signature character colors. Contemporary streetwear, sneakers, relaxed layering and optional accessories; extreme low-angle fashion editorial perspective with dramatic foreground scale, bright daylight and airy graphic composition.",
+    "neg": "dense outlines, intricate hatching, heavy rendering, glossy gradients, busy scenery, photorealism, 3D character, excessive stickers, illegible text",
+    "source": "2026-11-26 文字研究图 · 反向归纳",
+    "profile": {
+      "scene": "暖白极简摄影棚式绘景",
+      "camera": "超低机位广角仰拍",
+      "shot": "全身",
+      "light": "高亮日光与硬边色块",
+      "outfit": "极简蓝橙撞色街头装",
+      "composition": "高低错落时装大片构图",
+      "mood": "清爽潮流大片"
+    },
+    "raw": "【归纳画风提示词】\n日系极简潮流时装插画，近乎无描边，以大面积纯色、硬边阴影与高光留白塑造人体、服装和鞋；轮廓准确、边缘干净，少量必要细节，避免繁复线稿和渐变。白或暖白背景，大量负空间，限定钴蓝、天蓝、杏橙、珊瑚粉和暖白色盘，保留角色标志性发色瞳色。现代街头时装、运动鞋、宽松单品、个性饰品，超低机位广角仰拍，前景与远处人物尺度错落；高亮日光，平面时尚大片气质。\n\n【参考构图复现建议（可替换角色、服饰和动作）】\n建议：双人一站一蹲，运动鞋靠近镜头；单人版本可一脚前伸、低头看镜头；猫、口罩、泡泡糖均为可选元素。9:16。\n\n【Negative prompt / 负面提示词】\ndense outlines, intricate hatching, heavy rendering, glossy gradients, busy scenery, photorealism, 3D character, excessive stickers, illegible text, bad anatomy, extra limbs, extra fingers, malformed hands, mixed character features, watermark, unwanted text",
+    "analysis": "几乎无外轮廓线，形体由大色块的边缘建立；白色负空间、高光留白、蓝色阴影、暖橙肤色及粉橙服饰形成明快对比。超低机位让前景运动鞋放大，双人高低错落，猫作为画面锚点。",
+    "suggestion": "建议：双人一站一蹲，运动鞋靠近镜头；单人版本可一脚前伸、低头看镜头；猫、口罩、泡泡糖均为可选元素。9:16。",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "pixelPopSchool",
+    "name": "像素贴纸 · 原宿电玩双人",
+    "en": "Pixel Sticker Harajuku",
+    "category": "潮流平面",
+    "z": "日系萌系潮流漫画，约4至5头身的可爱比例，深墨色粗外轮廓与细内部线稿，硬边平涂、极少渐变，粉白肤色与紫灰阴影。高饱和亮粉、酸橙绿、柠檬黄与黑白对比，角色代表色各自成组。像素动物、掌机、游戏图标、棋盘格、半色调网点和粗边贴纸填满平面背景，主体独立于背景。学院街头混搭、宽松袜套、厚底鞋与手机吊饰可选；兔耳仅在明确要求时作为可拆头饰出现。",
+    "e": "Kawaii Japanese fashion manga, cute four-to-five-head proportions, heavy dark outer contour and finer interior ink, flat hard-edged cel colors, minimal gradients, pale pink skin and lavender-gray shadows. Hot pink, acid lime, lemon yellow and black-white contrast, distinct character palettes. Dense flat pixel-animal stickers, handheld game icons, checkerboard, halftone dots, thick sticker outlines. Optional collegiate streetwear, loose leg warmers, chunky shoes and phone charms; bunny ears only as optional removable accessories if requested.",
+    "neg": "realistic rendering, heavy gradients, muted muddy colors, random typography, excessive line detail, invented animal ears",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "粉绿像素贴纸海报",
+      "camera": "正面略俯视",
+      "shot": "全身",
+      "light": "明亮平涂与硬边阴影",
+      "mood": "俏皮电玩波普",
+      "composition": "密集像素贴纸构图",
+      "outfit": "学院街头混搭与宽松袜套"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图1：粉绿分区、黑白衣装、像素兔子与电子图标构成双人贴纸海报。粗外线让人物从密集背景跳出来；两人紧邻坐姿，鞋袜与手机成为生活道具。\n\n【中文画风】\n日系萌系潮流漫画，约4至5头身的可爱比例，深墨色粗外轮廓与细内部线稿，硬边平涂、极少渐变，粉白肤色与紫灰阴影。高饱和亮粉、酸橙绿、柠檬黄与黑白对比，角色代表色各自成组。像素动物、掌机、游戏图标、棋盘格、半色调网点和粗边贴纸填满平面背景，主体独立于背景。学院街头混搭、宽松袜套、厚底鞋与手机吊饰可选；兔耳仅在明确要求时作为可拆头饰出现。\n\n【English style】\nKawaii Japanese fashion manga, cute four-to-five-head proportions, heavy dark outer contour and finer interior ink, flat hard-edged cel colors, minimal gradients, pale pink skin and lavender-gray shadows. Hot pink, acid lime, lemon yellow and black-white contrast, distinct character palettes. Dense flat pixel-animal stickers, handheld game icons, checkerboard, halftone dots, thick sticker outlines. Optional collegiate streetwear, loose leg warmers, chunky shoes and phone charms; bunny ears only as optional removable accessories if requested.\n\n【参考构图与动作】\n双人并排坐、各持手机；单人可坐着展示手机；兔耳为可选饰品，不改变原角色。\n粉绿像素贴纸海报；正面略俯视；全身；明亮平涂与硬边阴影；俏皮电玩波普；密集像素贴纸构图；学院街头混搭与宽松袜套；手持手机俏皮展示 / 并肩坐着各自展示手机；2:3\n\n【Negative prompt】\nrealistic rendering, heavy gradients, muted muddy colors, random typography, excessive line detail, invented animal ears\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "2:3",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui",
+        "perspective",
+        "grain"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "berryPop",
+    "name": "莓果花卉 · 复古糖果海报",
+    "en": "Berry Floral Pop",
+    "category": "潮流平面",
+    "z": "复古日系萌系平面插画，粗细有别的墨蓝轮廓线，圆润大眼和小嘴，清晰的大色块和少量紫蓝硬边阴影，哑光印刷色。草莓粉、汽水蓝、奶油黄与深海军蓝；草莓、雏菊、格纹与花叶作有序装饰，平面背景。服饰可采用花卉配饰、格纹与荷叶边，保留原设标志。",
+    "e": "Retro kawaii Japanese graphic illustration, dark navy linework with varied weights, rounded large eyes and small mouth, crisp flat shapes and sparse blue-purple cel shadows, matte print palette. Strawberry pink, soda blue, butter yellow and navy. Strawberry, daisy, gingham and foliage motifs arranged as a flat decorative frame. Optional floral accessories and gingham ruffles; preserve original signature details.",
+    "neg": "photorealism, heavy rendering, excessive gradients, muddy colors, random lettering",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "莓果花卉平面背景",
+      "camera": "正面平面展示",
+      "shot": "上半身",
+      "light": "明亮平涂与硬边阴影",
+      "mood": "甜美复古印刷感",
+      "composition": "花卉环绕肖像",
+      "outfit": "莓果格纹花卉潮流装"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图2：莓果与大花形成装饰框，蓝粉撞色、黄色花芯点亮局部，发型和服装用较完整色块处理。双手比心把视线引回脸。\n\n【中文画风】\n复古日系萌系平面插画，粗细有别的墨蓝轮廓线，圆润大眼和小嘴，清晰的大色块和少量紫蓝硬边阴影，哑光印刷色。草莓粉、汽水蓝、奶油黄与深海军蓝；草莓、雏菊、格纹与花叶作有序装饰，平面背景。服饰可采用花卉配饰、格纹与荷叶边，保留原设标志。\n\n【English style】\nRetro kawaii Japanese graphic illustration, dark navy linework with varied weights, rounded large eyes and small mouth, crisp flat shapes and sparse blue-purple cel shadows, matte print palette. Strawberry pink, soda blue, butter yellow and navy. Strawberry, daisy, gingham and foliage motifs arranged as a flat decorative frame. Optional floral accessories and gingham ruffles; preserve original signature details.\n\n【参考构图与动作】\n正面半身比心；花朵、草莓可替换成角色代表花与水果。\n莓果花卉平面背景；正面平面展示；上半身；明亮平涂与硬边阴影；甜美复古印刷感；花卉环绕肖像；莓果格纹花卉潮流装；双手比心 / 并肩比心；2:3\n\n【Negative prompt】\nphotorealism, heavy rendering, excessive gradients, muddy colors, random lettering\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "2:3",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "chinesePixelPop",
+    "name": "像素贴纸 · 新中式美食",
+    "en": "Chinese Streetwear Pixel Pop",
+    "category": "潮流平面",
+    "z": "日系Q萌波普漫画，粗黑剪影外轮廓、细内部线条、硬边赛璐璐与醒目几何高光。红、酸橙绿、亮黄和墨蓝高反差，平面棋盘格、像素动物、花纹、云纹和贴纸符号高密度拼贴。新中式盘扣短外套、宽松工装裤、厚底运动鞋，传统花卉纹样和电玩图形结合；食品用简洁清晰的漫画色块描绘。原角色发型、瞳色、头饰不变，兔耳非必需。",
+    "e": "Chibi Japanese pop manga, bold black silhouette outlines, fine inner lines, hard-edge cel shading and graphic highlights. Scarlet, acid lime, yellow and ink navy contrast; dense flat checkerboards, pixel-animal stickers, flowers and cloud motifs. Chinese-inspired frog-closure street jackets, loose utility pants and chunky sneakers; graphic manga food props. Preserve signature hair, eyes and headpieces; bunny ears not required.",
+    "neg": "photorealistic food, intricate gradients, heavy painting, random animal ears, clutter covering faces",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "红绿棋盘格美食贴纸海报",
+      "camera": "超低机位广角仰拍",
+      "shot": "全身",
+      "light": "明亮平涂与硬边阴影",
+      "mood": "热闹美食波普",
+      "composition": "前景鞋底与美食构图",
+      "outfit": "新中式盘扣街头装"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图3：与图1同属像素贴纸波普，但改为新中式街头装、美食与夸张前景鞋底，黑线更厚，红绿对比更强。\n\n【中文画风】\n日系Q萌波普漫画，粗黑剪影外轮廓、细内部线条、硬边赛璐璐与醒目几何高光。红、酸橙绿、亮黄和墨蓝高反差，平面棋盘格、像素动物、花纹、云纹和贴纸符号高密度拼贴。新中式盘扣短外套、宽松工装裤、厚底运动鞋，传统花卉纹样和电玩图形结合；食品用简洁清晰的漫画色块描绘。原角色发型、瞳色、头饰不变，兔耳非必需。\n\n【English style】\nChibi Japanese pop manga, bold black silhouette outlines, fine inner lines, hard-edge cel shading and graphic highlights. Scarlet, acid lime, yellow and ink navy contrast; dense flat checkerboards, pixel-animal stickers, flowers and cloud motifs. Chinese-inspired frog-closure street jackets, loose utility pants and chunky sneakers; graphic manga food props. Preserve signature hair, eyes and headpieces; bunny ears not required.\n\n【参考构图与动作】\n双人坐着分享拉面、包子或点心；鞋底近景但确保四肢清晰。\n红绿棋盘格美食贴纸海报；超低机位广角仰拍；全身；明亮平涂与硬边阴影；热闹美食波普；前景鞋底与美食构图；新中式盘扣街头装；手捧一笼热包子 / 并排坐着分享拉面和包子；2:3\n\n【Negative prompt】\nphotorealistic food, intricate gradients, heavy painting, random animal ears, clutter covering faces\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "2:3",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui",
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "silverJirai",
+    "name": "冷银地雷 · 金属饰品肖像",
+    "en": "Silver Jirai Portrait",
+    "category": "潮流平面",
+    "z": "日系冷调地雷系时装肖像，清晰细线与块状半厚涂相结合，低饱和灰蓝、冷银、煤黑与少量玫红；肤色偏淡紫粉。简洁白色负空间，发束大形体与少量锐利彩色反光；银链、戒指、十字耳饰、金属扣和黑色颈饰用明确亮暗面表现，不追求真实金属照片。精致而冷淡的五官，手部靠近面部、侧脸特写，原角色发型瞳色不改变。",
+    "e": "Cool-toned Japanese Jirai-kei fashion portrait, refined linework and blocky semi-painted shading, desaturated blue-gray, cool silver, coal black and sparse rose accents, pale lilac-pink skin. Clean white negative space, large hair masses with a few sharp colored reflections. Silver chains, rings, cross earrings, buckles and black chokers rendered as clear metallic light-dark planes rather than photorealism. Refined aloof expression, close-up with hand near face; retain original hair and eyes.",
+    "neg": "photorealism, neon background, heavy bloom, excessive jewelry hiding face, extra fingers, altered hairstyle",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "纯白冷调肖像背景",
+      "camera": "四分之三侧脸特写",
+      "shot": "面部特写",
+      "light": "柔和均匀棚拍式绘画光",
+      "mood": "冷淡精致银饰时装",
+      "composition": "手与面部特写构图",
+      "outfit": "黑色地雷系与冷银配饰"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图7：白底冷灰半厚涂、银饰高光与黑衣对比，嘴唇与眼周小面积粉红点缀。手指和首饰强化潮流肖像的视觉中心。\n\n【中文画风】\n日系冷调地雷系时装肖像，清晰细线与块状半厚涂相结合，低饱和灰蓝、冷银、煤黑与少量玫红；肤色偏淡紫粉。简洁白色负空间，发束大形体与少量锐利彩色反光；银链、戒指、十字耳饰、金属扣和黑色颈饰用明确亮暗面表现，不追求真实金属照片。精致而冷淡的五官，手部靠近面部、侧脸特写，原角色发型瞳色不改变。\n\n【English style】\nCool-toned Japanese Jirai-kei fashion portrait, refined linework and blocky semi-painted shading, desaturated blue-gray, cool silver, coal black and sparse rose accents, pale lilac-pink skin. Clean white negative space, large hair masses with a few sharp colored reflections. Silver chains, rings, cross earrings, buckles and black chokers rendered as clear metallic light-dark planes rather than photorealism. Refined aloof expression, close-up with hand near face; retain original hair and eyes.\n\n【参考构图与动作】\n三分之二侧脸，戴戒指的手靠近下巴；保留角色原有头饰，不照搬参考图短发。\n纯白冷调肖像背景；四分之三侧脸特写；面部特写；柔和均匀棚拍式绘画光；冷淡精致银饰时装；手与面部特写构图；黑色地雷系与冷银配饰；戴戒指的手轻触下巴 / 并肩展示银饰与戒指；3:4\n\n【Negative prompt】\nphotorealism, neon background, heavy bloom, excessive jewelry hiding face, extra fingers, altered hairstyle\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "noirInk",
+    "name": "墨黑低照 · 暗色凝视",
+    "en": "Noir Ink Gaze",
+    "category": "潮流平面",
+    "z": "极低明度日系暗色肖像，黑、炭灰、灰紫肤色与极少角色代表色，近黑背景与衣服融为一体。粗粝干笔与块状半厚涂，克制细线和局部刮擦颗粒，眼睛、指尖、金属戒指的少量微光建立视觉重心。近距离斜构图、遮挡式袖口和手势，情绪冷静、疏离，保留原角色发型、瞳色及标志饰品轮廓，不直接改黑发。",
+    "e": "Low-key Japanese dark portrait, black, charcoal, muted lilac skin and restrained character accent colors. Near-black clothing merges into black background. Rough dry-brush and blocky semi-painted rendering, sparse fine lines and scuffed grain; faint highlights on eyes, fingertips and metal rings. Intimate diagonal close-up, sleeve and hand gestures, calm distant mood. Preserve original hair, eye color and signature accessory silhouettes; do not recolor hair black.",
+    "neg": "bright background, oversaturation, heavy glow, glossy plastic skin, obscured eyes, unreadable anatomy",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "近黑纯色负空间",
+      "camera": "四分之三侧脸特写",
+      "shot": "面部特写",
+      "light": "极低照度微弱侧光",
+      "mood": "疏离安静的暗色氛围",
+      "composition": "斜向紧凑面部特写",
+      "outfit": "暗色高领与银戒指"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图8：以极暗明度和干涩笔触组织画面，手指与黑色指甲是前景几何，眼睛从深阴影中显现。不是普通霓虹暗黑风。\n\n【中文画风】\n极低明度日系暗色肖像，黑、炭灰、灰紫肤色与极少角色代表色，近黑背景与衣服融为一体。粗粝干笔与块状半厚涂，克制细线和局部刮擦颗粒，眼睛、指尖、金属戒指的少量微光建立视觉重心。近距离斜构图、遮挡式袖口和手势，情绪冷静、疏离，保留原角色发型、瞳色及标志饰品轮廓，不直接改黑发。\n\n【English style】\nLow-key Japanese dark portrait, black, charcoal, muted lilac skin and restrained character accent colors. Near-black clothing merges into black background. Rough dry-brush and blocky semi-painted rendering, sparse fine lines and scuffed grain; faint highlights on eyes, fingertips and metal rings. Intimate diagonal close-up, sleeve and hand gestures, calm distant mood. Preserve original hair, eye color and signature accessory silhouettes; do not recolor hair black.\n\n【参考构图与动作】\n单人近景，手或袖口靠近脸但不挡住主要眼睛，黑色负空间。\n近黑纯色负空间；四分之三侧脸特写；面部特写；极低照度微弱侧光；疏离安静的暗色氛围；斜向紧凑面部特写；暗色高领与银戒指；抬手将袖口靠近脸颊 / 双人近距离侧脸对望；3:4\n\n【Negative prompt】\nbright background, oversaturation, heavy glow, glossy plastic skin, obscured eyes, unreadable anatomy\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "psychedelicPaint",
+    "name": "迷幻颜料 · 彩虹心象",
+    "en": "Psychedelic Pigment Heart",
+    "category": "潮流平面",
+    "z": "日系实验性半厚涂肖像，宽阔色块、干湿颜料笔触、刮擦与滴流，冷灰蓝背景与深青黑暗部，局部以高饱和红、蓝、紫、青、黄造成强烈色彩跳跃。保留清晰人物轮廓，脸部低饱和，颜料集中在抽象心形道具、头发局部反光和背景符号；虹膜可加入同色系同心环纹，但不得改变原瞳色或标志眼睛。超近半身、手捧心形彩绘道具，心理意象式而非写实血液。",
+    "e": "Experimental Japanese anime painterly portrait, broad blocks, wet-and-dry pigment strokes, scraped textures and dripping paint. Cool gray-blue background and deep teal-black shadows contrasted with concentrated vivid red, blue, purple, cyan and yellow. Clear silhouette, restrained skin; pigment focused on abstract heart-shaped prop, selective hair highlights and graphic marks. Concentric iris accents may use original eye palette; retain signature eyes. Intimate portrait with a painted heart prop, symbolic pigment rather than blood.",
+    "neg": "gore, blood, realistic injury, uniform rainbow recoloring, excessive digital glow, messy background, plastic skin",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "冷灰蓝纯色颜料背景",
+      "camera": "正面略俯视",
+      "shot": "上半身",
+      "light": "冷调漫射光与鲜艳颜料反光",
+      "mood": "迷幻实验绘画",
+      "composition": "手持抽象心形道具近景",
+      "outfit": "暗色现代潮流装"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图9：深青黑底色上叠不规则红蓝紫颜料，心形道具与同心圆眼睛形成迷幻视觉焦点。滴流与笔触保留物理颜料质感。\n\n【中文画风】\n日系实验性半厚涂肖像，宽阔色块、干湿颜料笔触、刮擦与滴流，冷灰蓝背景与深青黑暗部，局部以高饱和红、蓝、紫、青、黄造成强烈色彩跳跃。保留清晰人物轮廓，脸部低饱和，颜料集中在抽象心形道具、头发局部反光和背景符号；虹膜可加入同色系同心环纹，但不得改变原瞳色或标志眼睛。超近半身、手捧心形彩绘道具，心理意象式而非写实血液。\n\n【English style】\nExperimental Japanese anime painterly portrait, broad blocks, wet-and-dry pigment strokes, scraped textures and dripping paint. Cool gray-blue background and deep teal-black shadows contrasted with concentrated vivid red, blue, purple, cyan and yellow. Clear silhouette, restrained skin; pigment focused on abstract heart-shaped prop, selective hair highlights and graphic marks. Concentric iris accents may use original eye palette; retain signature eyes. Intimate portrait with a painted heart prop, symbolic pigment rather than blood.\n\n【参考构图与动作】\n双手捧彩绘心形道具，或手持彩色颜料画板；保留角色本身的眼睛和发色。\n冷灰蓝纯色颜料背景；正面略俯视；上半身；冷调漫射光与鲜艳颜料反光；迷幻实验绘画；手持抽象心形道具近景；暗色现代潮流装；双手捧彩绘心形道具 / 共同展示彩绘心形道具；3:4\n\n【Negative prompt】\ngore, blood, realistic injury, uniform rainbow recoloring, excessive digital glow, messy background, plastic skin\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "violetGem",
+    "name": "紫晶星瞳 · 荧光宝石肖像",
+    "en": "Violet Gem Star-Eye",
+    "category": "潮流平面",
+    "z": "日系高对比荧光宝石肖像，深靛蓝、墨黑、紫罗兰、亮洋红和少量白色，角色代表色在原色基础上受紫色环境光影响。清晰细线、块状赛璐璐与局部精细半厚涂；高光集中在虹膜、宝石和少量发丝，星形反光、碎晶及几何粒子点缀，不全屏泛光。手指在脸前构成心形框，焦点落在眼睛，保持原瞳色、星空眼、发型和饰品。",
+    "e": "High-contrast Japanese fluorescent gemstone portrait, deep indigo, ink black, violet, hot magenta and small white accents. Character colors retain their identity under violet ambient light. Crisp fine lines, block cel shading with selective refined painting; highlights concentrated in iris, gemstones and a few strands, star reflections and faceted crystal particles without global bloom. Hands form a heart-shaped frame near the face; eye is the focal point, preserve original iris color, starry eyes, hairstyle and signature accessories.",
+    "neg": "photorealism, uniform neon flood, excessive bloom, changed eye color, fused heart gesture fingers, clutter covering eyes",
+    "source": "2026-11-26 文字研究图归纳 · 十图专题",
+    "profile": {
+      "scene": "紫黑宝石与星形碎晶背景",
+      "camera": "正面平面展示",
+      "shot": "面部特写",
+      "light": "紫罗兰定向轮廓光",
+      "mood": "梦幻神秘宝石感",
+      "composition": "双手心形取景框特写",
+      "outfit": "黑色或角色代表色宝石潮流装"
+    },
+    "raw": "【画风归纳｜文字研究图分析，并非原作者实际提示词】\n图10：紫黑限定色、宝石高光、星形瞳孔反射，手形成心形取景框。强对比集中在一只眼与胸前宝石，而非复杂背景。\n\n【中文画风】\n日系高对比荧光宝石肖像，深靛蓝、墨黑、紫罗兰、亮洋红和少量白色，角色代表色在原色基础上受紫色环境光影响。清晰细线、块状赛璐璐与局部精细半厚涂；高光集中在虹膜、宝石和少量发丝，星形反光、碎晶及几何粒子点缀，不全屏泛光。手指在脸前构成心形框，焦点落在眼睛，保持原瞳色、星空眼、发型和饰品。\n\n【English style】\nHigh-contrast Japanese fluorescent gemstone portrait, deep indigo, ink black, violet, hot magenta and small white accents. Character colors retain their identity under violet ambient light. Crisp fine lines, block cel shading with selective refined painting; highlights concentrated in iris, gemstones and a few strands, star reflections and faceted crystal particles without global bloom. Hands form a heart-shaped frame near the face; eye is the focal point, preserve original iris color, starry eyes, hairstyle and signature accessories.\n\n【参考构图与动作】\n面部极近景，双手比心框住一只眼睛；紫光只作为环境色，不能把米朵红瞳或艾露米蓝瞳改紫。\n紫黑宝石与星形碎晶背景；正面平面展示；面部特写；紫罗兰定向轮廓光；梦幻神秘宝石感；双手心形取景框特写；黑色或角色代表色宝石潮流装；双手比心框住一只眼睛 / 并肩各自用手比心；3:4\n\n【Negative prompt】\nphotorealism, uniform neon flood, excessive bloom, changed eye color, fused heart gesture fingers, clutter covering eyes\n\n保留角色原设身份、标志性发型、瞳色与饰品；换装只覆盖服装。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "paperDollSticker",
+    "ratio": "2:3",
+    "category": "潮流平面",
+    "name": "贴纸图鉴少女拼贴",
+    "en": "Sticker Lookbook Girl Collage",
+    "source": "2026-11-26 新参考图整合 · 贴纸图鉴拼贴",
+    "z": "日系少女纸娃娃时装图鉴拼贴插画：巨大的主肖像占据画面中心，周围环绕多个同一角色的全身贴纸、换装小人或收藏卡式分身。细黑线稿、干净平涂与轻微纸面纹理，奶白底配单一高饱和主题色块或棋盘格，爱心、卡片、插画页与贴纸装饰，像纸娃娃时装板、偶像周边海报与少女杂志内页的结合。允许迷你分身展示不同姿势或服装细节，但必须明显属于同一角色。",
+    "e": "Japanese girl paper-doll fashion lookbook collage: a giant central portrait surrounded by multiple full-body sticker versions, outfit minis or collectible-card-like vignettes of the same character. Fine black linework, clean flat coloring, slight paper texture, creamy off-white base with one high-saturation theme color or checker accents, hearts, cards, sketch pages and sticker decorations. A hybrid of a paper-doll dress-up board, idol merchandise poster and shojo magazine layout. Mini versions may show different poses or outfit details, but they must clearly belong to the same character.",
+    "neg": "photorealism, realistic scenery, 3D render, muddy colors, random extra people, duplicate unrelated characters, cluttered paragraphs of text, broken hands, malformed faces",
+    "profile": {
+      "scene": "热粉贴纸时装图鉴",
+      "camera": "正面近距离肖像",
+      "shot": "上半身",
+      "light": "柔和纸面漫反射光",
+      "mood": "甜酷收藏卡感",
+      "outfit": "亮粉女仆甜心裙",
+      "composition": "大头肖像与多张全身贴纸拼贴"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "duplicate"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "monoPopPoster",
+    "ratio": "3:2",
+    "category": "潮流平面",
+    "name": "极简撞色波普漫画",
+    "en": "Mono Accent Pop Comic Poster",
+    "source": "2026-11-26 新参考图整合 · 黑白撞色波普",
+    "z": "日系极简波普漫画海报：高对比黑白为主，仅搭配一到两种强烈强调色，粗黑轮廓、漫画网点、棋盘格、巨型英文标题、平面图形块面与少量室内陈设。夸张透视、超大前景鞋底、懒散坐姿或瘫坐姿态，角色带一点厌世、玩世不恭或冷淡可爱感，像时尚海报与漫画封面的混合。",
+    "e": "Minimal Japanese pop-comic poster with high-contrast black and white plus one or two bold accent colors, heavy black outlines, halftone dots, checker motifs, giant English headline lettering, flat graphic shapes and sparse interior props. Exaggerated perspective, oversized foreground soles, lazy sitting or lounging pose, with a detached, cheeky or cool-cute mood. A hybrid of a fashion poster and comic-book cover.",
+    "neg": "photorealism, painterly realism, soft muddy shading, crowded realistic background, too many colors, tiny unreadable paragraphs, weak perspective, broken feet, extra limbs",
+    "profile": {
+      "scene": "黑白蓝波普漫画房间",
+      "camera": "低机位夸张广角",
+      "shot": "全身",
+      "light": "高对比黑白平面光",
+      "mood": "懒散厌世波普",
+      "outfit": "黑白棋盘格街头装",
+      "composition": "巨型标题字与前景鞋底构图"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "cobaltInk",
+    "name": "钴蓝单色 · 墨线速写",
+    "en": "Cobalt Monochrome Ink",
+    "category": "潮流平面",
+    "z": "日系独立漫画墨线速写，钴蓝、雾蓝、深海军蓝的限定色阶，白色负空间，少量浅桃与薄荷作为点缀；纤细有节奏的蓝色墨线，局部断笔、少量排线，不规则硬边色块、简洁阴影，保留自然手绘瑕疵。表情生动，松弛街头穿搭，清晰轮廓，不追求写实细节。单色是印刷色调处理，不改变角色固有发色、瞳色和标志性配件；必要时保留角色代表色小面积点缀。",
+    "e": "Japanese indie manga ink sketch, restricted cobalt, mist blue and deep navy tonal range, white negative space, tiny peach and mint accents; thin rhythmic blue ink lines, occasional broken strokes and sparse hatching, irregular hard-edged color blocks, simple shadows and organic drawing imperfections. Expressive faces, relaxed streetwear, clean silhouette without realistic rendering. Treat monochrome as print tint, not a redesign of signature hair, eyes or accessories.",
+    "neg": "heavy rendering, glossy gradients, photorealism, dense background, rainbow palette, identity-changing hair dye",
+    "source": "文字研究图归纳 · v2.5",
+    "profile": {
+      "scene": "白色单色墨线留白",
+      "camera": "正面略俯视",
+      "shot": "上半身",
+      "light": "蓝色套印平涂光",
+      "mood": "松弛独立漫画感",
+      "composition": "白底墨线半身肖像",
+      "outfit": "宽松单色街头装"
+    },
+    "raw": "【画风归纳｜非原作者实际提示词】\n几乎全图由蓝色不同明度组成，少量肤粉和淡绿作反差；细线与不规则块面、白色留白，像独立漫画草图或双色印刷。\n\n【中文画风】\n日系独立漫画墨线速写，钴蓝、雾蓝、深海军蓝的限定色阶，白色负空间，少量浅桃与薄荷作为点缀；纤细有节奏的蓝色墨线，局部断笔、少量排线，不规则硬边色块、简洁阴影，保留自然手绘瑕疵。表情生动，松弛街头穿搭，清晰轮廓，不追求写实细节。单色是印刷色调处理，不改变角色固有发色、瞳色和标志性配件；必要时保留角色代表色小面积点缀。\n\n【English style】\nJapanese indie manga ink sketch, restricted cobalt, mist blue and deep navy tonal range, white negative space, tiny peach and mint accents; thin rhythmic blue ink lines, occasional broken strokes and sparse hatching, irregular hard-edged color blocks, simple shadows and organic drawing imperfections. Expressive faces, relaxed streetwear, clean silhouette without realistic rendering. Treat monochrome as print tint, not a redesign of signature hair, eyes or accessories.\n\n【参考构图】\n半身白底，闭眼笑，单手在脸侧比V；可改为侧脸、挥手；3:4。\nWaist-up against white, closed-eye grin, one V-sign by cheek; alternatively a wave or side profile; 3:4.\n\n【Negative prompt】\nheavy rendering, glossy gradients, photorealism, dense background, rainbow palette, identity-changing hair dye, bad anatomy, extra limbs, extra fingers, malformed hands, duplicate characters, watermark\n\n保留角色原设身份、发型、发色、瞳色和标志配件。换装只覆盖服装。",
+    "analysis": "几乎全图由蓝色不同明度组成，少量肤粉和淡绿作反差；细线与不规则块面、白色留白，像独立漫画草图或双色印刷。",
+    "suggestion": "半身白底，闭眼笑，单手在脸侧比V；可改为侧脸、挥手；3:4。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "nightScreenprint",
+    "name": "霓虹旧街 · 丝网网点版画",
+    "en": "Night Street Screenprint",
+    "category": "潮流平面",
+    "z": "日系复古丝网印刷漫画，深海军蓝近黑作为轮廓与大面积暗部，暖奶油白、杏橙、青蓝与珊瑚粉有限套色；粗细相间的墨线、锐利剪影、平涂硬边、局部规则半色调网点，轻微油墨磨损与印刷错位。旧街小吃店、招牌、灯箱、电线用简化几何平面呈现，暖窗光与深蓝夜景对照，不做写实光影。保留角色固有识别元素，招牌文字可省略。",
+    "e": "Retro Japanese screen-printed comic illustration, deep ink navy silhouettes and broad shadow masses, restricted cream, apricot, cyan and coral spot colors; varied ink contours, sharp silhouettes, flat hard edges, localized regular halftone dots, subtle worn ink and print misregistration. Simplified graphic old food shops, signs, lightboxes and power lines, warm windows against a blue night; non-photorealistic lighting. Preserve character identity; signage may be abstract and text-free.",
+    "neg": "photorealism, soft airbrushed gradient, glossy 3D, excessive neon bloom, random garbled signage, tiny busy details",
+    "source": "文字研究图归纳 · v2.5",
+    "profile": {
+      "scene": "夜晚旧街小吃店",
+      "camera": "第一人称平视",
+      "shot": "三分之二身",
+      "light": "暖奶油店灯与深蓝夜色",
+      "mood": "复古套色印刷夜街",
+      "composition": "店面与人物平面剪影",
+      "outfit": "复古街头外套与围巾"
+    },
+    "raw": "【画风归纳｜非原作者实际提示词】\n大块深墨蓝剪影、奶油黄灯箱、珊瑚粉与青蓝局部套色；统一圆形网点、粗边印刷边缘，店铺建筑抽象成平面色块。\n\n【中文画风】\n日系复古丝网印刷漫画，深海军蓝近黑作为轮廓与大面积暗部，暖奶油白、杏橙、青蓝与珊瑚粉有限套色；粗细相间的墨线、锐利剪影、平涂硬边、局部规则半色调网点，轻微油墨磨损与印刷错位。旧街小吃店、招牌、灯箱、电线用简化几何平面呈现，暖窗光与深蓝夜景对照，不做写实光影。保留角色固有识别元素，招牌文字可省略。\n\n【English style】\nRetro Japanese screen-printed comic illustration, deep ink navy silhouettes and broad shadow masses, restricted cream, apricot, cyan and coral spot colors; varied ink contours, sharp silhouettes, flat hard edges, localized regular halftone dots, subtle worn ink and print misregistration. Simplified graphic old food shops, signs, lightboxes and power lines, warm windows against a blue night; non-photorealistic lighting. Preserve character identity; signage may be abstract and text-free.\n\n【参考构图】\n夜晚小吃店外，人物手捧纸袋或饮品回头；3:4竖构图，印刷边缘可选。\nOutside a nighttime takeaway shop, turn back holding a paper snack bag or drink; 3:4 vertical, optional rough printed edges.\n\n【Negative prompt】\nphotorealism, soft airbrushed gradient, glossy 3D, excessive neon bloom, random garbled signage, tiny busy details, bad anatomy, extra limbs, extra fingers, malformed hands, duplicate characters, watermark\n\n保留角色原设身份、发型、发色、瞳色和标志配件。换装只覆盖服装。",
+    "analysis": "大块深墨蓝剪影、奶油黄灯箱、珊瑚粉与青蓝局部套色；统一圆形网点、粗边印刷边缘，店铺建筑抽象成平面色块。",
+    "suggestion": "夜晚小吃店外，人物手捧纸袋或饮品回头；3:4竖构图，印刷边缘可选。",
+    "ratio": "3:4",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "decoraMacro",
+    "name": "糖果近摄 · 广角光学潮流",
+    "en": "Decora Optical Macro",
+    "category": "潮流平面",
+    "z": "日系潮流动漫近摄插画，原宿Decora、Y2K饰品，细而锐利的漫画线稿、精致赛璐璐和局部半厚涂；角色代表色搭配冰蓝、亮青、柠黄与糖果粉，深墨色衣物压住高饱和装饰。透明彩色窄框眼镜的折射、几何虹膜高光与少量发丝反光，保留原瞳色。大量有序可爱发夹、徽章、珠链和戒指，眼睛清晰，极端近距离广角，前景手部合理缩短并呈光学虚焦，背景简化深色，强烈近大远小，轻微色差和局部暗角。",
+    "e": "Japanese anime fashion macro portrait, Harajuku Decora and Y2K accessories, sharp fine manga lines, refined cel shading and selective painterly detail; signature colors with ice blue, cyan, lemon yellow and candy pink, deep dark clothing grounding saturated accessories. Transparent colored narrow glasses with refraction, geometric iris highlights and restrained strand reflections; preserve original iris color. Organized cute hair clips, pins, bead chains and rings, sharply focused eyes, extreme close wide-angle framing, anatomically coherent foreshortened hand with optical foreground blur, simplified dark backdrop, subtle chromatic aberration and vignette.",
+    "neg": "photorealistic human, 3D, excessive glow, changed iris color, accessories hiding eyes, sharp distracting foreground, malformed finger, duplicate hands",
+    "source": "文字研究图归纳 · v2.5",
+    "profile": {
+      "scene": "深色极近摄潮流背景",
+      "camera": "超近距离广角前景虚焦",
+      "shot": "面部特写",
+      "light": "定向亮光与镜片反射",
+      "mood": "俏皮光学潮流近摄",
+      "composition": "眼睛锐利与前景手部虚焦",
+      "outfit": "原宿糖果饰品与深色潮流装"
+    },
+    "raw": "【画风归纳｜非原作者实际提示词】\n与糖果波普共享原宿饰品，但改为极近摄、前景手指显著虚化、反光眼镜与高光层叠，冷青蓝和暖黄点缀；镜头语言比平面海报更突出。\n\n【中文画风】\n日系潮流动漫近摄插画，原宿Decora、Y2K饰品，细而锐利的漫画线稿、精致赛璐璐和局部半厚涂；角色代表色搭配冰蓝、亮青、柠黄与糖果粉，深墨色衣物压住高饱和装饰。透明彩色窄框眼镜的折射、几何虹膜高光与少量发丝反光，保留原瞳色。大量有序可爱发夹、徽章、珠链和戒指，眼睛清晰，极端近距离广角，前景手部合理缩短并呈光学虚焦，背景简化深色，强烈近大远小，轻微色差和局部暗角。\n\n【English style】\nJapanese anime fashion macro portrait, Harajuku Decora and Y2K accessories, sharp fine manga lines, refined cel shading and selective painterly detail; signature colors with ice blue, cyan, lemon yellow and candy pink, deep dark clothing grounding saturated accessories. Transparent colored narrow glasses with refraction, geometric iris highlights and restrained strand reflections; preserve original iris color. Organized cute hair clips, pins, bead chains and rings, sharply focused eyes, extreme close wide-angle framing, anatomically coherent foreshortened hand with optical foreground blur, simplified dark backdrop, subtle chromatic aberration and vignette.\n\n【参考构图】\n大特写，戴彩色窄框眼镜，一手向镜头伸出食指或比V；前景手虚焦，眼睛保持锐利；9:16。\nExtreme close-up, colored narrow glasses, one hand points or makes a V toward lens; blur foreground hand while eyes remain sharp; 9:16.\n\n【Negative prompt】\nphotorealistic human, 3D, excessive glow, changed iris color, accessories hiding eyes, sharp distracting foreground, malformed finger, duplicate hands, bad anatomy, extra limbs, extra fingers, malformed hands, duplicate characters, watermark\n\n保留角色原设身份、发型、发色、瞳色和标志配件。换装只覆盖服装。",
+    "analysis": "与糖果波普共享原宿饰品，但改为极近摄、前景手指显著虚化、反光眼镜与高光层叠，冷青蓝和暖黄点缀；镜头语言比平面海报更突出。",
+    "suggestion": "大特写，戴彩色窄框眼镜，一手向镜头伸出食指或比V；前景手虚焦，眼睛保持锐利；9:16。",
+    "ratio": "9:16",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ]
+    }
+  },
+  {
+    "id": "spotColorFashion",
+    "name": "黑白留色 · 潮流肖像",
+    "en": "Selective Color Fashion",
+    "category": "潮流平面",
+    "z": "日系黑白留色潮流肖像，精细深色漫画线稿，灰阶赛璐璐与局部细腻材质刻画，清晰硬边阴影，纯色图形背景。选择性留色只作用于指定区域，其余全部为黑白灰阶。保留原角色发型、眼睛形状与配饰造型，单色是成图的色彩处理而非人物改设。针织纹理、磨损衣料与镜片反射按需精细描绘，人物表情活泼，避免复杂背景。",
+    "e": "Japanese selective-color anime fashion portrait, refined dark manga lines, grayscale cel shading and selective material detail, crisp hard-edge shadows, flat graphic background. Apply a single accent hue only in selected regions; all other areas remain grayscale. Preserve original hairstyle, eye shape and accessory shapes; monochrome is a rendering treatment, not character redesign. Optional detailed distressed knit texture and lens reflections, lively expression and clean background.",
+    "neg": "full-color rendering, multiple saturated accent hues, heavy bloom, photorealistic character, busy background, identity-changing redesign",
+    "source": "文字研究图归纳 · v2.6",
+    "ratio": "16:9",
+    "profile": {},
+    "raw": "【中文】\n日系黑白留色潮流肖像，精细深色漫画线稿，灰阶赛璐璐与局部细腻材质刻画，清晰硬边阴影，纯色图形背景。选择性留色只作用于指定区域，其余全部为黑白灰阶。保留原角色发型、眼睛形状与配饰造型，单色是成图的色彩处理而非人物改设。针织纹理、磨损衣料与镜片反射按需精细描绘，人物表情活泼，避免复杂背景。\n【English】\nJapanese selective-color anime fashion portrait, refined dark manga lines, grayscale cel shading and selective material detail, crisp hard-edge shadows, flat graphic background. Apply a single accent hue only in selected regions; all other areas remain grayscale. Preserve original hairstyle, eye shape and accessory shapes; monochrome is a rendering treatment, not character redesign. Optional detailed distressed knit texture and lens reflections, lively expression and clean background.",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "mutedEmotion",
+    "name": "灰粉情绪漫画",
+    "en": "Muted Rose Emotion Manga",
+    "category": "潮流平面",
+    "z": "低饱和日系情绪漫画，近单色炭黑、暖灰、灰白底色与淡灰粉局部点色，纤细略断续的深灰墨线，少量硬边赛璐璐阴影，轻微复印纸与印刷磨损感；细长自然发线、柔和眼神、细密竖线腮红。宽松暗色亚文化服饰、银色小饰品，背景可为简化生活绘景或黑白拼贴。保持角色原瞳色、标志发型和头饰，压低其他色彩饱和度；特殊瞳孔符号仅在所选表情指定时叠加，保留星空眼结构。",
+    "e": "Low-saturation Japanese emotional manga, near-monochrome charcoal, warm gray and off-white with dusty rose accents, fine slightly broken graphite ink lines, restrained hard-edged cel shading, subtle photocopy and print texture; delicate hair strands, soft eyes and fine vertical blush marks. Dark oversized alternative fashion, small silver jewelry, simplified illustrated daily scenery or monochrome collage. Preserve original iris hue, signature hair and accessories; eye symbols only when explicitly chosen, preserve starry iris structure.",
+    "neg": "high saturation rainbow, neon bloom, polished 3D, glossy airbrushing, thick uniform outlines, complex photorealistic scenery",
+    "source": "文字研究图归纳 · v2.7 画风家族与分支",
+    "raw": "低饱和日系情绪漫画，近单色炭黑、暖灰、灰白底色与淡灰粉局部点色，纤细略断续的深灰墨线，少量硬边赛璐璐阴影，轻微复印纸与印刷磨损感；细长自然发线、柔和眼神、细密竖线腮红。宽松暗色亚文化服饰、银色小饰品，背景可为简化生活绘景或黑白拼贴。保持角色原瞳色、标志发型和头饰，压低其他色彩饱和度；特殊瞳孔符号仅在所选表情指定时叠加，保留星空眼结构。\n\nLow-saturation Japanese emotional manga, near-monochrome charcoal, warm gray and off-white with dusty rose accents, fine slightly broken graphite ink lines, restrained hard-edged cel shading, subtle photocopy and print texture; delicate hair strands, soft eyes and fine vertical blush marks. Dark oversized alternative fashion, small silver jewelry, simplified illustrated daily scenery or monochrome collage. Preserve original iris hue, signature hair and accessories; eye symbols only when explicitly chosen, preserve starry iris structure.\n\n雨后街头 · 心动俯拍\n深墨灰雨后路面与斑驳白色倒影，宽松黑外套、松领带和格裙，高角度近摄，视线向上，腮红竖线与微汗滴；可选心形瞳孔高光。\nDark wet street with worn white reflections, oversized black jacket, loose tie and plaid skirt, high-angle close view, upward gaze, vertical blush lines and a tiny sweat mark; optional heart-shaped iris highlight.\n\n咖啡日常 · 害羞眼镜\n暖灰米白室内、侧窗斑驳光影、细框眼镜与宽松连帽衫，坐姿双手捧纸杯，少量手绘蒸汽符号，旧印刷边缘仅作为画内质感，不加外边框。\nWarm gray ivory cafe interior, dappled side-window light, thin glasses and oversized hoodie, seated holding a paper cup in both hands, sparse hand-drawn steam symbols, worn print texture inside the image without outer border.\n\n亚文化拼贴 · 晕眩害羞\n黑白复印海报拼贴墙、细墨线与灰黑色块，白衬衫松领带、宽松暗色外套、十字项链与小发夹，面部近摄，手绘旋涡与小爱心情绪符号；可选旋涡瞳孔叠加或保持原瞳孔。\nBlack-and-white photocopied poster collage wall, thin ink and charcoal shapes, white shirt and loose tie, oversized dark jacket, cross necklace and small clips, close portrait, hand-drawn swirls and little hearts; optional spiral iris overlay or original pupil.\n\nNegative prompt: high saturation rainbow, neon bloom, polished 3D, glossy airbrushing, thick uniform outlines, complex photorealistic scenery",
+    "profile": {
+      "scene": "灰白雨后斑驳街道",
+      "camera": "高位斜俯近摄",
+      "shot": "三分之二身",
+      "light": "灰白雨后漫射光与硬边倒影",
+      "outfit": "黑色宽松外套与松领带格裙",
+      "composition": "近大远小斜俯构图",
+      "pose": "肩膀微缩双手自然垂于身前",
+      "mood": "灰粉微妙心动"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "medStickerGoth",
+    "name": "医护哥特贴纸平面",
+    "en": "Medical Gothic Sticker Flat",
+    "category": "潮流平面",
+    "z": "日系医护哥特贴纸海报，细而有自然粗细变化的深色漫画线稿、清晰平涂与少量硬边赛璐璐，奶白基底、高饱和纯色强调背景、轻微印刷纸纹，十字、蕾丝、链条、棋盘格与医疗纸片拼贴，小型Q版贴纸围绕主体。大型幻想道具作为构图锚点，甜酷哥特与平面潮流结合。具体衣装、道具与色盘以下方选项为准，不改变角色发型、发色、瞳色及标志性饰品。",
+    "e": "Japanese medical-gothic sticker poster, fine dark manga linework with natural line-weight variation, clean flat colors and restrained hard-edged cel shading, creamy base tones, saturated solid-color background, subtle print-paper texture, crosses, lace, chains, checkerboard and medical paper collage, tiny chibi stickers around the main subject. A large fantasy prop anchors the composition; sweet-cool gothic meets graphic fashion. The selected outfit, props and palette below take precedence; preserve signature hair, hair color, iris color and accessories.",
+    "neg": "photorealistic rendering, soft cinematic bokeh, muddy colors, realistic hospital interiors, 3D shading, busy perspective scenery",
+    "source": "文字研究图归纳 · v2.8 医护哥特贴纸组",
+    "raw": "【固定画风｜视觉归纳】\n日系医护哥特贴纸海报，细而有自然粗细变化的深色漫画线稿、清晰平涂与少量硬边赛璐璐，奶白基底、高饱和纯色强调背景、轻微印刷纸纹，十字、蕾丝、链条、棋盘格与医疗纸片拼贴，小型Q版贴纸围绕主体。大型幻想道具作为构图锚点，甜酷哥特与平面潮流结合。具体衣装、道具与色盘以下方选项为准，不改变角色发型、发色、瞳色及标志性饰品。\n\nJapanese medical-gothic sticker poster, fine dark manga linework with natural line-weight variation, clean flat colors and restrained hard-edged cel shading, creamy base tones, saturated solid-color background, subtle print-paper texture, crosses, lace, chains, checkerboard and medical paper collage, tiny chibi stickers around the main subject. A large fantasy prop anchors the composition; sweet-cool gothic meets graphic fashion. The selected outfit, props and palette below take precedence; preserve signature hair, hair color, iris color and accessories.\n\n桃粉镰刀护士\n高饱和医护主题贴纸海报，长柄幻想镰刀形成贯穿画面的对角线，Q版贴纸、病历表与棋盘格拼贴围绕主体。具体色盘、服装和道具样式见下方选项。\nSaturated medical-themed sticker poster, a long-handled fantasy scythe makes a strong diagonal, chibi stickers, medical paper and checker collage surround the main subject. Use selected palette, outfit and prop variant below.\n\n亮蓝注射器护士\n亮蓝纯色背景，奶白与粉紫为主的护士裙，圆耳护士帽和超大粉色注射器成为主视觉，纸片贴纸和可爱印章让画面更偏收藏卡面。\nBright blue solid background, a nurse dress in creamy white with pink-violet accents, a rounded-ear nurse cap and an oversized pink syringe as the main focus, with sticker scraps and cute stamps making the image feel like a collectible card poster.\n\n紫罗兰大剪刀护士\n高饱和紫色背景，层层蕾丝护士服与头巾，心形手柄的大剪刀与散落处方单形成哥特洛丽塔式的贴纸海报。\nA saturated violet background, layered lace nurse attire with a headpiece, and a giant pair of scissors with heart-shaped handles paired with scattered prescriptions to form a gothic-lolita sticker poster.\n\n【v2.9 子选项】\n服装细节、道具款式、配色方案、配饰细节均可独立选择与锁定；新变体为基于参考的设计扩展，不是原图原始提示词。\n\nNegative prompt: photorealistic rendering, soft cinematic bokeh, muddy colors, realistic hospital interiors, 3D shading, busy perspective scenery",
+    "profile": {
+      "scene": "桃粉荧光医护贴纸背景",
+      "camera": "正面平视海报视角",
+      "shot": "全身",
+      "light": "均匀平面高亮光",
+      "outfit": "桃粉护士洛丽塔裙与哥特十字帽",
+      "composition": "中心全身贴纸海报构图",
+      "pose": "直立站姿一手扶道具",
+      "mood": "甜酷病娇贴纸海报"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "duplicate",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "holoCandyDream",
+    "name": "全息虹彩透明梦",
+    "en": "Holographic Iridescent Dream",
+    "category": "潮流平面",
+    "z": "日系全息虹彩材质插画，清晰二维动漫脸与精细线稿，白色高调留白、透明薄膜与珠光欧根纱的色散折射，镜面反光、锐利多色高光、明亮均匀漫射光，漂浮心形泡泡营造潮玩广告感。保留角色二维面部和原发色瞳色，具体服装、道具与色盘以下方选项为准。",
+    "e": "Japanese holographic iridescent material illustration, crisp 2D anime face and fine linework, high-key white negative space, spectral refraction on transparent film and pearlescent organza, mirror reflections and sharp multicolor highlights, bright even diffusion; floating heart bubbles evoke collectible fashion advertising. Preserve the 2D face and original hair and iris hues; selected clothing, props and palette take precedence.",
+    "neg": "grungy texture, dark background, matte cotton fabrics, heavy ink outlines, realistic room interior, muddy pastel fog",
+    "source": "文字研究图归纳 · v2.8 全息虹彩组",
+    "raw": "【固定画风｜视觉归纳】\n日系全息虹彩材质插画，清晰二维动漫脸与精细线稿，白色高调留白、透明薄膜与珠光欧根纱的色散折射，镜面反光、锐利多色高光、明亮均匀漫射光，漂浮心形泡泡营造潮玩广告感。保留角色二维面部和原发色瞳色，具体服装、道具与色盘以下方选项为准。\n\nJapanese holographic iridescent material illustration, crisp 2D anime face and fine linework, high-key white negative space, spectral refraction on transparent film and pearlescent organza, mirror reflections and sharp multicolor highlights, bright even diffusion; floating heart bubbles evoke collectible fashion advertising. Preserve the 2D face and original hair and iris hues; selected clothing, props and palette take precedence.\n\n虹彩心泡礼裙\n纯白摄影棚留白中，角色穿全息虹彩礼裙与透明厚底靴，周围漂浮大量透明镭射心形泡泡，像未来糖果广告海报。\nIn a white negative-space studio, the character wears an iridescent holographic dress and transparent platform boots while surrounded by many transparent prismatic heart bubbles, like a futuristic candy fashion poster.\n\n【v2.9 子选项】\n服装细节、道具款式、配色方案、配饰细节均可独立选择与锁定；新变体为基于参考的设计扩展，不是原图原始提示词。\n\nNegative prompt: grungy texture, dark background, matte cotton fabrics, heavy ink outlines, realistic room interior, muddy pastel fog",
+    "profile": {
+      "scene": "纯白摄影棚与漂浮全息心形泡泡",
+      "camera": "正面平视全身棚拍",
+      "shot": "全身",
+      "light": "高亮白棚漫射光与虹彩反射",
+      "outfit": "全息虹彩欧根纱礼裙与透明厚底靴",
+      "composition": "中心全身被泡泡环绕构图",
+      "pose": "内八微并腿站姿",
+      "mood": "未来糖果全息梦"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "phonePortalY2K",
+    "name": "手机跃出 Y2K 弹窗",
+    "en": "Phone Portal Y2K Pop-up",
+    "category": "潮流平面",
+    "z": "日系 Y2K 电子社交海报插画：巨型智能手机作为门户，角色从手机屏幕中跃出或向外探身，与观众形成强烈互动；背景叠加复古系统窗口、聊天框、像素图标、光标与故障 UI，整体以粉蓝、糖果粉、冰蓝、霓虹黑粉等电子流行色为主。人物保持纯二维动漫风格，清晰线稿、明快赛璐璐与高光，广角近大远小透视，前景手部伸向镜头，强调‘突破屏幕’的空间感。具体配色、界面元素、动作、服装与手机构图以下方选项为准。",
+    "e": "Japanese Y2K electronic social-poster illustration: a giant smartphone acts as a portal while the character leaps out of the screen or leans out toward the viewer, creating direct interaction. Layer the background with retro system windows, chat bubbles, pixel icons, cursors and glitch UI; use pop digital palettes such as pink-and-blue, candy pink, icy blue and black-pink neon. Keep the character fully 2D anime, with crisp linework, bright cel shading and glossy highlights, using wide-angle foreshortening and a foreground hand reaching toward camera to emphasize the ‘breaking out of the screen’ effect. Specific palette, UI elements, gestures, outfit and phone composition are controlled by the options below.",
+    "neg": "photorealistic hands, realistic phone screenshot text, crowded real-world scenery, muddy perspective, extra limbs, duplicate main characters, cluttered unreadable UI blocks, 3D game render",
+    "source": "文字研究图归纳 · v2.10 手机跃出弹窗组",
+    "raw": "【固定画风｜视觉归纳】\n日系 Y2K 电子社交海报插画：巨型智能手机作为门户，角色从手机屏幕中跃出或向外探身，与观众形成强烈互动；背景叠加复古系统窗口、聊天框、像素图标、光标与故障 UI，整体以粉蓝、糖果粉、冰蓝、霓虹黑粉等电子流行色为主。人物保持纯二维动漫风格，清晰线稿、明快赛璐璐与高光，广角近大远小透视，前景手部伸向镜头，强调‘突破屏幕’的空间感。具体配色、界面元素、动作、服装与手机构图以下方选项为准。\n\nJapanese Y2K electronic social-poster illustration: a giant smartphone acts as a portal while the character leaps out of the screen or leans out toward the viewer, creating direct interaction. Layer the background with retro system windows, chat bubbles, pixel icons, cursors and glitch UI; use pop digital palettes such as pink-and-blue, candy pink, icy blue and black-pink neon. Keep the character fully 2D anime, with crisp linework, bright cel shading and glossy highlights, using wide-angle foreshortening and a foreground hand reaching toward camera to emphasize the ‘breaking out of the screen’ effect. Specific palette, UI elements, gestures, outfit and phone composition are controlled by the options below.\n\n【v2.10 扩展说明】\n将重复出现的‘手机门户 + 系统弹窗 + 前伸互动手势’提炼为家族共性；不同性别、人设、服装与道具则拆分为细分分支和独立子选项。新增子选项会覆盖家族内的配色、UI 元素、互动动作、服装分支与手机构图。\n\nNegative prompt: photorealistic hands, realistic phone screenshot text, crowded real-world scenery, muddy perspective, extra limbs, duplicate main characters, cluttered unreadable UI blocks, 3D game render",
+    "profile": {
+      "scene": "粉蓝Y2K手机桌面弹窗背景",
+      "camera": "广角前冲透视",
+      "shot": "全身",
+      "light": "高亮电子屏冷光与糖霜反射",
+      "outfit": "蓝色连帽外套叠穿衬衫领带",
+      "composition": "巨型斜置手机门户构图",
+      "pose": "跃出屏幕的悬空半蹲姿",
+      "mood": "电子心动Y2K"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "phonePortalGirls",
+    "name": "手机跃出·女孩版",
+    "en": "Phone Portal Girls",
+    "category": "潮流平面",
+    "z": "女孩限定的日系 Y2K 电子社交海报插画：巨型智能手机作为门户，少女从屏幕中跃出、探身或向镜头伸手。背景由复古系统窗口、聊天弹框、像素图标、光标、故障 UI 与粉蓝电子色块构成，突出‘突破屏幕’的互动空间感。整体限定为少女向风格，不生成男生角色；可在清爽校园、偶像甜妹、轻糖Y2K、病娇暗黑、草莓甜点等子家族中切换。",
+    "e": "Girl-only Japanese Y2K electronic social-poster illustration: a giant smartphone acts as a portal while a girl leaps out of the screen, leans out, or reaches toward the camera. The background is built from retro system windows, chat pop-ups, pixel icons, cursors, glitch UI and pink-blue digital color blocks, emphasizing the interactive space of ‘breaking out of the screen.’ This family is limited to female characters and excludes boys; switch among subfamilies such as fresh school, idol sweet-girl, light-sugar Y2K, yandere dark, and strawberry dessert.",
+    "neg": "male character, masculine jawline, photorealistic hands, realistic phone screenshot text, crowded real-world scenery, muddy perspective, extra limbs, duplicate full-size characters, unreadable UI paragraphs, 3D render",
+    "source": "v2.11 在 v2.10 基础上细分 · 女孩版手机跃出",
+    "raw": "【固定画风｜女孩版手机跃出 Y2K 弹窗】\n女孩限定的日系 Y2K 电子社交海报插画：巨型智能手机作为门户，少女从屏幕中跃出、探身或向镜头伸手。背景由复古系统窗口、聊天弹框、像素图标、光标、故障 UI 与粉蓝电子色块构成，突出‘突破屏幕’的互动空间感。整体限定为少女向风格，不生成男生角色；可在清爽校园、偶像甜妹、轻糖Y2K、病娇暗黑、草莓甜点等子家族中切换。\n\nGirl-only Japanese Y2K electronic social-poster illustration: a giant smartphone acts as a portal while a girl leaps out of the screen, leans out, or reaches toward the camera. The background is built from retro system windows, chat pop-ups, pixel icons, cursors, glitch UI and pink-blue digital color blocks, emphasizing the interactive space of ‘breaking out of the screen.’ This family is limited to female characters and excludes boys; switch among subfamilies such as fresh school, idol sweet-girl, light-sugar Y2K, yandere dark, and strawberry dessert.",
+    "profile": {
+      "scene": "白底冰蓝液晶系统窗口背景",
+      "camera": "广角前冲透视",
+      "shot": "全身",
+      "light": "高亮电子屏冷光与糖霜反射",
+      "outfit": "蓝白水手服",
+      "composition": "主体突破屏幕前伸手构图",
+      "pose": "跃出屏幕的悬空半蹲姿",
+      "mood": "甜酷社交弹窗感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "rustNoirManga",
+    "name": "锈色地下漫画",
+    "en": "Rust Noir Manga",
+    "category": "潮流平面",
+    "z": "日本独立地下漫画 × 工业反乌托邦 × 粗粝墨水插画 × 暗黑动漫黑色美学 × 复古丝网印刷。仅以所附角色参考锁定标志性发型、发色、瞳色、五官、身体比例、服饰结构及配饰；尖锐破碎墨线、速写、密集交叉排线、干笔刮擦与大面积浓黑墨块，保留手绘不规则感。服装核心设计不变，磨损和机能配件按选项。硬边色块，限定低饱和色盘，漫画半色调、墨水颗粒、套印偏移与旧纸纹理按选项。角色表情、场景、道具与边框均由实际选项决定，不把烟或工厂强制写入每个组合。",
+    "e": "Japanese Underground Manga × Industrial Dystopia × Grunge Ink Illustration × Dark Anime Noir × Vintage Screen Printing. Use only the attached character reference for signature hair, iris colors, features, proportions, garment structure and accessories. Scratchy sharp broken ink contours, rough sketch marks, aggressive cross-hatching, dry brush and heavy black ink masses; preserve organic irregularity. Keep core costume design; wear and utility accessories are selectable. Hard-edged color blocks, restricted muted palette, manga halftone, ink grain, misregistration and worn paper as selected. Expression, environment, props and borders follow actual choices; smoke and factories are optional.",
+    "neg": "photorealism, 3D rendering, chibi, polished commercial anime lineart, soft airbrushed gradients, candy colors, dreamy glow, generic neon cyberpunk, over-polished finish, watermark, copied signature",
+    "source": "文字研究图及米朵实测图 · v2.16 扩展",
+    "raw": "【米朵】× Japanese Underground Manga × Industrial Dystopia × Grunge Ink Illustration × Dark Anime Noir × Vintage Screen Printing。\n\n仅使用所附角色参考图作为角色身份的唯一依据。\n\n严格保留角色标志性的发型、发色、瞳色、五官、身体比例、服饰结构与代表性配饰，将其统一转译为具有强烈地下漫画气质的暗黑工业废土二维手绘角色。\n\n人物采用极具表现力的粗粝黑色墨线，尖锐而破碎的轮廓，凌乱的速写笔触，密集交叉排线，干笔刮擦纹理与大面积浓重黑色墨块。保留未经完全清理的草稿线条与自然的手绘不规则感。\n\n角色表情冷淡、慵懒、阴郁或疲惫，面部上半部分笼罩在深黑色阴影之中。根据角色原本的性格自主设计姿态与表情，呈现颓废而富有个性的地下亚文化气质。\n\n保留原角色服饰的核心设计语言，并通过磨损布料、凌乱褶皱、污渍、粗糙缝线与适量工业风配件赋予其废土质感。\n\n背景为密集复杂的废弃工业设施，由交错的金属楼梯、钢铁框架、锈蚀管道、机械设备、工业平台与金属护栏构成，具有极高的视觉密度与压抑的空间层次。\n\n采用严格限制的低饱和色盘，以煤炭黑、脏灰白、褪色锈红、灰褐色为基础，根据角色的原始代表色进行局部调整。保留少量高饱和色彩作为视觉焦点，避免整体色彩过于鲜艳。\n\n使用大面积硬边色块与浓重黑色墨块表现明暗关系，而不是依靠柔和渐变与真实光照塑造体积。\n\n全画面具有密集的漫画半色调网点、粗糙油墨颗粒、干笔纹理、轻微色彩套印偏移、旧纸张磨损及复古漫画扫描质感。\n\n9:16竖版插画，人物位于画面中央或略微偏离中心，中长景构图。角色与高密度工业背景形成清晰而强烈的视觉对比，四周可保留窄黑色印刷边框。\n\n整体呈现日本独立地下漫画、工业反乌托邦、颓废青年亚文化、实验性墨水插画与复古丝网印刷海报相融合的视觉气质。\n\n粗粝、阴暗、压抑、冷酷、叛逆、富有手绘生命力。\n\n禁止照片写实、3D渲染、Q版化、光滑商业动漫线稿、柔和渐变上色、糖果色、唯美梦幻光效、普通霓虹赛博朋克背景及过度精修。\n\n【模块化中英文归纳】\n日本独立地下漫画 × 工业反乌托邦 × 粗粝墨水插画 × 暗黑动漫黑色美学 × 复古丝网印刷。仅以所附角色参考锁定标志性发型、发色、瞳色、五官、身体比例、服饰结构及配饰；尖锐破碎墨线、速写、密集交叉排线、干笔刮擦与大面积浓黑墨块，保留手绘不规则感。服装核心设计不变，磨损和机能配件按选项。硬边色块，限定低饱和色盘，漫画半色调、墨水颗粒、套印偏移与旧纸纹理按选项。角色表情、场景、道具与边框均由实际选项决定，不把烟或工厂强制写入每个组合。\n\nJapanese Underground Manga × Industrial Dystopia × Grunge Ink Illustration × Dark Anime Noir × Vintage Screen Printing. Use only the attached character reference for signature hair, iris colors, features, proportions, garment structure and accessories. Scratchy sharp broken ink contours, rough sketch marks, aggressive cross-hatching, dry brush and heavy black ink masses; preserve organic irregularity. Keep core costume design; wear and utility accessories are selectable. Hard-edged color blocks, restricted muted palette, manga halftone, ink grain, misregistration and worn paper as selected. Expression, environment, props and borders follow actual choices; smoke and factories are optional.\n\nNegative: photorealism, 3D rendering, chibi, polished commercial anime lineart, soft airbrushed gradients, candy colors, dreamy glow, generic neon cyberpunk, over-polished finish, watermark, copied signature",
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "retro80sVinylCover",
+    "name": "80年代黑胶唱片封面",
+    "en": "City Pop Vinyl",
+    "category": "潮流平面",
+    "aspect": "1:1",
+    "ratio": "1:1",
+    "z": "1980年代复古日系 City Pop 黑胶唱片封面插画，融合细腻深棕黑 G 笔漫画墨线、复古胶印网点阴影（Halftone）与哑光做旧米白纸张颗粒质感。1:1 方形黑胶封套正面平铺满幅构图，外圈环绕低饱和彩色纸质边框与细黑内框线，左侧配有经典日版唱片纵排侧封带（Obi，含顶部圆形厂牌小徽、STEREO 与 33⅓ r.p.m. 标识、纵排日文排版区与底部条形码）。背景为柔和复古低饱和纯色底配稀疏网点，点缀手绘四角星芒、菱形与波浪小丝带，画面底部叠加粗白描边的复古手写斜体艺术大字。",
+    "e": "1980s vintage Japanese City Pop vinyl LP sleeve cover illustration with fine sepia-black G-pen manga ink linework, retro offset halftone dot shading, and matte aged cream paper grain. Flat front-facing full-bleed 1:1 square record jacket layout framed by a muted pastel outer margin and thin ink border, featuring a classic vertical Japanese obi strip on the left with circular label emblem, STEREO and 33⅓ r.p.m. markings, vertical Japanese typography layout, and bottom barcode. Muted pastel halftone backdrop accented with hand-drawn four-point stars, tiny diamonds, and squiggly ribbons, plus bold white-outlined cursive retro display lettering across the lower foreground. 1980s shojo manga facial styling with starry jewel eyes, feathery lashes, parallel hatched cheek blush, and glossy parted lips.",
+    "neg": "3D render, photorealism, modern glossy digital airbrushing, angled vinyl mockup, physical record disc, hand holding sleeve, drop shadow, neon cyberpunk",
+    "facialOverride": {
+      "zh": "1980年代复古日系少女漫画五官骨相：精致微尖下巴、大而璀璨的星芒闪瞳（瞳内铺满细密白色星点与十字高光）、根根分明且眼尾上扬的羽状上下睫毛、双颊细腻的平行排线腮红、带锐利小白高光的微张亮泽小嘴。",
+      "en": "1980s Japanese shojo manga features with a tapered chin, huge luminous irises filled with tiny white stars and cross glints, individually inked feathery upper and lower lashes swept up at the corners, parallel hatched blush and parted glossy lips with a crisp white glint."
+    },
+    "meta": {
+      "medium": "graphic_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "text",
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "expression",
+        "outfit"
+      ]
+    },
+    "source": "v4.1 · #03",
+    "coverTitle": "80 年代黑胶米朵封面",
+    "raw": "1980年代复古日系 City Pop 黑胶唱片封面插画，融合细腻深棕黑 G 笔漫画墨线、复古胶印网点阴影（Halftone）与哑光做旧米白纸张颗粒质感。1:1 方形黑胶封套正面平铺满幅构图，外圈环绕低饱和彩色纸质边框与细黑内框线，左侧配有经典日版唱片纵排侧封带（Obi，含顶部圆形厂牌小徽、STEREO 与 33⅓ r.p.m. 标识、纵排日文排版区与底部条形码）。背景为柔和复古低饱和纯色底配稀疏网点，点缀手绘四角星芒、菱形与波浪小丝带，画面底部叠加粗白描边的复古手写斜体艺术大字。\n\n1980年代复古日系少女漫画五官骨相：精致微尖下巴、大而璀璨的星芒闪瞳（瞳内铺满细密白色星点与十字高光）、根根分明且眼尾上扬的羽状上下睫毛、双颊细腻的平行排线腮红、带锐利小白高光的微张亮泽小嘴。\n\n1980s vintage Japanese City Pop vinyl LP sleeve cover illustration with fine sepia-black G-pen manga ink linework, retro offset halftone dot shading, and matte aged cream paper grain. Flat front-facing full-bleed 1:1 square record jacket layout framed by a muted pastel outer margin and thin ink border, featuring a classic vertical Japanese obi strip on the left with circular label emblem, STEREO and 33⅓ r.p.m. markings, vertical Japanese typography layout, and bottom barcode. Muted pastel halftone backdrop accented with hand-drawn four-point stars, tiny diamonds, and squiggly ribbons, plus bold white-outlined cursive retro display lettering across the lower foreground. 1980s shojo manga facial styling with starry jewel eyes, feathery lashes, parallel hatched cheek blush, and glossy parted lips.\n\nNegative: 3D render, photorealism, modern glossy digital airbrushing, angled vinyl mockup, physical record disc, hand holding sleeve, drop shadow, neon cyberpunk",
+    "zone": "kit"
+  }
+]

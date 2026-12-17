@@ -1,0 +1,140 @@
+function redLines(ir, k) {
+  if (ir.guard) return "• " + ir.guard[k];
+  const en = k === "e",
+    t = (z, e) => (en ? e : z),
+    q = ir.quality;
+  const flat = ["pixel", "chibi", "flat_print", "sketch", "watercolor"].includes(ir.style.meta.medium);
+  const media = {
+    pixel: ["像素网格与阶梯轮廓", "pixel grid and stepped edges"],
+    chibi: ["简化比例与手绘轮廓", "simplified proportions and hand-drawn contours"],
+    flat_print: ["平面色块与印刷肌理", "flat shapes and print texture"],
+    watercolor: ["颜料层次与纸面质感", "pigment layers and paper texture"],
+    sketch: ["笔触方向与线条疏密", "stroke direction and line density"],
+    photo_hybrid: ["人物质感与现场曝光关系", "subject texture and scene exposure"],
+    semi_impasto: ["块面塑形与可见笔触", "painted planes and visible brushwork"],
+    cel: ["线稿节奏与分层明暗", "line rhythm and layered shading"],
+  };
+  const m = media[ir.style.meta.medium] || media.cel;
+  const avoid = ir.guardrails[k].slice(0, 3);
+  const undesired = [
+    [
+      /photographic background|photorealistic scenery|photorealistic rendering|photographic scenery|realistic hospital interiors/i,
+      "写实背景",
+      "photographic backgrounds",
+    ],
+    [
+      /glossy (?:rendering|airbrushing)|airbrush|plastic finish/i,
+      "光滑塑料质感",
+      "polished plastic surfaces",
+    ],
+    [/neon bloom|saturated neon|high saturation rainbow/i, "高饱和霓虹泛光", "saturated neon bloom"],
+    [/gore|realistic blood/i, "写实血腥细节", "graphic gore"],
+    [/overwhelming flare|excessive bloom|excessive hdr/i, "过强泛光", "excessive bloom"],
+    [/muddy colors/i, "浑浊色块", "muddy colors"],
+  ];
+  for (const [pattern, z, e] of undesired)
+    if (avoid.length < 2 && ir.negative.e.some((x) => pattern.test(x)) && !avoid.includes(t(z, e)))
+      avoid.push(t(z, e));
+  if (
+    !avoid.length &&
+    !flat &&
+    ir.style.meta.fidelityMode !== "strict_raw" &&
+    ir.negative.e.some((x) => /photorealistic character|3D character/i.test(x))
+  )
+    avoid.push(t("人物真人化", "live-action characters"));
+  const rules = [
+    t("保留" + m[0], "Retain the " + m[1]) +
+      (avoid.length ? t("，避免", " and avoid ") + avoid.join(en ? ", " : "、") : ""),
+  ];
+  if (ir.constraints.wordless)
+    rules.push(
+      t(
+        "单一主体，无分身、倒影、拟人装饰或文字",
+        "One subject only, without copies, reflections, personified motifs or lettering",
+      ),
+    );
+  else if (q[3] || ir.anti)
+    rules.push(
+      t(
+        "发型、瞳色和标志配饰与各自身份一致",
+        "Keep each hairstyle, eye color and signature accessory distinct",
+      ),
+    );
+  if (q[0] || ir.anti || q[1] || q[2]) {
+    const geometry = [];
+    if (q[0] || ir.anti)
+      geometry.push(
+        ir.style.meta.fidelityMode === "strict_raw"
+          ? t("手脚结构与关节自然", "Keep hands, feet and joints natural")
+          : t("肢体与手部姿态松弛协调，无多余肢体", "Natural, relaxed limbs and hands, no extra limbs"),
+      );
+    if (q[1] && !ir.exempt.includes("perspective"))
+      geometry.push(t("落点与投影一致", "ground contact and shadows aligned"));
+    if (q[2] && ir.prop) geometry.push(t("握持与遮挡可信", "believable grip and occlusion"));
+    if (geometry.length) rules.push(geometry.join(en ? ", " : "，"));
+  }
+  const edits = [];
+  if (q[4] && ir.hasCharRef && ir.roles.length > 1)
+    edits.push(t("各角色参考图分别对应本人", "Use each reference for its own subject"));
+  if (q[5]) edits.push(t("维持原曝光与色温", "Preserve exposure and color temperature"));
+  if (q[6]) edits.push(t("仅修改指定区域", "Edit only the specified area"));
+  if (edits.length) rules.push(edits.join(en ? ", " : "，"));
+  if (rules.length < 2)
+    rules.push(t("主体轮廓清晰，保持角色辨识度", "Keep the subject silhouette recognizable"));
+  rules.push(t("无水印、签名或未指定文字", "Omit watermarks, signatures and unspecified lettering"));
+  return rules.map((x) => "• " + x + (en ? "." : "。")).join("\n");
+}
+function compileGPT(ir, lang = "zh") {
+  const en = lang === "en",
+    k = en ? "e" : "z",
+    t = (z, e) => (en ? e : z);
+  if (ir.blocked) return { positive: blockNotice[k], negative: "" };
+  const parts = [],
+    section = (zh, e, content) => parts.push(t("【" + zh + "】", "[" + e + "]") + "\n" + content);
+  if (ir.antiCarryover)
+    parts.push(
+      t(
+        "本次独立创作，忽略上轮画面与设定，仅依据本条提示绘制。",
+        "Create a new image from this prompt alone, ignoring earlier scenes and settings.",
+      ),
+    );
+  const core = readCore(ir, lang),
+    detail = ir.style.visual.map((x) => x[k]).filter((x) => x && !core.includes(x));
+  section(
+    "画风与视觉语言",
+    "Style and visual language",
+    [core, [...new Set(detail)].join(en ? "; " : "；")].filter(Boolean).join("\n"),
+  );
+  const subject = [];
+  if (ir.style.facialOverride)
+    subject.push(...[reference41(ir, k), ir.style.facialOverride[k]].filter(Boolean));
+  else if (ir.hasCharRef)
+    subject.push(
+      ir.constraints.sheet
+        ? t(
+            "参考图仅用于锁定角色外貌特征，各视图沿用上方画风。",
+            "Use the reference for appearance only, with the same style in every view.",
+          )
+        : t(
+            "参考图仅用于锁定角色外貌特征，请绘制单张独立插画（非三视图），所有线条、上色与光影严格服从上方画风。",
+            "Use the reference only for character appearance. Draw one standalone illustration, not a turnaround, with linework, color and light in the style above.",
+          ),
+    );
+  subject.push(...traitText42(ir, k));
+  const g = ir.style.meta.fidelityMode === "strict_raw" ? null : ir.craftGuards;
+  const sep = en ? "; " : "；";
+  subject.push([castText(ir, k), g?.hair?.[k]].filter(Boolean).join(sep));
+  if (ir.subject) subject.push(...ir.subject.map((x) => x[k]));
+  section("主体与穿搭", "Subject and clothing", subject.join("\n"));
+  section(
+    "场景、动作与镜头",
+    "Scene, action and framing",
+    [ir.ratio, ...sceneParts(ir, k), g?.hand?.[k], g?.sleeveHint?.[k]]
+      .filter((x) => x != null)
+      .join(sep),
+  );
+  section("光影与色温控制", "Lighting and color temperature", combine(ir.lighting, "；", "; ")[k]);
+  section("画风红线", "Visual constraints", redLines(ir, k));
+  if (ir.extra) section("最高优先级额外要求", "Highest-priority user requirements", ir.extra);
+  return { positive: parts.join("\n\n"), negative: ir.negative[k].join(", ") };
+}

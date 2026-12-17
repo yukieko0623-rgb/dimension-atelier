@@ -1,0 +1,78 @@
+[
+  {
+    "id": "prismCleanPortrait",
+    "name": "虹彩高光·清透近摄",
+    "en": "Prismatic Clean Anime Portrait",
+    "category": "精致肖像",
+    "z": "清透日系二维动漫肖像，纤细有色线稿，精致硬边赛璐璐与局部半厚涂，柔和肤色和细密竖线腮红；虹彩只集中于发束折光、虹膜和轮廓边缘，使用奶油黄、珊瑚粉、青蓝或淡紫的局部反射色，亮暗边界干净。简洁粉彩背景，视线和面部表情为焦点，服装褶皱使用概括色块。保留角色原有发型、瞳色、瞳孔结构与标志饰品，特殊瞳孔符号及幻想附件仅在选中时使用。",
+    "e": "Clean luminous Japanese 2D anime portrait, fine colored contours, refined hard-edged cel shading and selective painterly accents, soft skin and delicate vertical blush. Confine prismatic reflections to hair ribbons of light, iris and rim; cream yellow, coral, cyan or lavender local reflections, clean light-shadow boundaries. Minimal pastel background, expressive eyes, simplified garment folds. Preserve signature hairstyle, original iris hue and structure and accessories; fantasy accessories and eye symbols only if explicitly selected.",
+    "neg": "heavy bloom, rainbow wash, photorealistic character, 3D, obscured eyes, altered hair or iris color, copied watermark",
+    "ratio": "2:3",
+    "source": "v2.19 九图视觉倒推",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "pastelPrintPortrait",
+    "name": "杏桃纸色·复古少女肖像",
+    "en": "Peach Pastel Print Portrait",
+    "category": "精致肖像",
+    "z": "复古日系少女漫画头像，细暖赭线稿、低饱和杏桃与珊瑚色块、灰青或淡紫背景，平涂和少量简洁硬边阴影，温暖肤色、细腮红、轻微纸面颗粒及旧印刷感；圆眼镜、小花、星星及毛边纸框仅按选项出现。构图以单人侧肩回望或半身肖像为主。保留原创角色原有发型、瞳色和标志配饰。",
+    "e": "Retro shojo anime portrait, fine warm ochre outlines, muted apricot and coral blocks, dusty aqua or lavender background, flat coloring with minimal hard-edged shadows, warm skin, fine blush, subtle paper grain and vintage print feel. Round glasses, flowers, stars and deckled border only when selected. Shoulder turn or bust portrait. Preserve character identity, hairstyle, iris hue and signature accessories.",
+    "neg": "plastic glossy skin, heavy shading, neon bloom, photorealism, 3D, copied signature",
+    "ratio": "2:3",
+    "source": "v2.19 九图视觉倒推",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "mutedBotanicalPortrait",
+    "name": "雾蓝白花·静谧植物肖像",
+    "en": "Muted Botanical Anime Portrait",
+    "category": "精致肖像",
+    "z": "低饱和日系植物肖像，纤细深灰墨线，花瓣以清晰连续的轮廓或简化色块表现，极少平涂阴影，雾蓝、灰绿、奶白、炭灰为环境色；面部克制、自然竖线腮红，大片安静留白或花丛层叠框景。可选轻微红青线缘偏移，不强制。花朵与角色轮廓交叠但不遮住重要身份特征，保留角色固有发色、瞳色、发型与标志配件，花种、服装、光影、背景独立选择。",
+    "e": "Muted Japanese botanical anime portrait, fine dark-gray ink lines, clear continuous petal contours or simplified flat shapes, minimal cel shadows; dusty blue, sage, ivory and charcoal environmental palette. Restrained expression and fine linear blush, generous quiet space or layered floral framing. Optional subtle red-cyan edge misregistration. Flowers overlap the silhouette without hiding signature features; keep original hair and iris hue, hairstyle and accessories. Independently selectable flower species, outfit, lighting and background.",
+    "neg": "photorealistic flowers, heavy impasto, glossy 3D, oversaturated neon, excessive petals obscuring face, copied watermark",
+    "ratio": "1:1",
+    "source": "v2.19 九图视觉倒推",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

@@ -1,0 +1,281 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { Script } from "node:vm";
+
+export const root = fileURLToPath(new URL("../", import.meta.url));
+export const at = (name) => path.join(root, name);
+export const read = (name) => fs.readFileSync(at(name), "utf8");
+// Decode string dictionaries one token at a time, including across UTF-8 chunk boundaries.
+function* localeTokens(file) {
+  const fd = fs.openSync(file, "r");
+  const chunk = Buffer.alloc(4096);
+  const decoder = new TextDecoder("utf-8", { fatal: true });
+  let pending = "";
+  try {
+    for (;;) {
+      const n = fs.readSync(fd, chunk, 0, chunk.length);
+      pending += decoder.decode(chunk.subarray(0, n), { stream: n !== 0 });
+      const token = /\s*([{}:,]|"(?:[^"\\]|\\.)*")/y;
+      let start = 0, match;
+      while ((match = token.exec(pending))) {
+        yield match[1];
+        start = token.lastIndex;
+      }
+      pending = pending.slice(start);
+      if (!n) break;
+    }
+    if (pending.trim()) throw Error("Invalid locale token in " + file);
+  } finally {
+    fs.closeSync(fd);
+  }
+}
+
+function readLocale(file, inspect) {
+  const tokens = localeTokens(file);
+  const next = () => tokens.next().value;
+  function object() {
+    const result = Object.create(null);
+    let key = next();
+    if (key === "}") return result;
+    for (;;) {
+      if (!key?.startsWith('"') || next() !== ":") throw Error("Invalid locale key in " + file);
+      const name = JSON.parse(key);
+      if (Object.hasOwn(result, name)) throw Error("Duplicate locale key " + name);
+      const value = next();
+      if (value === "{") result[name] = object();
+      else {
+        if (!value?.startsWith('"')) throw Error("Invalid locale label " + name);
+        result[name] = JSON.parse(value);
+      }
+      inspect?.(name, typeof result[name] === "string" ? result[name] : "");
+      const end = next();
+      if (end === "}") return result;
+      if (end !== ",") throw Error("Invalid locale separator in " + file);
+      key = next();
+    }
+  }
+  try {
+    if (next() !== "{") throw Error("Expected locale map in " + file);
+    const labels = object();
+    if (next() !== undefined) throw Error("Trailing data in " + file);
+    return labels;
+  } finally {
+    tokens.return();
+  }
+}
+
+export const json = (name, inspect) => name.startsWith("src/i18n/")
+  ? readLocale(at(name), inspect)
+  : JSON.parse(read(name), inspect);
+export function write(name, body) {
+  fs.mkdirSync(path.dirname(at(name)), { recursive: true });
+  fs.writeFileSync(at(name), body);
+}
+export const indexFile = "src/data/assets.json";
+export function catalog() {
+  const order = json("src/data/order.json");
+  const styles = fs
+    .readdirSync(at("src/data/styles"))
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .flatMap((f) => json("src/data/styles/" + f));
+  const ids = new Set();
+  for (const st of styles) {
+    if (
+      typeof st.id !== "string" ||
+      !/^[\w-]+$/.test(st.id) ||
+      Object.hasOwn(Object.prototype, st.id) ||
+      ids.has(st.id) ||
+      !st.name ||
+      !st.category ||
+      !["kit", "director"].includes(st.zone)
+    )
+      throw Error("检查画风 ID、名称、分类或分区 " + st.id);
+    ids.add(st.id);
+  }
+  if (new Set(order).size !== order.length || order.some((id) => !ids.has(id)))
+    throw Error("显示顺序存在重复或未知画风");
+  const rank = (id) => (order.includes(id) ? order.indexOf(id) : order.length);
+  return styles.sort((a, b) => rank(a.id) - rank(b.id));
+}
+export function report(styles, assets) {
+  const seen = new Set(assets.gallery.map((g) => g.style));
+  const missing = styles.filter((s) => !assets.covers[s.id] || !seen.has(s.id));
+  const count = (f) => styles.filter(f).length;
+  return [
+    "# 待补实测生成图清单",
+    "",
+    "由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。",
+    "",
+    "共 " +
+      styles.length +
+      " 套，封面与例图均已覆盖 " +
+      (styles.length - missing.length) +
+      " 套，待补 " +
+      missing.length +
+      " 套。",
+    "已有封面 " +
+      count((s) => assets.covers[s.id]) +
+      " 套，缺封面 " +
+      count((s) => !assets.covers[s.id]) +
+      " 套。已有例图 " +
+      count((s) => seen.has(s.id)) +
+      " 套，缺例图 " +
+      count((s) => !seen.has(s.id)) +
+      " 套。",
+    "",
+    "| ID | 名称 | 分类 | 分区 | 待补 |",
+    "|---|---|---|---|---|",
+    ...missing
+      .map((s) =>
+        [
+          s.id,
+          s.name,
+          s.category,
+          s.zone === "kit" ? "精装版式区" : "自由导演区",
+          [!assets.covers[s.id] && "封面", !seen.has(s.id) && "例图"].filter(Boolean).join("、"),
+        ]
+          .map((x) => x.replaceAll("|", "\\|"))
+          .join(" | "),
+      )
+      .map((x) => "| " + x + " |"),
+    "",
+  ].join("\n");
+}
+export function verify(styles, assets, official) {
+  const ids = new Set(styles.map((s) => s.id)),
+    used = new Set(),
+    galleryIds = new Set();
+  function check(file, group) {
+    if (!new RegExp("^assets/" + group + "/[A-Za-z0-9_-]+\\.webp$").test(file))
+      throw Error("无效路径 " + file);
+    if (!fs.lstatSync(at(file)).isFile()) throw Error(file);
+    const b = fs.readFileSync(at(file));
+    if (
+      b.toString("ascii", 0, 4) !== "RIFF" ||
+      b.toString("ascii", 8, 12) !== "WEBP" ||
+      b.readUInt32LE(4) + 8 !== b.length
+    )
+      throw Error(file);
+    used.add(file);
+  }
+  for (const [id, file] of Object.entries(assets.covers)) {
+    if (!ids.has(id) || file !== "assets/covers/" + id + ".webp") throw Error(id);
+    check(file, "covers");
+  }
+  for (const g of assets.gallery) {
+    if (
+      !ids.has(g.style) ||
+      !g.id ||
+      galleryIds.has(g.id) ||
+      !g.file.startsWith("assets/gallery/" + g.style + "_") ||
+      !g.kind ||
+      /参考|未确认/.test(g.kind)
+    )
+      throw Error("例图未通过检查 " + g.id);
+    check(g.file, "gallery");
+    galleryIds.add(g.id);
+  }
+  const roster = new Set(official.map((r) => r.id));
+  if (roster.size !== official.length || !roster.has("customrole"))
+    throw Error("角色 ID 重复或缺少自定义角色");
+  for (const r of official) {
+    if (r.id === "customrole" && !r.img) continue;
+    if (r.img !== "assets/roles/" + r.id + ".webp" || r.references30?.sheet !== r.img)
+      throw Error("请检查角色头像及三视图 " + r.id);
+    check(r.img, "roles");
+  }
+  return used;
+}
+export function build(offline) {
+  const styles = catalog(),
+    assets = json(indexFile),
+    official = json("src/data/roles.official.json");
+  const used = verify(styles, assets, official);
+  // Reuse identical gallery bytes for covers in the single-file release.
+  const paths = {},
+    aliases = {},
+    first = new Map();
+  for (const file of used) {
+    if (!offline) {
+      paths[file] = file;
+      continue;
+    }
+    const value = "data:image/webp;base64," + fs.readFileSync(at(file)).toString("base64");
+    if (first.has(value)) aliases[file] = first.get(value);
+    else {
+      first.set(value, file);
+      paths[file] = value;
+    }
+  }
+  const data = {
+    styles,
+    assets,
+    official,
+    paths,
+    aliases,
+    repository: "https://github.com/yukieko0623-rgb/dimension-atelier",
+    notes: json("src/data/analysis.json"),
+    compat: json("src/data/compatibility.json"),
+    pools: json("src/data/pools.json"),
+  };
+  const locales = {};
+  for(const lang of ["zh-CN","zh-TW","en","ja","ko"]){
+    locales[lang]={};
+    for (const group of ["ui","catalog"]) {
+      if(lang==="zh-CN"&&group==="catalog")continue;
+      const file="i18n/"+group+"/"+lang+".json";
+      const pack=json("src/"+file);
+      if(offline) locales[lang][group]=pack;
+      else write("dist/web/"+file,JSON.stringify(pack));
+    }
+  }
+  if(offline)data.locales=locales;
+  const code = json("src/scripts.json")
+    .map((name) => read("src/" + name + ".js"))
+    .join("\n;\n") + "\n;window.atelierReady = AtelierI18n.start();";
+  new Script(code);
+  const directors = ["d05-data", "rq10-data", "rq10c-data"]
+    .map((id) => {
+      const d = json("src/data/directors/" + id + ".json");
+      return (
+        '<script type="application/json" id="' +
+        id +
+        '">' +
+        JSON.stringify(d).replaceAll("<", "\\u003c") +
+        "</script>"
+      );
+    })
+    .join("\n");
+  const js = "const ATELIER=" + JSON.stringify(data) + ";\n" + code;
+  const css = read("src/styles.css");
+  let html = read("src/index.html").replace(
+    '<script src="app.js"></script>',
+    () =>
+      directors +
+      "\n" +
+      (offline
+        ? "<script>" + js.replace(/<\/script/gi, "<\\/script") + "</script>"
+        : '<script src="app.js"></script>'),
+  );
+  if (offline) {
+    html = html.replace(
+      /<link rel="stylesheet" href="styles.css"\s*\/?>/,
+      () => "<style>" + css + "</style>",
+    );
+    write("dist/Atelier_Public.html", html);
+  } else {
+    for (const name of ["LICENSE", "LICENSE-DATA.md", "OC_RIGHTS.md", "README.md"])
+      if (fs.existsSync(at(name))) write("dist/web/" + name, read(name));
+    for (const file of used) write("dist/web/" + file, fs.readFileSync(at(file)));
+    write("dist/web/styles.css", css);
+    write("dist/web/app.js", js);
+    write("dist/web/index.html", html);
+  }
+  console.log(
+    offline ? "dist/Atelier_Public.html" : "dist/web",
+    styles.length + " 套画风",
+    used.size + " 个素材文件",
+  );
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "chapelStory220",
+    "name": "圣堂绘本·讲坛Q版",
+    "en": "Storybook Chapel Chibi Anime",
+    "category": "萌系绘本与Q版插画",
+    "z": "圆润简化萌系形体、清晰粗细变化轮廓、明快限定色、硬边平涂和几何建筑形状，绘本式叙事与清晰动作剪影；教堂、星月、彩窗仅按场景选择，不强制宗教题材。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Rounded cute stylized forms, clean variable-width contours, bright limited palette, crisp flat cel shading, geometric architecture and readable action silhouettes, picture-book storytelling; chapel motifs only when selected. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "photorealism, heavy rendering, muddy colors, complex texture, distorted limbs, copied signature, copied watermark",
+    "ratio": "3:4",
+    "source": "v2.20 · 090 · 文字研究图视觉倒推",
+    "raw": "圆润简化萌系形体、清晰粗细变化轮廓、明快限定色、硬边平涂和几何建筑形状，绘本式叙事与清晰动作剪影；教堂、星月、彩窗仅按场景选择，不强制宗教题材。\n\nRounded cute stylized forms, clean variable-width contours, bright limited palette, crisp flat cel shading, geometric architecture and readable action silhouettes, picture-book storytelling; chapel motifs only when selected.\nNegative: photorealism, heavy rendering, muddy colors, complex texture, distorted limbs",
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

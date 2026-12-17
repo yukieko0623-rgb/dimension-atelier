@@ -1,0 +1,193 @@
+[
+  {
+    "id": "orbitalDivinity221",
+    "name": "星穹临界·轨道神性",
+    "en": "Orbital Divinity",
+    "category": "电影绘景与复古叙事",
+    "z": "精细日系二维电影插画；纤细轮廓与发丝线条，硬边赛璐璐明暗结合局部半厚涂和锐利反射亮面。深空蓝黑、冷灰、银白为基底，地球蓝、琥珀城市夜光与角色代表色局部点缀。强方向性轮廓光、暗部保留层次，金属与玻璃呈锐利小面积反光，漂浮粒子有前后景景深。以巨大行星弧面、轨道机械及空间纵深表现宏观尺度；人物仍为二维动漫而非写实或3D。允许原创轨道环境或抽象宇宙构图，光环、巨像尺度及特效按选项。宁静、遥远、神圣；不复制参考角色。",
+    "e": "Refined Japanese 2D cinematic anime; fine contours and hair strands, hard-edged cel shadows blended with selective painterly rendering and sharp specular highlights. Deep space blue-black, cool gray and silver-white, with planetary blue, amber city lights and restrained signature character colors. Directional rim light, readable dark tones, small sharp metal and glass reflections, layered floating particles with depth. Planetary curvature, orbital machinery and deep perspective express cosmic scale. Keep characters illustrated, not photographic or 3D. Invent orbital environments or abstract cosmic layouts; halo, colossal scale and effects are optional. Quiet, distant, sacred; never copy the reference character.",
+    "neg": "generic starfield, cheap sci-fi HUD, neon cyberpunk street, glossy 3D character, flat space, incoherent machinery, excessive bloom, watermark, signature",
+    "ratio": "16:9",
+    "source": "v2.22 文字研究图视觉归纳",
+    "raw": "精细日系二维电影插画；纤细轮廓与发丝线条，硬边赛璐璐明暗结合局部半厚涂和锐利反射亮面。深空蓝黑、冷灰、银白为基底，地球蓝、琥珀城市夜光与角色代表色局部点缀。强方向性轮廓光、暗部保留层次，金属与玻璃呈锐利小面积反光，漂浮粒子有前后景景深。以巨大行星弧面、轨道机械及空间纵深表现宏观尺度；人物仍为二维动漫而非写实或3D。允许原创轨道环境或抽象宇宙构图，光环、巨像尺度及特效按选项。宁静、遥远、神圣；不复制参考角色。\n\nRefined Japanese 2D cinematic anime; fine contours and hair strands, hard-edged cel shadows blended with selective painterly rendering and sharp specular highlights. Deep space blue-black, cool gray and silver-white, with planetary blue, amber city lights and restrained signature character colors. Directional rim light, readable dark tones, small sharp metal and glass reflections, layered floating particles with depth. Planetary curvature, orbital machinery and deep perspective express cosmic scale. Keep characters illustrated, not photographic or 3D. Invent orbital environments or abstract cosmic layouts; halo, colossal scale and effects are optional. Quiet, distant, sacred; never copy the reference character.\nNegative: generic starfield, cheap sci-fi HUD, neon cyberpunk street, glossy 3D character, flat space, incoherent machinery, excessive bloom, watermark, signature",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "poeticVista221",
+    "name": "空屿风景·诗性远望",
+    "en": "Poetic Vista",
+    "category": "电影绘景与复古叙事",
+    "z": "细腻日系二维人物与具象电影绘景一体化；细软暗色线、局部消失边缘、硬边明暗结合柔和空气透视。灰蓝天空、橄榄草绿、麦金、暖白和低饱和自然色；侧逆光形成衣褶亮面和草穗碎光，远景因空气散射降低反差，水面反射遵守光源。自然风向使发丝、草叶、飘带同步；晴雨分支用湿地反射、半透伞面和斜雨取代草穗。前景植物或物体、中景人物、远景地平线或街道层次；克制的光学闪点，人物不必占满画面。诗性、通透、静谧，服装与具体景物均按选择。",
+    "e": "Fine Japanese 2D anime integrated with representational cinematic painted scenery; delicate dark contours, lost edges, hard-edged shading with soft atmospheric perspective. Slate sky blue, olive green, wheat gold, warm ivory and muted natural hues. Side/backlight creates luminous fabric folds and broken seedhead highlights; distant contrasts diminish with haze; water reflections obey light direction. Coordinate wind in hair, plants and ribbons; rainy branch uses wet reflections, translucent umbrellas and slanted rain instead of grass. Foreground plants or objects, middle-ground character, distant horizon or street depth; restrained optical glints. Lyrical, transparent, quiet; wardrobe and specific subjects follow choices.",
+    "neg": "oversaturated candy colors, studio portrait on empty backdrop, excessive bloom, fake bokeh covering face, inconsistent wind, 3D character, watermark",
+    "ratio": "16:9",
+    "source": "v2.22 文字研究图视觉归纳",
+    "raw": "细腻日系二维人物与具象电影绘景一体化；细软暗色线、局部消失边缘、硬边明暗结合柔和空气透视。灰蓝天空、橄榄草绿、麦金、暖白和低饱和自然色；侧逆光形成衣褶亮面和草穗碎光，远景因空气散射降低反差，水面反射遵守光源。自然风向使发丝、草叶、飘带同步；晴雨分支用湿地反射、半透伞面和斜雨取代草穗。前景植物或物体、中景人物、远景地平线或街道层次；克制的光学闪点，人物不必占满画面。诗性、通透、静谧，服装与具体景物均按选择。\n\nFine Japanese 2D anime integrated with representational cinematic painted scenery; delicate dark contours, lost edges, hard-edged shading with soft atmospheric perspective. Slate sky blue, olive green, wheat gold, warm ivory and muted natural hues. Side/backlight creates luminous fabric folds and broken seedhead highlights; distant contrasts diminish with haze; water reflections obey light direction. Coordinate wind in hair, plants and ribbons; rainy branch uses wet reflections, translucent umbrellas and slanted rain instead of grass. Foreground plants or objects, middle-ground character, distant horizon or street depth; restrained optical glints. Lyrical, transparent, quiet; wardrobe and specific subjects follow choices.\nNegative: oversaturated candy colors, studio portrait on empty backdrop, excessive bloom, fake bokeh covering face, inconsistent wind, 3D character, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "quietArchitecture221",
+    "name": "建筑切片·静观生活",
+    "en": "Quiet Architectural Slice",
+    "category": "电影绘景与复古叙事",
+    "z": "环境叙事型日系二维插画：人物用纤细轮廓和克制赛璐璐，建筑以准确透视、硬边体块及局部半厚涂表现。玻璃青、深绿、蓝灰、混凝土灰、木暖色与奶白斑驳日光。建筑网格、柱梁、玻璃幕墙形成画框，远摄观察或正视立面；玻璃反射和室内透射分层可读，树影落在实际承接表面，室内外色温与曝光有差异。人物相对较小但可识别，室内家具和物件有使用逻辑，保留空间叙事。画面安静克制，不变成照片拼贴或近脸自拍。",
+    "e": "Environmental Japanese 2D anime illustration: fine contours and restrained cel shading for characters, accurate architectural perspective, hard-edged planes and selective painterly rendering. Glass teal, deep foliage green, slate blue, concrete gray, warm wood and dappled ivory sunlight. Structural grids, columns and glazing act as frames; distant observation or frontal facade. Readable layered glass reflection and transmission, tree shadows fall on actual surfaces, interior and exterior have distinct exposure and color temperature. Character may be small but recognizable; furnishings imply real use. Quiet and restrained, not photographic collage or close selfie.",
+    "neg": "confused perspective, impossible glass reflection, giant portrait obscuring architecture, empty interior, photographic composite, 3D anime face, watermark",
+    "ratio": "16:9",
+    "source": "v2.22 文字研究图视觉归纳",
+    "raw": "环境叙事型日系二维插画：人物用纤细轮廓和克制赛璐璐，建筑以准确透视、硬边体块及局部半厚涂表现。玻璃青、深绿、蓝灰、混凝土灰、木暖色与奶白斑驳日光。建筑网格、柱梁、玻璃幕墙形成画框，远摄观察或正视立面；玻璃反射和室内透射分层可读，树影落在实际承接表面，室内外色温与曝光有差异。人物相对较小但可识别，室内家具和物件有使用逻辑，保留空间叙事。画面安静克制，不变成照片拼贴或近脸自拍。\n\nEnvironmental Japanese 2D anime illustration: fine contours and restrained cel shading for characters, accurate architectural perspective, hard-edged planes and selective painterly rendering. Glass teal, deep foliage green, slate blue, concrete gray, warm wood and dappled ivory sunlight. Structural grids, columns and glazing act as frames; distant observation or frontal facade. Readable layered glass reflection and transmission, tree shadows fall on actual surfaces, interior and exterior have distinct exposure and color temperature. Character may be small but recognizable; furnishings imply real use. Quiet and restrained, not photographic collage or close selfie.\nNegative: confused perspective, impossible glass reflection, giant portrait obscuring architecture, empty interior, photographic composite, 3D anime face, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "personalInterior221",
+    "name": "私宅美学·栖居编年",
+    "en": "Personal Interior Chronicle",
+    "category": "电影绘景与复古叙事",
+    "z": "精细日系二维生活方式插画，人物五官清晰细线、发丝多层细线与色块，服装褶皱以硬边赛璐璐和局部半厚涂反光表现；环境具象绘画化，木纹、纸张、陶瓷、金属、织物各有材质。深木棕、墨绿、砖红、橙金和深青冷影形成浓郁冷暖关系，斜射阳光与树叶投影沿桌面、墙面和衣物连续变化。收藏品丰富而有秩序，留出可用空间，角色与桌案、茶具或音乐器材自然互动；中近景或广角环境叙事。可有少量彩色反射，不强制拼贴服装或某件物品。",
+    "e": "Refined Japanese 2D lifestyle illustration; clear fine facial contours, layered hair strands and color masses, hard cel-shaped folds and selective painterly reflections. Cohesively painted interior with distinct wood grain, paper, ceramic, metal and fabric. Dark wood brown, forest green, brick red, amber and cool teal shadows create rich warm-cool contrast; angled sunshine and leaf shadows continue coherently across furniture, walls and clothes. Ordered collections with usable space, natural interaction with desk, tea set or music equipment; medium-close or wide environmental framing. Optional colored reflections, no mandatory collage outfit or object.",
+    "neg": "generic influencer room, incoherent clutter, empty backdrop, flat plastic texture, photorealistic character, excessive colored glare, watermark",
+    "ratio": "16:9",
+    "source": "v2.22 文字研究图视觉归纳",
+    "raw": "精细日系二维生活方式插画，人物五官清晰细线、发丝多层细线与色块，服装褶皱以硬边赛璐璐和局部半厚涂反光表现；环境具象绘画化，木纹、纸张、陶瓷、金属、织物各有材质。深木棕、墨绿、砖红、橙金和深青冷影形成浓郁冷暖关系，斜射阳光与树叶投影沿桌面、墙面和衣物连续变化。收藏品丰富而有秩序，留出可用空间，角色与桌案、茶具或音乐器材自然互动；中近景或广角环境叙事。可有少量彩色反射，不强制拼贴服装或某件物品。\n\nRefined Japanese 2D lifestyle illustration; clear fine facial contours, layered hair strands and color masses, hard cel-shaped folds and selective painterly reflections. Cohesively painted interior with distinct wood grain, paper, ceramic, metal and fabric. Dark wood brown, forest green, brick red, amber and cool teal shadows create rich warm-cool contrast; angled sunshine and leaf shadows continue coherently across furniture, walls and clothes. Ordered collections with usable space, natural interaction with desk, tea set or music equipment; medium-close or wide environmental framing. Optional colored reflections, no mandatory collage outfit or object.\nNegative: generic influencer room, incoherent clutter, empty backdrop, flat plastic texture, photorealistic character, excessive colored glare, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "retroPhonePop221",
+    "name": "电话糖霓·复古流行插画",
+    "en": "Retro Phone Pop",
+    "category": "电影绘景与复古叙事",
+    "z": "高完成度二维日系复古流行商业插画；清晰深色外轮廓、细内部线、利落发束和明亮眼睛，平涂赛璐璐结合少量硬边阴影和简洁弧形亮斑。红橙、薄荷绿、奶油白、湖蓝、玫粉与黑白几何按分支组合，适度复古低明度暗色稳定高纯度点色。塑料电话和座椅用清楚的镜面亮斑，镀铬件、玻璃、纸海报和瓷砖以几何边缘表现。正面或轻广角，角色与电话等复古通讯物形成明确互动，背景陈设完整、有广告插画式节奏；美式五六十年代餐吧与九十年代杂货房为不同分支，不混成一个时代。俏皮而略带冷淡，非照片、非3D。电话为家族标志但开放模式可创新相关通讯题材。",
+    "e": "Highly finished Japanese 2D retro commercial pop illustration; clear dark contours, thin interior lines, crisp hair masses and bright eyes, flat cel colors with selective hard-edged shadows and clean curved highlights. Branch-specific combinations of vermilion, orange, mint, ivory, lake blue, rose pink and black-white geometry, anchored by muted dark tones. Distinct specular shapes on plastic phones and seats, geometric edges for chrome, glass, paper posters and tile. Frontal or mild wide-angle framing; visible interaction with a telephone or retro communication device, complete designed setting with advertising rhythm. Separate 1950s–60s American diner and 1990s stationery-room moods instead of conflating eras. Playful, slightly aloof, never photo or 3D. Telephone is a motif; open mode may invent related communication ideas.",
+    "neg": "photorealism, 3D, muddy gray palette, indistinct contours, empty background, impossible handset grip, tangled cords, garbled prominent text, watermark",
+    "ratio": "16:9",
+    "source": "v2.22 文字研究图视觉归纳",
+    "raw": "高完成度二维日系复古流行商业插画；清晰深色外轮廓、细内部线、利落发束和明亮眼睛，平涂赛璐璐结合少量硬边阴影和简洁弧形亮斑。红橙、薄荷绿、奶油白、湖蓝、玫粉与黑白几何按分支组合，适度复古低明度暗色稳定高纯度点色。塑料电话和座椅用清楚的镜面亮斑，镀铬件、玻璃、纸海报和瓷砖以几何边缘表现。正面或轻广角，角色与电话等复古通讯物形成明确互动，背景陈设完整、有广告插画式节奏；美式五六十年代餐吧与九十年代杂货房为不同分支，不混成一个时代。俏皮而略带冷淡，非照片、非3D。电话为家族标志但开放模式可创新相关通讯题材。\n\nHighly finished Japanese 2D retro commercial pop illustration; clear dark contours, thin interior lines, crisp hair masses and bright eyes, flat cel colors with selective hard-edged shadows and clean curved highlights. Branch-specific combinations of vermilion, orange, mint, ivory, lake blue, rose pink and black-white geometry, anchored by muted dark tones. Distinct specular shapes on plastic phones and seats, geometric edges for chrome, glass, paper posters and tile. Frontal or mild wide-angle framing; visible interaction with a telephone or retro communication device, complete designed setting with advertising rhythm. Separate 1950s–60s American diner and 1990s stationery-room moods instead of conflating eras. Playful, slightly aloof, never photo or 3D. Telephone is a motif; open mode may invent related communication ideas.\nNegative: photorealism, 3D, muddy gray palette, indistinct contours, empty background, impossible handset grip, tangled cords, garbled prominent text, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "amberSoft223",
+    "name": "暮光蜜色·柔光映画",
+    "en": "Amber Softlight Anime",
+    "ratio": "2:3",
+    "category": "电影绘景与复古叙事",
+    "z": "精致日系二维近摄，流畅深褐细线和轻重变化，柔和脸型、精细睫毛、通透虹膜、克制高光和自然红晕。精细赛璐璐结合局部柔和过渡，清晰发束明暗与片状高光、衣物褶皱及丝缎反光；暖光与低饱和冷影、自然反射光、纤细轮廓光。半写实绘画环境、准确透视、摄影式景深与柔和散景，中近景优先而非强制。宁静浪漫生活瞬间。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。",
+    "e": "Refined Japanese 2D anime portrait, delicate flowing dark-brown or color-coordinated outlines and subtle line weight, soft facial shapes, fine lashes, translucent irises, restrained highlights and natural blush. Precise cel shading with selective soft transitions, coherent hair masses, irregular highlights, fabric folds and satin reflections. Warm directional light against muted cool shadows, reflected illumination and delicate rim lighting. Semi-realistic painted environment, coherent perspective, photographic depth of field and gentle bokeh; intimate medium-close framing optional. Calm nostalgic everyday mood. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.",
+    "neg": "photorealistic character, photo collage, CGI, plastic gloss, coarse outlines, excessive flare, distorted anatomy, watermark, signature, social media UI",
+    "source": "v2.23 参考归纳预览",
+    "raw": "精致日系二维近摄，流畅深褐细线和轻重变化，柔和脸型、精细睫毛、通透虹膜、克制高光和自然红晕。精细赛璐璐结合局部柔和过渡，清晰发束明暗与片状高光、衣物褶皱及丝缎反光；暖光与低饱和冷影、自然反射光、纤细轮廓光。半写实绘画环境、准确透视、摄影式景深与柔和散景，中近景优先而非强制。宁静浪漫生活瞬间。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nRefined Japanese 2D anime portrait, delicate flowing dark-brown or color-coordinated outlines and subtle line weight, soft facial shapes, fine lashes, translucent irises, restrained highlights and natural blush. Precise cel shading with selective soft transitions, coherent hair masses, irregular highlights, fabric folds and satin reflections. Warm directional light against muted cool shadows, reflected illumination and delicate rim lighting. Semi-realistic painted environment, coherent perspective, photographic depth of field and gentle bokeh; intimate medium-close framing optional. Calm nostalgic everyday mood. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: photorealistic character, photo collage, CGI, plastic gloss, coarse outlines, excessive flare, distorted anatomy, watermark, signature, social media UI",
+    "negativeZh": "真人化、摄影照片拼贴背景、3D塑料质感、粗黑描边、过度辉光、错误人体与透视、错误角色身份、文字、水印、社交媒体界面。",
+    "example": {
+      "z": "精致日系二维近摄，流畅深褐细线和轻重变化，柔和脸型、精细睫毛、通透虹膜、克制高光和自然红晕。精细赛璐璐结合局部柔和过渡，清晰发束明暗与片状高光、衣物褶皱及丝缎反光；暖光与低饱和冷影、自然反射光、纤细轮廓光。半写实绘画环境、准确透视、摄影式景深与柔和散景，中近景优先而非强制。宁静浪漫生活瞬间。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n角色：使用原创角色参考。\n依照固定画风；参考场景：海岸落日木栈道；实际选项优先。\n海岸落日木栈道；前中后景有序构图；侧身眺望海面；与场景相符的道具；无边框\n负面：真人化、摄影照片拼贴背景、3D塑料质感、粗黑描边、过度辉光、错误人体与透视、错误角色身份、文字、水印、社交媒体界面。",
+      "e": "Refined Japanese 2D anime portrait, delicate flowing dark-brown or color-coordinated outlines and subtle line weight, soft facial shapes, fine lashes, translucent irises, restrained highlights and natural blush. Precise cel shading with selective soft transitions, coherent hair masses, irregular highlights, fabric folds and satin reflections. Warm directional light against muted cool shadows, reflected illumination and delicate rim lighting. Semi-realistic painted environment, coherent perspective, photographic depth of field and gentle bokeh; intimate medium-close framing optional. Calm nostalgic everyday mood. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nCharacter: supplied original reference.\nFollow fixed style DNA. Reference setting: Seaside boardwalk at sunset. Actual choices take precedence.\nSeaside boardwalk at sunset; Ordered layered composition; Look across sea in profile; Scene-appropriate props; No border\nNegative: photorealistic character, photo collage, CGI, plastic gloss, coarse outlines, excessive flare, distorted anatomy, watermark, signature, social media UI"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "backlitDream228",
+    "name": "逆光寓梦·极简动画",
+    "en": "Backlit Minimalist Dreamscape",
+    "category": "电影绘景与复古叙事",
+    "ratio": "9:16",
+    "z": "极简日系二维幻想动画，低对比简洁线、概括人物五官、流畅发束、大片平涂与少量柔和过渡。深棕剪影和高明度奶油白留白构成正负形，琥珀、深灰蓝和角色色点缀，漫射光晕克制。重复建筑结构、简化透视、悬浮物、镜面或水面构成象征空间，细节让位于轮廓和动作。安静诗意、动画静帧感。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Minimal Japanese 2D fantasy animation, simple low-contrast lines, abbreviated facial features, flowing hair masses, broad flat colors with sparse soft transitions. Dark brown silhouettes against high-key ivory negative space, amber, blue-gray and signature-color accents, restrained diffuse glow. Repeated architecture, simplified perspective, floating objects, optional mirrored or water surfaces form symbolic spaces. Silhouette and action over detail. Quiet poetic animation still. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "复杂材质、密集纹样、摄影背景、精修商业厚涂、3D、错误人体、签名、水印",
+    "neg": "complex textures, dense patterns, photographic backgrounds, polished commercial rendering, 3D, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "极简日系二维幻想动画，低对比简洁线、概括人物五官、流畅发束、大片平涂与少量柔和过渡。深棕剪影和高明度奶油白留白构成正负形，琥珀、深灰蓝和角色色点缀，漫射光晕克制。重复建筑结构、简化透视、悬浮物、镜面或水面构成象征空间，细节让位于轮廓和动作。安静诗意、动画静帧感。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n复杂材质、密集纹样、摄影背景、精修商业厚涂、3D、错误人体、签名、水印",
+      "e": "Minimal Japanese 2D fantasy animation, simple low-contrast lines, abbreviated facial features, flowing hair masses, broad flat colors with sparse soft transitions. Dark brown silhouettes against high-key ivory negative space, amber, blue-gray and signature-color accents, restrained diffuse glow. Repeated architecture, simplified perspective, floating objects, optional mirrored or water surfaces form symbolic spaces. Silhouette and action over detail. Quiet poetic animation still. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\ncomplex textures, dense patterns, photographic backgrounds, polished commercial rendering, 3D, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

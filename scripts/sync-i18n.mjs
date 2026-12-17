@@ -1,0 +1,225 @@
+import {createRequire} from "node:module";
+import assert from "node:assert/strict";
+import {catalog, json, write} from "./project.mjs";
+const require = createRequire(import.meta.url);
+const sourceLabels = require("../src/i18n/catalog-source.js");
+const styles = catalog(), roles=json("src/data/roles.official.json"), pools=json("src/data/pools.json");
+const source = sourceLabels(styles,roles,pools);
+const ui=json("src/i18n/ui/zh-CN.json");
+// Display terminology only. Compiler strings and backup keys stay unchanged.
+const englishLabels = {
+  "锐影色块·独立动画": "Indie Animation · Crisp Cel-shading",
+  "粉棕祭坛·桌搭收藏系": "Pastel Fan Collection Desk",
+  "电影光影半厚涂": "Cinematic Light · Semi-impasto",
+  "墨水撑伞·斑驳碎光古风": "Parasol on Inky Water",
+  "甜品瓷盘·俯拍美食拟人": "Dessert Couture · Overhead View",
+  "黑底琉璃·霜花故障标本": "Frosted Crystal Specimen",
+  "角色周边与手机挂件摄影": "Character Merchandise Photography",
+  "冷影晴光·次元临场感": "Cool Shadows & Sunlight · 2.5D",
+  "树影街拍猫耳机能": "Cat-Ear Techwear in Dappled Light",
+  "蓝黑棋盘·甜酷平涂": "Blue & Black Gothic Pop",
+  "冷银地雷 · 金属饰品肖像": "Silver Jirai-kei Portrait",
+  "紫晶星瞳 · 荧光宝石肖像": "Amethyst Starry Eyes",
+  "贴纸图鉴少女拼贴": "Sticker Collage Lookbook",
+  "医护哥特贴纸平面": "Medical Gothic Stickers",
+  "80年代黑胶唱片封面": "80s City Pop Vinyl Cover",
+  "现实融合型Q版·次元街拍": "Chibi Street Snap · Live Action",
+  "复古都市鱼眼半厚涂": "Retro Urban Fisheye · Semi-impasto",
+  "晴空棱光·都市幻片（原海风棱光）": "Urban & Seaside Prism Cinema",
+  "暗面冷霓·硬边陪伴摄影": "Neon Shadows · Cel-shading",
+  "冷灰锐影·质感原画": "Textured Cel-shading",
+  "无描边奶油Q版头像": "Cream Paper Chibi Portrait",
+  "蕾丝心框肖像": "Lace Heart Portrait",
+  "花语·原生手绘版": "Floral Ink Drawings",
+  "红蓝撕纸漫画分区背景": "Red and blue torn-paper comic panels",
+  "废弃温室里有褪色木架、细铅窗格与一丛休眠的蔷薇。": "Abandoned greenhouse, faded shelves, leaded glass and dormant roses",
+  "暮色中的果园小径穿过低矮的拱门，远处有安静的树影。": "Orchard path through a low arch at dusk, trees in the distance",
+  "旧唱片店中，弧形唱片箱、试听柜和矮凳沿墙排列。": "Record shop with curved bins, a listening booth and stools",
+  "露天周末杂货摊上，折叠货架、帆布篷和木箱分出层次。": "Weekend market stall with racks, a canvas awning and crates",
+  "夜间起居室里摆着条纹软椅、矮茶几和层叠书册，窗外露出月牙。": "Moonlit lounge with a striped chair, low table and stacks of books",
+  "玫瑰海滨步道·米朵实测": "Rose promenade by the sea · Mido test",
+  "樱花复古车站·米朵实测": "Retro cherry blossom station · Mido test",
+  "微微侧首倾听，肩膀放松，一只手停在身前。": "Listen with head tilted, shoulders relaxed and one hand in front",
+  "低头凝视近旁一处细节，手指轻轻并拢。": "Look down at a nearby detail, fingers gently together",
+  "侧身坐下，一手轻托下巴，另一只手自然留在身前。": "Sit sideways, one hand under chin, the other in front",
+  "身体微倾，一手抬至视线附近，视线追随指尖。": "Lean forward, raise a hand and follow the fingertips with the eyes",
+  "两人围绕该场景自然互动，按道具分配动作": "Natural interaction for two, with actions based on props",
+  "地雷系 / 甜酷街头装": "Jirai-kei / sweet punk streetwear",
+  "天使恶魔主题街头装（保留原设头饰）": "Angel and devil streetwear with original headwear",
+  "纵向画幅，人物居中略偏左，右侧留出一块素纸般的空隙。": "Portrait format, subject left of center and negative space on the right",
+  "用前景细枝形成不对称边框，将人物放在中景亮部。": "Asymmetric twig frame, figure in a bright spot in the middle distance",
+  "平视半身取景，以两层淡色景片衬出侧脸和手势。": "Eye-level waist shot, profile and hands against two pale backdrops",
+  "以略高的斜俯视组织画面，前景遮挡一角，人物和手势处留出清晰轮廓。": "Slight overhead angle, corner framing, clear figure and hands",
+  "人物位于中景一侧，大小不同的物件形成从近到远的三组色块。": "Off-center figure, three groups of objects receding into the distance",
+  "用不对称的对角线串起人物与背景细节，脸部四周留一圈安静底色。": "Diagonal figure and backdrop, uncluttered space around the face",
+  "按画幅决定": "Match Aspect Ratio",
+  "小猫": "Kitten",
+  "小兔子": "Bunny",
+  "丝带": "Ribbon",
+  "小天使": "Little angel",
+  "小恶魔": "Little devil",
+  "单手脸颊比心": "One-handed cheek heart",
+  "双手脸颊比心": "Two-handed cheek heart",
+  "叉腰鼓脸": "Hands on hips, cheeks puffed",
+  "小狗拳托下巴": "Puppy paws under chin",
+  "双手OK眼镜": "OK-sign glasses",
+  "张开双手求抱抱": "Arms open for a hug",
+  "食指交叉X": "Index fingers crossed in an X",
+  "双手指枪": "Finger guns with both hands",
+  "LOVE YOU!": "LOVE YOU!",
+  "双手捧大包子，鼓脸小口吃，圆润漫画蒸汽": "Nibble a steamed bun with both hands, puffed cheeks and cartoon steam",
+  "心形墨镜置于头顶＋彩色星心发夹＋糖果珠手链": "Heart shades on head, star and heart clips, candy bead bracelet",
+  "新中式潮流装：红黑撞色、盘扣、金边宽袖": "Red and black Chinese streetwear, frog closures and gold-trimmed sleeves",
+  "原宿Decora街头装：彩色叠穿、宽松T恤": "Harajuku Decora layers and an oversized tee",
+  "Y2K甜酷装：短外套、彩色内搭、金属扣": "Sweet punk Y2K, cropped jacket, colorful top and metal buckles",
+  "苏打天使 · 青蓝白黄": "Soda angel · cyan, white and yellow",
+  "草莓恶魔 · 红粉墨黑": "Strawberry devil · red, pink and black",
+  "天使×恶魔 · 冷暖双人": "Angel and devil duo · cool and warm colors",
+  "液态气泡字 Kawaii": "Liquid bubble letters “Kawaii”",
+  "立体标题 Angel & Devil": "3D title “Angel & Devil”",
+  "根据场景使用适宜的定向光或漫射光，保留有色暗面": "Directional or diffuse light with colored shadows",
+  "手机屏幕朝向镜头，界面抽象不出现可读私人信息": "Phone facing camera, abstract UI with no readable private details",
+  "锈色地下漫画·米朵实测": "Rust-toned underground manga · Mido test",
+  "推活电脑桌·高机位俯拍": "Fan collection desk · overhead shot",
+  "一枚搪瓷闹钟，圆盘面与两只铃铛错落成三个色块。": "Round enamel alarm clock with twin bells",
+  "杏桃粉、奶油黄、复古红、孔雀青、墨绿与冷紫": "Apricot pink, cream, red, teal, forest green and cool violet",
+  "深靛蓝、强剪影、集中戏剧光源、可选奇幻天象": "Deep indigo, bold silhouettes, spotlight and optional fantasy sky",
+  "灰橄榄阴影、香槟金逆光、碎金反射、风动": "Olive-gray shadows, champagne backlight, gold glints and wind",
+  "硬边暖光、金属镜面碎色与局部厚涂": "Hard warm light, metallic glints and impasto accents",
+  "柔和赛璐璐与暖灰细线": "Soft Cel-shading and fine warm-gray lines",
+  "柔光赛璐璐与轻水粉": "Luminous Cel-shading and light gouache",
+  "硬软结合半厚涂与金属反光": "Soft and sharp Semi-impasto with metallic glints",
+  "细线与柔肤硬边赛璐璐": "Fine lines, soft skin and crisp Cel-shading",
+  "干净赛璐璐与局部光学虚焦": "Clean Cel-shading with selective blur",
+  "细线与精致糖果赛璐璐": "Fine lines and candy-colored Cel-shading",
+  "精细线稿与硬边半厚涂": "Fine linework and hard-edged Semi-impasto",
+  "清透赛璐璐与材质反光": "Clear Cel-shading with reflective surfaces",
+  "硬边赛璐璐与简洁亮斑": "Hard-edged Cel-shading with clean highlights",
+  "鎏金风迹｜玫瑰海滨步道·米朵实测": "Golden breeze · Seaside roses with Mido",
+  "鎏金风迹｜樱花复古车站·米朵实测": "Golden breeze · Vintage cherry blossom station with Mido",
+  "幻日夜刃｜末日赤日·彼岸花废墟": "Night blade · Red sun and spider lilies in the ruins",
+  "粉霞冷影｜樱花电车站": "Pink dusk · Cherry blossom tram stop",
+  "鎏金风迹｜盛夏积雨云天台": "Golden breeze · Summer storm clouds over the rooftop",
+  "幻日夜刃｜都市夜刃天台": "Night blade · City rooftop",
+  "鎏金风迹｜树影流金阶梯": "Golden breeze · Sun-dappled steps",
+  "鎏金风迹｜黄昏铁路天桥": "Golden breeze · Railway footbridge at dusk",
+  "雨霓冷影｜午夜自动贩卖机": "Neon rain · Midnight vending machine",
+  "幻日夜刃｜巨月竹林": "Night blade · Giant moon over bamboo",
+  "幻日夜刃｜雨夜霓虹刀光": "Night blade · Flash of steel in neon rain",
+  "雨霓冷影｜透明伞与霓虹橱窗": "Neon rain · Clear umbrella and neon shop window",
+  "雨霓冷影｜蓝影便利店": "Neon rain · Blue-lit convenience store",
+  "雨霓冷影｜雨霓贩卖机": "Neon rain · Vending machine",
+  "折光碎彩｜彩窗棱镜碎光": "Prismatic light · Stained glass",
+  "秋窗流金｜秋窗课桌": "Golden autumn · Desk by the window",
+  "秋窗流金｜窗框碎光近摄": "Golden autumn · Window light close-up",
+  "秋窗流金｜横幅秋窗书室": "Golden autumn · Wide study interior",
+  "鎏蜜碎光｜蜜色草莓蛋糕近摄": "Honey light · Strawberry cake close-up",
+  "霓糖柔雾｜便利店霓糖柔雾": "Candy haze · Neon convenience store",
+  "云端幻轨｜云海浮伞铁轨": "Sky railway · Umbrellas above the clouds",
+  "云端幻轨｜红瓣梦境站台": "Sky railway · Dream platform with red petals",
+  "彩窗碎形｜彩窗悬浮废墟": "Stained glass · Floating ruins",
+  "彩窗碎形｜彩窗蝶影": "Stained glass · Butterfly silhouettes",
+  "古典暗绘｜星夜残幕歌剧院": "Dark classics · Torn opera curtains under the stars",
+  "黑白留色｜白空墨城": "Selective color · Ink city under a white sky",
+  "黑白留色｜荆棘巨塔": "Selective color · Tower of thorns",
+  "古纸朱墨｜群鸦与空鸟笼": "Vermilion ink · Crows and an empty cage",
+  "古纸朱墨｜悬浮巨笼": "Vermilion ink · Giant floating cage",
+  "古纸朱墨｜玫瑰笼与鸦群": "Vermilion ink · Rose cage and crows",
+  "极简逆光｜无限书架的白光": "Minimal backlight · White light and endless shelves",
+  "苏打甜心｜苏打奶油主题海报": "Soda sweetheart · Cream soda poster",
+  "暗面冷霓｜青色轮廓·正面凝视": "Cool neon · Cyan rim light and direct gaze",
+  "暗面冷霓｜冷霓俯拍凝视": "Cool neon · Gaze from above",
+  "雪夜柔光｜蓝调雪岸围巾": "Snow glow · Scarf on a blue, snowy shore",
+  "雪夜柔光｜雪夜暖灯小憩": "Snow glow · Rest under warm lights",
+  "暮金逆光｜暮金高架桥": "Golden dusk · Overpass",
+  "暮金逆光｜桥下金色剪影": "Golden dusk · Silhouette beneath the bridge",
+  "星渊秘境｜星渊图书馆": "Starry depths · Library"
+};
+const traditionalTerms = {
+  "默認": "預設",
+  "導出": "匯出",
+  "導入": "匯入",
+  "提示词": "提示詞",
+  "視頻": "影片",
+  "鏈接": "連結",
+  "緩存": "快取",
+  "清空": "清除",
+  "复制": "複製",
+  "復制": "複製",
+  "保存": "儲存",
+  "自定義": "自訂",
+  "分割槽": "分區",
+  "引數": "參數",
+  "順發": "順髮",
+  "通用擴充套件": "通用擴充",
+  "當前": "目前",
+  "畫素": "像素",
+  "檔案名": "檔名",
+  "預設值值": "預設值",
+  "滑鼠懸停": "滑鼠停留",
+  "分支機構": "分支"
+};
+const traditionalLabels = {
+  "点击例图可放大查看。套用画风会切换提示词。历史资料与原始提示词保留原文。": "點選例圖可放大檢視。套用畫風會切換提示詞。歷史資料與原始提示詞保留原文。",
+  "已套用例图参数，保留角色与锁定项。例图人数 · ": "已套用例圖參數，保留角色與鎖定項目。例圖人數 · ",
+  "已套用例图分支，角色和其他锁定项保持不变。": "已套用例圖分支，角色和其他鎖定項目保持不變。",
+  "内置示范角色为作者原创 OC（保留所有权利），仅限工坊内预览测试；商用、二改分发或挪作他用前请先通过「＋新增角色」或「自定义角色」替换为你的角色。": "內建示範角色為作者原創 OC，作者保留所有權利，僅限工坊內預覽與測試。商用、修改後再散布或其他用途前，請先透過「＋新增角色」或「自訂角色」換成自己的角色。",
+  "顺发稳手模式（发束收束 / 避高危手势 / 自动补手部支点）": "順髮穩手模式",
+  "原创角色设定、头像、立绘、封面及实测生成图均由作者保留所有权利（All Rights Reserved），仅限工坊内预览测试。其他用途请先替换为自有角色与素材。详见仓库 OC_RIGHTS.md。": "作者保留原創角色設定、頭像、立繪、封面及實測生成圖的所有權利（All Rights Reserved）。僅限工坊內預覽與測試。其他用途請先換成自己的角色與素材。詳見儲存庫的 OC_RIGHTS.md。",
+  "在线版按需加载图片，离线版内嵌全部公开素材。自定义资料保存在当前浏览器内，请定期备份。": "線上版視需要載入圖片，離線版內含所有公開素材。請定期備份瀏覽器中的資料。輸出語言設為「自動」時，中文介面輸出中文，其他介面輸出英文。也可以手動指定語言。",
+  "🔓 解锁自由导演（允许叠加通用场景/换装/视觉配方）": "🔓 解鎖自由導演區（套用共用場景、服裝與視覺設定）",
+  "历史原词回放保留原语言。": "回放歷史提示詞時保留原始中文。",
+  "自由导演": "自由導演區",
+  "以略高的斜俯视组织画面，前景遮挡一角，人物和手势处留出清晰轮廓。": "略高斜俯視，前景遮一角，人物與手勢輪廓清晰",
+  "用不对称的对角线串起人物与背景细节，脸部四周留一圈安静底色。": "對角線串起人物與背景，臉部四周留白",
+  "改良东亚素面丝绸交领长裙（宽袖长系带、绣鞋白袜，随色盘变色）": "交領絲綢長裙，寬袖長飄帶、繡鞋白襪，隨色盤變色",
+  "甜品拟人定制裙（裙装材质完全呼应当前甜品，保留角色发色发型与核心头饰）": "甜品主題洋裝，保留原髮色、髮型與主要髮飾",
+  "保留角色经典原设装（仅在裙摆与配饰上点缀甜品元素与瓷盘布景）": "原設服裝，裙襬與配飾點綴甜品和瓷盤元素",
+  "原发色透光霜化（保留角色原发色色相与发型轮廓，转为低饱和浅淡透光丝绸质感，最易认人）": "原髮色透光霜化，保留髮型，呈現低彩度絲綢光澤",
+  "极致银霜同色化（发色统一转为银白冰晶色调，保留发型轮廓、瞳色色相与琉璃化标志配饰）": "銀白冰晶髮色，保留髮型、瞳色與琉璃化標誌配飾",
+  "头身比风味": "頭身比例",
+  "经典标杆 · 3.5头身酷萌（默认）": "經典酷萌 · 3.5 頭身（預設）",
+  "高挑潮酷 · 4头身大长腿": "高挑俐落 · 4 頭身",
+  "呆萌团子 · 2.5头身软萌": "圓潤可愛 · 2.5 頭身"
+};
+const tokens = s => (s.match(/\{[\w.]+\}/g)||[]).sort();
+function compare(base,pack,where) {
+  const missing=Object.keys(base).filter(k=>!Object.hasOwn(pack,k));
+  const extra=Object.keys(pack).filter(k=>!Object.hasOwn(base,k));
+  if(missing.length||extra.length) throw Error(where+" 缺键 "+missing.join(",")+" 多余 "+extra.join(","));
+  for(const [key,v] of Object.entries(base)){
+    const text=pack[key];
+    if(typeof v==="object") compare(v,text,where+"."+key);
+    else {
+      assert(typeof text==="string"&&text.trim()&&!/undefined|<unk>|\{\{|�|▁/.test(text),where+" 无效译文 "+key);
+      assert.deepEqual(tokens(text),tokens(v),where+" 变量不一致 "+key);
+    }
+  }
+}
+if(process.argv.includes("--write")){
+  const convert=require("opencc-js").Converter({from:"cn",to:"twp"});
+  const terms={...json("scripts/tw-terms.json"),...traditionalTerms};
+  function translate(v){
+    if(typeof v!=="string")return Object.fromEntries(Object.entries(v).map(([key,x])=>[key,translate(x)]));
+    if (Object.hasOwn(traditionalLabels,v)) return traditionalLabels[v];
+    let text=convert(v);
+    for(const [a,b] of Object.entries(terms))text=text.replaceAll(a,b);
+    return text;
+  }
+  for(const [group,obj] of Object.entries({ui,catalog:source}))
+    write("src/i18n/"+group+"/zh-TW.json",JSON.stringify(translate(obj),null,2)+"\n");
+}
+for(const locale of ["zh-CN","zh-TW","en","ja","ko"]){
+  compare(ui,json("src/i18n/ui/"+locale+".json"),locale+".ui");
+  if(locale==="zh-CN")continue;
+  const d=json("src/i18n/catalog/"+locale+".json");
+  compare(source,d,locale+".catalog");
+  if(locale==="en"){
+    for(const s of styles)if(s.en)assert.equal(d.styles[s.id],englishLabels[s.name] ?? s.en);
+    for(const r of roles)if(r.en)assert.equal(d.roles[r.id],r.en);
+    for(const [key,items] of Object.entries(pools.general))
+      items.forEach((v,i)=>assert.equal(d.pools[key+"."+i],englishLabels[v.z] ?? v.e));
+  }
+}
+console.log("i18n ✓ 5 × "+Object.keys(ui).length+" UI · "+Object.keys(source.styles).length+" styles · "+Object.keys(source.pools).length+" pool options");
+

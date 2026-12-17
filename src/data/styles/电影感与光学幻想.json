@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cinematicPrism223",
+    "name": "棱光瞬影·电影感映画",
+    "en": "Prismatic Cinematic Anime",
+    "ratio": "9:20",
+    "category": "电影感与光学幻想",
+    "z": "日系二维电影插画，精细彩色细线，强光处轮廓局部消隐；硬边赛璐璐与块面厚涂，完整大阴影、不规则碎色反光、克制渐变。低饱和冷或中性底色，暖白、香槟金、杏桃粉高光，小面积角色代表色。人物正面较深阴影但五官可读，环境明亮，明确逆光、发丝透光、纤细轮廓光与合理投影。具象二维绘景，准确透视，按需描绘剥落油漆、木纹、针织、金属、玻璃、水面碎反光；前中后景、引导线、非对称留白、克制辉光与景深。风动和粒子按场景选择。诗意、怀旧，兼容日常与幻想。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。",
+    "e": "Japanese 2D cinematic anime, delicate colored lineart with lost edges in strong light; hard-edged cel shading and selective painterly planes, coherent shadow masses, irregular broken-color reflected patches, restrained gradients. Muted cool or neutral base, ivory, champagne gold and peach highlights, small signature-color accents. Shadow-dominant readable face against luminous surroundings; directional backlight, translucent hair edges, thin rim light and coherent cast shadows. Representational painted environments, accurate perspective, material-specific chipped paint, wood, knit, metal, glass, water and fragmented reflection where appropriate. Foreground-midground-background, leading lines, asymmetry, intentional negative space, controlled bloom and depth of field. Scene-motivated wind and particles, poetic nostalgia, everyday or surreal settings. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.",
+    "neg": "photographic background, CGI, thick outlines, airbrush shading, crushed shadows, excessive bloom, neon pollution, distorted anatomy, watermark, signature, social media UI",
+    "source": "v2.23 参考归纳预览",
+    "raw": "日系二维电影插画，精细彩色细线，强光处轮廓局部消隐；硬边赛璐璐与块面厚涂，完整大阴影、不规则碎色反光、克制渐变。低饱和冷或中性底色，暖白、香槟金、杏桃粉高光，小面积角色代表色。人物正面较深阴影但五官可读，环境明亮，明确逆光、发丝透光、纤细轮廓光与合理投影。具象二维绘景，准确透视，按需描绘剥落油漆、木纹、针织、金属、玻璃、水面碎反光；前中后景、引导线、非对称留白、克制辉光与景深。风动和粒子按场景选择。诗意、怀旧，兼容日常与幻想。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n\nJapanese 2D cinematic anime, delicate colored lineart with lost edges in strong light; hard-edged cel shading and selective painterly planes, coherent shadow masses, irregular broken-color reflected patches, restrained gradients. Muted cool or neutral base, ivory, champagne gold and peach highlights, small signature-color accents. Shadow-dominant readable face against luminous surroundings; directional backlight, translucent hair edges, thin rim light and coherent cast shadows. Representational painted environments, accurate perspective, material-specific chipped paint, wood, knit, metal, glass, water and fragmented reflection where appropriate. Foreground-midground-background, leading lines, asymmetry, intentional negative space, controlled bloom and depth of field. Scene-motivated wind and particles, poetic nostalgia, everyday or surreal settings. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nNegative: photographic background, CGI, thick outlines, airbrush shading, crushed shadows, excessive bloom, neon pollution, distorted anatomy, watermark, signature, social media UI",
+    "negativeZh": "真人化、摄影照片拼贴背景、3D塑料质感、粗黑描边、过度辉光、错误人体与透视、错误角色身份、文字、水印、社交媒体界面。",
+    "example": {
+      "z": "日系二维电影插画，精细彩色细线，强光处轮廓局部消隐；硬边赛璐璐与块面厚涂，完整大阴影、不规则碎色反光、克制渐变。低饱和冷或中性底色，暖白、香槟金、杏桃粉高光，小面积角色代表色。人物正面较深阴影但五官可读，环境明亮，明确逆光、发丝透光、纤细轮廓光与合理投影。具象二维绘景，准确透视，按需描绘剥落油漆、木纹、针织、金属、玻璃、水面碎反光；前中后景、引导线、非对称留白、克制辉光与景深。风动和粒子按场景选择。诗意、怀旧，兼容日常与幻想。 角色身份、服装、动作、场景独立，保留原设发型、瞳色、饰品，除明确换装外保留原装，不复制参考人物。\n角色：使用原创角色参考。\n青灰阴影、粉白逆光、青春日常；参考场景：粉霞天台水塔；实际选项优先。\n粉霞天台水塔；前中后景有序构图；安全坐着仰望；与场景相符的道具；无边框\n负面：真人化、摄影照片拼贴背景、3D塑料质感、粗黑描边、过度辉光、错误人体与透视、错误角色身份、文字、水印、社交媒体界面。",
+      "e": "Japanese 2D cinematic anime, delicate colored lineart with lost edges in strong light; hard-edged cel shading and selective painterly planes, coherent shadow masses, irregular broken-color reflected patches, restrained gradients. Muted cool or neutral base, ivory, champagne gold and peach highlights, small signature-color accents. Shadow-dominant readable face against luminous surroundings; directional backlight, translucent hair edges, thin rim light and coherent cast shadows. Representational painted environments, accurate perspective, material-specific chipped paint, wood, knit, metal, glass, water and fragmented reflection where appropriate. Foreground-midground-background, leading lines, asymmetry, intentional negative space, controlled bloom and depth of field. Scene-motivated wind and particles, poetic nostalgia, everyday or surreal settings. Identity, wardrobe, pose and setting are independent. Preserve signature hairstyle, eye color and accessories, original clothing unless explicitly changed. Never copy reference subjects.\nCharacter: supplied original reference.\nSlate-blue shadows, pink-white backlight, airy youthful mood. Reference setting: Rooftop water tank at dusk. Actual choices take precedence.\nRooftop water tank at dusk; Ordered layered composition; Sit safely and look upward; Scene-appropriate props; No border\nNegative: photographic background, CGI, thick outlines, airbrush shading, crushed shadows, excessive bloom, neon pollution, distorted anatomy, watermark, signature, social media UI"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ]
+    }
+  },
+  {
+    "id": "neonHaze228",
+    "name": "霓糖柔雾",
+    "en": "Neon Candy Haze",
+    "category": "电影感与光学幻想",
+    "ratio": "2:3",
+    "z": "纤细低对比彩线，柔和赛璐璐与局部半厚涂，柔润肤色、连贯发束与丝缎片光。蜜桃粉、淡紫、浅钴蓝、薄荷青的霓虹粉彩，紫蓝暗部保留层次；彩色实景光源柔和扩散，局部透亮边缘，不用全脸美容补光。具象二维绘景，准确都市透视，湿润材质与彩色反射，克制空气雾和摄影式散景。宁静梦幻的都市生活。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Fine low-contrast colored lines, soft cel shading and selective semi-painted rendering, gentle skin and cohesive hair locks with satin highlights. Peach, lavender, pale cobalt and mint neon pastels with readable violet-blue shadows; soft diffusion from actual scene lights, localized luminous edges, no beauty fill. Representational 2D painted urban space, coherent perspective, wet materials, colored reflections, restrained haze and optical bokeh. Quiet dreamy daily life. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "粗黑线、全幅粉滤镜、过度辉光、写实摄影背景、3D塑料、模糊五官、错误人体、签名、水印",
+    "neg": "heavy black outlines, all-over pink wash, excessive bloom, photographic background, plastic 3D, blurred facial features, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "纤细低对比彩线，柔和赛璐璐与局部半厚涂，柔润肤色、连贯发束与丝缎片光。蜜桃粉、淡紫、浅钴蓝、薄荷青的霓虹粉彩，紫蓝暗部保留层次；彩色实景光源柔和扩散，局部透亮边缘，不用全脸美容补光。具象二维绘景，准确都市透视，湿润材质与彩色反射，克制空气雾和摄影式散景。宁静梦幻的都市生活。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n粗黑线、全幅粉滤镜、过度辉光、写实摄影背景、3D塑料、模糊五官、错误人体、签名、水印",
+      "e": "Fine low-contrast colored lines, soft cel shading and selective semi-painted rendering, gentle skin and cohesive hair locks with satin highlights. Peach, lavender, pale cobalt and mint neon pastels with readable violet-blue shadows; soft diffusion from actual scene lights, localized luminous edges, no beauty fill. Representational 2D painted urban space, coherent perspective, wet materials, colored reflections, restrained haze and optical bokeh. Quiet dreamy daily life. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nheavy black outlines, all-over pink wash, excessive bloom, photographic background, plastic 3D, blurred facial features, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "darkNeon228",
+    "name": "暗面冷霓·硬边陪伴摄影",
+    "en": "Shadow Neon Cel Photography",
+    "category": "电影感与光学幻想",
+    "ratio": "9:16",
+    "z": "二维动漫人物以清晰黑色细线与硬边不透明赛璐璐平涂表现，面部和身体整体处于深暗环境影，仍可辨五官与原色；局部红瞳、青色窄轮廓光和少量金属或丝缎反射。背景高度接近真实低照度相机街拍，湿地反射与自然光学散景，曝光、投影、透视及接触阴影统一。深黑、炭灰、灰紫、暗酒红与青蓝冷光对照，不做美容补光。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "2D anime character in crisp fine dark contours and opaque hard-edged cel colors. Face and body remain in coherent deep environmental shadow, with recognizable features and signature colors; tiny iris glints, narrow cyan rim and sparse metallic or satin reflections. Background approaches real low-light street photography, wet-ground reflections and optical bokeh, coherent exposure, cast and contact shadows. Charcoal, muted violet, dark burgundy and cool cyan contrast; no beauty fill. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "半厚涂磨皮、美容补光、粗糙干笔、3D人物、过曝、动漫绘景背景、错误人体、签名、水印",
+    "neg": "airbrushed skin, beauty fill, scratchy dry brush, 3D character, overexposure, illustrated backgrounds, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "二维动漫人物以清晰黑色细线与硬边不透明赛璐璐平涂表现，面部和身体整体处于深暗环境影，仍可辨五官与原色；局部红瞳、青色窄轮廓光和少量金属或丝缎反射。背景高度接近真实低照度相机街拍，湿地反射与自然光学散景，曝光、投影、透视及接触阴影统一。深黑、炭灰、灰紫、暗酒红与青蓝冷光对照，不做美容补光。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n半厚涂磨皮、美容补光、粗糙干笔、3D人物、过曝、动漫绘景背景、错误人体、签名、水印",
+      "e": "2D anime character in crisp fine dark contours and opaque hard-edged cel colors. Face and body remain in coherent deep environmental shadow, with recognizable features and signature colors; tiny iris glints, narrow cyan rim and sparse metallic or satin reflections. Background approaches real low-light street photography, wet-ground reflections and optical bokeh, coherent exposure, cast and contact shadows. Charcoal, muted violet, dark burgundy and cool cyan contrast; no beauty fill. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nairbrushed skin, beauty fill, scratchy dry brush, 3D character, overexposure, illustrated backgrounds, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "roseBacklight303",
+    "name": "绯樱灰影·透光映画",
+    "en": "Rose-gray Transmitted Light Cinema",
+    "category": "电影感与光学幻想",
+    "ratio": "3:4",
+    "z": "精细日系二维彩线与细长发丝，清晰硬边赛璐璐结合少量块面渲染，大面积冷灰暗面、粉白或环境色透射逆光，明亮背景与深暗人物相对，五官仍可读。薄纱、发丝、花叶等按实际材质透光，真实遮光介质形成碎影；有限高光、克制柔光和空间层次。具象二维绘景，不固定花卉、人物或虚像叠映。",
+    "e": "Fine colored 2D anime contours and slender hair strands, defined cel shadows with selective painterly accents. Broad cool gray shadows, pale rose or scene-colored transmitted backlight, bright environment against a darker readable subject. Material-specific translucency and coherent dappled occlusion; restrained highlights, soft atmosphere and layered painted scenery. No mandatory blossoms, costume or double exposure.",
+    "negativeZh": "beauty fill light, universal pink filter, uniform glow, photographic character, 3D, watermark, text",
+    "neg": "beauty fill light, universal pink filter, uniform glow, photographic character, 3D, watermark, text",
+    "source": "v3.03 参考图候选，待生图验收",
+    "hard303": false,
+    "verified303": false,
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "obsidianPrism303",
+    "name": "黑曜虹光·晶耀映画",
+    "en": "Obsidian Spectral Cinema",
+    "category": "电影感与光学幻想",
+    "ratio": "3:4",
+    "z": "精细二维动漫人物，彩色细线、硬边阴影与精细局部半厚涂。墨黑与深灰形成大暗部，暖白和香槟金等方向性高光；根据实际材质描绘镜面漆、金属、玻璃、虹彩折射，光谱碎色局部集中。暗部保留结构，光学效应有来源。具象绘景和摄影式曝光，镜头场景自由，不固定钢琴。",
+    "e": "Refined 2D anime character, fine colored contours, hard-edged shadows and selective semi-painted detail. Broad obsidian and deep gray values contrast directional white or champagne highlights. Render glossy lacquer, metal, glass and spectral refraction only where materials warrant; concentrated prismatic fragments, readable shadow structure, credible light sources. Painted environments with camera-like exposure; no mandatory piano or gown.",
+    "negativeZh": "uniform neon, excessive bloom, random rainbow particles, unmotivated specular highlights, photorealistic character, 3D, watermark, text",
+    "neg": "uniform neon, excessive bloom, random rainbow particles, unmotivated specular highlights, photorealistic character, 3D, watermark, text",
+    "source": "v3.03 参考图候选，待生图验收",
+    "hard303": false,
+    "verified303": false,
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "materialCel303",
+    "name": "冷灰锐影·质感原画",
+    "en": "Material Cel Illustration",
+    "category": "电影感与光学幻想",
+    "ratio": "3:4",
+    "z": "日系二维动画原画式插画，细灰黑或协调彩线、清晰硬边阴影与有方向的短笔触。头发块面高光、衣物结构与材质分明，混凝土、木石、织物、皮革、金属和玻璃按实际物件区别处理。冷灰蓝基调可依场景变化，局部高饱和色作为焦点。准确空间透视和实际遮光，哑光绘景兼容明亮日光、暖色或低对比漫射光，不依赖镜头光效。",
+    "e": "Japanese 2D animation-key-art illustration, fine gray-black or coordinated colored contours, crisp cel shadows and directional short painterly strokes. Broad hair highlights, readable fabric structure; differentiate concrete, wood, stone, textiles, leather, metal and glass as applicable. Cool gray-blue foundation adaptable to the scene, selective saturated accents. Coherent perspective and cast shadows; matte painted scenery supports daylight, warm light or diffuse low contrast without relying on lens effects.",
+    "negativeZh": "uniform material gloss, excessive lens effects, generic smooth commercial shading, photographic background, 3D, watermark, text",
+    "neg": "uniform material gloss, excessive lens effects, generic smooth commercial shading, photographic background, 3D, watermark, text",
+    "source": "v3.03 参考图候选，待生图验收",
+    "hard303": false,
+    "verified303": false,
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "fineTextile303",
+    "name": "锦纹雪华·精工映画",
+    "en": "Fine Textile Cinematic Illustration",
+    "category": "电影感与光学幻想",
+    "ratio": "3:4",
+    "z": "高精度日系二维插画，精细彩线、连贯发束与丝缎高光，清晰色块结合克制柔和过渡。按衣物原设表现纹样随褶皱与透视变化、毛绒、织物、刺绣、金属等材质差异；自然环境明暗、准确空间、具象细致绘景。色温与季节随事件，不强制和服、纸伞或雪景。",
+    "e": "High-detail Japanese 2D illustration, fine colored outlines, coherent hair locks and satin highlights, clear cel shapes with restrained soft transitions. Render patterns following garment folds and perspective, differentiate fur, textile, embroidery and metal as relevant to the selected outfit. Natural exposure, coherent spatial depth and detailed painted environments. No mandatory kimono, umbrella or snow.",
+    "negativeZh": "forced costume changes, uniform plastic sheen, excessive bloom, photographic character, 3D, watermark, text",
+    "neg": "forced costume changes, uniform plastic sheen, excessive bloom, photographic character, 3D, watermark, text",
+    "source": "v3.03 参考图候选，待生图验收",
+    "hard303": false,
+    "verified303": false,
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

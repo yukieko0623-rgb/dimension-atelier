@@ -1,0 +1,64 @@
+[
+  {
+    "id": "sharpCelIndieAnimation",
+    "name": "锐影色块·独立动画",
+    "en": "Sharp Cel Indie Animation",
+    "category": "动画与漫画",
+    "ratio": "2:3",
+    "z": "独立日系二维动画与设计型漫画插画。以清楚剪影、富有张力的深彩轮廓和几何化色块塑造人物，外轮廓略重，内部结构线较细，允许暗面局部并线或省线。正常偏萌动漫比例，脸型清晰，睫毛与眼睑具有表现力，虹膜用少量清楚色层及小块高光，表情由角色决定。头发组织为宽阔连续的中大型发束，尖锐或折线式分束，片状、锯齿状高光随光源分布，避免密集发丝。以不透明哑光平涂为基础，主结构通常两至三层明暗，阴影边缘硬朗、有角度，局部可有简洁干笔或微弱色块变化，不以颗粒覆盖全画。服装用大褶皱、剪影及精选纹样概括结构，金属、布料和皮肤按材质区别，不做油亮全幅渲染。大色面与少数强调色形成层级，允许灰化深暗环境及局部暖光，也允许明亮平涂与图形化撞色；明暗、饱和度、色相按实际事件决定，不固定粉色或红色。背景可为可信二维叙事空间或简洁图形构成，控制细节密度、负空间与轮廓清晰度。保持硬边造型，镜头、动作、景别、服装、场景、表情及道具独立选择；不要求鱼眼、广角、夸张肢体或自拍。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。",
+    "e": "Independent Japanese 2D animation and design-led manga illustration. Build readable silhouettes with expressive dark chromatic contours and geometric color masses; slightly heavier outer edges, finer interior structure lines, with selective merged or omitted lines in shadows. Use natural, slightly cute anime proportions, a clear facial shape, expressive eyelids and lashes, and a few readable iris tones with compact highlights. Let character identity determine expressions. Organize hair into broad continuous medium-to-large locks, angular subdivisions and plate-like jagged highlights motivated by light. Avoid dense individual strands. Use opaque matte flat colors with typically two or three value levels per major form, crisp angular shadow boundaries, and restrained local dry marks or color variation, never a global grain overlay. Describe clothing through large folds, silhouette and selected patterns, distinguishing fabric, metal and skin without uniform glossy rendering. Broad color masses and a few accents establish hierarchy; either muted dark environments with local warm light or brighter flat graphic contrasts are valid. Hue, saturation and value follow the event, not a compulsory pink or red palette. Backgrounds may be credible 2D narrative settings or simple graphic designs, with controlled detail density, negative space and readable contours. Keep the hard-edged visual language; camera, action, framing, outfit, scene, expression and props are independent. No mandatory fisheye, wide angle, exaggerated anatomy or selfie. Character identity is an independent input. Preserve signature hairstyle, hair and iris colors, species traits, accessories and original clothing; change wardrobe only when explicitly authorized. Never inherit reference character identity, pose or palette. Respect locked count, aspect ratio, camera, expression, action and theme; check anatomy, grip, occlusion, perspective and contact shadows.",
+    "neg": "3D, photorealistic skin, plastic sheen, global soft gradients, elaborate commercial painterly rendering, dense hair strands, heavy crayon outlines, global texture filters, unmotivated glow, forced fisheye or wide-angle distortion, mandatory half-lidded eyes or chin-rest pose, forced costume changes, compulsory roses or pink palette, extra characters, malformed anatomy, lettering, watermark.",
+    "negativeZh": "3D、写实皮肤、油亮塑料质感、全幅柔和渐变、复杂商业厚涂、密集发丝、粗蜡笔与全幅纹理滤镜、无依据的辉光、强制鱼眼或广角畸变、强制半睁眼或托腮、强制换装、固定玫瑰及粉色配色、额外人物、错误人体、文字、水印。",
+    "source": "v3.03 · 独立候选画风 / 待生图验收",
+    "example": {
+      "z": "独立日系二维动画与设计型漫画插画。以清楚剪影、富有张力的深彩轮廓和几何化色块塑造人物，外轮廓略重，内部结构线较细，允许暗面局部并线或省线。正常偏萌动漫比例，脸型清晰，睫毛与眼睑具有表现力，虹膜用少量清楚色层及小块高光，表情由角色决定。头发组织为宽阔连续的中大型发束，尖锐或折线式分束，片状、锯齿状高光随光源分布，避免密集发丝。以不透明哑光平涂为基础，主结构通常两至三层明暗，阴影边缘硬朗、有角度，局部可有简洁干笔或微弱色块变化，不以颗粒覆盖全画。服装用大褶皱、剪影及精选纹样概括结构，金属、布料和皮肤按材质区别，不做油亮全幅渲染。大色面与少数强调色形成层级，允许灰化深暗环境及局部暖光，也允许明亮平涂与图形化撞色；明暗、饱和度、色相按实际事件决定，不固定粉色或红色。背景可为可信二维叙事空间或简洁图形构成，控制细节密度、负空间与轮廓清晰度。保持硬边造型，镜头、动作、景别、服装、场景、表情及道具独立选择；不要求鱼眼、广角、夸张肢体或自拍。\n使用艾露米经典原设，银白微卷长发、幽蓝星空眼、金色星环、蓝蝴蝶结白花、白蓝金圣女服。2:3 单人，夜间现代电车站内站着看窗外，双手自然交叠，低明度灰蓝环境与暖白站灯形成清楚硬边阴影，几何化发束与衣褶，不使用广角畸变、自拍、玫瑰或女仆装。无文字水印。第二次测试用米朵经典原设在明亮简洁几何背景中双手自然整理袖口，保留相同画风基因。\n3D、写实皮肤、油亮塑料质感、全幅柔和渐变、复杂商业厚涂、密集发丝、粗蜡笔与全幅纹理滤镜、无依据的辉光、强制鱼眼或广角畸变、强制半睁眼或托腮、强制换装、固定玫瑰及粉色配色、额外人物、错误人体、文字、水印。",
+      "e": "Independent Japanese 2D animation and design-led manga illustration. Build readable silhouettes with expressive dark chromatic contours and geometric color masses; slightly heavier outer edges, finer interior structure lines, with selective merged or omitted lines in shadows. Use natural, slightly cute anime proportions, a clear facial shape, expressive eyelids and lashes, and a few readable iris tones with compact highlights. Let character identity determine expressions. Organize hair into broad continuous medium-to-large locks, angular subdivisions and plate-like jagged highlights motivated by light. Avoid dense individual strands. Use opaque matte flat colors with typically two or three value levels per major form, crisp angular shadow boundaries, and restrained local dry marks or color variation, never a global grain overlay. Describe clothing through large folds, silhouette and selected patterns, distinguishing fabric, metal and skin without uniform glossy rendering. Broad color masses and a few accents establish hierarchy; either muted dark environments with local warm light or brighter flat graphic contrasts are valid. Hue, saturation and value follow the event, not a compulsory pink or red palette. Backgrounds may be credible 2D narrative settings or simple graphic designs, with controlled detail density, negative space and readable contours. Keep the hard-edged visual language; camera, action, framing, outfit, scene, expression and props are independent. No mandatory fisheye, wide angle, exaggerated anatomy or selfie.\nElumi in her original outfit: wavy silver-white hair, starfield blue eyes, gold star halo, blue bow and white flowers, white-blue-gold saint dress. 2:3 single character, standing in a modern tram station at night looking outside, hands gently clasped, muted blue-gray environment and warm-white station lights with crisp hard shadows, geometric hair locks and folds. No wide-angle distortion, selfie, roses, maid outfit, text or watermark. Second test: Mido in her original outfit adjusting a cuff against a bright simple geometric background, using the same style DNA.\n3D, photorealistic skin, plastic sheen, global soft gradients, elaborate commercial painterly rendering, dense hair strands, heavy crayon outlines, global texture filters, unmotivated glow, forced fisheye or wide-angle distortion, mandatory half-lidded eyes or chin-rest pose, forced costume changes, compulsory roses or pink palette, extra characters, malformed anatomy, lettering, watermark."
+    },
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "minimalMangaSelfie",
+    "name": "极简平涂·漫画自拍",
+    "en": "Minimal Manga Selfie",
+    "category": "动画与漫画",
+    "ratio": "9:20",
+    "z": "轻量日系漫画插画。干净灵活的深灰褐或深彩中细线，外轮廓略重、内部线简练，局部允许极少排线。自然偏萌动漫比例，清楚的眼睑、两至三层虹膜、小高光、简洁鼻口及少量红晕或表情符号。头发由连续大中型发束及窄片状高光构成，服装通过少量结构线与褶皱概括，保留标志性配件。采用大面积平涂、每个结构一至两层硬边阴影，洁净皮肤，几乎无渐变。背景为纯色、近纯色或少量漫画形状与大留白；表情、姿势、服饰、角色人数、镜头及画幅独立，可用于头像、锁屏或完整插画，不固定粉底、校服、自拍手机或不爽脸。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。",
+    "e": "Lightweight Japanese manga illustration with clean elastic medium-fine dark brown-gray or chromatic outlines, slightly heavier silhouette and spare internal lines; only occasional tiny hatching. Natural cute anime proportions, expressive eyelids, two or three iris tones, compact highlights, simple nose and mouth, and restrained blush or comic emotion marks. Continuous broad hair locks with narrow shape highlights; simplify garment folds while preserving recognizable structure and signature accessories. Broad flat colors with one or two hard shadow steps, clean skin, almost no gradients. Solid or near-solid background, sparse manga shapes and generous negative space. Expression, pose, outfit, cast, camera and aspect ratio are independent; suitable for portraits, lock screens or standalone illustration. No compulsory pink background, school uniform, selfie phone or sulky expression. Character identity is an independent input. Preserve signature hairstyle, hair and iris colors, species traits, accessories and original clothing; change wardrobe only when explicitly authorized. Never inherit reference character identity, pose or palette. Respect locked count, aspect ratio, camera, expression, action and theme; check anatomy, grip, occlusion, perspective and contact shadows.",
+    "neg": "Photorealistic photography, elaborate background, glossy skin, heavy painting, 3D, cinematic volumetric light, dense individual hair strands, gradient modeling, compulsory school uniform or pink background, identity drift, watermark, random text.",
+    "negativeZh": "写实摄影、复杂背景、油亮皮肤、厚涂、3D、电影体积光、密集发丝、渐变塑形、强制校服与粉底、角色身份混淆、水印、随机文字。",
+    "source": "v3.03 · 独立候选画风 / 待生图验收",
+    "example": {
+      "z": "轻量日系漫画插画。干净灵活的深灰褐或深彩中细线，外轮廓略重、内部线简练，局部允许极少排线。自然偏萌动漫比例，清楚的眼睑、两至三层虹膜、小高光、简洁鼻口及少量红晕或表情符号。头发由连续大中型发束及窄片状高光构成，服装通过少量结构线与褶皱概括，保留标志性配件。采用大面积平涂、每个结构一至两层硬边阴影，洁净皮肤，几乎无渐变。背景为纯色、近纯色或少量漫画形状与大留白；表情、姿势、服饰、角色人数、镜头及画幅独立，可用于头像、锁屏或完整插画，不固定粉底、校服、自拍手机或不爽脸。\n使用原创角色经典服装，纯色背景半身构图，简洁细线与一层硬影。\n写实摄影、复杂背景、油亮皮肤、厚涂、3D、电影体积光、密集发丝、渐变塑形、强制校服与粉底、角色身份混淆、水印、随机文字。",
+      "e": "Lightweight Japanese manga illustration with clean elastic medium-fine dark brown-gray or chromatic outlines, slightly heavier silhouette and spare internal lines; only occasional tiny hatching. Natural cute anime proportions, expressive eyelids, two or three iris tones, compact highlights, simple nose and mouth, and restrained blush or comic emotion marks. Continuous broad hair locks with narrow shape highlights; simplify garment folds while preserving recognizable structure and signature accessories. Broad flat colors with one or two hard shadow steps, clean skin, almost no gradients. Solid or near-solid background, sparse manga shapes and generous negative space. Expression, pose, outfit, cast, camera and aspect ratio are independent; suitable for portraits, lock screens or standalone illustration. No compulsory pink background, school uniform, selfie phone or sulky expression.\nOriginal character in signature outfit, half-body composition on solid background, clean fine lines and one hard shadow step.\nPhotorealistic photography, elaborate background, glossy skin, heavy painting, 3D, cinematic volumetric light, dense individual hair strands, gradient modeling, compulsory school uniform or pink background, identity drift, watermark, random text."
+    },
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

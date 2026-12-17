@@ -1,0 +1,61 @@
+[
+  {
+    "id": "sodaFashion228",
+    "name": "苏打甜心·粉彩时装海报",
+    "en": "Soda Pop Kawaii Fashion",
+    "category": "时尚与平面设计",
+    "ratio": "9:16",
+    "z": "日系粉彩萌系时装海报与轻甜Y2K商品设计，清晰蓝灰或彩线，适度粗细变化；不透明平涂、简洁硬边阴影、概括衣褶和片状高光。高明度低饱和主色加一两种鲜艳强调色。圆润大眼、简约五官、自然红腮、修长半Q版。主题统一服装纹样（仅授权时）、配件、背景图形和道具；棋盘格、圆点、吉祥物和放大物件有节奏留白。主题文字仅按文字策略启用。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。",
+    "e": "Pastel kawaii Japanese fashion poster, sweet Y2K product graphics, clean colored or blue-gray contours with moderate weight variation; opaque flat colors, simple hard cel shadows, abbreviated folds and graphic highlights. High-key muted colors with one or two vivid accents. Round expressive eyes, simple features, natural blush, elongated semi-chibi proportions. One theme coordinates authorized wardrobe patterns, accessories, graphic background and props; checkerboards, dots, mascots and oversized objects balanced with negative space. Lettering only when text policy allows. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.",
+    "negativeZh": "写实摄影、复杂体积光、粗黑描边、杂物遮脸、擅自换装、错误人体、签名、水印",
+    "neg": "photographic realism, complex volumetric light, heavy black outlines, clutter obscuring face, unauthorized wardrobe changes, bad anatomy, signature, watermark",
+    "source": "v2.28 · 2026-12-01 参考图视觉分析",
+    "example": {
+      "z": "日系粉彩萌系时装海报与轻甜Y2K商品设计，清晰蓝灰或彩线，适度粗细变化；不透明平涂、简洁硬边阴影、概括衣褶和片状高光。高明度低饱和主色加一两种鲜艳强调色。圆润大眼、简约五官、自然红腮、修长半Q版。主题统一服装纹样（仅授权时）、配件、背景图形和道具；棋盘格、圆点、吉祥物和放大物件有节奏留白。主题文字仅按文字策略启用。 角色、服装、场景、动作、镜头和道具独立；保留原有发型、瞳色及标志配件，明确授权换装才更换衣装，不复制参考人物。\n以所选原创角色在兼容环境中自然活动。\n写实摄影、复杂体积光、粗黑描边、杂物遮脸、擅自换装、错误人体、签名、水印",
+      "e": "Pastel kawaii Japanese fashion poster, sweet Y2K product graphics, clean colored or blue-gray contours with moderate weight variation; opaque flat colors, simple hard cel shadows, abbreviated folds and graphic highlights. High-key muted colors with one or two vivid accents. Round expressive eyes, simple features, natural blush, elongated semi-chibi proportions. One theme coordinates authorized wardrobe patterns, accessories, graphic background and props; checkerboards, dots, mascots and oversized objects balanced with negative space. Lettering only when text policy allows. Identity, wardrobe, setting, action, camera and props are independent. Preserve signature hair, eyes and accessories; change clothing only with explicit authorization. Do not copy reference subjects.\nShow the selected original character in a coherent setting.\nphotographic realism, complex volumetric light, heavy black outlines, clutter obscuring face, unauthorized wardrobe changes, bad anatomy, signature, watermark"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "fairytaleBubblePoster",
+    "name": "童话糖绘·标题海报",
+    "en": "Fairytale Bubble Poster",
+    "category": "时尚与平面设计",
+    "ratio": "9:16",
+    "z": "日系精致萌系漫画人物与复古童话书封面、糖果波普印刷海报结合。深墨色或协调深彩轮廓线，外轮廓稍粗、内部细节线精细，发束连续且以片状高光分层；大而精致的动漫眼睛、清楚睫毛、简洁口鼻及自然红晕，正常偏萌比例，不强制Q版。高明度、高饱和主题色与奶油白、深墨色形成明确层级，硬边赛璐璐阴影，少量细密半色调网点、印刷颗粒及手绘短线仅用于选定色面和材质；以清晰轮廓表现蕾丝、布纹、金属与宝石，避免厚涂体积光。海报构图以单一主角色或指定人数为核心，大型主题形状、相关道具、花纹及边缘装饰围绕主体形成疏密节奏，角色脸和标志性配件不被遮挡。若启用标题，安排可辨读的大号圆润复古泡泡字，深色外轮廓、奶油描边或套色投影，与角色形成上下或交错层级；只使用明确提供的文字。无字模式取消字形区域，重新分配负空间，用图形或主题图案代替，禁止伪文字。配色、角色、服装、故事主题、动作、构图和装饰密度均独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。",
+    "e": "Refined kawaii Japanese manga characters combined with vintage fairy-tale book covers and candy-pop print posters. Deep ink or harmonious dark colored outlines, slightly heavier silhouettes and finer interior detail; flowing hair masses with graphic highlight shapes. Large refined anime eyes, defined lashes, simple nose and mouth, gentle blush, natural cute proportions rather than compulsory chibi. Bright saturated thematic colors contrasted with cream and dark ink, hard cel shadows, selective fine halftones, print grain and hand-drawn marks only on appropriate areas. Define lace, fabric, metal and gemstones with readable linework rather than volumetric painterly effects. Center one primary character or the specified number of subjects within large thematic shapes, relevant props and ornamental edge motifs, organized by density and visual hierarchy. Never obscure faces or signature accessories. If typography is enabled, use legible oversized rounded retro bubble lettering with dark outline, cream keyline or offset color shadow, layered above or around the character; reproduce only user-supplied text. In no-text mode, remove the letter area and rebalance the negative space with graphic shapes or motifs; no pseudo-lettering. Palette, character, wardrobe, story theme, pose, composition and ornament density remain independent. Character identity is an independent input. Preserve signature hairstyle, hair and iris colors, species traits, accessories and original clothing; change wardrobe only when explicitly authorized. Never inherit reference character identity, pose or palette. Respect locked count, aspect ratio, camera, expression, action and theme; check anatomy, grip, occlusion, perspective and contact shadows.",
+    "neg": "Photographic background, 3D plastic finish, complex cinematic volumetric light, uniform halftone across the entire image, undifferentiated ornament density, face-obscuring lettering, compulsory princess costume, identity drift, random spelling, long paragraphs, unrelated logos, signature, watermark, malformed hands or feet. In no-text mode additionally forbid all text, pseudo-text and letter-like marks; in title mode permit only the specified title.",
+    "negativeZh": "真实摄影背景、3D塑料质感、复杂电影体积光、全幅同密度网点、无主次装饰、遮脸大字、强制公主换装、角色身份串扰、随机拼写、长段文字、无关Logo、签名、水印、畸形手脚。无字模式另禁止所有文字、拟文字及字形；有字模式不禁止已明确指定的标题。",
+    "source": "v3.03 · 独立候选画风 / 待生图验收",
+    "example": {
+      "z": "日系精致萌系漫画人物与复古童话书封面、糖果波普印刷海报结合。深墨色或协调深彩轮廓线，外轮廓稍粗、内部细节线精细，发束连续且以片状高光分层；大而精致的动漫眼睛、清楚睫毛、简洁口鼻及自然红晕，正常偏萌比例，不强制Q版。高明度、高饱和主题色与奶油白、深墨色形成明确层级，硬边赛璐璐阴影，少量细密半色调网点、印刷颗粒及手绘短线仅用于选定色面和材质；以清晰轮廓表现蕾丝、布纹、金属与宝石，避免厚涂体积光。海报构图以单一主角色或指定人数为核心，大型主题形状、相关道具、花纹及边缘装饰围绕主体形成疏密节奏，角色脸和标志性配件不被遮挡。若启用标题，安排可辨读的大号圆润复古泡泡字，深色外轮廓、奶油描边或套色投影，与角色形成上下或交错层级；只使用明确提供的文字。无字模式取消字形区域，重新分配负空间，用图形或主题图案代替，禁止伪文字。配色、角色、服装、故事主题、动作、构图和装饰密度均独立。\n米朵，经典原设服装，9:16。原创玫瑰童话封面，坐姿全身，手持一本合拢的玫瑰纹书，背景用酒红、玫粉、淡紫与奶油白、花纹和局部半色调组织。严格保留粉色直姬发、红瞳、黑金大蝴蝶结和红玫瑰、黑灰紫酒红金边原装。不换公主裙。标题测试：仅在顶部绘制准确的英文 ROSE REVERIE，不增加其他文字。无字对照：删除标题并重新分配花纹与留白。\n真实摄影背景、3D塑料质感、复杂电影体积光、全幅同密度网点、无主次装饰、遮脸大字、强制公主换装、角色身份串扰、随机拼写、长段文字、无关Logo、签名、水印、畸形手脚。无字模式另禁止所有文字、拟文字及字形；有字模式不禁止已明确指定的标题。",
+      "e": "Refined kawaii Japanese manga characters combined with vintage fairy-tale book covers and candy-pop print posters. Deep ink or harmonious dark colored outlines, slightly heavier silhouettes and finer interior detail; flowing hair masses with graphic highlight shapes. Large refined anime eyes, defined lashes, simple nose and mouth, gentle blush, natural cute proportions rather than compulsory chibi. Bright saturated thematic colors contrasted with cream and dark ink, hard cel shadows, selective fine halftones, print grain and hand-drawn marks only on appropriate areas. Define lace, fabric, metal and gemstones with readable linework rather than volumetric painterly effects. Center one primary character or the specified number of subjects within large thematic shapes, relevant props and ornamental edge motifs, organized by density and visual hierarchy. Never obscure faces or signature accessories. If typography is enabled, use legible oversized rounded retro bubble lettering with dark outline, cream keyline or offset color shadow, layered above or around the character; reproduce only user-supplied text. In no-text mode, remove the letter area and rebalance the negative space with graphic shapes or motifs; no pseudo-lettering. Palette, character, wardrobe, story theme, pose, composition and ornament density remain independent.\nMido in her original outfit, 9:16. An original rose-themed fairy-tale cover, seated full-body holding a closed rose-patterned book, with burgundy, rose pink, lilac and cream, ornaments and selective halftones. Preserve pink straight hime cut, red eyes, black-gold bow and dark red rose, and her dark gray-purple, burgundy, gold-trimmed original outfit. No princess costume replacement. Title test: exact ROSE REVERIE at the top, no other text. No-text comparison: remove the title and rebalance motifs and negative space.\nPhotographic background, 3D plastic finish, complex cinematic volumetric light, uniform halftone across the entire image, undifferentiated ornament density, face-obscuring lettering, compulsory princess costume, identity drift, random spelling, long paragraphs, unrelated logos, signature, watermark, malformed hands or feet. In no-text mode additionally forbid all text, pseudo-text and letter-like marks; in title mode permit only the specified title."
+    },
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

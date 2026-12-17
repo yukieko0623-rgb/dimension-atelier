@@ -1,0 +1,47 @@
+const stylize = {
+  flat_print: 130,
+  cel: 150,
+  semi_impasto: 175,
+  photo_hybrid: 120,
+  watercolor: 180,
+  pixel: 120,
+  chibi: 140,
+  sketch: 145,
+};
+function compileMJ(ir) {
+  if (ir.blocked) return blockNotice.e;
+  const vivid = readCore(ir, "en");
+  const g = ir.style.meta.fidelityMode === "strict_raw" ? null : ir.craftGuards;
+  const content = [
+    ...traitText42(ir, "e"),
+    ir.style.facialOverride?.e,
+    ...(ir.subject || []).map((x) => x.e),
+    ...ir.style.visual.map((x) => x.e),
+    castText(ir, "e"),
+    g?.hair?.e,
+    ...sceneParts(ir, "e"),
+    g?.hand?.e,
+    ...ir.lighting.map((x) => x.e),
+    ir.extra,
+  ];
+  const no = ["watermark", "signature", ...(ir.anti ? ["extra limbs", "malformed hands"] : [])];
+  if (ir.textmode === "none") no.push("unwanted lettering");
+  if (ir.anti && !ir.exempt.includes("duplicate")) no.push("duplicate characters");
+  const desc = [
+    vivid,
+    ...new Set(
+      content
+        .filter((x) => x && !vivid.includes(x))
+        .map((x) => x.replace(/\s*--[a-z]+.*$/gi, "").trim()),
+    ),
+  ].join(", ");
+  return (
+    desc +
+    " --ar " +
+    ir.ratio +
+    " --v 9 --raw --s " +
+    (stylize[ir.style.meta.medium] || 150) +
+    " --no " +
+    no.join(", ")
+  );
+}

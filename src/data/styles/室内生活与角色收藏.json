@@ -1,0 +1,30 @@
+[
+  {
+    "id": "deskCollection220",
+    "name": "粉棕祭坛·桌搭收藏系",
+    "en": "Pastel Shrine Desk Collection Anime",
+    "category": "室内生活与角色收藏",
+    "z": "精致日系生活插画，奶油粉棕与暖木色，柔和室内光、细腻针织与布料、可信家具透视、整齐丰富的生活物件；收藏品与背景道具以清晰层次表现，不强制粉色或电脑房。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Cozy detailed kawaii anime lifestyle illustration, creamy pastel and warm wood tones, soft ambient light, finely rendered knit and fabric, believable furniture perspective and organized personal objects; clear hierarchy of collectibles, adaptable palette and room. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "messy clutter, duplicated living main characters, inconsistent merchandise identity, photorealistic character, 3D, copied signature, copied watermark",
+    "ratio": "4:3",
+    "source": "v2.20 · 091 · 文字研究图视觉倒推",
+    "raw": "精致日系生活插画，奶油粉棕与暖木色，柔和室内光、细腻针织与布料、可信家具透视、整齐丰富的生活物件；收藏品与背景道具以清晰层次表现，不强制粉色或电脑房。\n\nCozy detailed kawaii anime lifestyle illustration, creamy pastel and warm wood tones, soft ambient light, finely rendered knit and fabric, believable furniture perspective and organized personal objects; clear hierarchy of collectibles, adaptable palette and room.\nNegative: messy clutter, duplicated living main characters, inconsistent merchandise identity, photorealistic character, 3D",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "duplicate"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

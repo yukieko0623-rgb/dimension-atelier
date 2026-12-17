@@ -1,0 +1,249 @@
+[
+  {
+    "id": "cos",
+    "category": "摄影与设计",
+    "name": "真人漫展 COS 抓拍",
+    "en": "Live-action Convention Cosplay",
+    "z": "真实成年女性或男性 COS 摄影，按角色性别与年龄设计，经典发型、服装、代表色与配件转化为真实假发、布料、首饰。iPhone 原生相机随手抓拍，真实毛孔、微小皮肤纹理、自然血色，真实人体比例；漫展灯光、展位、路人、自然景深与不完美构图。",
+    "e": "Real adult cosplay photography, faithful signature wig, costume colors and accessories adapted to real fabrics and jewelry, native iPhone candid capture, natural skin texture and subtle pores, realistic human proportions, convention booths, attendees, ambient lighting and optical depth of field.",
+    "neg": "anime drawing, CGI, doll face, plastic skin, excessive retouching",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "展馆漫展",
+      "camera": "第一人称平视",
+      "shot": "三分之二身",
+      "light": "室内暖色灯光"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "mecha",
+    "category": "摄影与设计",
+    "name": "现实机械人偶 × 日常摄影",
+    "en": "Mechanical Companion Photography",
+    "z": "经典角色五官、发型、服装轮廓与代表色机械化，保留自然成年面容、人形比例与表情。身体与衣装由精密机械装甲、关节、传动构件与金属/陶瓷/织物组成，细节集中活动部位；真实手机摄影，日常事件与机械造型反差，自然环境光与接触阴影。",
+    "e": "Mechanical humanoid reinterpretation preserving signature face, hair, silhouette, palette and accessories; natural adult face and expression, articulated mechanical joints, precision armor, ceramic, metal and textile components. Photographic everyday candid scene, credible environmental lighting and contact shadows.",
+    "neg": "generic robot, bulky armor hiding face, cartoon scenery, extra limbs",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "家庭餐厅",
+      "camera": "第一人称平视",
+      "shot": "上半身",
+      "light": "室内暖色灯光"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "military",
+    "category": "摄影与设计",
+    "name": "古典军装角色肖像",
+    "en": "Gothic Military Portrait",
+    "z": "日系角色时装立绘，冷峻军装与古典礼服结合，深色长外套、金属扣、肩章、腰带、帽饰，角色代表色点缀，干净线稿与精细块状光影，简洁背景突出服装结构和气质。",
+    "e": "Anime fashion portrait, austere military-inspired gothic formalwear, dark long coat, metal buttons, epaulettes, belt and hat, signature accent colors, clean linework and precise cel shading, understated background emphasizing silhouette.",
+    "neg": "messy uniform details, busy scenery, photorealistic face",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "简洁角色立绘背景",
+      "camera": "正面平面展示",
+      "shot": "全身",
+      "mood": "冷峻优雅",
+      "outfit": "古典军装礼服"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "sheet",
+    "category": "摄影与设计",
+    "name": "角色设定表 / 三视图",
+    "en": "Character Model Sheet",
+    "z": "专业角色设定表，正面、侧面、背面统一比例与服装结构，辅以表情、配饰、面料、色卡、发型、武器或鞋袜局部。整齐网格，干净浅色背景，线稿精致，关键视觉锚点一致；同一角色的多个视图是设计图，不是多个人。文字标签可选。",
+    "e": "Professional character model sheet, consistent front, side and rear views, expression callouts, accessories, fabrics, swatches, hairstyle and footwear details. Clean grid, light background, precise linework, consistent design anchors. Multiple views intentionally depict the same character; optional labels.",
+    "neg": "inconsistent views, mismatched outfits, confusing layout, perspective distortion",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "简洁角色设定表版面",
+      "camera": "正面平面展示",
+      "shot": "完整作品构图",
+      "light": "柔和粉彩漫射光",
+      "mood": "专业设计稿"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "duplicate"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "idcard",
+    "category": "摄影与设计",
+    "name": "幻想员工证与角色档案",
+    "en": "Fantasy Character ID Card",
+    "z": "精致动漫角色头像与虚构身份卡版式，边框、角色主题纹样、色彩、肖像、必要字段和徽章；真实卡面印刷质感与整齐信息层级，内容必须为虚构设定，不模仿真实证件或有效身份识别。",
+    "e": "Refined anime portrait with fictional character ID or employee card layout, thematic border, motifs, palette, portrait, fictional fields and badge. Printed card texture and readable hierarchy; not a real identification document.",
+    "neg": "real official government ID, random unreadable text, cluttered layout",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "虚构员工证版面",
+      "camera": "正面平面展示",
+      "shot": "完整作品构图",
+      "mood": "专业设计稿"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "merch",
+    "category": "摄影与设计",
+    "name": "角色周边与手机挂件摄影",
+    "en": "Character Merchandise Product Photo",
+    "z": "真实商品摄影或精致设计渲染，角色形象转化为手机壳、亚克力挂件、软胶挂件、贴纸、包装等周边。材质、透明度、厚度、挂环、接触阴影合理；桌面陈列、自然窗光、干净产品构图。",
+    "e": "Photorealistic product photography or refined design rendering, character motifs adapted into phone cases, acrylic charms, rubber charms, stickers and packaging, believable material thickness, transparency, attachment rings and contact shadows, clean tabletop display.",
+    "neg": "impossible attachment, floating objects, unreadable product shape",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "周边产品陈列桌",
+      "camera": "斜上方产品摄影",
+      "shot": "完整作品构图",
+      "light": "室内自然窗光",
+      "mood": "专业设计稿"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "chekiDraw",
+    "name": "偶像拍立得 · 手绘抽卡",
+    "en": "Idol Cheki / Marker Doodles",
+    "category": "摄影与设计",
+    "z": "(authentic Instax mini instant film aesthetic:1.4), Japanese idol cheki, vertical white instant photo frame, thick white bottom border, (pitch-black indoor background:1.5), (harsh direct frontal camera flash:1.6), (strong flash photography contrast:1.5), brightly illuminated face, slightly blown-out facial highlights, bright forehead and cheeks, hard shadows beneath chin, deep black shadows, rapid light falloff, darkened shoulders, hair fading into darkness, subtle photographic vignetting, slightly yellow-green film color cast, warm ivory skin tones, slightly muted colors, imperfect exposure, soft optical focus, fine analog film grain, low fidelity instant camera texture, candid snapshot",
+    "e": "(authentic Instax mini instant film aesthetic:1.4), Japanese idol cheki, vertical white instant photo frame, thick white bottom border, (pitch-black indoor background:1.5), (harsh direct frontal camera flash:1.6), (strong flash photography contrast:1.5), brightly illuminated face, slightly blown-out facial highlights, bright forehead and cheeks, hard shadows beneath chin, deep black shadows, rapid light falloff, darkened shoulders, hair fading into darkness, subtle photographic vignetting, slightly yellow-green film color cast, warm ivory skin tones, slightly muted colors, imperfect exposure, soft optical focus, fine analog film grain, low fidelity instant camera texture, candid snapshot",
+    "neg": "live-action character, 3D character, digital neon doodles, excessive retouching, unwanted lettering",
+    "source": "2026-11-26 原提示词整理 · 专用抽卡",
+    "profile": {},
+    "raw": "风格：\n(authentic Instax mini instant film aesthetic:1.4), Japanese idol cheki, vertical white instant photo frame, thick white bottom border, (pitch-black indoor background:1.5), (harsh direct frontal camera flash:1.6), (strong flash photography contrast:1.5), brightly illuminated face, slightly blown-out facial highlights, bright forehead and cheeks, hard shadows beneath chin, deep black shadows, rapid light falloff, darkened shoulders, hair fading into darkness, subtle photographic vignetting, slightly yellow-green film color cast, warm ivory skin tones, slightly muted colors, imperfect exposure, soft optical focus, fine analog film grain, low fidelity instant camera texture, candid snapshot\n\n五种 decoration 抽卡：\n1. 小猫\n(opaque rose pink acrylic paint marker doodles:1.4), solid bold POSCA-style strokes, smooth rounded marker lines, hand-drawn rose pink cat ears above head, rose pink cat whiskers drawn on cheeks, scattered rose pink hearts, small filled hearts, flat matte rose pink ink, doodles drawn directly on the printed photograph\n\n2. 小兔子\n(opaque sky blue acrylic paint marker doodles:1.4), solid bold POSCA-style strokes, smooth rounded marker lines, hand-drawn sky blue long floppy bunny ears above head, tiny sky blue hearts drawn on cheeks, scattered sky blue hearts and sparkles, small filled hearts, flat matte sky blue ink, doodles drawn directly on the printed photograph\n\n3. 丝带\n(opaque lemon yellow acrylic paint marker doodles:1.4), solid bold POSCA-style strokes, smooth rounded marker lines, hand-drawn lemon yellow ribbon bows over hair, scattered small lemon yellow ribbon doodles, tiny hearts and sparkles, flat matte lemon yellow ink, doodles drawn directly on the printed photograph\n\n4. 小天使\n(opaque mint green acrylic paint marker doodles:1.4), solid bold POSCA-style strokes, smooth rounded marker lines, hand-drawn mint green angel halo above head, small mint green angel wing doodles beside shoulders, scattered mint green stars and hearts, flat matte mint green ink, doodles drawn directly on the printed photograph\n\n5. 小恶魔\n(opaque lavender acrylic paint marker doodles:1.4), solid bold POSCA-style strokes, smooth rounded marker lines, hand-drawn lavender little devil horns above head, small lavender arrow-tipped devil tail doodle along photo border, scattered lavender hearts, tiny broken heart doodles, flat matte lavender ink, doodles drawn directly on the printed photograph\n\n文字颜色抽卡：\nrose pink / cherry red / peach orange / lemon yellow / mint green / sky blue / lavender / white\n\npose 抽卡：\none-handed cheek heart pose, forming a C-shape with one hand beside cheek, fingertips near temple, thumb touching lower cheek, cheek framed by curved hand, slightly tilted head, cute gentle smile\n\ndouble cheek heart pose, both hands forming C-shapes beside both cheeks, fingertips near temples, thumbs touching lower cheeks, face framed symmetrically by both hands, cute smile, slightly tilted head\n\nboth hands on hips, elbows pointing outward, leaning slightly toward camera, puffed cheeks, pouty lips, slightly furrowed eyebrows, playful sulking expression, looking directly at camera\n\nboth hands loosely clenched into fists, fists tucked closely beneath chin, wrists close together, elbows tucked inward, slightly raised shoulders, looking up at camera, adorable puppy eyes, small pout\n\nmaking OK signs with both hands, thumb and index finger forming circles around both eyes, looking through finger circles like glasses, remaining fingers spread outward, playful cheerful smile, facing camera\n\nboth arms reaching forward toward camera, open hands extended toward viewer, inviting hug gesture, leaning slightly forward, foreshortened arms, bright affectionate smile, happy eyes, looking directly at viewer\n\ncrossing both index fingers into an X shape beneath chin, remaining fingers curled inward, hands close to face, playful mischievous smile, slightly narrowed eyes, looking directly at camera\n\ndouble finger gun pose, both index fingers pointing toward camera, both thumbs raised, remaining fingers curled inward, hands held near shoulder height, playful wink, cheeky smile, looking directly at viewer\n\n文字抽卡：\nhandwritten text \"LOVE YOU!\" on the bottom white border, written with the same acrylic paint marker, cute casual handwritten lettering\n\ndecorative symbols only, no text, no letters, no signature",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "strict_raw",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  },
+  {
+    "id": "vintageWardrobeEditorial",
+    "name": "复古时装图鉴",
+    "en": "Vintage Wardrobe Editorial",
+    "category": "摄影与设计",
+    "z": "日系复古时装杂志角色图鉴插画，清晰细线稿，精致赛璐璐阴影结合节制的局部半厚涂，准确刻画针织罗纹、花卉印花、蕾丝边、皮革与金属配件；色盘低至中饱和，酒红、暖米白、灰黑、灰蓝与角色原设配色协调。暖灰纸色背景、留白、复古杂志编辑排版，主图全身穿搭，按需配置同一角色的半身表情、配件细节或Q版小插图；保持每个视图的发型、眼睛与标志性饰品一致。默认不生成伪文字，只有明确要求时才使用指定标题。",
+    "e": "Japanese vintage wardrobe editorial and character fashion lookbook, precise fine ink contours, refined cel shading with restrained local painterly accents, distinct knit ribbing, floral prints, lace hems, leather and metallic hardware. Muted burgundy, warm ivory, charcoal and dusty blue coordinated with signature colors. Warm paper background, generous margins, retro magazine layout; main full-body fashion view plus optional matching bust portrait, accessory detail or chibi vignette of the same character. Keep identity consistent across views, avoid random typography.",
+    "neg": "random typography, garbled text, neon palette, plastic fabric, heavy oil painting, overly smooth 3D rendering, inconsistent outfit between matching views",
+    "source": "2026-11-26 文字研究图 · 反向归纳",
+    "profile": {
+      "scene": "暖米色复古杂志背景",
+      "camera": "时装图鉴正侧视",
+      "shot": "全身",
+      "light": "柔和均匀棚拍式绘画光",
+      "outfit": "复古学院针织与蕾丝穿搭",
+      "composition": "时装图鉴 主图与同角色小插图",
+      "mood": "复古杂志质感"
+    },
+    "raw": "【归纳画风提示词】\n日系复古时装杂志角色图鉴插画，清晰细线稿，精致赛璐璐阴影结合节制的局部半厚涂，准确刻画针织罗纹、花卉印花、蕾丝边、皮革与金属配件；色盘低至中饱和，酒红、暖米白、灰黑、灰蓝与角色原设配色协调。暖灰纸色背景、留白、复古杂志编辑排版，主图全身穿搭，按需配置同一角色的半身表情、配件细节或Q版小插图；保持每个视图的发型、眼睛与标志性饰品一致。默认不生成伪文字，只有明确要求时才使用指定标题。\n\n【参考构图复现建议（可替换角色、服饰和动作）】\n建议：主图侧身戴耳机、手插口袋，附半身托腮和Q版小图；每个视图均为同一角色，换装须保持原角色识别点。9:16。\n\n【Negative prompt / 负面提示词】\nrandom typography, garbled text, neon palette, plastic fabric, heavy oil painting, overly smooth 3D rendering, inconsistent outfit between matching views, bad anatomy, extra limbs, extra fingers, malformed hands, mixed character features, watermark, unwanted text",
+    "analysis": "细致深色轮廓、柔和局部半厚涂和亮面色块；银白、酒红、灰黑、灰蓝与暖米纸色协调。面料、针织罗纹、蕾丝、皮革、花卉印花都被明确区分。大幅全身侧视为主，辅以半身表情和Q版小插图，形成服装企划页。",
+    "suggestion": "建议：主图侧身戴耳机、手插口袋，附半身托腮和Q版小图；每个视图均为同一角色，换装须保持原角色识别点。9:16。",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "duplicate"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

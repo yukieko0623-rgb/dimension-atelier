@@ -1,0 +1,61 @@
+[
+  {
+    "id": "neonSigil220",
+    "name": "霓糖法纹·黑底辉线",
+    "en": "Neon Candy Sigil Line Art",
+    "category": "波普与装饰图形艺术",
+    "z": "黑或深墨底，青蓝粉紫薄荷发光轮廓，白色亮线与糖果渐变边缘；平面装饰图形、细密几何纹样、花纹和网点；清晰角色剪影，光线描绘纹样而非写实霓虹街景。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Deep ink ground, luminous cyan pink violet mint contour lines with crisp white accents and optional candy gradients, flat ornamental geometry, floral motifs and halftones, clean character silhouette, decorative luminous line art rather than realistic neon streets. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "realistic city, photorealism, muddy glow, 3D, unreadable silhouette, excessive bloom, copied signature, copied watermark",
+    "ratio": "2:3",
+    "source": "v2.20 · 089 · 文字研究图视觉倒推",
+    "raw": "黑或深墨底，青蓝粉紫薄荷发光轮廓，白色亮线与糖果渐变边缘；平面装饰图形、细密几何纹样、花纹和网点；清晰角色剪影，光线描绘纹样而非写实霓虹街景。\n\nDeep ink ground, luminous cyan pink violet mint contour lines with crisp white accents and optional candy gradients, flat ornamental geometry, floral motifs and halftones, clean character silhouette, decorative luminous line art rather than realistic neon streets.\nNegative: realistic city, photorealism, muddy glow, 3D, unreadable silhouette, excessive bloom",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "retroMaximalistZakka223",
+    "name": "复古极繁杂货",
+    "en": "Retro Maximalist Zakka",
+    "category": "波普与装饰图形艺术",
+    "ratio": "9:16",
+    "z": "以日系地下流行插画和 90 年代卡通的笔法画一幅手绘极繁漫画插画。用中等粗细的深葡萄紫褐色线勾勒，蜡笔或炭笔摩擦出的边缘略带毛刺、断粒和轻微的粗细变化。大面积平涂不透明、略带灰调的复古糖果色：杏桃粉、奶油黄、复古红、孔雀青、墨绿和冷紫；相邻色块保持清楚，仅以少量干擦与浅色短线勾边。不画体积光、渐变或光滑反射。全幅保留哑光纸纹和细密旧漫画油墨噪点。人物为长腿半 Q 版：圆润大头，修长双腿，浓密睫毛、微垂的半睁眼、克制的小高光、极简口鼻与红腮；具体瞳色、发型与衣装由角色决定。空间以简化二维透视搭建；极繁细节用有节奏的大小、疏密和轮廓组织，始终看得清人物和动作。把四角星芒或不规则星点作为少量手绘标点。",
+    "e": "Draw a maximalist hand-rendered comic illustration in the vocabulary of Japanese underground pop illustration and 1990s cartoons. Outline shapes with medium-weight dark grape-brown lines tinged with violet. Give these crayon or charcoal marks a grainy, irregular edge, tiny breaks and slight changes in pressure. Fill broad shapes with opaque, slightly grayed retro candy colors: apricot pink, cream yellow, vintage red, peacock teal, forest green and cool violet. Keep color boundaries clean; use sparse dry-brushing and short pale edge strokes. Omit volumetric light, gradients and glossy reflections. Carry matte paper grain and fine vintage comic-ink noise across the entire print. Draw long-legged semi-chibi figures with large rounded heads, long legs, thick lashes, half-lidded eyes with restrained pinprick highlights, minimal noses and mouths, and red cheek marks. Take eye color, hairstyle and clothing from the character description. Build the space with simplified two-dimensional perspective. Vary the size and spacing of clearly outlined details so the figures and their actions read at a glance. Use a few four-point glints or uneven star specks as drawn punctuation.",
+    "negativeZh": "避免纯黑矢量描边、平滑渐变、写实体积明暗、三维塑料质感、摄影景深、霓虹辉光、满屏同尺寸小装饰、遮脸杂物、署名与水印。",
+    "neg": "pure black vector outlines, smooth gradients, realistic volumetric shading, glossy 3D plastic, photographic depth of field, neon bloom, uniform all-over trinket sizes, clutter covering faces, signature, watermark",
+    "source": "v2.23 · 第三组提示词为画风母版；第二组用于情境示例",
+    "example": {
+      "z": "以日系地下流行插画和 90 年代卡通的笔法画一幅手绘极繁漫画插画。用中等粗细的深葡萄紫褐色线勾勒，蜡笔或炭笔摩擦出的边缘略带毛刺、断粒和轻微的粗细变化。大面积平涂不透明、略带灰调的复古糖果色：杏桃粉、奶油黄、复古红、孔雀青、墨绿和冷紫；相邻色块保持清楚，仅以少量干擦与浅色短线勾边。不画体积光、渐变或光滑反射。全幅保留哑光纸纹和细密旧漫画油墨噪点。人物为长腿半 Q 版：圆润大头，修长双腿，浓密睫毛、微垂的半睁眼、克制的小高光、极简口鼻与红腮；具体瞳色、发型与衣装由角色决定。空间以简化二维透视搭建；极繁细节用有节奏的大小、疏密和轮廓组织，始终看得清人物和动作。把四角星芒或不规则星点作为少量手绘标点。\n\n画一张 9:16 竖幅插画。米朵留粉色长直姬发、齐刘海及整齐的鬓发切口，红眸；戴黑金大蝴蝶结与深红玫瑰，穿酒红、黑紫与金边的经典服装、白色荷叶袖口和多扣厚底皮靴。她侧坐在条纹软椅上，右手托腮，左手稳稳端着玫瑰茶杯。茶几上是一块草莓蛋糕；窗外一弯新月，窗内的留声机和层叠书册组成高低两组。让几十件小杂货围住人物：唱片套倚着柜脚，几枚旧徽章散落在折起的花布上。茶杯手柄和手指保持清楚，星芒落在人物以外的空隙。\n\n避免纯黑矢量描边、平滑渐变、写实体积明暗、三维塑料质感、摄影景深、霓虹辉光、满屏同尺寸小装饰、遮脸杂物、署名与水印。",
+      "e": "Draw a maximalist hand-rendered comic illustration in the vocabulary of Japanese underground pop illustration and 1990s cartoons. Outline shapes with medium-weight dark grape-brown lines tinged with violet. Give these crayon or charcoal marks a grainy, irregular edge, tiny breaks and slight changes in pressure. Fill broad shapes with opaque, slightly grayed retro candy colors: apricot pink, cream yellow, vintage red, peacock teal, forest green and cool violet. Keep color boundaries clean; use sparse dry-brushing and short pale edge strokes. Omit volumetric light, gradients and glossy reflections. Carry matte paper grain and fine vintage comic-ink noise across the entire print. Draw long-legged semi-chibi figures with large rounded heads, long legs, thick lashes, half-lidded eyes with restrained pinprick highlights, minimal noses and mouths, and red cheek marks. Take eye color, hairstyle and clothing from the character description. Build the space with simplified two-dimensional perspective. Vary the size and spacing of clearly outlined details so the figures and their actions read at a glance. Use a few four-point glints or uneven star specks as drawn punctuation.\n\nMake a 9:16 vertical illustration. Mido has long straight pink hime-cut hair, blunt bangs, clean-cut sidelocks and red eyes. She wears a black-and-gold bow with a dark red rose, her signature burgundy and black-violet outfit with gold trim and white ruffled cuffs, and heavy multi-buckle platform leather boots. Seated sideways in a striped armchair, she rests her chin on her right hand and holds a rose-patterned teacup steadily in her left. A slice of strawberry cake sits on the low table. Beyond the window hangs a crescent moon; inside, a gramophone and stacks of books form two clusters at different heights. Group dozens of small belongings around her: record sleeves against the cabinet, a few old badges on folded floral cloth. Keep the cup handle and fingers distinct, placing star glints in spaces away from her silhouette.\n\nNegative prompt: pure black vector outlines, smooth gradients, realistic volumetric shading, glossy 3D plastic, photographic depth of field, neon bloom, uniform all-over trinket sizes, clutter covering faces, signature, watermark"
+    },
+    "raw": "复古极繁杂货\n\n以日系地下流行插画和 90 年代卡通的笔法画一幅手绘极繁漫画插画。用中等粗细的深葡萄紫褐色线勾勒，蜡笔或炭笔摩擦出的边缘略带毛刺、断粒和轻微的粗细变化。大面积平涂不透明、略带灰调的复古糖果色：杏桃粉、奶油黄、复古红、孔雀青、墨绿和冷紫；相邻色块保持清楚，仅以少量干擦与浅色短线勾边。不画体积光、渐变或光滑反射。全幅保留哑光纸纹和细密旧漫画油墨噪点。人物为长腿半 Q 版：圆润大头，修长双腿，浓密睫毛、微垂的半睁眼、克制的小高光、极简口鼻与红腮；具体瞳色、发型与衣装由角色决定。空间以简化二维透视搭建；极繁细节用有节奏的大小、疏密和轮廓组织，始终看得清人物和动作。把四角星芒或不规则星点作为少量手绘标点。\n\n画一张 9:16 竖幅插画。米朵留粉色长直姬发、齐刘海及整齐的鬓发切口，红眸；戴黑金大蝴蝶结与深红玫瑰，穿酒红、黑紫与金边的经典服装、白色荷叶袖口和多扣厚底皮靴。她侧坐在条纹软椅上，右手托腮，左手稳稳端着玫瑰茶杯。茶几上是一块草莓蛋糕；窗外一弯新月，窗内的留声机和层叠书册组成高低两组。让几十件小杂货围住人物：唱片套倚着柜脚，几枚旧徽章散落在折起的花布上。茶杯手柄和手指保持清楚，星芒落在人物以外的空隙。\n\n避免纯黑矢量描边、平滑渐变、写实体积明暗、三维塑料质感、摄影景深、霓虹辉光、满屏同尺寸小装饰、遮脸杂物、署名与水印。\n\nRetro Maximalist Zakka\n\nDraw a maximalist hand-rendered comic illustration in the vocabulary of Japanese underground pop illustration and 1990s cartoons. Outline shapes with medium-weight dark grape-brown lines tinged with violet. Give these crayon or charcoal marks a grainy, irregular edge, tiny breaks and slight changes in pressure. Fill broad shapes with opaque, slightly grayed retro candy colors: apricot pink, cream yellow, vintage red, peacock teal, forest green and cool violet. Keep color boundaries clean; use sparse dry-brushing and short pale edge strokes. Omit volumetric light, gradients and glossy reflections. Carry matte paper grain and fine vintage comic-ink noise across the entire print. Draw long-legged semi-chibi figures with large rounded heads, long legs, thick lashes, half-lidded eyes with restrained pinprick highlights, minimal noses and mouths, and red cheek marks. Take eye color, hairstyle and clothing from the character description. Build the space with simplified two-dimensional perspective. Vary the size and spacing of clearly outlined details so the figures and their actions read at a glance. Use a few four-point glints or uneven star specks as drawn punctuation.\n\nMake a 9:16 vertical illustration. Mido has long straight pink hime-cut hair, blunt bangs, clean-cut sidelocks and red eyes. She wears a black-and-gold bow with a dark red rose, her signature burgundy and black-violet outfit with gold trim and white ruffled cuffs, and heavy multi-buckle platform leather boots. Seated sideways in a striped armchair, she rests her chin on her right hand and holds a rose-patterned teacup steadily in her left. A slice of strawberry cake sits on the low table. Beyond the window hangs a crescent moon; inside, a gramophone and stacks of books form two clusters at different heights. Group dozens of small belongings around her: record sleeves against the cabinet, a few old badges on folded floral cloth. Keep the cup handle and fingers distinct, placing star glints in spaces away from her silhouette.\n\nNegative prompt: pure black vector outlines, smooth gradients, realistic volumetric shading, glossy 3D plastic, photographic depth of field, neon bloom, uniform all-over trinket sizes, clutter covering faces, signature, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

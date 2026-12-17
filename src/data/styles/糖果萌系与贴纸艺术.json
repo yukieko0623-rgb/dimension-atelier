@@ -1,0 +1,28 @@
+[
+  {
+    "id": "candySticker220",
+    "name": "奶糖贴贴·怦然萌系",
+    "en": "Candy Sticker Kawaii Anime",
+    "category": "糖果萌系与贴纸艺术",
+    "z": "精细日系萌系线稿、甜美粉彩、清晰赛璐璐、亮泽眼睛和柔和腮红，漫画化情绪；可选多层糖果贴纸描边、爱心星星、蕾丝与小图标，角色表情清晰；比例与表情按选择，不强制哭泣或参考发型。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Sweet kawaii anime sticker illustration, delicate expressive linework, crisp cel colors, glossy eyes, gentle blush, lively manga emotion, optional layered candy sticker outlines, hearts, stars and lace; framing and expression are selectable. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "photorealism, heavy oil painting, muddy colors, cluttered random stickers, changed iris hue, copied signature, copied watermark",
+    "ratio": "1:1",
+    "source": "v2.20 · 092 · 文字研究图视觉倒推",
+    "raw": "精细日系萌系线稿、甜美粉彩、清晰赛璐璐、亮泽眼睛和柔和腮红，漫画化情绪；可选多层糖果贴纸描边、爱心星星、蕾丝与小图标，角色表情清晰；比例与表情按选择，不强制哭泣或参考发型。\n\nSweet kawaii anime sticker illustration, delicate expressive linework, crisp cel colors, glossy eyes, gentle blush, lively manga emotion, optional layered candy sticker outlines, hearts, stars and lace; framing and expression are selectable.\nNegative: photorealism, heavy oil painting, muddy colors, cluttered random stickers, changed iris hue",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "catcapStreet",
+    "name": "树影街拍猫耳机能",
+    "en": "Dappled Catcap Tech Street",
+    "category": "清透街拍",
+    "z": "清透日系街拍风动漫插画，细线稿与块状赛璐璐及局部半厚涂，林荫街道采用绘制式环境透视、树叶斑驳光影与可信的接触阴影，冷暖色块交织，清凉日间生活感。轻亚文化机能穿搭、像素图案与手机是可选主题；具体服装、道具及配色以下方选项为准，禁止改变角色身份。",
+    "e": "Clear Japanese street-snapshot anime illustration, fine linework, graphic cel shading with selective painterly rendering, illustrated tree-lined streets with convincing perspective, dappled leaf shadows and contact shadows, cool-warm color blocks and an airy daytime mood. Alternative utility fashion, pixel graphics and phones are optional themes; selected clothes, props and palettes take precedence without changing character identity.",
+    "neg": "neon cyberpunk night, rain reflections, exaggerated fisheye distortion, crowded city center, 3D rendering, painterly blur",
+    "source": "文字研究图归纳 · v2.8 树影街拍组",
+    "raw": "【固定画风｜视觉归纳】\n清透日系街拍风动漫插画，细线稿与块状赛璐璐及局部半厚涂，林荫街道采用绘制式环境透视、树叶斑驳光影与可信的接触阴影，冷暖色块交织，清凉日间生活感。轻亚文化机能穿搭、像素图案与手机是可选主题；具体服装、道具及配色以下方选项为准，禁止改变角色身份。\n\nClear Japanese street-snapshot anime illustration, fine linework, graphic cel shading with selective painterly rendering, illustrated tree-lined streets with convincing perspective, dappled leaf shadows and contact shadows, cool-warm color blocks and an airy daytime mood. Alternative utility fashion, pixel graphics and phones are optional themes; selected clothes, props and palettes take precedence without changing character identity.\n\n树影街拍 · 手机展示\n住宅区街道与人行道背景，略高机位近摄，上半身居中，猫耳帽、像素T恤和斜挎机能包被树影切割，角色把手机伸向镜头展示。\nA residential sidewalk background, photographed from a slightly high close angle, centered upper body; a cat-ear cap, pixel tee and utility sling bag are cut by dappled shadows while the character extends a phone toward the camera.\n\n林荫街道 · 清透站拍\n清透林荫街道，正面中近景站姿，猫耳帽、机能背带和手机成为穿搭重点；光线更明朗，角色平静直视镜头。\nA clear tree-lined lane with a frontal medium standing view; the cat-ear cap, utility straps and phone anchor the styling. The light is brighter and the character calmly looks at the viewer.\n\n【v2.9 子选项】\n服装细节、道具款式、配色方案、配饰细节均可独立选择与锁定；新变体为基于参考的设计扩展，不是原图原始提示词。\n\nNegative prompt: neon cyberpunk night, rain reflections, exaggerated fisheye distortion, crowded city center, 3D rendering, painterly blur",
+    "profile": {
+      "scene": "树影斑驳的住宅区街道",
+      "camera": "略高机位前倾街拍近摄",
+      "shot": "上半身",
+      "light": "午后树影斑驳日光",
+      "outfit": "猫耳帽像素T恤与斜挎机能包",
+      "composition": "上半身居中街拍构图",
+      "pose": "身体微前倾",
+      "mood": "阴凉树影的清透机能感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]

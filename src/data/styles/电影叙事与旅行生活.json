@@ -1,0 +1,29 @@
+[
+  {
+    "id": "seasideCinema220",
+    "name": "晴空棱光·都市幻片（原海风棱光）",
+    "en": "Prismatic Urban Dream Cinema / Seaside Cinema",
+    "category": "电影叙事与旅行生活",
+    "z": "高完成度日系二维电影插画，精细线稿、硬边赛璐璐与局部半厚涂，人物和背景统一绘画化，非真实照片拼贴。仅以角色参考图锁定身份、发型、发色、瞳色、五官、体型、标志配件；默认保留原装。构图与视觉创意先于摆拍：先确定空间、叙事、视觉焦点及镜头，再安放人物。保持清晰轮廓、可信透视、环境材质与方向一致的光影。按环境选用晴空云层、玻璃、水面、金属、湿地反射；用冷青灰、晴空蓝、银白、暖金和角色原色形成克制冷暖关系。按需加入方向一致的环境拖影、风、流动反射与有来源的棱镜虹彩、镜面反射、星芒、逆光轮廓，避免遮脸或满屏光污染。大胆留白、前中后景层次、一个独特视觉记忆点。允许广角、贴地、倾斜、第一人称、对称极简或合理的轻超现实构图。开放式盲盒可原创未收录场景，不复刻参考角色与画面。\n保留海风棱光的电影旅途绘景技法；按实际选项决定题材。",
+    "e": "Highly finished Japanese 2D cinematic anime illustration with fine expressive linework, refined cel shading, hard-edged painterly shapes and selective soft rendering. Characters and environment are cohesively illustrated, not photographic composites. Use the supplied character reference alone for identity, signature hairstyle, hair and iris colors, facial features, physique and accessories; keep original outfit by default. Composition and visual concept before posing: establish space, story, focal point and camera, then place the subject. Preserve readable silhouettes, convincing perspective, material properties and coherent lighting. Where motivated, use expansive sky, clouds, glass, water, metal and wet reflections; balance cool blue-gray, sky blue, silver-white, warm gold and character accents. Selective directional environmental motion, wind, moving reflections and motivated prismatic refraction, mirror reflections, starbursts or rim light; never obscure faces or overwhelm the frame. Deliberate negative space, layered depth and one memorable visual hook. Allow wide angle, ground-level, Dutch angle, first-person interaction, symmetrical minimalism or coherent poetic surrealism. In open blind-box mode invent settings not in the reference gallery; never copy reference characters or layouts.\nRetain the seaside cinema rendering language; actual choices determine subject matter.",
+    "neg": "photographic background, 3D environment, excessive HDR, unrelated lighting, overwhelming flare, copied signature, copied watermark",
+    "ratio": "21:9",
+    "source": "v2.20 海风棱光 + v2.21 晴空棱光十图去重扩展",
+    "raw": "【中文】\n高完成度日系二维电影插画，精细线稿、硬边赛璐璐与局部半厚涂，人物和背景统一绘画化，非真实照片拼贴。仅以角色参考图锁定身份、发型、发色、瞳色、五官、体型、标志配件；默认保留原装。构图与视觉创意先于摆拍：先确定空间、叙事、视觉焦点及镜头，再安放人物。保持清晰轮廓、可信透视、环境材质与方向一致的光影。按环境选用晴空云层、玻璃、水面、金属、湿地反射；用冷青灰、晴空蓝、银白、暖金和角色原色形成克制冷暖关系。按需加入方向一致的环境拖影、风、流动反射与有来源的棱镜虹彩、镜面反射、星芒、逆光轮廓，避免遮脸或满屏光污染。大胆留白、前中后景层次、一个独特视觉记忆点。允许广角、贴地、倾斜、第一人称、对称极简或合理的轻超现实构图。开放式盲盒可原创未收录场景，不复刻参考角色与画面。\n【English】\nHighly finished Japanese 2D cinematic anime illustration with fine expressive linework, refined cel shading, hard-edged painterly shapes and selective soft rendering. Characters and environment are cohesively illustrated, not photographic composites. Use the supplied character reference alone for identity, signature hairstyle, hair and iris colors, facial features, physique and accessories; keep original outfit by default. Composition and visual concept before posing: establish space, story, focal point and camera, then place the subject. Preserve readable silhouettes, convincing perspective, material properties and coherent lighting. Where motivated, use expansive sky, clouds, glass, water, metal and wet reflections; balance cool blue-gray, sky blue, silver-white, warm gold and character accents. Selective directional environmental motion, wind, moving reflections and motivated prismatic refraction, mirror reflections, starbursts or rim light; never obscure faces or overwhelm the frame. Deliberate negative space, layered depth and one memorable visual hook. Allow wide angle, ground-level, Dutch angle, first-person interaction, symmetrical minimalism or coherent poetic surrealism. In open blind-box mode invent settings not in the reference gallery; never copy reference characters or layouts.\n【v2.20 原海风棱光归纳词】\n日系电影感二维动画叙事插画，细线与局部半厚涂、硬软结合色块，可信绘画环境和空间透视，自然日照方向、明亮反射、水面闪光、玻璃反射和可选棱镜光；角色与背景同为绘画，不用实拍照片。\n\nCinematic 2D Japanese anime storytelling, fine linework, selective painterly rendering and crisp color planes, convincing painted environment and perspective, directional sunlight, sparkling reflections, realistic glass optics and optional prismatic flare; painted background, not a photograph.\nNegative: photographic background, 3D environment, excessive HDR, unrelated lighting, overwhelming flare",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ]
+    }
+  }
+]

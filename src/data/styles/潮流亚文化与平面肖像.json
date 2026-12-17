@@ -1,0 +1,28 @@
+[
+  {
+    "id": "gothicFlat220",
+    "name": "蓝黑棋盘·甜酷平涂",
+    "en": "Blue-Black Kawaii Gothic Flat Anime",
+    "category": "潮流亚文化与平面肖像",
+    "z": "日系甜酷亚文化头像，锐利有变化的线稿，限定撞色硬边赛璐璐，细漫画网点，局部碎色高光，图形轮廓描边和几何背景；钴蓝黑或薰紫粉为可选色盘，保留原设眼睛与识别饰品。 保留所选原创角色的原有发型、瞳色、瞳孔结构与标志配件；构图、服装、场景、道具及动作由实际选项决定。",
+    "e": "Japanese kawaii gothic graphic portrait, sharp expressive lineart, restricted contrasting color blocks, hard-edged cel shading, fine manga halftones, selective angular glints, graphic outlines and geometric motifs; selectable cobalt-black or lavender-pink palette, retain original eyes and identity. Preserve original hairstyle, iris color and signature eye motifs and accessories; actual selected framing, clothing, scene, props and action take precedence.",
+    "neg": "photorealism, 3D, airbrush gradients, muddy colors, altered eye color, copied signature, copied signature, copied watermark",
+    "ratio": "1:1",
+    "source": "v2.20 · 093 · 文字研究图视觉倒推",
+    "raw": "日系甜酷亚文化头像，锐利有变化的线稿，限定撞色硬边赛璐璐，细漫画网点，局部碎色高光，图形轮廓描边和几何背景；钴蓝黑或薰紫粉为可选色盘，保留原设眼睛与识别饰品。\n\nJapanese kawaii gothic graphic portrait, sharp expressive lineart, restricted contrasting color blocks, hard-edged cel shading, fine manga halftones, selective angular glints, graphic outlines and geometric motifs; selectable cobalt-black or lavender-pink palette, retain original eyes and identity.\nNegative: photorealism, 3D, airbrush gradients, muddy colors, altered eye color, copied signature",
+    "zone": "director",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    }
+  }
+]

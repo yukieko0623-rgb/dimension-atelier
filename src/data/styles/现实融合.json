@@ -1,0 +1,316 @@
+[
+  {
+    "id": "reality",
+    "name": "次元陪伴摄影",
+    "en": "Anime Reality Companion",
+    "z": "高品质日系二次元氛围感插画，细线稿、精细赛璐璐与局部半厚涂结合，块状光影，干净服饰细节，轻微复古颗粒。人物保持纯二维动漫风格，不真人化、不3D化。背景必须高度接近真实相机或iPhone原生街拍照片，真实建筑结构、材质、自然磨损、玻璃反射、可信空间透视、自然曝光与光学景深。禁止动漫绘景。人物与实拍环境的光向、色温、接触阴影、反射光一致，保留鲜明次元反差。像朋友随手抓拍的现实生活瞬间。",
+    "e": "High-quality Japanese anime atmospheric illustration, refined cel shading with selective semi-painted rendering, fine clean linework, block-shaped shadows, clean fabric details, subtle vintage grain. Characters remain strictly 2D anime, not live action or 3D. Background is an actual-camera-like photorealistic photograph, authentic architecture, materials, wear, glass reflections, natural exposure, credible perspective and optical depth of field. No anime scenery. Match environmental light direction, color temperature, reflected light and contact shadows. Candid friend POV, everyday companionship.",
+    "neg": "anime background, cartoon environment, painterly scenery, illustrated architecture, CGI environment, 3D game scenery, photorealistic character, live-action character, 3D character, excessive bloom, excessive cinematic grading",
+    "profile": {
+      "scene": "日本老街与狭窄巷弄",
+      "camera": "高机位俯拍",
+      "shot": "全身",
+      "light": "午后斑驳阳光",
+      "mood": "日常陪伴感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "现实融合"
+  },
+  {
+    "id": "rqRealityFusionStreetSnap",
+    "name": "现实融合型Q版·次元街拍",
+    "en": "Reality Fusion Chibi · Dimensional Street Snap",
+    "category": "现实融合",
+    "ratio": "9:20",
+    "profile": {},
+    "source": "v4.2 · 微创增强",
+    "rq10dVersion": 2,
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "lighting",
+        "rendering",
+        "action",
+        "outfit",
+        "camera"
+      ]
+    },
+    "z": "极致次元反差感实拍融合插画：人物为极度干净锋利的纯二维赛璐璐平涂动画风格，清晰均匀的深褐黑外轮廓线、大面积明快哑光平涂色块与单层锋利硬边阴影，拒绝半厚涂、柔焦喷枪渐变或油亮质感。背景必须为 100% 真实原生智能手机抓拍照片，保留真实粗糙材质、玻璃反光、日常灯光曝光、可信空间透视与轻微自然噪点，严禁动漫绘景。通过脚下紧贴地面的真实深色接触投影，以及贴合环境光源方向的细锐轮廓光，将纯平面 2D 纸片人严密锚定在现实摄影空间中，形成强烈又自然的破次元街头抓拍感。",
+    "e": "High-contrast anime-in-reality composite illustration: the character is strictly crisp flat 2D cel-shaded anime with clean uniform dark-brown outlines, bright matte flat color blocks and single-layer sharp hard shadows, completely avoiding painterly airbrushing, soft gradients or glossy 3D finishes. The background must be a 100% raw native smartphone candid photograph with authentic rough textures, glass reflections, natural ambient lighting, credible optical perspective and subtle sensor grain—no illustrated scenery. Ground the flat 2D character firmly in real space via a crisp realistic contact shadow on the ground and a fine environmental rim light along the outer edges.",
+    "raw": "极致次元反差感实拍融合插画：人物为极度干净锋利的纯二维赛璐璐平涂动画风格，清晰均匀的深褐黑外轮廓线、大面积明快哑光平涂色块与单层锋利硬边阴影，拒绝半厚涂、柔焦喷枪渐变或油亮质感。背景必须为 100% 真实原生智能手机抓拍照片，保留真实粗糙材质、玻璃反光、日常灯光曝光、可信空间透视与轻微自然噪点，严禁动漫绘景。通过脚下紧贴地面的真实深色接触投影，以及贴合环境光源方向的细锐轮廓光，将纯平面 2D 纸片人严密锚定在现实摄影空间中，形成强烈又自然的破次元街头抓拍感。\n\n微扁小巧的圆梯形脸，省略鼻点；核心特征是刀切般笔直的水平粗黑上眼线与半睁慵懒的扁平双色眼（保留角色原瞳色与标志星芒等特征）；发色明快亮眼、发量丰盈，长发从肩后向左右大幅扇形舒展成边缘锋利、阶梯分明的宽大刀锋状几何发片，刘海与头顶带有干净锐利的浅色块状赛璐璐高光带。\n\nHigh-contrast anime-in-reality composite illustration: the character is strictly crisp flat 2D cel-shaded anime with clean uniform dark-brown outlines, bright matte flat color blocks and single-layer sharp hard shadows, completely avoiding painterly airbrushing, soft gradients or glossy 3D finishes. The background must be a 100% raw native smartphone candid photograph with authentic rough textures, glass reflections, natural ambient lighting, credible optical perspective and subtle sensor grain—no illustrated scenery. Ground the flat 2D character firmly in real space via a crisp realistic contact shadow on the ground and a fine environmental rim light along the outer edges.\n\nSmall rounded-trapezoid face omitting the nose dot; signature razor-straight thick horizontal dark upper lash line with half-lidded flat two-tone eyes (preserving original iris color and signature motifs); bright voluminous hair fanning out widely behind the shoulders into crisp blade-like geometric flat hair locks with a sharp cel-shaded block highlight band across the bangs and crown.\n\nsoft painterly character, semi-impasto character, airbrushed shading, glossy hair highlights, 3D chibi, clay figure, anime background, illustrated scenery, heavy artificial bokeh blur, studio glamour lighting, realistic muscular legs",
+    "neg": "soft painterly character, semi-impasto character, airbrushed shading, glossy hair highlights, 3D chibi, clay figure, anime background, illustrated scenery, heavy artificial bokeh blur, studio glamour lighting, realistic muscular legs",
+    "zone": "director",
+    "facialOverride": {
+      "zh": "微扁小巧的圆梯形脸，省略鼻点；核心特征是刀切般笔直的水平粗黑上眼线与半睁慵懒的扁平双色眼（保留角色原瞳色与标志星芒等特征）；发色明快亮眼、发量丰盈，长发从肩后向左右大幅扇形舒展成边缘锋利、阶梯分明的宽大刀锋状几何发片，刘海与头顶带有干净锐利的浅色块状赛璐璐高光带。",
+      "en": "Small rounded-trapezoid face omitting the nose dot; signature razor-straight thick horizontal dark upper lash line with half-lidded flat two-tone eyes (preserving original iris color and signature motifs); bright voluminous hair fanning out widely behind the shoulders into crisp blade-like geometric flat hair locks with a sharp cel-shaded block highlight band across the bangs and crown."
+    },
+    "styleTraits": [
+      {
+        "id": "chibiProportion",
+        "label": "头身比风味",
+        "defaultId": "cool35",
+        "options": [
+          {
+            "id": "cool35",
+            "label": "经典标杆 · 3.5头身酷萌（默认）",
+            "gptZh": "3.5头身酷萌漫化比例：略微偏大的圆润小巧头部、纤细脖颈、极度纤细笔直的漫化细腿（简化腿部线条、去除写实肌肉起伏），靠略带宽松的衣摆与厚底鞋反衬出轻盈纸片感。",
+            "nbZh": "轻盈纤细的3.5头身酷萌漫化比例（略微偏大的小巧头部、纤细脖颈、极度纤细笔直的漫化细腿，简化腿部线条、去除写实肌肉起伏），以略带宽松的衣物轮廓与厚底鞋反衬出轻盈纸片感。",
+            "gptEn": "3.5-head-tall cool-cute stylized anime proportions: slightly oversized small rounded head, slender neck, very slim straight simplified manga legs without realistic muscle definition, balanced by relaxed silhouette and chunky shoes.",
+            "nbEn": "Light, slender 3.5-head-tall stylized cool-cute anime proportions with a slightly oversized small head, slim neck, and very thin straight simplified anime legs free of realistic muscle contours, contrasted against relaxed clothing and chunky footwear.",
+            "cameraHintZh": "低机位微广角仰拍全身（机位略微压低向上仰视，双脚自然落地）",
+            "cameraHintEn": "Slightly low-angle wide full-body smartphone candid shot looking gently upward, feet firmly planted on the ground"
+          },
+          {
+            "id": "tall40",
+            "label": "高挑潮酷 · 4头身大长腿",
+            "gptZh": "4头身修长潮酷漫化比例：偏大的小巧头部、纤细脖颈、进一步拉长且极度纤细笔直的漫化细腿，搭配格外宽大蓬松的落肩外套与体积感十足的厚底靴，强力拉满街头潮酷反差与修长体态。",
+            "nbZh": "修长高挑的4头身潮酷漫化比例（略微偏大的小巧头部、纤细脖颈、笔直拉长的极细漫化双腿，去除写实肌肉起伏），通过宽大蓬松的落肩街头外套与厚重厚底靴形成强烈体量反差。",
+            "gptEn": "4-head-tall elongated street-cool stylized proportions: slightly large small head, slender neck, long ultra-slim straight manga legs, contrasted dramatically with an oversized puffy drop-shoulder jacket and chunky platform boots.",
+            "nbEn": "Tall slender 4-head-tall street-cool stylized anime proportions with a slightly large head, slim neck, and elongated ultra-thin straight simplified legs, contrasted sharply with an oversized drop-shoulder streetwear jacket and chunky platform boots.",
+            "cameraHintZh": "低机位贴地微广角仰拍全身（机位压低至膝盖高度向上仰视，充分拉长双腿线条）",
+            "cameraHintEn": "Knee-level low-angle wide full-body smartphone shot looking upward to accentuate elongated slim legs and street-cool presence"
+          },
+          {
+            "id": "cute25",
+            "label": "呆萌团子 · 2.5头身软萌",
+            "gptZh": "2.5头身呆萌软糯 Q 版比例：大圆头、窄小肩膀、紧凑短巧的四肢与圆润小鞋，整体呈软萌小团子纸片质感。",
+            "nbZh": "2.5头身呆萌 Q 版比例（圆润大头、窄小肩膀、紧凑短巧的四肢与小巧圆润鞋履），呈现软萌可爱的二维纸片小人质感。",
+            "gptEn": "2.5-head-tall adorable compact chibi proportions: big round head, narrow shoulders, short cute limbs and small rounded shoes, crisp 2D flat chibi silhouette.",
+            "nbEn": "Cute compact 2.5-head-tall chibi proportions with a big rounded head, narrow shoulders, short limbs and tiny rounded shoes in crisp 2D flat cel shading.",
+            "cameraHintZh": "略低机位自然手机抓拍全身，双脚稳稳踩在真实地面",
+            "cameraHintEn": "Slightly low-angle candid full-body smartphone shot with feet planted firmly on the real ground"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retroStreet",
+    "category": "现实融合",
+    "name": "复古都市鱼眼半厚涂",
+    "en": "Retro Urban Fisheye",
+    "z": "日系电影感半厚涂与赛璐璐结合，复古低饱和胶片，暖金斑驳光、深青阴影、细线稿和块状光影。高机位广角或鱼眼透视，旧商铺、卷帘门、招牌、自动售货机、管道、电线与生活杂物营造真实都市纵深。人物保持二维动漫；背景允许绘画性复古质感，不强制实拍。",
+    "e": "Cinematic anime with painterly cel shading, vintage urban photography aesthetic, muted film grain, dappled gold light and deep teal shadows, fine linework, high-angle fisheye or wide perspective, nostalgic worn storefronts, shutters, signage, pipes and believable urban depth. Characters remain 2D; painterly vintage scenery is permitted.",
+    "neg": "sterile scenery, flat perspective, plastic 3D, excessive bloom",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "日本老街与狭窄巷弄",
+      "camera": "极高角度广角俯拍",
+      "shot": "全身",
+      "light": "午后斑驳阳光",
+      "mood": "怀旧胶片感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "tokyo",
+    "category": "现实融合",
+    "name": "涩谷非主流街头时尚",
+    "en": "Tokyo Subculture Street",
+    "z": "涩谷非主流时尚、地雷系、量产型、Y2K、甜酷朋克、Pastel Goth，粉紫与黑色撞色。精致二次元角色结合真实都市霓虹、湿地反射、街头自拍与自然夜景曝光；突出服饰细节、双人互动与都市时尚氛围。",
+    "e": "Tokyo Shibuya subculture fashion, Jirai Kei, Ryousangata, Y2K, sweet punk and pastel goth, pink-purple and black accents. Refined 2D anime characters, realistic urban neon and wet pavement reflections, candid street selfie, natural night exposure.",
+    "neg": "generic fantasy background, overly smooth 3D, sterile lighting",
+    "source": "历史提示词归纳",
+    "profile": {
+      "scene": "雨夜商业街",
+      "camera": "广角自拍",
+      "shot": "上半身",
+      "light": "雨夜霓虹与倒影",
+      "outfit": "地雷系 / 甜酷街头装"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "polaroid",
+    "category": "现实融合",
+    "name": "拍立得与胶片记忆",
+    "en": "Polaroid Memory",
+    "z": "日系电影感插画，现实街头/窗边摄影背景，柔和胶片颗粒，人物手持一张有内容的拍立得相纸，或构成照片拼贴；照片中的人物与现实角色一致。暖色阳光或霓虹夜景，真实反射与自然抓拍视角，怀旧陪伴感。",
+    "e": "Cinematic anime and realistic street photography, soft film grain, character holding a printed instant photograph or arranging a photo collage, consistent identity inside the photograph, warm daylight or neon night, believable reflections and candid perspective.",
+    "neg": "blank photo when content requested, inconsistent identities, harsh CGI",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "日本老街与狭窄巷弄",
+      "camera": "第一人称平视",
+      "shot": "上半身",
+      "light": "午后斑驳阳光",
+      "mood": "怀旧胶片感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "cctv",
+    "category": "现实融合",
+    "name": "监控鱼眼与都市悬疑",
+    "en": "CCTV Fisheye Noir",
+    "z": "二次元人物融入真实地下车库或公寓走廊，监控摄像头超广角鱼眼、暗绿灰或紫色低照度、噪点、镜头畸变、冷色荧光灯与深阴影；营造都市悬疑感，时间戳或录制标记仅在用户指定时出现。",
+    "e": "Anime character in a realistic garage or apartment corridor, surveillance fisheye perspective, dark green-gray or purple low-light capture, sensor noise, optical distortion, fluorescent lamps and deep shadows, urban suspense. Timestamp or recording overlay only if requested.",
+    "neg": "bright pastel lighting, idealized clean fantasy background",
+    "source": "历史例图归纳",
+    "profile": {
+      "scene": "地下停车场",
+      "camera": "极高角度广角俯拍",
+      "shot": "三分之二身",
+      "light": "冷色荧光灯",
+      "mood": "都市悬疑"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "ui"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  },
+  {
+    "id": "sunsetTravel",
+    "name": "暮色河岸 · 旅行电影静帧",
+    "en": "Sunset Travel Film Still",
+    "category": "现实融合",
+    "z": "日系电影感旅行叙事插画，精细二维人物与半写实绘画环境相融，细线稿、块状赛璐璐和局部半厚涂；低至中饱和暮蓝、玫瑰紫、琥珀金，深青蓝阴影、温暖逆光描边，真实曝光与反射，水面长条碎金、远景散焦、轻微胶片颗粒。宽幅环境叙事，人物偏置，使用石阶、水面、桥梁、船只或城市天际线构建纵深，安静旅行抓拍氛围。",
+    "e": "Japanese cinematic travel narrative illustration, refined 2D anime characters within semi-realistic painted scenery, fine lines, block cel shading and selective painterly detail; muted twilight blue, rose violet and amber gold, deep teal shadows and warm backlit edges, credible exposure and reflections, broken golden reflections on water, distant optical bokeh and subtle film grain. Wide environmental composition with off-center character, steps, water, bridges, boats or skyline forming depth; quiet candid travel mood.",
+    "neg": "photorealistic character, 3D character, heavy HDR, oversaturated orange, excessive bloom, inconsistent backlighting, flat scenery",
+    "source": "文字研究图归纳 · v2.5",
+    "profile": {
+      "scene": "夕阳河岸石阶与游船",
+      "camera": "低机位侧面叙事",
+      "shot": "环境远景",
+      "light": "暮蓝阴影与暖金夕阳逆光",
+      "mood": "怀旧旅行电影静帧",
+      "composition": "人物偏置的宽幅水岸构图",
+      "outfit": "清爽夏日旅行装"
+    },
+    "raw": "【画风归纳｜非原作者实际提示词】\n角色冷蓝阴影与暖橙轮廓光统一，水面拉长的夕阳倒影、石阶、船只和远处剪影构成电影纵深；人物是赛璐璐动画，背景呈半写实摄影式绘景。\n\n【中文画风】\n日系电影感旅行叙事插画，精细二维人物与半写实绘画环境相融，细线稿、块状赛璐璐和局部半厚涂；低至中饱和暮蓝、玫瑰紫、琥珀金，深青蓝阴影、温暖逆光描边，真实曝光与反射，水面长条碎金、远景散焦、轻微胶片颗粒。宽幅环境叙事，人物偏置，使用石阶、水面、桥梁、船只或城市天际线构建纵深，安静旅行抓拍氛围。\n\n【English style】\nJapanese cinematic travel narrative illustration, refined 2D anime characters within semi-realistic painted scenery, fine lines, block cel shading and selective painterly detail; muted twilight blue, rose violet and amber gold, deep teal shadows and warm backlit edges, credible exposure and reflections, broken golden reflections on water, distant optical bokeh and subtle film grain. Wide environmental composition with off-center character, steps, water, bridges, boats or skyline forming depth; quiet candid travel mood.\n\n【参考构图】\n侧面坐在河岸石阶，手持冰淇淋或饮料，另一手遮夕阳；河面与远处城市占画面主要空间；16:9。\nProfile seated on riverside steps with ice cream or a drink, free hand shading eyes; river and distant city dominate; 16:9.\n\n【Negative prompt】\nphotorealistic character, 3D character, heavy HDR, oversaturated orange, excessive bloom, inconsistent backlighting, flat scenery, bad anatomy, extra limbs, extra fingers, malformed hands, duplicate characters, watermark\n\n保留角色原设身份、发型、发色、瞳色和标志配件。换装只覆盖服装。",
+    "analysis": "角色冷蓝阴影与暖橙轮廓光统一，水面拉长的夕阳倒影、石阶、船只和远处剪影构成电影纵深；人物是赛璐璐动画，背景呈半写实摄影式绘景。",
+    "suggestion": "侧面坐在河岸石阶，手持冰淇淋或饮料，另一手遮夕阳；河面与远处城市占画面主要空间；16:9。",
+    "ratio": "16:9",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ]
+    }
+  },
+  {
+    "id": "chibiRealityStreetSnap",
+    "name": "Q版次元街拍实景",
+    "en": "Chibi Reality Street Snap",
+    "category": "现实融合",
+    "ratio": "3:4",
+    "z": "真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。 角色身份是独立输入：保持角色发型、发色、瞳色、种族特征、标志性配件及原设衣装。仅在明确授权时替换服装；不继承参考图人物、姿势、身份或配色。人数、画幅、镜头、表情、动作与主题按用户锁定；检查人体、握持、遮挡、透视和接触阴影。",
+    "e": "Minimal flat 2D chibi anime characters in authentic phone-photography-like real-world settings. Adjustable 3–4 head proportions, cute but not infantile; medium-fine dark or chromatic contours, sparse interior lines, simplified expressive eyes with restrained highlights, broad hair masses, one or two hard cel-shadow steps per form. Preserve signature hair, eyes, accessories and outfit silhouette; never inherit bunny ears or reference clothing. The background must look like a credible actual-camera photograph, with authentic materials, perspective and exposure. Keep the character deliberately flat, sticker-like and clearly drawn, with plausible scale, ground contact, occlusion, lighting direction and subtle environmental tint. Contrast simplified figures with real environmental detail; scene, expression, cast, outfit, angle and time remain independent. Character identity is an independent input. Preserve signature hairstyle, hair and iris colors, species traits, accessories and original clothing; change wardrobe only when explicitly authorized. Never inherit reference character identity, pose or palette. Respect locked count, aspect ratio, camera, expression, action and theme; check anatomy, grip, occlusion, perspective and contact shadows.",
+    "neg": "Anime-painted background, realistic human skin, live-action character, 3D figurine, plastic sheen, heavy painterly rendering, excessive cinematic filters, compulsory bunny ears, copied reference wardrobe, floating feet, wrong perspective, watermark, unrelated text.",
+    "negativeZh": "动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。",
+    "source": "v3.03 · 独立候选画风 / 待生图验收",
+    "example": {
+      "z": "真实手机街拍背景与简洁二维小比例动漫角色结合。人物约3至4头身可调，头身略萌化而非婴儿，深灰或协调色中细轮廓、清晰少量内部线、简化大眼与克制高光、宽发束、每个结构一至两层硬边平涂阴影。保留角色发型、瞳色、配件与服装轮廓，不套用兔耳或原图服装。背景必须为可信相机照片式现实环境，保留建筑、路面、金属、玻璃、自然曝光与实际透视，人物坚持二维贴纸般的平面语言；接触地面、尺度、遮挡、光向与轻量环境色一致，不把人物变为真人、立体玩偶或厚涂。背景细节与人物简化度形成反差；场景、表情、人数、服装、镜头与时间独立。\n使用原创角色经典服装，在真实街景中自然站立，3.5头身，不添加兔耳。\n动漫绘景背景、真实人物皮肤、真人化、3D手办、塑料反光、厚涂、过度电影滤镜、强制兔耳、复制参考服装、漂浮脚底、错误透视、水印、无关文字。",
+      "e": "Minimal flat 2D chibi anime characters in authentic phone-photography-like real-world settings. Adjustable 3–4 head proportions, cute but not infantile; medium-fine dark or chromatic contours, sparse interior lines, simplified expressive eyes with restrained highlights, broad hair masses, one or two hard cel-shadow steps per form. Preserve signature hair, eyes, accessories and outfit silhouette; never inherit bunny ears or reference clothing. The background must look like a credible actual-camera photograph, with authentic materials, perspective and exposure. Keep the character deliberately flat, sticker-like and clearly drawn, with plausible scale, ground contact, occlusion, lighting direction and subtle environmental tint. Contrast simplified figures with real environmental detail; scene, expression, cast, outfit, angle and time remain independent.\nOriginal character in signature outfit, standing in a real street scene, 3.5-head proportions, no added bunny ears.\nAnime-painted background, realistic human skin, live-action character, 3D figurine, plastic sheen, heavy painterly rendering, excessive cinematic filters, compulsory bunny ears, copied reference wardrobe, floating feet, wrong perspective, watermark, unrelated text."
+    },
+    "profile": {},
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    }
+  }
+]
