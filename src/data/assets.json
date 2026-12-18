@@ -55,7 +55,13 @@
     "ornateHeartPortrait": "assets/covers/ornateHeartPortrait.webp",
     "nightSnapRoughInkWide": "assets/covers/nightSnapRoughInkWide.webp",
     "prismPorcelainStudio": "assets/covers/prismPorcelainStudio.webp",
-    "rawPhoneMatteCelDaily": "assets/covers/rawPhoneMatteCelDaily.webp"
+    "rawPhoneMatteCelDaily": "assets/covers/rawPhoneMatteCelDaily.webp",
+    "morningPastelShoujo": "assets/covers/morningPastelShoujo.webp",
+    "inkSplatterCollageDaily": "assets/covers/inkSplatterCollageDaily.webp",
+    "dappledLightChromaticPainterly": "assets/covers/dappledLightChromaticPainterly.webp",
+    "woodlandCabinPineMatteInk": "assets/covers/woodlandCabinPineMatteInk.webp",
+    "patisserieGlassOrnateFrame": "assets/covers/patisserieGlassOrnateFrame.webp",
+    "porcelainPaleCrimsonCrispLine": "assets/covers/porcelainPaleCrimsonCrispLine.webp"
   },
   "gallery": [
     {

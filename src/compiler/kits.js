@@ -146,6 +146,23 @@ function buildStyle41(ctx) {
       );
       break;
     }
+    case "patisserieGlassOrnateFrame":
+      scene = get("glassDessert");
+      action = get("rimGesture");
+      camera = P(
+        "正面竖幅全景，微缩人物稳坐杯沿，杯口椭圆、杯脚与四角金线完整入画",
+        "Front-facing vertical full view, miniature cast seated securely on the rim, with the entire ellipse, glass foot and four gold corners in frame",
+      );
+      composition = get("goldFrame");
+      lighting = [P(
+        "柔亮侧光沿杯壁拉出细长反光，在冰块切面凝成亮点，杯沿与人物接触处压一层薄影",
+        "Soft side light draws long highlights along the glass and pinpoints on ice facets, with fine contact shadows where the figures meet the rim",
+      )];
+      guard = P(
+        "保留人物与巨杯的尺度反差，杯沿承托坐姿，四边金线完整连贯。",
+        "Keep the miniature scale, seated weight on the rim and a continuous gold border on all four sides.",
+      );
+      break;
     case "dessertPlateFlatlay": {
       const [rim, skirt, gesture, fruit] = m.dessertKit.parts.map(B);
       core = P(style.z.split("。")[0] + "。", style.e.split(". ")[0] + ".");
@@ -303,7 +320,10 @@ function buildStyle41(ctx) {
   const negative = typeof style.neg === "string" ? style.neg.split(/,\s*/) : [];
   return {
     version: 1,
-    style: { id, meta, core, visual: [], facialOverride: face, modules: m },
+    style: {
+      id, meta, core, visual: [], facialOverride: face, modules: m,
+      mj: ref && style.e === ref.e ? ATELIER.directorDetails[id]?.mj : undefined,
+    },
     silver,
     subject,
     guard,

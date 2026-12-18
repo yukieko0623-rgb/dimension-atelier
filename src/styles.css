@@ -632,17 +632,55 @@ dialog::backdrop {
   border-color: var(--line);
 }
 #workbenchModes {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#metaSeed {
+  min-height: 5em;
+  margin: 6px 0;
+}
+#metaControls fieldset {
+  border: 0;
+  padding: 0;
+  margin: 8px 0 0;
+  min-width: 0;
+}
+.metaChoices {
+  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.metaChoices :is(button, label) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 4px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  line-height: 1.4;
+}
+.metaChoices input {
+  width: auto;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.metaChoices :is(button[aria-pressed="true"], label:has(:checked)) {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--soft);
 }
 #transferControls .fields {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr));
 }
 #transferControls .fields > div { min-width: 0; }
-#studio.transfer .layout > :first-child > :not(#styleLibrary),
-#studio.transfer :is(#stylePreset, #freshBar305, #decouple303Status, #presence3081Audit, #summary) {
+#studio:is(.transfer, .meta) .layout > :first-child > :not(#styleLibrary),
+#studio:is(.transfer, .meta) :is(#stylePreset, #freshBar305, #decouple303Status, #presence3081Audit, #summary) {
   display: none !important;
 }
-#studio.transfer #prompt { display: block !important; }
+#studio:is(.transfer, .meta) #prompt { display: block !important; }
 #platformHint {
   margin: 6px 0 10px;
   line-height: 1.55;
@@ -1409,12 +1447,15 @@ html:lang(ko) body { word-break: keep-all; }
 body { overflow-wrap:anywhere; }
 header { position:relative; }
 .locale-switch {
-  display:flex; align-items:center; gap:10px; position:absolute; top:24px;
-  right:max(18px, calc((100vw - 1190px) / 2)); font-size:13px; color:#eadfe7;
+  display:flex; align-items:center; gap:7px; position:absolute; top:24px;
+  right:max(18px, calc((100vw - 1190px) / 2)); font-size:13px; color:#e9a6c1; cursor:pointer;
 }
+.locale-switch svg { flex:none; pointer-events:none; }
+.locale-switch:is(:hover,:focus-within) { color:#ffd2eb; }
 #uiLocale { min-width:94px; width:auto; border-radius:10px; color:#fff; background:#393342; border:1px solid #746779; padding:8px 10px; }
+.locale-switch:is(:hover,:focus-within) #uiLocale { border-color:#efacca; }
 #uiLocale:focus-visible { outline:2px solid #efacca; }
-header :is(h1,.eyebrow) { margin-right:min(36%, 290px); }
+header :is(h1,.eyebrow) { margin-right:132px; }
 header button, nav button, .panel button, dialog button { max-width:100%; height:auto; white-space:normal; overflow-wrap:anywhere; }
 :is(nav,.actions,.sectionhead,.p41head,.filterbar,.fields,.traitLine42,.layout,.panel,.role) > * { min-width:0; }
 :is(nav,.actions,.sectionhead,.p41head) { flex-wrap:wrap; }
@@ -1433,8 +1474,6 @@ header button, nav button, .panel button, dialog button { max-width:100%; height
 dialog :is(label,button,summary) { white-space:normal; overflow-wrap:anywhere; }
 @media(max-width:760px){
   .locale-switch {top:19px;}
-  .locale-switch span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
-  header :is(h1,.eyebrow) {margin-right:105px;}
   header h1 {font-size:24px;line-height:1.22;}
   header .eyebrow {font-size:10px;}
   header p {margin-top:12px;}

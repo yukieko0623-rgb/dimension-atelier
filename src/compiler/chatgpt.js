@@ -1,9 +1,4 @@
-function redLines(ir, k) {
-  if (ir.guard) return "• " + ir.guard[k];
-  const en = k === "e",
-    t = (z, e) => (en ? e : z),
-    q = ir.quality;
-  const flat = ["pixel", "chibi", "flat_print", "sketch", "watercolor"].includes(ir.style.meta.medium);
+function mediumGuard(medium) {
   const media = {
     pixel: ["像素网格与阶梯轮廓", "pixel grid and stepped edges"],
     chibi: ["简化比例与手绘轮廓", "simplified proportions and hand-drawn contours"],
@@ -14,7 +9,15 @@ function redLines(ir, k) {
     semi_impasto: ["块面塑形与可见笔触", "painted planes and visible brushwork"],
     cel: ["线稿节奏与分层明暗", "line rhythm and layered shading"],
   };
-  const m = media[ir.style.meta.medium] || media.cel;
+  return media[medium] || media.cel;
+}
+function redLines(ir, k) {
+  if (ir.guard) return "• " + ir.guard[k];
+  const en = k === "e",
+    t = (z, e) => (en ? e : z),
+    q = ir.quality;
+  const flat = ["pixel", "chibi", "flat_print", "sketch", "watercolor"].includes(ir.style.meta.medium);
+  const m = mediumGuard(ir.style.meta.medium);
   const avoid = ir.guardrails[k].slice(0, 3);
   const undesired = [
     [
@@ -121,6 +124,7 @@ function transferGPT(ir, lang) {
 }
 
 function compileGPT(ir, lang = "zh") {
+  if (ir.mode === "meta") return { positive: compileMeta(ir, "gpt", lang), negative: "" };
   if (ir.mode === "transfer") return transferGPT(ir, lang);
   const en = lang === "en",
     k = en ? "e" : "z",

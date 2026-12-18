@@ -1,6 +1,6 @@
 function arbitrateAndBuildIR(ctx) {
-  // Reference content replaces the entire cast, scene, wardrobe and kit arbitration.
-  if (ctx.mode === "transfer") return ctx;
+  // Style-only modes bypass cast, scene, wardrobe and kit arbitration.
+  if (ctx.mode === "transfer" || ctx.mode === "meta") return ctx;
   if (zone42(ctx.style) === "kit" && !ctx.unlocked42) return buildStyle41(ctx);
   const { id, meta, style, cast, native: n, locks, open, branch, director: d, bb } = ctx;
   const strict = meta.fidelityMode === "strict_raw",

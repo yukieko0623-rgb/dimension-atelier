@@ -270,10 +270,15 @@ export function build(offline) {
     for (const name of ["LICENSE", "LICENSE-DATA.md", "OC_RIGHTS.md"])
       if (fs.existsSync(at(name))) write("dist/web/" + name, read(name));
     // The ZIP cannot contain its own digest. Keep the tables in the repository only.
-    const sums = data.repository + "/releases/download/v" + json("package.json").version + "/SHA256SUMS.txt";
+    const tag = "v" + json("package.json").version;
+    const sums = data.repository + "/releases/download/" + tag + "/SHA256SUMS.txt";
     for (const name of ["README.md", "README.zh-CN.md"]) {
-      const doc = read(name).replace(/^\| (?:File|文件) \| SHA-256 \|(?:\r?\n\|[^\n]*)+/m,
-        "[SHA256SUMS.txt](" + sums + ")");
+      const doc = read(name)
+        // Preview images and the progress report live in the tagged source tree.
+        .replaceAll("](docs/", "](" + data.repository + "/raw/" + tag + "/docs/")
+        .replace("](./REPLACEMENT_TODO.md)", "](" + data.repository + "/blob/" + tag + "/REPLACEMENT_TODO.md)")
+        .replace(/^\| (?:File|文件) \| SHA-256 \|(?:\r?\n\|[^\n]*)+/m,
+          "[SHA256SUMS.txt](" + sums + ")");
       write("dist/web/" + name, doc);
     }
     for (const file of used) write("dist/web/" + file, fs.readFileSync(at(file)));

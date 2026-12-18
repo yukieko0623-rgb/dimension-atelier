@@ -212,15 +212,28 @@
       root.append(el("p", "可选表情 · 仅将锁定的表情加入画面", "muted spaced"));
     $("status").textContent = "";
   }
+  const createFromGallery = useGallery;
+  useGallery = function (entry, preset = false) {
+    if (s.mode === "create" || !s.styles.some((style) => style.id === entry.style))
+      return createFromGallery(entry, preset);
+    // Gallery presets also change cast and draw settings. Here only the style applies.
+    s.style = entry.style;
+    closeImage();
+    tab("studio");
+    $("styleSearch").value = "";
+    $("styleCategory").value = "全部分类";
+    render();
+  };
   render = function () {
-    if (s.mode === "transfer") return renderTransfer();
+    if (s.mode !== "create") return renderStyleWorkbench();
     baseRender();
     refresh();
     panel42();
   };
-  if (pendingTransferStyle) {
-    s.style = pendingTransferStyle;
-    renderTransfer();
+  if (pendingWorkbench) {
+    s.createStyle = s.style;
+    Object.assign(s, pendingWorkbench);
+    renderStyleWorkbench();
   } else {
     refresh();
     panel42();

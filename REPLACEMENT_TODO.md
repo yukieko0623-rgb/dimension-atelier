@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 152 套，封面与例图均已覆盖 52 套，待补 100 套。
-已有封面 56 套，缺封面 96 套。已有例图 52 套，缺例图 100 套。
+共 158 套，封面与例图均已覆盖 52 套，待补 106 套。
+已有封面 62 套，缺封面 96 套。已有例图 52 套，缺例图 106 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -107,3 +107,9 @@
 | rawPhoneMatteCelDaily | 实拍×哑光平涂日常 | 现实融合 | 自由导演区 | 例图 |
 | nightSnapRoughInkWide | 实拍×粗墨广角夜拍 | 现实融合 | 自由导演区 | 例图 |
 | prismPorcelainStudio | 虹光瓷偶棚拍 | 精致肖像 | 自由导演区 | 例图 |
+| morningPastelShoujo | 晨光粉彩少女漫 | 绘本与手作 | 自由导演区 | 例图 |
+| inkSplatterCollageDaily | 泼墨拼贴×低饱和日常 | 平面设计与手绘 | 自由导演区 | 例图 |
+| dappledLightChromaticPainterly | 斑驳日影×清透色散半厚涂 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| woodlandCabinPineMatteInk | 林间木屋×墨绿手绘平涂 | 绘本与手作 | 自由导演区 | 例图 |
+| patisserieGlassOrnateFrame | 甜点玻璃杯×精装边框插画 | 幻想与古典 | 精装版式区 | 例图 |
+| porcelainPaleCrimsonCrispLine | 冷白瓷肌×深绯锐线肖像 | 精致肖像 | 自由导演区 | 例图 |

@@ -10,6 +10,7 @@
   "compiler/chatgpt",
   "compiler/midjourney",
   "compiler/nano-banana",
+  "compiler/meta",
   "compiler/engine",
   "app",
   "ui/shortcuts",

@@ -50,22 +50,35 @@ function nanoVisualText(raw) {
     .replace(", not prerequisites", "");
 }
 // Screen both editable DNA and notes. Drop an exclusion as a clause, never turn it into a request.
-function nanoTransferText(value, en) {
+function nanoExcluded(value) {
   const enExclusion = /\b(?:no|not|never|without|none|nothing|neither|nor|nobody|nowhere|cannot|avoid\w*|omit\w*|exclud\w*|exclusion\w*|remov\w*|forbid\w*|prohibit\w*|eliminat\w*|negative\w*|lack\w*|non|zero|free of|rather than|instead of|except|unless|absen[ct]\w*|prevent\w*|discard\w*|restrict\w*|reject\w*|ban(?:ned|ning)?|ignore\w*|skip\w*|minus|missing)\b|n['’]t\b|-free\b/i;
-  const zhExclusion = /[不无無未勿莫别別非禁忌没沒甭]|避免|拒[绝絕]|排除|去除|去掉|移除|省略|消除|防止|杜[绝絕]|远离|遠離|[负負][面向]|取消|舍弃|捨棄/;
-  const positive = (clause) => !enExclusion.test(clause) && !zhExclusion.test(clause);
+  const zhExclusion = /[不无無勿非禁忌没沒甭]|未(?!来|來)|莫(?!兰迪|蘭迪)|(?<!识|識|分|区|區|特|个|個|性|类|類)[别別]|避免|拒[绝絕]|排除|去除|去掉|移除|省略|消除|防止|杜[绝絕]|远离|遠離|[负負][面向]|取消|舍弃|捨棄/;
+  return enExclusion.test(value) || zhExclusion.test(value);
+}
+function nanoTransferText(value, en) {
   const text = positive42(nanoClean4(value))
-    .replace(/\bnegative space\b/gi, "open space")
+    .replace(/\bnegative[- ]space\b/gi, "open space")
+    .replace(/positive-negative shapes/gi, "figure-ground shapes")
+    .replace(/无边框/g, "满幅构图")
+    .replace(/无描边/g, "色块界定轮廓")
+    .replace(/无袖/g, "露臂")
+    .replace(/无笑/g, "平静")
+    .replace(/非对称|不对称/g, "错落均衡")
+    .replace(/不同/g, "各异的")
+    .replace(/非主流/g, "另类")
+    .replace(/不均匀/g, "疏密有致")
+    .replace(/不完美/g, "随性")
+    .replace(/不可能路径/g, "超现实路径")
     .replace(/不透明/g, "实色")
     .replace(/不规则/g, "自然错落的")
     .replace(/无缝/g, "连贯")
     .replace(/^[,，\s]+|[。.,，\s]+$/g, "");
-  if (positive(text)) return text;
+  if (!nanoExcluded(text)) return text;
   return text
-    .replace(/(?:\s+|—)(?=(?:without|avoiding|excluding|rather than|instead of|free of|no)\b)/gi, ", ")
+    .replace(/(?:\s+|—)(?:and )?(?=(?:without|avoiding|excluding|rather than|instead of|free of|no)\b)/gi, ", ")
     .split(/[,，;；。!?！？\n]+|\.(?!\d)/)
     .map((clause) => clause.trim())
-    .filter((clause) => clause && positive(clause))
+    .filter((clause) => clause && !nanoExcluded(clause))
     .join(en ? ", " : "，");
 }
 
@@ -102,7 +115,23 @@ function transferNano(ir, lang) {
 }
 
 function compileNanoBanana(ir, lang = "zh") {
+  if (ir.mode === "meta") return { positive: compileMeta(ir, "nanobanana", lang), negative: "" };
   if (ir.mode === "transfer") return transferNano(ir, lang);
+  const result = composeNanoBanana(ir, lang);
+  if (ir.blocked || !nanoExcluded(result.positive)) return result;
+  // Screen the assembled prompt too: editable notes, cast, scene and kit modules all contribute.
+  const positive = result.positive.split("\n").map(line =>
+    line.replace(/(?:[^。.!?！？]|\.(?=\d))+[。.!?！？]?/g, sentence => {
+      if (!nanoExcluded(sentence)) return sentence;
+      const body = nanoTransferText(sentence, lang === "en");
+      if (!body) return "";
+      return sentence.match(/^\s*/)[0] + body + (sentence.match(/[。.!?！？]$/)?.[0] || "");
+    }).trim()
+  ).join("\n").trim();
+  return { positive, negative: "" };
+}
+
+function composeNanoBanana(ir, lang) {
   const en = lang === "en",
     k = en ? "e" : "z",
     t = (z, e) => (en ? e : z);

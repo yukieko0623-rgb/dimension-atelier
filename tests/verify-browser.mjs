@@ -3,14 +3,64 @@ import {pathToFileURL} from "node:url";
 import {createHash} from "node:crypto";
 import assert from "node:assert/strict";
 import path from "node:path";
-import {at,build,read,json} from "../scripts/project.mjs";
+import {statSync} from "node:fs";
+import {at,build,read,json,catalog} from "../scripts/project.mjs";
 import {compileAll} from "./compile.mjs";
 import {checkTransfer} from "./transfer.mjs";
+import {checkMeta} from "./meta.mjs";
 
 // Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
 const builtWeb=process.argv.includes("--built-web");
+const glass="patisserieGlassOrnateFrame";
+const illustrated=[
+  "morningPastelShoujo","inkSplatterCollageDaily","dappledLightChromaticPainterly",
+  "woodlandCabinPineMatteInk",glass,"porcelainPaleCrimsonCrispLine"
+];
+if(!builtWeb){
+  const styles=catalog(), {covers}=json("src/data/assets.json");
+  assert.equal(styles.length,158);
+  assert.equal(styles.filter(st=>st.zone==="director").length,152);
+  assert.equal(styles.filter(st=>st.zone==="kit").length,6);
+  assert.equal(Object.keys(covers).length,62);
+  const require=createRequire(import.meta.url);
+  let sharp;
+  try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
+  for(const id of illustrated){
+    assert.equal(styles.find(st=>st.id===id)?.zone,id===glass?"kit":"director");
+    assert.equal(covers[id],"assets/covers/"+id+".webp");
+    const image=sharp(at(covers[id])), {format,width,height}=await image.metadata();
+    assert.equal(format,"webp");
+    assert(width>=480 && width<=512 && height*2===width*3,id+" aspect");
+    assert(statSync(at(covers[id])).size<=80*1024,id+" size");
+    await image.raw().toBuffer();
+  }
+}
+const dailyPools={scene:[324,7],camera:[128,4],light:[177,4],pose:[78,1],composition:[157,5]};
 if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.json"))){
-  const actual=createHash("sha256").update(read(file).replaceAll("\r\n","\n")).digest("hex");
+  let source=read(file).replaceAll("\r\n","\n");
+  if(file==="src/data/pools.json"){
+    // Retain the original checksum for every pre-existing row and index.
+    const pools=JSON.parse(source);
+    const modules=pools.stylePools[glass];
+    assert.deepEqual(modules.map(g=>g.id),["glassDessert","goldFrame","rimGesture"]);
+    for(const g of modules){
+      assert(g.options.length>=2 && g.options.some(o=>o.id===g.initial));
+      assert(g.options.every(o=>o.label&&o.zh&&o.en));
+    }
+    delete pools.stylePools[glass];
+    for(const [key,[start,count]] of Object.entries(dailyPools)){
+      const pool=pools.general[key];
+      assert.equal(pool.length,start+count);
+      for(let i=start;i<pool.length;i++){
+        const {z,e}=pool[i];
+        assert(z.trim()&&e.trim()&&!/[一-鿿]/.test(e));
+        assert(!pool.slice(0,i).some(x=>x.z===z||x.e===e),key+" duplicate "+z);
+      }
+      pool.length=start;
+    }
+    source=JSON.stringify(pools,null,2)+"\n";
+  }
+  const actual=createHash("sha256").update(source).digest("hex");
   assert.equal(actual,hash,"v4.2.1 baseline changed: "+file);
 }
 if(!process.argv.includes("--static")) await checkBrowser();
@@ -25,8 +75,11 @@ async function checkBrowser(){
     build(true);
   }
   const additions=json("tests/director-additions.json");
-  const baseline={...json("tests/v421.json"),...additions};
-  assert.equal(Object.keys(baseline).length,152);
+  const frozenHashes={...json("tests/v421.json"),...additions};
+  const baseline={...frozenHashes,...json("tests/nano-positive.json")};
+  for(const id of illustrated)delete frozenHashes[id];
+  assert.equal(Object.keys(frozenHashes).length,152);
+  assert.equal(Object.keys(baseline).length,158);
   const browser=await chromium.launch(process.platform==="win32"?{channel:"msedge"}:{});
   try{
     for(const online of builtWeb?[true]:[true,false]){
@@ -56,13 +109,27 @@ async function checkBrowser(){
         return [d.expectedCore===AtelierD05.coreHash,q.frozen.every((x,i)=>AtelierD05.sha(x)===q.hashes[i])];
       });
       assert.deepEqual(frozen,[true,true]);
+      await checkDailyShots(page);
+      await checkStyleOrder(page);
+      if(!builtWeb){
+        const dimensions=await page.evaluate(async ids=>Promise.all(ids.map(async id=>{
+          const image=$("styles").querySelector('[data-style-id="'+id+'"] img');
+          image.loading="eager";
+          await image.decode();
+          return [image.naturalWidth,image.naturalHeight];
+        })),illustrated);
+        for(const [w,h] of dimensions)assert(w>=480&&w<=512&&w*3===h*2);
+      }
+      await checkGlassKit(page);
       assert.deepEqual(await page.evaluate(()=>["zh","zh-CN","zh-MO","zh-HK","zh-TW","ja-JP","ko-KR","fr"].map(AtelierI18n.detect)),["zh-CN","zh-CN","zh-TW","zh-TW","zh-TW","ja","ko","en"]);
       const values=()=>page.evaluate(()=>[...document.querySelectorAll("#fields select, #styleCategory")].map(n=>[n.value,...Array.from(n.options,o=>o.value)]));
       const original=await values();
       const backup=async()=>{
         const wait=page.waitForEvent("download");
         await page.evaluate(()=>$("backup").click());
-        const stream=await (await wait).createReadStream(), chunks=[];
+        const download=await wait;
+        assert.equal(download.suggestedFilename(),"Atelier_v440_Backup.json");
+        const stream=await download.createReadStream(), chunks=[];
         for await(const b of stream)chunks.push(b);
         return Buffer.concat(chunks);
       };
@@ -71,9 +138,14 @@ async function checkBrowser(){
         await page.selectOption("#uiLocale",lang);
         await page.waitForFunction(l=>getLang()===l,lang);
         const state=await page.evaluate(()=>[document.documentElement.lang,s.lang,localStorage.getItem("atelier_ui_lang"),$("styles").children.length]);
-        assert.match(await page.title(), /v4\.3\.0/);
+        assert((await page.title()).includes("v"+json("package.json").version));
         assert.deepEqual(state,[lang,lang.startsWith("zh")?"zh":"en",lang,Object.keys(baseline).length]);
         assert.deepEqual(await values(),original);
+        const language=json("src/i18n/ui/"+lang+".json")["界面语言"];
+        assert.deepEqual(await page.evaluate(()=>{
+          const select=$("uiLocale"), label=select.labels[0];
+          return [select.getAttribute("aria-label"),select.title,label.title,label.control===select];
+        }),[language,language,language,true]);
         for(const w of [1280,390]){
           await page.setViewportSize({width:w,height:844});
           const issues=await page.evaluate(()=>{
@@ -82,7 +154,9 @@ async function checkBrowser(){
             for(const t of document.querySelectorAll("#nav [data-tab]")){t.click();check()}
             tab("studio");check();
             const header=document.querySelector("h1").getBoundingClientRect(),select=$("uiLocale").getBoundingClientRect();
-            if(header.right>select.left&&header.top<select.bottom)issues.push("header");
+            const icon=document.querySelector('.locale-switch svg[aria-hidden="true"]').getBoundingClientRect();
+            if(header.right>icon.left&&header.top<select.bottom)issues.push("header");
+            if(!icon.width||icon.right>select.left||Math.abs(icon.top+icon.height/2-select.top-select.height/2)>1)issues.push("globe");
             for(const n of document.querySelectorAll("#zones42 button,#platforms4 button,#nav button,.badge42,.choice .name,.traitLine42 button")){
               if(n.clientWidth&&n.scrollWidth>n.clientWidth+2)issues.push(n.id||n.className);
             }
@@ -118,10 +192,10 @@ async function checkBrowser(){
         const labels=lang==="zh-CN"?null:json("src/i18n/catalog/"+lang+".json");
         const details=await page.evaluate(ids=>ids.map(id=>ATELIER.directorDetails[id].subtitle),Object.keys(additions));
         for(const [i,id] of Object.keys(additions).entries()){
-          assert.deepEqual(cards[i].slice(0,3),["director",true,true]);
+          assert.deepEqual(cards[i].slice(0,3),[id===glass?"kit":"director",true,true],lang+" "+id);
           assert(cards[i][3].startsWith(labels?.subtitles[id]??details[i]),lang+" "+id+" subtitle");
         }
-        const hashes=await page.evaluate(compileAll);
+        const hashes=await page.evaluate(compileAll,frozenHashes);
         const diff=Object.keys(baseline).filter(id=>hashes[id]!==baseline[id]);
         assert.deepEqual(diff,[],mode+" "+lang+" compiler differences "+diff.slice(0,4));
         const before=await backup();
@@ -135,15 +209,16 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        legacy.styles=legacy.styles.filter(x=>!Object.hasOwn(additions,x.id));
-        assert.equal(legacy.styles.length,149);
+        const priorCount=lang==="en"?152:149;
+        legacy.styles=legacy.styles.filter(x=>priorCount===152?!illustrated.includes(x.id):!Object.hasOwn(additions,x.id));
+        assert.equal(legacy.styles.length,priorCount);
         const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test legacy import"});
         await page.setInputFiles("#importFile",{name:"Legacy.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(legacy))});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
-        assert.equal(digest(await backup()),digest(expected),lang+" upgrade from 149 styles");
+        assert.equal(digest(await backup()),digest(expected),lang+" upgrade from "+priorCount+" styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v430_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v440_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
@@ -157,9 +232,118 @@ async function checkBrowser(){
       assert.deepEqual(await page.evaluate(()=>[getLang(),s.lang]),["ja","zh"]);
       assert.equal(await page.evaluate(()=>{$("outputAuto").click();return s.lang}),"en");
       await checkTransfer(page,backup);
+      await checkMeta(page,backup);
       if(!online)assert.equal(requests.length,0);
       assert.equal(errors.length,0,errors.join("; "));
       await page.context().close();
     }
   }finally{await browser.close()}
+}
+
+async function checkDailyShots(page){
+  await page.evaluate(ranges=>{
+    const legacy=clone(s);
+    delete legacy.dailyShotsAdded;
+    for(const [key,[start,count]] of Object.entries(ranges))legacy.pools[key].splice(start,count);
+    const edited={z:defaults.scene[324].z,e:"Personal edit"};
+    legacy.pools.scene.push(edited);
+    upgrade(legacy);
+    for(const [key,[start,count]] of Object.entries(ranges)){
+      for(const item of defaults[key].slice(start,start+count)){
+        const matches=legacy.pools[key].filter(x=>x.z===item.z);
+        if(matches.length!==1||matches[0].e!==(item.z===edited.z?edited.e:item.e))throw Error(key+" migration "+item.z);
+      }
+    }
+    legacy.pools.scene=legacy.pools.scene.filter(x=>x.z!==edited.z);
+    if(upgrade(legacy).pools.scene.some(x=>x.z===edited.z))throw Error("Deleted option restored");
+
+    const previous=s;
+    try{
+      s=clone(previous);
+      const shots=[
+        {scene:324,composition:157}, {scene:325,camera:128},
+        {scene:158,camera:91,light:177}, {scene:326,camera:122,light:178,composition:158},
+        {scene:5,composition:159}, {scene:327,light:179},
+        {scene:328,camera:129,composition:160}, {scene:329,camera:130,composition:161},
+        {scene:330,camera:131,pose:78,light:180}
+      ];
+      for(const id of ["rawPhoneMatteCelDaily","nightSnapRoughInkWide"]){
+        s.style=id;
+        s.selected=["mido"];
+        setMode221("mix");
+        for(const shot of shots){
+          s.locks={};
+          for(const [key,i] of Object.entries(shot)){
+            s.values[key]=defaults[key][i].z;
+            s.locks[key]=true;
+          }
+          normalize();
+          const ir=arbitrateAndBuildIR(resolveContext(s));
+          const zh=compileGPT(ir,"zh").positive, en=compileGPT(ir,"en").positive;
+          for(const [key,i] of Object.entries(shot)){
+            const item=defaults[key][i], rows=key==="light"?ir.lighting:[ir[key]];
+            if(!rows.some(row=>row?.z===item.z&&row.e===item.e))throw Error(id+" missing "+key+"."+i);
+            if(!zh.includes(item.z)||!en.includes(item.e))throw Error(id+" prompt missing "+key+"."+i);
+          }
+        }
+      }
+    }finally{s=previous}
+  },dailyPools);
+}
+
+async function checkStyleOrder(page){
+  const order=await page.evaluate(()=>{
+    const ids=()=>Array.from($("styles").children,n=>n.dataset.styleId);
+    const prior=st=>st.id===featuredStyleId?3:zone42(st)==="kit"?2:enhanced42(st)?1:0;
+    const old=[...s.styles].sort((a,b)=>prior(b)-prior(a));
+    const covered=st=>!!assets.covers[st.id];
+    const expected=[...old.filter(covered),...old.filter(st=>!covered(st))].map(st=>st.id);
+    const actual=ids(), active=s.style;
+    const target=s.styles.find(st=>st.id===active);
+    $("zones42").querySelector('[data-zone="'+zone42(target)+'"]').click();
+    $("styleCategory").value=styleCategory(target);
+    $("styleSearch").value=target.id;
+    renderStyleChoices();
+    const filtered=ids(),selected=$("styles").querySelector(".active")?.dataset.styleId;
+    $("styleSearch").value="";
+    $("styleCategory").selectedIndex=0;
+    $("zones42").querySelector('[data-zone="all"]').click();
+    return {actual,expected,filtered,selected,active,restored:ids()};
+  });
+  assert.deepEqual(order.actual,order.expected);
+  assert.deepEqual(order.filtered,[order.active]);
+  assert.equal(order.selected,order.active);
+  assert.deepEqual(order.restored,order.expected);
+}
+
+async function checkGlassKit(page){
+  const combinations=await page.evaluate(id=>{
+    const previous=s;
+    try{
+      s=clone(previous);
+      s.style=id;
+      s.selected=["mido"];
+      normalize();
+      specialPreset();
+      const [desserts,frames,gestures]=s.styles.find(st=>st.id===id).stylePools;
+      const seen=new Set();
+      for(const glass of desserts.options)for(const frame of frames.options)for(const pose of gestures.options){
+        const values={glassDessert:glass.id,goldFrame:frame.id,rimGesture:pose.id};
+        s.values._stylePools41={[id]:{values,locks:{}}};
+        const ir=arbitrateAndBuildIR(resolveContext(s));
+        const mj=compileMJ(ir);
+        seen.add(mj);
+        for(const lang of ["zh","en"]){
+          const nano=compileNanoBanana(ir,lang), gpt=compileGPT(ir,lang);
+          if(nano.negative||nanoExcluded(nano.positive))throw Error("Glass kit Nano exclusion");
+          for(const item of [glass,frame,pose]){
+            if(!nano.positive.includes(item[lang])||!gpt.positive.includes(item[lang])||!mj.includes(item.en))
+              throw Error("Glass kit selection missing: "+item.id);
+          }
+        }
+      }
+      return seen.size;
+    }finally{s=previous}
+  },glass);
+  assert.equal(combinations,12);
 }

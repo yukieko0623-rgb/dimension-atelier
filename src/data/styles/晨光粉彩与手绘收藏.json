@@ -1,0 +1,207 @@
+[
+  {
+    "id": "morningPastelShoujo",
+    "name": "晨光粉彩少女漫",
+    "en": "Morning Pastel Shoujo",
+    "z": "轻盈梦幻的日系少女漫画，带乙女向宫廷绘本的细致笔意。极细深棕钢笔线沿发束与蕾丝轻巧收尖，低饱和奶油粉与薄荷绿水彩在纸面交融，亮处透出纸白。大幅拱窗洒入强烈晨间逆光，漫反射柔和托亮脸颊，暖金光晕薄薄勾过发梢，花瓣在逆光中轻盈飘落。",
+    "e": "Airy romantic shoujo manga with the delicacy of a courtly storybook. Hairline dark brown pen strokes taper along the hair and lace. Muted cream pink and mint green watercolors bleed together over luminous paper whites. Strong morning backlight pours through tall arched windows, diffuse reflections lift the cheeks, and a soft golden glow traces the hair tips among drifting petals.",
+    "neg": "heavy black contours, muddy colors, opaque shadows, plastic finish",
+    "profile": {
+      "scene": "彩色玻璃映照的室内",
+      "camera": "侧前方平视",
+      "shot": "半身肖像",
+      "light": "金色窗光逆光与灰绿暗部",
+      "mood": "梦幻童话",
+      "composition": "花束与上半身居中留白",
+      "pose": "自然站立",
+      "action": "把花束举至下巴附近凝视镜头",
+      "expression": "温柔凝视"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "category": "绘本与手作",
+    "ratio": "2:3"
+  },
+  {
+    "id": "inkSplatterCollageDaily",
+    "name": "泼墨拼贴×低饱和日常",
+    "en": "Ink Splatter Collage Daily",
+    "z": "低饱和莫兰迪色调的慵懒日常手绘，精细轻盈的线稿刻画眼睫、发丝与衣褶。灰绿、奶杏和雾粉铺成安静的大色面，边缘叠加大片随性飞溅的黑墨点、水彩碎斑和局部印刷网点。复古织物拼贴在接缝处露出轻微错版与细小故障纹理，墨迹沿画缘与衣料聚散，五官区域清晰干净，疏密对照带出平面实验感。",
+    "e": "A languid everyday drawing in muted Morandi sage, milky apricot and dusty pink. Delicate hand-drawn lines resolve individual lashes, strands and folds against quiet planes of color. Broad sprays of loose black ink, broken watercolor flecks and patches of halftone gather along the margins and clothing. Vintage textile seams carry subtle print misregistration and tiny glitch marks, framing a clean readable face with experimental graphic rhythm.",
+    "neg": "ink over facial features, saturated neon, heavy digital distortion, plastic finish",
+    "profile": {
+      "scene": "柔软沙发与复古电视的客厅",
+      "camera": "沙发侧方平视",
+      "shot": "中景与沙发一角",
+      "light": "室内斑驳侧窗光",
+      "mood": "午后安静慵懒",
+      "composition": "斜向沙发占据画面·四周留白",
+      "pose": "蜷腿坐在沙发上",
+      "action": "抬眼望向镜头",
+      "expression": "慵懒半睁眼"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "category": "平面设计与手绘",
+    "ratio": "2:3"
+  },
+  {
+    "id": "dappledLightChromaticPainterly",
+    "name": "斑驳日影×清透色散半厚涂",
+    "en": "Dappled Light Chromatic Painterly",
+    "z": "清透日系半厚涂，纤细轮廓线融入邻近色块，灵动的短笔触顺着形体转折。浓密树冠漏下斑驳日影，明亮光斑跨过发丝、肩头和环境，少量高光边缘折出极窄的彩虹棱镜色散。皮肤泛起水润透亮的细小高光，青白、浅翠与绣球蓝的冷影衬出暖阳，远处轮廓逐层淡入空气。",
+    "e": "Luminous Japanese semi-impasto illustration with fine contours dissolving into adjacent colors and lively strokes turning with each form. Dense foliage casts pools of dappled sunlight across hair, shoulders and surroundings. Slender rainbow fringes appear on select highlight edges through delicate prismatic dispersion. Dewy translucent skin catches pinpoints of light against cool cyan white, pale jade and hydrangea blue shadows, with warm sun and airy recession.",
+    "neg": "heavy black outlines, full-frame chromatic aberration, excessive bloom, plastic finish",
+    "profile": {
+      "scene": "温室花园",
+      "camera": "侧前方平视",
+      "shot": "自然全身",
+      "light": "午后树影斑驳日光",
+      "mood": "清新自然",
+      "composition": "花卉环绕肖像",
+      "pose": "屈膝半蹲",
+      "action": "双臂抱紧大兔子玩偶",
+      "expression": "温柔凝视"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "电影感与光学幻想",
+    "ratio": "2:3"
+  },
+  {
+    "id": "woodlandCabinPineMatteInk",
+    "name": "林间木屋×墨绿手绘平涂",
+    "en": "Woodland Cabin × Pine Matte Ink",
+    "z": "林间木屋气息的手绘平涂插画，利落深色针管笔勾线，轻快的短排线顺着木纹、针织线圈、编织纤维和毛发生长方向展开。深松绿与墨绿、燕麦米白、原木棕铺成纯哑光色块，暖珊瑚粉与深红聚成视觉焦点。林间窗光切出高反差硬边墨绿斜影，柔和晕色集中在脸颊与烛火或煤油灯芯周围。",
+    "e": "Hand-inked woodland cabin illustration with crisp dark technical pen outlines. Short lively hatching follows wood grain, knitted loops, woven fibers and fur. Flat matte blocks of deep pine green, oat cream and natural wood brown carry warm coral and deep red accents. Forest window light cuts sharp diagonal ink-green shadows in high contrast. Soft color blooms touch the cheeks and the immediate glow of a candle or oil lamp wick.",
+    "neg": "plastic finish, airbrush gradients, glossy surfaces, excessive bloom",
+    "profile": {
+      "scene": "植物窗边阅读角",
+      "camera": "从桌角侧向平视",
+      "shot": "坐姿半身近景",
+      "light": "斑驳树影与局部室内亮光",
+      "mood": "暖阳下的安静生活",
+      "composition": "建筑门窗框景",
+      "pose": "侧身坐在窗边桌前",
+      "action": "靠窗托腮望向镜头",
+      "expression": "平静微腮红凝视"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "绘本与手作",
+    "ratio": "2:3"
+  },
+  {
+    "id": "patisserieGlassOrnateFrame",
+    "name": "甜点玻璃杯×精装边框插画",
+    "en": "Patisserie Glass × Ornate Frame",
+    "category": "幻想与古典",
+    "aspect": "2:3",
+    "ratio": "2:3",
+    "z": "精装日系甜点收藏卡插画，极细深棕与灰黑钢笔线勾出微缩人物，肤色柔和清透。人物坐在巨型高脚玻璃杯沿，杯壁、冰块、果冻、鲜切水果与奶油以晶莹高光泽半厚涂刻画。暖奶油色微纹理纸底，四边环绕极细欧式复古金线藤蔓卷草，金箔、星芒和花瓣轻轻浮在留白中。",
+    "e": "A Japanese patisserie collectible card in fine dark brown and charcoal pen lines with luminous soft skin. The miniature cast sits on the rim of an oversized stemmed glass. Glossy semi-impasto gives crystalline depth to glass, ice, jelly, sliced fruit and cream. Warm cream paper grain carries delicate European gold vine scrollwork on all four edges, with floating gold leaf, starbursts and petals in the open space.",
+    "neg": "cropped glass foot, broken border, heavy outlines, opaque glass, plastic skin",
+    "facialOverride": {
+      "zh": "清透柔和的肤色，薄薄的蜜桃腮红，睫毛末梢收细，瞳中映出杯沿弧形亮点。",
+      "en": "Luminous soft skin, sheer peach blush, finely tapered lashes and curved reflections of the glass rim in the eyes."
+    },
+    "meta": {
+      "medium": "cel_semi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "expression",
+        "outfit"
+      ]
+    },
+    "source": "精装 · #06",
+    "coverTitle": "草莓帕菲与金线蔷薇",
+    "raw": "精装日系甜点收藏卡插画，极细深棕与灰黑钢笔线勾出微缩人物，肤色柔和清透。人物坐在巨型高脚玻璃杯沿，杯壁、冰块、果冻、鲜切水果与奶油以晶莹高光泽半厚涂刻画。暖奶油色微纹理纸底，四边环绕极细欧式复古金线藤蔓卷草，金箔、星芒和花瓣轻轻浮在留白中。\n\n清透柔和的肤色，薄薄的蜜桃腮红，睫毛末梢收细，瞳中映出杯沿弧形亮点。\n\nA Japanese patisserie collectible card in fine dark brown and charcoal pen lines with luminous soft skin. The miniature cast sits on the rim of an oversized stemmed glass. Glossy semi-impasto gives crystalline depth to glass, ice, jelly, sliced fruit and cream. Warm cream paper grain carries delicate European gold vine scrollwork on all four edges, with floating gold leaf, starbursts and petals in the open space.\n\nLuminous soft skin, sheer peach blush, finely tapered lashes and curved reflections of the glass rim in the eyes.\n\nNegative: cropped glass foot, broken border, heavy outlines, opaque glass, plastic skin",
+    "zone": "kit"
+  },
+  {
+    "id": "porcelainPaleCrimsonCrispLine",
+    "name": "冷白瓷肌×深绯锐线肖像",
+    "en": "Porcelain Pale × Crimson Crisp Line",
+    "z": "纯白极简背景上的冷调半身肖像，锋利纤细的深色钢笔线勾出五官，飘逸发丝以轻快断笔收尾。利落冷灰紫笔触扫出白衬衫与荷叶边的体积，冷白瓷肌在眼下透出细密斜排线腮红。半眯的慵懒双眼由根根分明的浓密上下睫毛环绕。纯白、冷灰紫与墨黑构成克制底色，高饱和深绯红宝石瞳与深红玫瑰是两处鲜明色彩焦点。",
+    "e": "Cool half-length portrait on a pure white ground. Sharp dark pen lines define the features and break into quick tapered strokes along flowing strands. Crisp violet-grey brush marks shape the white shirt and ruffles. Fine diagonal blush hatching warms porcelain-pale skin beneath half-lidded languid eyes fringed by individually inked upper and lower lashes. Pure white, cool violet grey and ink black frame two saturated accents, deep crimson gemstone irises and dark red roses.",
+    "neg": "busy scenery, warm yellow cast, heavy outlines, plastic finish, broad smile",
+    "profile": {
+      "scene": "纯白冷调肖像背景",
+      "camera": "平视近距离肖像",
+      "shot": "半身肖像",
+      "light": "柔白正面光与淡紫边缘反光",
+      "mood": "冷峻优雅",
+      "composition": "完整面部居中留白",
+      "pose": "肩颈放松自然侧倾",
+      "action": "微低头安静直视镜头",
+      "expression": "慵懒半睁眼"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "精致肖像",
+    "ratio": "2:3"
+  }
+]

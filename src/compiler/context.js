@@ -97,13 +97,18 @@ const combine = (items, z = "，", e = ", ") =>
 const pickPair = (rows, z) => rows?.find((x) => x.z === z);
 const isOpenIR = (mode) => ["open", "experiment"].includes(mode);
 function resolveContext(state = s) {
-  if (state.mode === "transfer") {
+  if (state.mode === "transfer" || state.mode === "meta") {
     const style = state.styles.find((x) => x.id === state.style) || state.styles[0];
     const mj = style.e === builtins.get(style.id)?.e ? ATELIER.directorDetails[style.id]?.mj : "";
-    return {
-      mode: "transfer",
+    const base = {
+      mode: state.mode,
       style: { z: style.z, e: style.e, mj, medium: style.meta?.medium },
       curated: zone42(style) === "kit",
+    };
+    if (state.mode === "meta")
+      return { ...base, ...metaOptions(state), ratio: style.aspect || style.ratio };
+    return {
+      ...base,
       fidelity: state.fidelity,
       colorStrategy: state.colorStrategy,
       extraNote: state.extraNote?.trim() || "",

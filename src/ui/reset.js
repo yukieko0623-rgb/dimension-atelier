@@ -60,6 +60,7 @@
   }
 
   function resetCreativeState(opts = {}) {
+    if (s.mode !== "create") return 0;
     const { toDirector = false, outfit = "adaptive" } = opts;
     const pref = prefState();
     const clearedCount = countStickyItems();
@@ -172,6 +173,16 @@
   }
 
   function clearOnlyAction() {
+    if (s.mode !== "create") {
+      if (s.mode === "meta") Object.assign(s, metaOptions());
+      else {
+        const { fidelity, colorStrategy, extraNote } = workbenchOptions();
+        Object.assign(s, { fidelity, colorStrategy, extraNote });
+      }
+      render();
+      flushPersist();
+      return;
+    }
     const pref = prefState();
     const cleared = resetCreativeState({ toDirector: false, outfit: pref.outfit });
     normalize();
@@ -181,6 +192,7 @@
   }
 
   function freshStartAndRoll() {
+    if (s.mode !== "create") return;
     const pref = prefState();
     const cleared = resetCreativeState({ toDirector: true, outfit: pref.outfit });
 
@@ -259,6 +271,7 @@
 
       $("freshStartBtn305").onclick = freshStartAndRoll;
       $("freshClearBtn305").onclick = clearOnlyAction;
+      $("metaReset").onclick = clearOnlyAction;
       $("freshOutfit305").onchange = (e) => {
         const f = prefState();
         f.outfit = e.target.value;

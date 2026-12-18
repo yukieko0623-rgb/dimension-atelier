@@ -178,7 +178,7 @@ const AtelierI18n = (() => {
     $("outputAuto").setAttribute("aria-pressed",String(!manual));
     $("outputAuto").classList.toggle("active",!manual);
     if(s.lang!==next){s.lang=next;updatePreview4(true);persist()}
-    $("outputAuto").hidden=$("outputLabel").hidden=s.targetPlatform==="mj";
+    $("outputAuto").hidden=$("outputLabel").hidden=s.targetPlatform==="mj"&&s.mode!=="meta";
   }
   async function setLang(lang){
     if(!languages.includes(lang))lang="en";
@@ -196,7 +196,7 @@ const AtelierI18n = (() => {
     indexCatalog();
     storage.put("atelier_ui_lang",lang);
     document.documentElement.lang=lang;
-    document.title=t("次元工坊 v4.3.0 · 三端工作台");
+    document.title=t("次元工坊 v4.4.0 · 三端工作台");
     $("uiLocale").value=lang;
     $("languageIssue").hidden=true;
     updateOutput();

@@ -349,18 +349,21 @@ function migrateRoster4(p) {
   p.rosterVersion = 4;
 }
 function workbenchOptions(config = {}) {
+  const mode = ["transfer", "meta"].includes(config.mode) ? config.mode : "create";
   return {
-    mode: config.mode === "transfer" ? "transfer" : "create",
+    mode,
     fidelity: config.fidelity === "reshape" ? "reshape" : "strict",
     colorStrategy: config.colorStrategy === "target" ? "target" : "original",
     extraNote: typeof config.extraNote === "string" ? config.extraNote.replace(/[\r\n]+/g, " ") : "",
-    createStyle: config.mode === "transfer" ? config.createStyle || config.style : undefined,
+    ...metaOptions(config),
+    createStyle: mode === "create" ? undefined : config.createStyle || config.style,
+    transferStyle: mode === "transfer" ? undefined : config.transferStyle,
+    metaStyle: mode === "meta" ? undefined : config.metaStyle,
   };
 }
 function migrateIR(p) {
   Object.assign(p, workbenchOptions(p));
-  const additions = styles0.filter((x) => Object.hasOwn(ATELIER.directorDetails, x.id));
-  for (const st of [...styles41, ...additions])
+  for (const st of upgradeStyles)
     if (!p.styles.some((x) => x.id === st.id)) p.styles.push(clone(st));
   p.hasCharRef ??= true;
   p.hairHandSafe ??= true;
@@ -381,6 +384,22 @@ function migrateIR(p) {
   }
   for (const [k, items] of Object.entries(defaults))
     if (!Array.isArray(p.pools[k]) || !p.pools[k].length) p.pools[k] = clone(items);
+  // Pool indices are catalog keys. Append only the new rows once, keeping user edits and deletions.
+  if (!p.dailyShotsAdded) {
+    const ranges = {
+      scene: [324, 7],
+      camera: [128, 4],
+      light: [177, 4],
+      pose: [78, 1],
+      composition: [157, 5],
+    };
+    for (const [key, [start, count]] of Object.entries(ranges)) {
+      const pool = p.pools[key];
+      for (const item of defaults[key].slice(start, start + count))
+        if (!pool.some((x) => x.z === item.z)) pool.push(clone(item));
+    }
+    p.dailyShotsAdded = true;
+  }
   for (const rec of [...(p.history || []), ...(p.favorites || [])])
     if (rec.config) {
       Object.assign(rec.config, workbenchOptions(rec.config));
@@ -397,10 +416,11 @@ const platforms4 = {
   mj: ["MJ V9", "MJ V9 固定纯英文长句 + 标准参数"],
 };
 let preview4 = null;
-function renderTransfer() {
+function renderStyleWorkbench() {
   if (!s.styles.some((x) => x.id === s.style)) s.style = s.styles[0].id;
   renderStyleChoices();
-  for (const key of ["fidelity", "colorStrategy", "extraNote"]) $(key).value = s[key];
+  if (s.mode === "transfer")
+    for (const key of ["fidelity", "colorStrategy", "extraNote"]) $(key).value = s[key];
   updatePreview4();
   status("");
   persist();
@@ -410,22 +430,42 @@ for (const button of $("workbenchModes").querySelectorAll("button")) {
   button.onclick = () => {
     const mode = button.dataset.mode;
     if (mode === s.mode) return;
-    if (mode === "transfer") s.createStyle = s.style;
-    else {
-      s.style = s.createStyle || s.style;
-      delete s.createStyle;
-    }
+    // s.style is the active selection. A first visit inherits it, later visits restore it.
+    s[s.mode + "Style"] = s.style;
+    const saved = s[mode + "Style"];
+    if (s.styles.some((style) => style.id === saved)) s.style = saved;
+    s[mode + "Style"] = undefined;
     s.mode = mode;
     render();
   };
 }
-for (const key of ["fidelity", "colorStrategy", "extraNote"]) {
-  $(key).addEventListener(key === "extraNote" ? "input" : "change", (event) => {
+for (const key of ["fidelity", "colorStrategy", "extraNote", "metaSeed"]) {
+  $(key).addEventListener(["extraNote", "metaSeed"].includes(key) ? "input" : "change", (event) => {
     s[key] = event.target.value;
     updatePreview4();
     persist();
   });
 }
+$("metaDraw").onclick = () => {
+  const choices = metaSeeds.filter((item) => item.z !== s.metaSeed && item.e !== s.metaSeed);
+  const item = choices[Math.floor(Math.random() * choices.length)];
+  s.metaSeed = s.lang === "en" ? item.e : item.z;
+  updatePreview4();
+  persist();
+};
+for (const button of $("metaFocus").querySelectorAll("button")) {
+  button.onclick = () => {
+    const key = button.dataset.focus;
+    s.metaFocus = s.metaFocus.includes(key) ? s.metaFocus.filter((x) => x !== key) : [...s.metaFocus, key];
+    updatePreview4();
+    persist();
+  };
+}
+$("metaFreedom").onchange = (event) => {
+  s.metaFreedom = event.target.value;
+  updatePreview4();
+  persist();
+};
 function updatePreview4(reuse = false) {
   if (!reuse || !preview4) {
     const ctx = resolveContext(s);
@@ -434,23 +474,34 @@ function updatePreview4(reuse = false) {
   const p = s.targetPlatform,
     mj = p === "mj",
     gpt = p === "gpt",
-    result = PromptEngine.compile(p, mj ? "en" : s.lang, preview4);
+    meta = s.mode === "meta",
+    result = PromptEngine.compile(p, s.lang, preview4);
   const [name, hint] = platforms4[p];
   const transfer = s.mode === "transfer";
   $("studio").classList.toggle("transfer", transfer);
+  $("studio").classList.toggle("meta", meta);
   for (const b of $("workbenchModes").querySelectorAll("button"))
     b.setAttribute("aria-pressed", String(b.dataset.mode === s.mode));
   $("transferControls").hidden = !transfer;
+  $("metaControls").hidden = !meta;
+  if (meta) {
+    const seed = metaSeedText(s.metaSeed, s.lang);
+    if ($("metaSeed").value !== seed) $("metaSeed").value = seed;
+    for (const button of $("metaFocus").querySelectorAll("button"))
+      button.setAttribute("aria-pressed", String(s.metaFocus.includes(button.dataset.focus)));
+    for (const radio of $("metaFreedom").querySelectorAll("input"))
+      radio.checked = radio.value === s.metaFreedom;
+  }
   $("layoutHint").hidden = !transfer || !preview4.ir.curated;
   $("imagePromptHint").hidden = !transfer || !mj;
-  $("platformHint").hidden = transfer;
+  $("platformHint").hidden = transfer || meta;
   $("prompt").value = mj ? result : result.positive;
   $("negative").value = gpt ? result.negative : "";
-  $("negative").parentElement.hidden = transfer || !gpt;
-  $("outputLabel").hidden = $("outputAuto").hidden = $("zh").hidden = $("en").hidden = mj;
-  $("chat").hidden = !gpt;
+  $("negative").parentElement.hidden = transfer || meta || !gpt;
+  $("outputLabel").hidden = $("outputAuto").hidden = $("zh").hidden = $("en").hidden = mj && !meta;
+  $("chat").hidden = !gpt || meta;
   if ($("bbGo221")) $("bbGo221").hidden = !gpt;
-  $("copy").textContent = "复制 " + name + " 提示词";
+  $("copy").textContent = meta ? "复制元提示词" : "复制 " + name + " 提示词";
   $("platformHint").textContent =
     hint + (mj && /[\u3400-\u9fff]/.test(result) ? "。冻结原文、指定文字或自定义内容按原文保留。" : "");
   for (const b of $("platforms4").querySelectorAll("button")) {
@@ -472,7 +523,7 @@ function recordPrompts4() {
     ir = arbitrateAndBuildIR(ctx),
     p = s.targetPlatform;
   const run = (lang) =>
-    p === "mj" ? { positive: compileMJ(ir), negative: "" } : COMPILERS[p](ir, lang);
+    p === "mj" ? { positive: compileMJ(ir, lang), negative: "" } : COMPILERS[p](ir, lang);
   return { zh: run("zh"), en: run("en") };
 }
 const featuredStyleId = "rqRealityFusionStreetSnap";
@@ -487,6 +538,7 @@ function fresh() {
     roles: clone(roles0),
     styles: clone(styles0),
     pools: clone(defaults),
+    dailyShotsAdded: true,
     selected: ["mido", "elumi"],
     style: featuredStyleId,
     values: {
@@ -727,8 +779,11 @@ try {
 }
 protectPresence3081(s);
 // Startup registers the legacy creation panels in stages. Initialize them with their own style.
-const pendingTransferStyle = s.mode === "transfer" ? s.style : null;
-if (pendingTransferStyle) s.style = s.createStyle;
+const pendingWorkbench = s.mode === "create" ? null : { mode: s.mode, style: s.style };
+if (pendingWorkbench) {
+  s.style = s.createStyle;
+  s.mode = "create";
+}
 let storageWarn = false;
 function valid(p) {
   return (
@@ -808,18 +863,16 @@ function placeholder(name) {
   card.append(el("span", name), el("small", "封面待补"));
   return card;
 }
+function isPictureSource(src) {
+  return typeof src === "string" &&
+    /^(?:data:image\/(?:jpeg|png|webp|gif);base64,[a-zA-Z0-9+/]|assets\/(?:covers|gallery|roles)\/[\w.-]+\.webp$)/.test(src);
+}
 function picture(src) {
   const im = el("img");
   im.loading = "lazy";
   im.decoding = "async";
   im.alt = "画风示例";
-  if (
-    src &&
-    /^(?:data:image\/(?:jpeg|png|webp|gif);base64,|assets\/(?:covers|gallery|roles)\/[\w.-]+\.webp$)/.test(
-      src,
-    )
-  )
-    im.src = src;
+  if (isPictureSource(src)) im.src = src;
   im.onerror = () => {
     if (!im.id) im.replaceWith(placeholder("图片暂缺"));
     else im.hidden = true;
@@ -1195,8 +1248,13 @@ function gallerySrc(g) {
 function examples(id) {
   return allGallery().filter((g) => g.style === id);
 }
+const failedUploads = new WeakMap();
 function styleCover(st) {
-  return st.img || paths[assets.covers[st.id]] || "";
+  if (isPictureSource(st.img) && st.img !== failedUploads.get(st)) {
+    if (st.img.startsWith("data:")) return st.img;
+    if (paths[st.img]) return paths[st.img];
+  }
+  return paths[assets.covers[st.id]] || "";
 }
 function renderStyleChoices() {
   let category = $("styleCategory"),
@@ -1234,21 +1292,34 @@ function renderStyleChoices() {
   );
   zones42(list);
   const priority = (x) => (x.id === featuredStyleId ? 3 : zone42(x) === "kit" ? 2 : enhanced42(x) ? 1 : 0);
-  list.sort((a, b) => priority(b) - priority(a));
+  const covers = new Map(list.map((st) => [st, styleCover(st)]));
+  list.sort((a, b) => {
+    if (Boolean(covers.get(a)) !== Boolean(covers.get(b))) return covers.get(a) ? -1 : 1;
+    return priority(b) - priority(a);
+  });
   $("styles").replaceChildren(
     ...list.map((x) => {
       let b = btn(
         "",
         () => {
           s.style = x.id;
-          if (s.mode !== "transfer") specialPreset();
+          if (s.mode === "create") specialPreset();
           render();
         },
         "choice" + (s.style === x.id ? " active" : ""),
       );
-      let cover = styleCover(x);
-      if (cover) b.append(picture(cover));
-      else b.append(placeholder(x.name));
+      const cover = covers.get(x);
+      if (cover) {
+        const img = picture(cover);
+        if (cover === x.img && cover.startsWith("data:")) {
+          img.onerror = () => {
+            if (!img.isConnected || x.img !== cover) return;
+            failedUploads.set(x, cover);
+            renderStyleChoices();
+          };
+        }
+        b.append(img);
+      } else b.append(placeholder(x.name));
       if (x.id === laceId421) b.classList.add("lace421");
       if (x.stylePools) {
         b.classList.add("cover41");
@@ -1284,6 +1355,20 @@ function renderStyleChoices() {
     " 张例图";
 }
 function specialPreset() {
+  const st = s.styles.find((x) => x.id === s.style);
+  if (ATELIER.directorDetails[s.style] && st?.ratio && st.profile) {
+    s.ratio = st.ratio;
+    s.layout = "normal";
+    s.textmode = "none";
+    for (const [key, , pool] of fields()) {
+      if (s.locks[key]) continue;
+      const field = key.startsWith("expr:") ? "expression" :
+        ["mido", "elumi", "single"].includes(pool) ? "action" : key;
+      const value = st.profile[field];
+      if (value && s.pools[pool]?.some((item) => item.z === value)) s.values[key] = value;
+    }
+    return;
+  }
   let ts = TEN_STYLES.find((x) => x.id === s.style);
   if (ts) {
     s.ratio = ts.ratio;
@@ -1327,7 +1412,7 @@ const fixedComposition221 = {
   sketch: "中心人物构图",
 };
 function applyPreset() {
-  if (TEN_CURATED[s.style]) {
+  if (TEN_CURATED[s.style] || (ATELIER.directorDetails[s.style] && byId.get(s.style)?.ratio)) {
     specialPreset();
     render();
     status("已应用本画风推荐参数；锁定项保持不变。");
@@ -1500,7 +1585,7 @@ $("copy").onclick = async () => {
   let ok = await copyText($("prompt").value);
   status(
     ok
-      ? "已复制 " + platforms4[s.targetPlatform][0] + " 提示词。"
+      ? s.mode === "meta" ? "已复制元提示词。" : "已复制 " + platforms4[s.targetPlatform][0] + " 提示词。"
       : "自动复制不可用，请手动选择并复制文本。",
   );
 };
@@ -1511,7 +1596,8 @@ $("chat").onclick = async () => {
     ok ? "已复制提示词，请在 ChatGPT 粘贴并上传参考图。" : "已尝试打开 ChatGPT；请手动复制提示词。",
   );
 };
-$("txt").onclick = () =>
+$("txt").onclick = () => {
+  if (s.mode === "meta") return download("Atelier-Meta-" + s.targetPlatform + ".txt", $("prompt").value);
   download(
     "次元工坊-" +
       roles()
@@ -1520,11 +1606,12 @@ $("txt").onclick = () =>
       ".txt",
     $("prompt").value,
   );
+};
 $("save").onclick = () => {
-  const record = s.mode === "transfer" ? {
+  const record = s.mode !== "create" ? {
     id: uid(),
     date: new Date().toISOString(),
-    label: "画风转译 · " + s.styles.find((x) => x.id === s.style).name,
+    label: (s.mode === "meta" ? "元提示词" : "画风转译") + " · " + s.styles.find((x) => x.id === s.style).name,
     config: snapshot(),
     ...recordPrompts4(),
   } : makeRecord();
@@ -1820,7 +1907,7 @@ $("resetPools").onclick = () => {
   }
 };
 $("backup").onclick = () =>
-  download("Atelier_v430_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v440_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];

@@ -1,5 +1,10 @@
 // Runs in a disposable page. The v4.2.1 baseline uses the same seed for each style.
-export function compileAll() {
+export function compileAll(frozen = {}) {
+  const prohibited = /\b(no|not|never|without|avoid\w*|omit\w*|none|neither|nor|negative|cannot|exclude\w*|remove\w*|forbid\w*)\b|n['’]t\b|不|无|勿|非|没|禁止|避免|拒绝|去除|移除|负面/i;
+  const checkNano = (result,id) => {
+    if (!result.positive.trim() || result.negative || prohibited.test(result.positive))
+      throw Error("Expected positive-only Nano output for "+id);
+  };
   const previous=s;
   s=clone(previous);
   const random = Math.random;
@@ -26,10 +31,27 @@ export function compileAll() {
       compileGPT(ir,"zh"), compileGPT(ir,"en"),
       compileNanoBanana(ir,"zh"), compileNanoBanana(ir,"en"), compileMJ(ir)
     ];
+    for (const result of outputs.slice(2,4)) checkNano(result,style.id);
+    // Preserve the pre-screening snapshots as well as checking the public compiler below.
+    if (frozen[style.id]) {
+      const original = [outputs[0],outputs[1],composeNanoBanana(ir,"zh"),composeNanoBanana(ir,"en"),outputs[4]];
+      if (AtelierD05.sha(JSON.stringify(original))!==frozen[style.id])
+        throw Error("Unexpected change before Nano screening: "+style.id);
+    }
     if (details) {
-      const nano=outputs[3];
-      if(nano.negative || !nano.positive.includes(style.e) || /\b(no|not|never|without|avoid)\b/i.test(nano.positive))
+      if(!outputs[3].positive.includes(style.e))
         throw Error("Expected positive English DNA for "+style.id);
+      if (style.ratio) {
+        if(!outputs[2].positive.includes(style.z)||!outputs[0].positive.includes(style.z.replace(/。$/,""))||
+           !outputs[1].positive.includes(style.e.replace(/[.]$/,""))||!outputs[4].includes("--ar 2:3"))
+          throw Error("New style DNA or aspect ratio missing: "+style.id);
+        for (const lang of ["zh","en"]) {
+          const edited=compileNanoBanana({...ir,extra:"soft glow, avoid grain, no lettering, without text, 禁止水印，不要模糊"},lang);
+          checkNano(edited,style.id);
+          if(!/soft glow/i.test(edited.positive)||/水印|lettering|模糊/i.test(edited.positive))
+            throw Error("Nano note filtering: "+style.id);
+        }
+      }
       if (!outputs[4].startsWith(details.mj)) throw Error("MJ keywords missing for "+style.id);
       s.values.outfit = "现代休闲装";
       const mj = () => compileMJ(arbitrateAndBuildIR(resolveContext(s)));

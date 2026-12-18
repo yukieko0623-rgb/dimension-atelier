@@ -8,7 +8,8 @@ const stylize = {
   chibi: 140,
   sketch: 145,
 };
-function compileMJ(ir) {
+function compileMJ(ir, lang = "en") {
+  if (ir.mode === "meta") return compileMeta(ir, "mj", lang);
   if (ir.mode === "transfer") {
     const strict = ir.fidelity !== "reshape";
     const phrases = [

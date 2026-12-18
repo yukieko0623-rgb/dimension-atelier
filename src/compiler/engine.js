@@ -19,7 +19,7 @@ const PromptEngine = (window.PromptEngine = {
     const ctx = shared?.ctx || resolveContext(s),
       ir = shared?.ir || arbitrateAndBuildIR(ctx);
     const old = this.notice;
-    if (ir.mode === "transfer") {
+    if (ir.mode === "transfer" || ir.mode === "meta") {
       this.notice = "";
       return fn(ir, lang);
     }

@@ -1296,6 +1296,34 @@
       {
         "z": "纯色漫画背景",
         "e": "Solid manga background"
+      },
+      {
+        "z": "冷白荧光灯下的便利店零食区",
+        "e": "Convenience store snack aisle under cool white fluorescent lights"
+      },
+      {
+        "z": "超市推车通道，两列整齐的货架向远处收拢",
+        "e": "Supermarket trolley aisle with neat rows of shelves converging in the distance"
+      },
+      {
+        "z": "黄昏公园里的秋千",
+        "e": "Park swing at dusk"
+      },
+      {
+        "z": "雨夜街角，湿润柏油路映出霓虹灯影",
+        "e": "Rainy street corner at night with neon reflected on wet asphalt"
+      },
+      {
+        "z": "暗夜室外楼梯间，狭窄昏暗的水泥台阶",
+        "e": "Dark outdoor stairwell at night with narrow, dimly lit concrete steps"
+      },
+      {
+        "z": "深夜霓虹街道，车流尾灯与街灯星芒",
+        "e": "Late-night neon street with a stream of taillights and starburst streetlamps"
+      },
+      {
+        "z": "深夜电车站台，疾驰而过的电车拉出强烈动态拖影",
+        "e": "Late-night platform with pronounced motion streaks from a speeding train"
       }
     ],
     "camera": [
@@ -1810,6 +1838,22 @@
       {
         "z": "正面或斜侧",
         "e": "Frontal or three-quarter angle"
+      },
+      {
+        "z": "从购物车内透过金属网格取景",
+        "e": "View through the wire mesh from inside a shopping cart"
+      },
+      {
+        "z": "高位俯拍，隐蔽视角的抓拍感",
+        "e": "Candid high-angle shot looking down from a concealed vantage point"
+      },
+      {
+        "z": "超广角贴镜拍摄，极端近大远小透视",
+        "e": "Ultra-wide lens at point-blank range with extreme foreshortening"
+      },
+      {
+        "z": "高机位倾斜广角俯拍（Dutch Angle）",
+        "e": "High-angle wide shot with a pronounced Dutch angle"
       }
     ],
     "shot": [
@@ -2750,6 +2794,22 @@
       {
         "z": "明亮平涂与明确硬影",
         "e": "Bright flat colors with crisp shadows"
+      },
+      {
+        "z": "车窗侧逆光，玻璃上映着流动的街道光斑",
+        "e": "Side backlight through the window with drifting street bokeh reflected in the glass"
+      },
+      {
+        "z": "低垂的晚霞在地面投下长影",
+        "e": "Low sunset glow casting long shadows across the ground"
+      },
+      {
+        "z": "雨夜霓虹映亮透明伞面上的水珠",
+        "e": "Neon glints on raindrops across a clear umbrella at night"
+      },
+      {
+        "z": "冷白顶灯与深夜暗部形成强烈反差",
+        "e": "Cool white overhead lights in stark contrast with deep night shadows"
       }
     ],
     "mido": [
@@ -8644,6 +8704,10 @@
       {
         "z": "符合动作的自然姿势",
         "e": "Natural pose consistent with action"
+      },
+      {
+        "z": "站在站台盲道旁回眸",
+        "e": "Standing beside the tactile paving on the platform, looking back over one shoulder"
       }
     ],
     "composition": [
@@ -9274,6 +9338,26 @@
       {
         "z": "非对称半身与上方留白",
         "e": "Asymmetric half-body with upper negative space"
+      },
+      {
+        "z": "零食包装压住画面前缘，货架线条引向纵深",
+        "e": "Snack packets edge the foreground as shelf lines lead into the distance"
+      },
+      {
+        "z": "虚化的秋千铁链垂在画面前景",
+        "e": "Out-of-focus swing chains hanging in the foreground"
+      },
+      {
+        "z": "出行随拍，拉杆箱与黄色盲道沿画面对角线排列",
+        "e": "Candid travel snapshot with a rolling suitcase and yellow tactile paving along the diagonal"
+      },
+      {
+        "z": "透过铁网与锈蚀栏杆缝隙框景，前景大幅遮挡",
+        "e": "Heavy foreground occlusion framed through gaps in wire mesh and rusty railings"
+      },
+      {
+        "z": "贴镜的手或道具大幅放大并重度虚化，焦点落在人物脸上",
+        "e": "A dramatically enlarged, heavily blurred hand or prop near the lens, with the face in focus"
       }
     ],
     "chekiDecor": [
@@ -13932,6 +14016,77 @@
             "label": "极致银霜同色化（发色统一转为银白冰晶色调，保留发型轮廓、瞳色色相与琉璃化标志配饰）",
             "zh": "极致银霜同色化（发色统一转为银白冰晶色调，保留发型轮廓、瞳色色相与琉璃化标志配饰）",
             "en": "Unify the hair in icy silver-white, keeping its silhouette, eye hue and glass signature accessories"
+          }
+        ]
+      }
+    ],
+    "patisserieGlassOrnateFrame": [
+      {
+        "id": "glassDessert",
+        "label": "杯型与甜点",
+        "type": "single",
+        "defaultRandom": true,
+        "initial": "glassDessert_1",
+        "options": [
+          {
+            "id": "glassDessert_1",
+            "label": "草莓玫瑰帕菲",
+            "zh": "宽口高脚帕菲杯，草莓切面紧贴杯壁，玫瑰果冻、香草奶油与卷心酥层层叠放",
+            "en": "A wide stemmed parfait glass lined with sliced strawberries, layers of rose jelly and vanilla cream, and a wafer roll"
+          },
+          {
+            "id": "glassDessert_2",
+            "label": "蓝莓星空苏打",
+            "zh": "修长郁金香杯，蓝莓苏打中的细泡绕着星形冰块上升，杯口点缀薄荷与柠檬片",
+            "en": "A tall tulip glass of blueberry soda, rising bubbles around star-shaped ice, mint and lemon on the rim"
+          },
+          {
+            "id": "glassDessert_3",
+            "label": "蜜桃杏仁冻",
+            "zh": "浅口雕花香槟碟，蜜桃薄片沿杏仁冻铺成花瓣，糖浆凝在玻璃刻纹里",
+            "en": "An engraved coupe with thin peach slices fanned over almond jelly and syrup glistening in the facets"
+          }
+        ]
+      },
+      {
+        "id": "goldFrame",
+        "label": "金线边框",
+        "type": "single",
+        "defaultRandom": true,
+        "initial": "goldFrame_1",
+        "options": [
+          {
+            "id": "goldFrame_1",
+            "label": "四角蔷薇卷草",
+            "zh": "四角金线蔷薇沿纤细卷草相连，上下中央各留一枚小菱星",
+            "en": "Gold roses at the corners linked by fine scrolls, with a diamond star at top and bottom center"
+          },
+          {
+            "id": "goldFrame_2",
+            "label": "月桂与蝴蝶结",
+            "zh": "两列细金线月桂沿边缘攀升，在四角结成小巧丝带蝴蝶结",
+            "en": "Slender gold laurel sprigs climb both sides and tie into tiny ribbon bows at the corners"
+          }
+        ]
+      },
+      {
+        "id": "rimGesture",
+        "label": "杯沿动作",
+        "type": "single",
+        "defaultRandom": true,
+        "initial": "rimGesture_1",
+        "options": [
+          {
+            "id": "rimGesture_1",
+            "label": "扶杯举银匙",
+            "zh": "一手轻扶杯沿，另一手举起小银匙，双脚在杯壁前自然垂落",
+            "en": "Rest one hand on the rim and raise a silver spoon with the other, feet dangling in front of the glass"
+          },
+          {
+            "id": "rimGesture_2",
+            "label": "侧坐接花瓣",
+            "zh": "侧坐在杯沿，一手撑稳身体，另一手摊开承接花瓣，双腿并拢垂向一侧",
+            "en": "Sit sideways on the rim with legs together, one hand braced on the glass and the other palm open to catch a petal"
           }
         ]
       }
