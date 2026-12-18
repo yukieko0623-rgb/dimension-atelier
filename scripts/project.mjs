@@ -216,6 +216,7 @@ export function build(offline) {
     paths,
     aliases,
     repository: "https://github.com/yukieko0623-rgb/dimension-atelier",
+    directorDetails: json("src/data/director-details.json"),
     notes: json("src/data/analysis.json"),
     compat: json("src/data/compatibility.json"),
     pools: json("src/data/pools.json"),
@@ -266,8 +267,15 @@ export function build(offline) {
     );
     write("dist/Atelier_Public.html", html);
   } else {
-    for (const name of ["LICENSE", "LICENSE-DATA.md", "OC_RIGHTS.md", "README.md"])
+    for (const name of ["LICENSE", "LICENSE-DATA.md", "OC_RIGHTS.md"])
       if (fs.existsSync(at(name))) write("dist/web/" + name, read(name));
+    // The ZIP cannot contain its own digest. Keep the tables in the repository only.
+    const sums = data.repository + "/releases/download/v" + json("package.json").version + "/SHA256SUMS.txt";
+    for (const name of ["README.md", "README.zh-CN.md"]) {
+      const doc = read(name).replace(/^\| (?:File|文件) \| SHA-256 \|(?:\r?\n\|[^\n]*)+/m,
+        "[SHA256SUMS.txt](" + sums + ")");
+      write("dist/web/" + name, doc);
+    }
     for (const file of used) write("dist/web/" + file, fs.readFileSync(at(file)));
     write("dist/web/styles.css", css);
     write("dist/web/app.js", js);

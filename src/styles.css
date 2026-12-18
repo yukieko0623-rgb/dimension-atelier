@@ -601,7 +601,7 @@ dialog::backdrop {
 .output [hidden] {
   display: none !important;
 }
-#platforms4 {
+:is(#platforms4, #workbenchModes) {
   display: grid;
   grid-template-columns: 0.86fr 1.12fr 1.14fr;
   padding: 4px;
@@ -611,7 +611,7 @@ dialog::backdrop {
   border-radius: 13px;
   margin: 12px 0 8px;
 }
-#platforms4 button {
+:is(#platforms4, #workbenchModes) button {
   background: transparent;
   color: var(--muted);
   border: 1px solid transparent;
@@ -621,16 +621,28 @@ dialog::backdrop {
   line-height: 1.35;
   border-radius: 9px;
 }
-#platforms4 button:hover {
+:is(#platforms4, #workbenchModes) button:hover {
   color: var(--ink);
   border-color: var(--line);
 }
-#platforms4 button[aria-pressed="true"] {
+:is(#platforms4, #workbenchModes) button[aria-pressed="true"] {
   background: var(--paper);
   color: var(--accent);
   box-shadow: 0 1px 5px #49293915;
   border-color: var(--line);
 }
+#workbenchModes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#transferControls .fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr));
+}
+#transferControls .fields > div { min-width: 0; }
+#studio.transfer .layout > :first-child > :not(#styleLibrary),
+#studio.transfer :is(#stylePreset, #freshBar305, #decouple303Status, #presence3081Audit, #summary) {
+  display: none !important;
+}
+#studio.transfer #prompt { display: block !important; }
 #platformHint {
   margin: 6px 0 10px;
   line-height: 1.55;

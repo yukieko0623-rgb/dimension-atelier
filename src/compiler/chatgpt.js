@@ -84,7 +84,44 @@ function redLines(ir, k) {
   rules.push(t("无水印、签名或未指定文字", "Omit watermarks, signatures and unspecified lettering"));
   return rules.map((x) => "• " + x + (en ? "." : "。")).join("\n");
 }
+function transferGPT(ir, lang) {
+  const reshape = ir.fidelity === "reshape", target = ir.colorStrategy === "target";
+  const lines = lang === "en" ? [
+    "Treat the uploaded reference image as the sole source of subject and scene content, and perform a complete visual style transfer redraw. Ignore any earlier scenes or settings from previous turns, and do not add or remove major characters or key props.",
+    "",
+    "[Strictly Locked Content & Structure]",
+    "- Structure & Composition: " + (reshape
+      ? "Preserve the core composition, pose flow, character identity, and scene layout of the reference image, while naturally adapting head-to-body proportions, facial styling, line rhythm, and shape stylization to fit the target art style."
+      : "Maintain a strict 1:1 match with the reference image in camera angle, framing, facial orientation, pose, hand gestures, proportions, and background object placement."),
+    "- Color & Palette: " + (target
+      ? "Recolor the overall lighting temperature, shadow hues, and atmospheric color grading to match the target style's signature palette, while keeping the subject's iconic hair, eye, and primary outfit hues recognizable."
+      : "Retain the exact hue distribution, dominant colors, and the subject's signature hair, eye, and outfit colors from the reference image, re-rendering only the tonal contrast, pigment texture, and lighting in the target style."),
+    ir.curated && "- Layout Integration: Keep the core subject from the reference image and arrange it cleanly within the target style's signature framing, border, and graphic layout.",
+    "",
+    "[Full Visual Style Redraw]",
+    "- Completely replace the original rendering medium, linework, brushwork, surface texture, and lighting logic. Remove all rendering artifacts of the source medium and redraw the entire image in the target style below:",
+  ] : [
+    "请以本次上传的参考图为唯一画面内容来源，对其进行彻底的画风转译重绘。忽略此前对话中的旧场景与旧设定，不要凭空增删主要角色或关键道具。",
+    "",
+    "【严格锁定项（构图与内容锚点）】",
+    "- 结构与构图：" + (reshape
+      ? "保留参考图的核心构图、动作走势、角色辨识度与场景语义，但允许顺应目标画风的审美规律，自然重塑头身比例、五官结构、线条张力与形体概括度。"
+      : "镜头视角、构图裁剪、人物朝向、肢体动作、手势、头身比例与背景物体位置均与参考图保持 1:1 高度一致，禁止改动原图几何结构。"),
+    "- 色彩与色调：" + (target
+      ? "整体画面色温、暗部色偏与光影氛围统一切换至目标画风专属的色调体系，同时确保角色标志性的发色、瞳色与主服饰颜色依然清晰可辨。"
+      : "严格沿用参考图的色相分布、主次配色及角色发色、瞳色与服装固有色，仅按目标画风重构明暗对比、颜料质感与受光表现。"),
+    ir.curated && "- 版式适配：保留原图主体与核心互动关系，并将其自然编排进目标画风的专属版式框架、边框或平面视觉设计中。",
+    "",
+    "【全面重绘项（目标画风转译）】",
+    "- 彻底替换原图的绘画媒介、线条语言、笔触质感与光影逻辑，完全抹除原图自带的渲染痕迹，以以下目标画风重新绘制整幅画面：",
+  ];
+  lines.push(extractStyleDNA(ir.style, { platform: "gpt", lang }));
+  if (ir.extraNote) lines.push("", lang === "en" ? "[Additional Adjustments]" : "【补充微调】", "- " + ir.extraNote);
+  return { positive: lines.filter((line) => line !== false).join("\n"), negative: "" };
+}
+
 function compileGPT(ir, lang = "zh") {
+  if (ir.mode === "transfer") return transferGPT(ir, lang);
   const en = lang === "en",
     k = en ? "e" : "z",
     t = (z, e) => (en ? e : z);

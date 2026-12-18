@@ -17,7 +17,10 @@ function nanoCore4(ir, lang) {
   if (ir.style.id === laceId421 && ir.style.nbStyle) return nanoLace421(ir, lang);
   let raw = readCore(ir, lang);
   if (ir.style.id === street42) raw = positive42(raw);
+  return nanoVisualText(raw);
+}
 
+function nanoVisualText(raw) {
   return nanoClean4(raw)
     .replace("整体不是普通梦幻萌系插画，而是", "整体采用")
     .replace("，不幼态化不过度夸张", "，比例克制")
@@ -46,7 +49,60 @@ function nanoCore4(ir, lang) {
     )
     .replace(", not prerequisites", "");
 }
+// Screen both editable DNA and notes. Drop an exclusion as a clause, never turn it into a request.
+function nanoTransferText(value, en) {
+  const enExclusion = /\b(?:no|not|never|without|none|nothing|neither|nor|nobody|nowhere|cannot|avoid\w*|omit\w*|exclud\w*|exclusion\w*|remov\w*|forbid\w*|prohibit\w*|eliminat\w*|negative\w*|lack\w*|non|zero|free of|rather than|instead of|except|unless|absen[ct]\w*|prevent\w*|discard\w*|restrict\w*|reject\w*|ban(?:ned|ning)?|ignore\w*|skip\w*|minus|missing)\b|n['’]t\b|-free\b/i;
+  const zhExclusion = /[不无無未勿莫别別非禁忌没沒甭]|避免|拒[绝絕]|排除|去除|去掉|移除|省略|消除|防止|杜[绝絕]|远离|遠離|[负負][面向]|取消|舍弃|捨棄/;
+  const positive = (clause) => !enExclusion.test(clause) && !zhExclusion.test(clause);
+  const text = positive42(nanoClean4(value))
+    .replace(/\bnegative space\b/gi, "open space")
+    .replace(/不透明/g, "实色")
+    .replace(/不规则/g, "自然错落的")
+    .replace(/无缝/g, "连贯")
+    .replace(/^[,，\s]+|[。.,，\s]+$/g, "");
+  if (positive(text)) return text;
+  return text
+    .replace(/(?:\s+|—)(?=(?:without|avoiding|excluding|rather than|instead of|free of|no)\b)/gi, ", ")
+    .split(/[,，;；。!?！？\n]+|\.(?!\d)/)
+    .map((clause) => clause.trim())
+    .filter((clause) => clause && positive(clause))
+    .join(en ? ", " : "，");
+}
+
+function transferNano(ir, lang) {
+  const en = lang === "en", reshape = ir.fidelity === "reshape", target = ir.colorStrategy === "target";
+  const dna = extractStyleDNA(ir.style, { platform: "nanobanana", lang });
+  const note = nanoTransferText(ir.extraNote, en);
+  const lines = en ? [
+    "Reinterpret the uploaded reference image as a complete visual redraw in the target art medium, preserving the subject identity, pose, and spatial layout from the source image while unifying every surface under the target style's physical craft.",
+    reshape
+      ? "Preserve the core composition, pose flow, character identity, and scene layout of the reference image while harmonizing the head-to-body ratio, facial features, line rhythm, and stylized abstraction with the target art style."
+      : "Align the camera angle, framing, silhouette, facial orientation, hand gestures, limb proportions, and background placement 1:1 with the reference image, translating every form cleanly through the target linework, shading, and surface texture.",
+    target
+      ? "Shift the overall color temperature, shadow tints, and atmospheric color grading to the target style's signature palette, while keeping the character's distinctive hair, eye, and main outfit hues clearly recognizable."
+      : "Keep the hue distribution, dominant color scheme, and signature hair, eye, and outfit colors from the reference image, rendering them through the target style's pigment texture, tonal contrast, and lighting.",
+    ir.curated && "Integrate the preserved subject cleanly into the target style's signature framing, border, and graphic layout composition.",
+    "Target visual craft and rendering medium: " + dna + ".",
+    "Every edge, brushstroke, shadow, highlight, and background surface shares this cohesive artistic language.",
+    note && "Additional scene refinement: " + note + ".",
+  ] : [
+    "以本次上传的参考图为画面来源，运用目标画风的绘画媒介全面重绘，保留原图主体身份、姿态与空间布局，以统一的工艺质感呈现整个画面。",
+    reshape
+      ? "保留参考图的核心构图、动作走势、角色辨识度与场景布局，顺应目标画风自然重塑头身比例、五官结构、线条节奏与形体概括度。"
+      : "镜头视角、构图裁剪、轮廓、面部朝向、手势、肢体比例与背景物体位置均与参考图保持 1:1 一致，以目标画风的线条、明暗和材质清晰呈现每个形体。",
+    target
+      ? "整体色温、暗部色偏与氛围色调统一采用目标画风的配色体系，角色标志性的发色、瞳色与主服饰颜色保持清晰可辨。"
+      : "沿用参考图的色相分布、主次配色及角色标志性的发色、瞳色与服装固有色，以目标画风的颜料质感、明暗对比与光照重新表现。",
+    ir.curated && "将保留的原图主体自然编排进目标画风的专属版式框架、边框与平面视觉设计中。",
+    "目标视觉工艺与绘画媒介：" + dna + "。",
+    "所有边缘、笔触、阴影、高光与背景表面共享统一的艺术语言。",
+    note && "补充微调：" + note + "。",
+  ];
+  return { positive: lines.filter(Boolean).join(en ? " " : ""), negative: "" };
+}
+
 function compileNanoBanana(ir, lang = "zh") {
+  if (ir.mode === "transfer") return transferNano(ir, lang);
   const en = lang === "en",
     k = en ? "e" : "z",
     t = (z, e) => (en ? e : z);
@@ -83,7 +139,12 @@ function compileNanoBanana(ir, lang = "zh") {
           "参考图仅锁定角色身份，各视图统一采用下述画风。",
           "Use the reference for identity alone and render every view in the following style. ",
         )
-      : t(
+      : ATELIER.directorDetails[ir.style.id]
+        ? t(
+            "参考图仅用于锁定角色身份特征，绘制一幅独立插画，线条、笔触、色彩与光影遵循下方画风。",
+            "Use the reference solely for character identity. Render a single standalone illustration with linework, color and lighting in the following style. ",
+          )
+        : t(
           "参考图仅用于锁定角色身份特征，严禁生成三视图或多角度设定表，所有线条、笔触、色彩与光影严格服从下方画风。",
           "Use the reference only to establish character identity. Render one independent illustration, never a turnaround or multi-angle sheet. All lines, brushwork, color and lighting follow the style below. ",
         );

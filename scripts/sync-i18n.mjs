@@ -4,7 +4,7 @@ import {catalog, json, write} from "./project.mjs";
 const require = createRequire(import.meta.url);
 const sourceLabels = require("../src/i18n/catalog-source.js");
 const styles = catalog(), roles=json("src/data/roles.official.json"), pools=json("src/data/pools.json");
-const source = sourceLabels(styles,roles,pools);
+const source = sourceLabels(styles,roles,pools,json("src/data/director-details.json"));
 const ui=json("src/i18n/ui/zh-CN.json");
 // Display terminology only. Compiler strings and backup keys stay unchanged.
 const englishLabels = {
@@ -160,6 +160,12 @@ const traditionalTerms = {
   "分支機構": "分支"
 };
 const traditionalLabels = {
+  "实拍×哑光平涂日常": "實拍×霧面平塗日常",
+  "28mm 随拍 · 单层硬边阴影": "28mm 隨拍 · 單層硬邊陰影",
+  "实拍×粗墨广角夜拍": "實拍×粗墨廣角夜拍",
+  "倾斜广角 · 墨块与车灯拖影": "傾斜廣角 · 墨塊與車燈光軌",
+  "虹光瓷偶棚拍": "虹光瓷偶棚拍",
+  "雾面瓷肌 · 发间蛋白石虹光": "霧面瓷肌 · 髮間蛋白石虹光",
   "点击例图可放大查看。套用画风会切换提示词。历史资料与原始提示词保留原文。": "點選例圖可放大檢視。套用畫風會切換提示詞。歷史資料與原始提示詞保留原文。",
   "已套用例图参数，保留角色与锁定项。例图人数 · ": "已套用例圖參數，保留角色與鎖定項目。例圖人數 · ",
   "已套用例图分支，角色和其他锁定项保持不变。": "已套用例圖分支，角色和其他鎖定項目保持不變。",

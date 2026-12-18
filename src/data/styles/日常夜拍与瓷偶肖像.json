@@ -1,0 +1,96 @@
+[
+  {
+    "id": "rawPhoneMatteCelDaily",
+    "name": "实拍×哑光平涂日常",
+    "en": "Raw Phone Photo × Matte Cel Daily",
+    "z": "高反差「实拍×2D哑光平涂」跨次元日常抓拍。环境为原生态日本日常手机 28mm 直出照片，带生活杂物、自然景深、微弱噪点与前景自然遮挡（门框/货架/栏杆/机台玻璃），不使用电影大片滤镜或手绘背景。人物为纯粹 2D 哑光赛璐璐现代日系插画，修长 6 头身，极细均匀深棕黑/炭灰闭合线稿，干净哑光平涂色块与单层硬边暗面阴影，避免 2.5D 厚涂与喷枪软渐变。与人物接触的现实道具（皮鞋/购物篮/衣架/雨伞/发光按钮等）保留真实摄影质感与反光；人物整体明度与色温精准服从现场光（暗光下浅色发丝肤色同步压暗，强光下切出清晰硬边亮暗面），脚底投射与环境光源方向一致的真实接触阴影。低饱和轻灰调日系日常配色。",
+    "e": "A candid anime-in-reality composite illustration blending an authentic raw 28mm Japanese smartphone photograph with a pure 2D flat anime character. Environment features authentic everyday clutter, natural optical depth of field, subtle sensor grain, and casual blurred foreground framing. Character is crisp 2D matte cel-shaded modern Japanese anime with slender 6-head proportions, uniform razor-thin dark-brown ink outlines, clean solid matte color fills, and single-layer sharp cel shadows with a dry paper-like finish. Match overall character luminance, pale hair, and skin tone directly to ambient real-world light—stepping down smoothly in dim interiors and carving crisp sunlit splits under direct sunlight—grounded by accurate contact shadows aligned with the main light source. Everyday props in direct contact (leather loafers, baskets, hangers, umbrellas, illuminated buttons) display photographic textures and reflections under a muted low-saturation daily palette.",
+    "neg": "painted scenery, cinematic grading, airbrush gradients, impasto, 3D character",
+    "profile": {
+      "scene": "便利店内部",
+      "camera": "侧前方平视抓拍",
+      "shot": "全身",
+      "light": "室内自然窗光",
+      "mood": "日常陪伴感"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "现实融合"
+  },
+  {
+    "id": "nightSnapRoughInkWide",
+    "name": "实拍×粗墨广角夜拍",
+    "en": "Night Snap × Rough Ink Wide",
+    "z": "高反差「实拍夜拍×2D粗墨草稿线」跨次元张力抓拍。环境为原生态日本深夜 16mm～24mm 倾斜超广角实拍照片（深夜电车站台/潮湿夜街），带路灯与荧光灯冷暖混合夜光、呼啸电车或车流动态拖影、大光圈散景与高 ISO 暗部颗粒。人物为日系独立漫画/夜街 MV 感 2D 手绘，采用偏粗且粗细跳跃剧烈的黑色蘸水笔墨线，保留飞白、断笔、碎发外溢杂线，以及耳廓、颈窝与衣褶内侧草稿排线。肤色与基础色整体压冷压暗为冷灰暗调以融入夜光，服装与背光面大胆铺设大面积纯黑硬切阴影块面，仅在瞳孔保留一处集中高纯度色块点睛。强广角前景透视，贴镜手持的金属/玻璃道具（卡片相机/银饰/挂水珠易拉罐等）保留真实摄影反光，焦点锁定双眼，令最贴近镜头的道具与 2D 指尖自然产生浅景深虚化。",
+    "e": "A gritty high-contrast anime-in-reality composite illustration fusing a raw underexposed 16mm tilted dutch-angle Japanese night smartphone photograph (wet street or late-night train platform) with an expressive 2D rough-ink indie manga character. Environment features harsh overhead fluorescent tubes or streetlamps, wet concrete reflections, heavy high-ISO night grain, and dramatic horizontal motion blur on passing trains or traffic. Character linework uses thick, jaggedly varied-weight black dip-pen outlines, broken tapered ink strokes, sketchy flyaway hair strands, quick diagonal hatching across ears, neck, and creases, and stark solid pure-black graphic ink shadow blocks across folds. Dim underexposed night lighting shifts pale hair and skin into cool muted slate-grey and ash tones, contrasted by one concentrated vivid jewel-toned iris accent. Dramatic wide-angle foreshortening with photographic metallic or glass props held close to the lens, focusing sharply on the eyes while casting shallow depth-of-field bokeh onto the closest prop and 2D fingertips.",
+    "neg": "painted scenery, polished vector outlines, pastel lighting, 3D character",
+    "profile": {
+      "scene": "电车站台",
+      "camera": "荷兰式倾斜镜头",
+      "shot": "上半身",
+      "light": "冷色荧光灯",
+      "mood": "夜色冷暖交织"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "现实融合"
+  },
+  {
+    "id": "prismPorcelainStudio",
+    "name": "虹光瓷偶棚拍",
+    "en": "Prism Porcelain Studio",
+    "z": "高精细「虹光瓷偶棚拍」日系插画。极细均匀深灰褐轮廓线，发丝、睫毛与多层蕾丝高密度刻画；5.5～6 头身修长比例，坐姿微前倾低头抬眼的高机位斜俯拍中近景，裙摆与长发呈花瓣状放射铺开，背景为极简冷浅灰或深炭黑渐变棚拍底色。冷白雾面瓷偶肌，极简中性小嘴，清冷克制的无笑神态；低饱和雾感玻璃浅瞳（保留角色固有瞳色倾向但压低饱和度呈现空灵透感），搭配暖桃橘晕染上下眼影与纤细浅白/浅橘下睫毛。一道利落轻透的彩虹/珍珠蛋白石偏光光环贴合发丝弧度横跨发顶刘海处。皮肤与浅棉蕾丝保持哑光雾面，与高光缎面丝带、漆皮鞋、金属链条/扣饰或薄纱形成鲜明材质反差，主色调随服装自由切换。",
+    "e": "High-detail porcelain-doll studio anime illustration with razor-thin uniform dark grey-brown ink outlines and intricate hair, eyelash, and multi-layered lace detailing. Slender 5.5- to 6-head proportions in a graceful seated slight forward-lean pose, head tilted slightly down with eyes looking up at the camera in a medium close-up high-angle overhead shot, layered skirt and hair fanning softly outward against a minimal pale light-grey or smooth charcoal-to-grey gradient studio backdrop. Cool matte porcelain-pale skin, tiny minimal neutral lips, serene aloof doll-like expression, and softly desaturated misty-glass pale eyes preserving the character's hue tint, framed by prominent warm peach-orange blended upper and lower eyeshadow and delicate pale white-peach lower eyelashes. A crisp, narrow translucent rainbow pearl-opal prism highlight arches across the bangs and top hair crown within the hair silhouette. Tactile material contrast pairs soft matte skin and sheer lace with glossy satin ribbons, patent leather shoes, metallic chains, or fur trim, with palette harmonizing naturally to the outfit.",
+    "neg": "thick contour lines, glossy skin, saturated irises, broad smile, busy background",
+    "profile": {
+      "scene": "纯白冷调肖像背景",
+      "camera": "高机位俯拍",
+      "shot": "半身肖像",
+      "light": "影棚柔光",
+      "mood": "冷峻优雅"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect"
+      ]
+    },
+    "category": "精致肖像"
+  }
+]

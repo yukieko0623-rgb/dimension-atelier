@@ -253,7 +253,7 @@
       </div>
       <div class="muted fresh-tip305" id="freshHint305"></div>
     `;
-      const head = previewPanel.querySelector(".sectionhead");
+      const head = $("workbenchModes");
       if (head) head.after(box);
       else previewPanel.prepend(box);
 

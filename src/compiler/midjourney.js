@@ -9,8 +9,23 @@ const stylize = {
   sketch: 145,
 };
 function compileMJ(ir) {
+  if (ir.mode === "transfer") {
+    const strict = ir.fidelity !== "reshape";
+    const phrases = [
+      extractStyleDNA(ir.style, "mj"),
+      strict
+        ? "faithful composition and pose matching reference image, consistent framing and subject placement"
+        : "stylized artistic reinterpretation of reference subject, expressive style-adapted proportions and linework",
+      ir.colorStrategy === "target"
+        ? "harmonized in the target style's signature color grading and atmospheric lighting"
+        : "preserving original color palette and signature hues",
+      ir.curated && "framed in signature editorial graphic layout",
+      ir.extraNote.replace(/--iw\s+\S+/gi, "").trim(),
+    ];
+    return phrases.filter(Boolean).join(", ") + " --iw " + (strict ? "1.75" : "1.0");
+  }
   if (ir.blocked) return blockNotice.e;
-  const vivid = readCore(ir, "en");
+  const vivid = ir.style.mj || readCore(ir, "en");
   const g = ir.style.meta.fidelityMode === "strict_raw" ? null : ir.craftGuards;
   const content = [
     ...traitText42(ir, "e"),

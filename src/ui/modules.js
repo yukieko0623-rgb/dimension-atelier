@@ -213,12 +213,18 @@
     $("status").textContent = "";
   }
   render = function () {
+    if (s.mode === "transfer") return renderTransfer();
     baseRender();
     refresh();
     panel42();
   };
-  refresh();
-  panel42();
+  if (pendingTransferStyle) {
+    s.style = pendingTransferStyle;
+    renderTransfer();
+  } else {
+    refresh();
+    panel42();
+  }
 })();
 
 for (const link of document.querySelectorAll("[data-repo]")) link.href = ATELIER.repository;

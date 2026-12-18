@@ -1,4 +1,6 @@
 function arbitrateAndBuildIR(ctx) {
+  // Reference content replaces the entire cast, scene, wardrobe and kit arbitration.
+  if (ctx.mode === "transfer") return ctx;
   if (zone42(ctx.style) === "kit" && !ctx.unlocked42) return buildStyle41(ctx);
   const { id, meta, style, cast, native: n, locks, open, branch, director: d, bb } = ctx;
   const strict = meta.fidelityMode === "strict_raw",
@@ -510,6 +512,9 @@ function arbitrateAndBuildIR(ctx) {
     blocked: !!(style.hard303 || fixed) && cast.length !== 1,
     filtered: [...new Set(filtered)],
   };
+  // Match the original English source before wardrobe filtering changes its punctuation.
+  const details = ATELIER.directorDetails[id];
+  if (details && ctx.source.e === builtins.get(id)?.e) ir.style.mj = details.mj;
   separateOrbits4(ir);
   ir.craftGuards = craftConstraints(ctx, ir);
   if (ctx.unlocked42) return mix42(ctx, ir);
@@ -526,6 +531,33 @@ function vividCue(ctx, d) {
 }
 
 // Platform compilers consume only plain IR and the immutable original-language archive.
+function extractStyleDNA(style, target) {
+  const { platform, lang = "en" } = typeof target === "string" ? { platform: target } : target;
+  const en = platform === "mj" || lang === "en";
+  const nano = platform === "nanobanana";
+  let raw = (platform === "mj" && style.mj) || (en ? style.e : style.z) || style.e || style.z || "";
+  raw = raw.replace(/\s*--[a-z]+.*$/gim, "")
+    .replace(/(?:^|\s)(?:negative(?: prompt)?|负面(?:提示)?词)\s*[:：].*$/is, "");
+  if (nano) raw = nanoVisualText(raw);
+  let dna = sanitizeVisualText(raw, en ? "en" : "zh");
+  if (nano) dna = nanoTransferText(dna, en);
+  if (!dna) {
+    const medium = String(style.medium || style.meta?.medium || "").replaceAll("_", " ");
+    dna = (nano ? nanoTransferText(medium, en) : medium) || (en ? "illustrated surface texture" : "手绘插画肌理");
+  }
+  if (platform === "mj" && !style.mj) {
+    // Keep whole visual phrases when there is no hand-authored MJ summary.
+    const phrases = dna.split(/[,，;；。]\s*|\.\s+/).filter(Boolean);
+    const concise = [];
+    for (const phrase of phrases) {
+      if (concise.length && [...concise, phrase].join(", ").length > 300) break;
+      concise.push(phrase);
+    }
+    dna = concise.join(", ");
+  }
+  return dna;
+}
+
 function readCore(ir, lang = "zh") {
   return (ir.style.core || rawLibrary.get(ir.style.rawRef))[lang === "en" ? "e" : "z"];
 }

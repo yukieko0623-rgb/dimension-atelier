@@ -4,6 +4,7 @@ const PromptEngine = (window.PromptEngine = {
   arbitrateAndBuildIR,
   COMPILERS,
   readCore,
+  extractStyleDNA,
   sanitizeVisualText,
   normalizeRole,
   getStyleMeta,
@@ -18,6 +19,10 @@ const PromptEngine = (window.PromptEngine = {
     const ctx = shared?.ctx || resolveContext(s),
       ir = shared?.ir || arbitrateAndBuildIR(ctx);
     const old = this.notice;
+    if (ir.mode === "transfer") {
+      this.notice = "";
+      return fn(ir, lang);
+    }
     const tips =
       platform === "gpt"
         ? ir.craftGuards.warnings.map((t) => t.replace("较少，较易崩手", "较少，GPT 较易崩手"))

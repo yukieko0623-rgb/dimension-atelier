@@ -1,7 +1,7 @@
 // Localize presentation only. Never use translated strings as store keys or compiler inputs.
 const AtelierI18n = (() => {
   const languages = ["zh-CN","zh-TW","en","ja","ko"];
-  const labels = sourceLabels(styles0, official, ATELIER.pools);
+  const labels = sourceLabels(styles0, official, ATELIER.pools, ATELIER.directorDetails);
   const storage = {
     get(key){ try { return localStorage.getItem(key); } catch { return null; } },
     put(key,value){ try { if(value) localStorage.setItem(key,value); else localStorage.removeItem(key); } catch {} }
@@ -196,7 +196,7 @@ const AtelierI18n = (() => {
     indexCatalog();
     storage.put("atelier_ui_lang",lang);
     document.documentElement.lang=lang;
-    document.title=t("次元工坊 v4.2.1 · 三端工作台");
+    document.title=t("次元工坊 v4.3.0 · 三端工作台");
     $("uiLocale").value=lang;
     $("languageIssue").hidden=true;
     updateOutput();

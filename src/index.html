@@ -6,7 +6,7 @@
     <meta name="author" content="StarryYuki (@yukieko0623-rgb)" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <link rel="icon" href="data:," />
-    <title>次元工坊 v4.2.1 · 三端工作台</title>
+    <title>次元工坊 v4.3.0 · 三端工作台</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -15,9 +15,9 @@
         <option value="zh-CN">简中</option><option value="zh-TW">繁中</option><option value="en">EN</option><option value="ja">日本語</option><option value="ko">한국어</option>
       </select></label>
       <small id="languageIssue" hidden role="alert">语言包加载失败 / Language pack unavailable</small>
-      <div class="eyebrow">DIMENSION ATELIER / 04.2.1</div>
+      <div class="eyebrow">DIMENSION ATELIER / 04.3.0</div>
       <h1>次元工坊</h1>
-      <p>v4.2.1 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
+      <p>v4.3.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
       <div class="public-credit">
         © 2026 StarryYuki ·
         <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
@@ -35,7 +35,7 @@
       <section id="studio" class="tab">
         <div class="layout">
           <div>
-            <div class="panel">
+            <div class="panel" id="styleLibrary">
               <div class="sectionhead">
                 <h2>01 画风</h2>
                 <span class="pill" id="count42" aria-live="polite"></span>
@@ -161,6 +161,31 @@
                 <h2>三端工作台</h2>
                 <span class="pill" id="summary"></span>
               </div>
+              <div id="workbenchModes" role="group" aria-label="工作台模式">
+                <button type="button" data-mode="create" aria-pressed="true">自由创作</button>
+                <button type="button" data-mode="transfer" aria-pressed="false">画风转译</button>
+              </div>
+              <div id="transferControls" hidden>
+                <div class="fields">
+                  <div>
+                    <label for="fidelity" class="label">结构保真度</label>
+                    <select id="fidelity">
+                      <option value="strict">严格锁定</option>
+                      <option value="reshape">适度重塑</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="colorStrategy" class="label">色彩策略</label>
+                    <select id="colorStrategy">
+                      <option value="original">沿用原图配色</option>
+                      <option value="target">目标画风色调</option>
+                    </select>
+                  </div>
+                </div>
+                <label for="extraNote" class="label spaced">补充微调</label>
+                <input type="text" id="extraNote" placeholder="选填，例如柔和的侧光" />
+                <p id="layoutHint" class="muted spaced" role="note" hidden>转译时会保留原图主体，并套用所选画风的版式框架。</p>
+              </div>
               <div id="platforms4" role="group" aria-label="输出平台">
                 <button data-platform="gpt" aria-pressed="true">ChatGPT</button>
                 <button data-platform="nanobanana" aria-pressed="false">Nano Banana</button>
@@ -174,6 +199,7 @@
                 <button id="en" class="small">English</button>
                 <button id="copy" class="primary small fill">复制完整提示词</button>
               </div>
+              <p id="imagePromptHint" class="muted spaced" role="note" hidden>请先将原图添加为图像提示（Image Prompt），再粘贴提示词。</p>
               <textarea id="prompt" readonly aria-label="生成提示词"></textarea>
               <div class="negative">
                 <label class="label" for="negative">负面提示词 · 单独参考，复制时已内联画风红线</label>
@@ -355,7 +381,7 @@
         </div>
       </section>
       <div class="footer">
-        DIMENSION ATELIER · v4.2.1 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
+        DIMENSION ATELIER · v4.3.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
       </div>
       <div class="public-credit footer-credit">
         © 2026 StarryYuki (@yukieko0623-rgb) ·

@@ -348,8 +348,20 @@ function migrateRoster4(p) {
   p.roles.sort((a, b) => (rank(a.id) < 0 ? 99 : rank(a.id)) - (rank(b.id) < 0 ? 99 : rank(b.id)));
   p.rosterVersion = 4;
 }
+function workbenchOptions(config = {}) {
+  return {
+    mode: config.mode === "transfer" ? "transfer" : "create",
+    fidelity: config.fidelity === "reshape" ? "reshape" : "strict",
+    colorStrategy: config.colorStrategy === "target" ? "target" : "original",
+    extraNote: typeof config.extraNote === "string" ? config.extraNote.replace(/[\r\n]+/g, " ") : "",
+    createStyle: config.mode === "transfer" ? config.createStyle || config.style : undefined,
+  };
+}
 function migrateIR(p) {
-  for (const st of styles41) if (!p.styles.some((x) => x.id === st.id)) p.styles.push(clone(st));
+  Object.assign(p, workbenchOptions(p));
+  const additions = styles0.filter((x) => Object.hasOwn(ATELIER.directorDetails, x.id));
+  for (const st of [...styles41, ...additions])
+    if (!p.styles.some((x) => x.id === st.id)) p.styles.push(clone(st));
   p.hasCharRef ??= true;
   p.hairHandSafe ??= true;
   migrateRoster4(p);
@@ -371,6 +383,7 @@ function migrateIR(p) {
     if (!Array.isArray(p.pools[k]) || !p.pools[k].length) p.pools[k] = clone(items);
   for (const rec of [...(p.history || []), ...(p.favorites || [])])
     if (rec.config) {
+      Object.assign(rec.config, workbenchOptions(rec.config));
       rec.config.targetPlatform ??= "gpt";
       rec.config.useSignatureProp ??= false;
       rec.config.hasCharRef ??= true;
@@ -384,6 +397,35 @@ const platforms4 = {
   mj: ["MJ V9", "MJ V9 固定纯英文长句 + 标准参数"],
 };
 let preview4 = null;
+function renderTransfer() {
+  if (!s.styles.some((x) => x.id === s.style)) s.style = s.styles[0].id;
+  renderStyleChoices();
+  for (const key of ["fidelity", "colorStrategy", "extraNote"]) $(key).value = s[key];
+  updatePreview4();
+  status("");
+  persist();
+  renderRecords();
+}
+for (const button of $("workbenchModes").querySelectorAll("button")) {
+  button.onclick = () => {
+    const mode = button.dataset.mode;
+    if (mode === s.mode) return;
+    if (mode === "transfer") s.createStyle = s.style;
+    else {
+      s.style = s.createStyle || s.style;
+      delete s.createStyle;
+    }
+    s.mode = mode;
+    render();
+  };
+}
+for (const key of ["fidelity", "colorStrategy", "extraNote"]) {
+  $(key).addEventListener(key === "extraNote" ? "input" : "change", (event) => {
+    s[key] = event.target.value;
+    updatePreview4();
+    persist();
+  });
+}
 function updatePreview4(reuse = false) {
   if (!reuse || !preview4) {
     const ctx = resolveContext(s);
@@ -394,9 +436,17 @@ function updatePreview4(reuse = false) {
     gpt = p === "gpt",
     result = PromptEngine.compile(p, mj ? "en" : s.lang, preview4);
   const [name, hint] = platforms4[p];
+  const transfer = s.mode === "transfer";
+  $("studio").classList.toggle("transfer", transfer);
+  for (const b of $("workbenchModes").querySelectorAll("button"))
+    b.setAttribute("aria-pressed", String(b.dataset.mode === s.mode));
+  $("transferControls").hidden = !transfer;
+  $("layoutHint").hidden = !transfer || !preview4.ir.curated;
+  $("imagePromptHint").hidden = !transfer || !mj;
+  $("platformHint").hidden = transfer;
   $("prompt").value = mj ? result : result.positive;
   $("negative").value = gpt ? result.negative : "";
-  $("negative").parentElement.hidden = !gpt;
+  $("negative").parentElement.hidden = transfer || !gpt;
   $("outputLabel").hidden = $("outputAuto").hidden = $("zh").hidden = $("en").hidden = mj;
   $("chat").hidden = !gpt;
   if ($("bbGo221")) $("bbGo221").hidden = !gpt;
@@ -428,6 +478,7 @@ function recordPrompts4() {
 const featuredStyleId = "rqRealityFusionStreetSnap";
 function fresh() {
   return {
+    ...workbenchOptions(),
     rosterVersion: 4,
     targetPlatform: "gpt",
     useSignatureProp: false,
@@ -675,6 +726,9 @@ try {
   console.warn("无法读取本地配置", e);
 }
 protectPresence3081(s);
+// Startup registers the legacy creation panels in stages. Initialize them with their own style.
+const pendingTransferStyle = s.mode === "transfer" ? s.style : null;
+if (pendingTransferStyle) s.style = s.createStyle;
 let storageWarn = false;
 function valid(p) {
   return (
@@ -1068,6 +1122,7 @@ function pick(k, p) {
 }
 function snapshot() {
   return clone({
+    ...workbenchOptions(s),
     targetPlatform: s.targetPlatform,
     useSignatureProp: s.useSignatureProp,
     hairHandSafe: s.hairHandSafe,
@@ -1186,7 +1241,7 @@ function renderStyleChoices() {
         "",
         () => {
           s.style = x.id;
-          specialPreset();
+          if (s.mode !== "transfer") specialPreset();
           render();
         },
         "choice" + (s.style === x.id ? " active" : ""),
@@ -1204,7 +1259,8 @@ function renderStyleChoices() {
         (x.stylePools ? (x.source || "精装").split(" · ").pop() + " " : "") + x.name,
         "name",
       );
-      const sub = el("span", styleCategory(x) + " · " + examples(x.id).length + "图", "sub");
+      const subtitle = ATELIER.directorDetails[x.id]?.subtitle ?? styleCategory(x);
+      const sub = el("span", subtitle + " · " + examples(x.id).length + "图", "sub");
       if (byId.has(x.id)) sub.dataset.i18nSubtitle = x.id;
       label.append(sub);
       badge42(b, x);
@@ -1465,7 +1521,14 @@ $("txt").onclick = () =>
     $("prompt").value,
   );
 $("save").onclick = () => {
-  s.favorites.unshift(makeRecord());
+  const record = s.mode === "transfer" ? {
+    id: uid(),
+    date: new Date().toISOString(),
+    label: "画风转译 · " + s.styles.find((x) => x.id === s.style).name,
+    config: snapshot(),
+    ...recordPrompts4(),
+  } : makeRecord();
+  s.favorites.unshift(record);
   render();
   status("已收藏当前组合。");
 };
@@ -1523,6 +1586,7 @@ function renderRecords() {
           Object.assign(
             s,
             {
+              ...workbenchOptions(),
               targetPlatform: "gpt",
               useSignatureProp: false,
               hairHandSafe: true,
@@ -1756,7 +1820,7 @@ $("resetPools").onclick = () => {
   }
 };
 $("backup").onclick = () =>
-  download("Atelier_v421_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v430_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];

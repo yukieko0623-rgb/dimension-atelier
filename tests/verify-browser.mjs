@@ -5,8 +5,11 @@ import assert from "node:assert/strict";
 import path from "node:path";
 import {at,build,read,json} from "../scripts/project.mjs";
 import {compileAll} from "./compile.mjs";
+import {checkTransfer} from "./transfer.mjs";
 
-for(const [file,hash] of Object.entries(json("tests/data-hashes.json"))){
+// Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
+const builtWeb=process.argv.includes("--built-web");
+if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.json"))){
   const actual=createHash("sha256").update(read(file).replaceAll("\r\n","\n")).digest("hex");
   assert.equal(actual,hash,"v4.2.1 baseline changed: "+file);
 }
@@ -17,12 +20,16 @@ async function checkBrowser(){
   try {({chromium}=require("playwright"))}
   catch {try {({chromium}=createRequire(process.execPath)("playwright"))}
     catch{throw Error("Install Playwright and Chromium or use --static for data checks only.")}}
-  build(false);
-  build(true);
-  const baseline=json("tests/v421.json");
+  if(!builtWeb){
+    build(false);
+    build(true);
+  }
+  const additions=json("tests/director-additions.json");
+  const baseline={...json("tests/v421.json"),...additions};
+  assert.equal(Object.keys(baseline).length,152);
   const browser=await chromium.launch(process.platform==="win32"?{channel:"msedge"}:{});
   try{
-    for(const online of [true,false]){
+    for(const online of builtWeb?[true]:[true,false]){
       const mode=online?"web":"file";
       const page=await browser.newPage({locale:"zh-HK",offline:!online,acceptDownloads:true});
       const errors=[],requests=[];
@@ -32,6 +39,7 @@ async function checkBrowser(){
       page.on("request",r=>{if(/^https?:/.test(r.url()))requests.push(new URL(r.url()).pathname)});
       if(online)await page.route("**/*",r=>{
         const u=new URL(r.request().url());
+        if(builtWeb && r.request().resourceType()==="image")return r.fulfill({status:204});
         const file=path.resolve(at("dist/web"),"."+u.pathname.slice("/atelier".length));
         if(u.host!=="local.test"||!file.startsWith(at("dist/web")+path.sep))return r.abort();
         return r.fulfill({path:file});
@@ -63,6 +71,7 @@ async function checkBrowser(){
         await page.selectOption("#uiLocale",lang);
         await page.waitForFunction(l=>getLang()===l,lang);
         const state=await page.evaluate(()=>[document.documentElement.lang,s.lang,localStorage.getItem("atelier_ui_lang"),$("styles").children.length]);
+        assert.match(await page.title(), /v4\.3\.0/);
         assert.deepEqual(state,[lang,lang.startsWith("zh")?"zh":"en",lang,Object.keys(baseline).length]);
         assert.deepEqual(await values(),original);
         for(const w of [1280,390]){
@@ -100,18 +109,46 @@ async function checkBrowser(){
           return true;
         });
         assert.equal(found,true);
+        const cards=await page.evaluate(ids=>ids.map(id=>{
+          const st=s.styles.find(x=>x.id===id);
+          const card=$("styles").querySelector('[data-style-id="'+id+'"]');
+          return [zone42(st),!!styleCover(st),card?.textContent.includes(tStyleName(st)),
+            card?.querySelector(".sub")?.textContent];
+        }),Object.keys(additions));
+        const labels=lang==="zh-CN"?null:json("src/i18n/catalog/"+lang+".json");
+        const details=await page.evaluate(ids=>ids.map(id=>ATELIER.directorDetails[id].subtitle),Object.keys(additions));
+        for(const [i,id] of Object.keys(additions).entries()){
+          assert.deepEqual(cards[i].slice(0,3),["director",true,true]);
+          assert(cards[i][3].startsWith(labels?.subtitles[id]??details[i]),lang+" "+id+" subtitle");
+        }
         const hashes=await page.evaluate(compileAll);
         const diff=Object.keys(baseline).filter(id=>hashes[id]!==baseline[id]);
         assert.deepEqual(diff,[],mode+" "+lang+" compiler differences "+diff.slice(0,4));
         const before=await backup();
+        // Render the selection first so the saved director card matches its style.
+        await page.evaluate(()=>{
+          s.style="reality";
+          s.locks.outfit=true;
+          s.extra="Preserve this note";
+          s.styles.find(x=>x.id==="reality").e="Personal style edit";
+          render();
+        });
+        const expected=await backup();
+        const legacy=JSON.parse(expected);
+        legacy.styles=legacy.styles.filter(x=>!Object.hasOwn(additions,x.id));
+        assert.equal(legacy.styles.length,149);
+        const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
+        await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test legacy import"});
+        await page.setInputFiles("#importFile",{name:"Legacy.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(legacy))});
+        await page.waitForFunction(()=>!!$("backupStatus").textContent);
+        assert.equal(digest(await backup()),digest(expected),lang+" upgrade from 149 styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v421_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v430_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
-        const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
         assert.equal(errors.length,0,errors.join("; "));
-        console.log(mode,lang,"✓ 1280/390 · 149 compiler snapshots · backup");
+        console.log(mode,lang,"✓ 1280/390 · "+Object.keys(baseline).length+" compiler snapshots · backup");
       }
       await page.evaluate(async()=>{$("zh").click();await setLang("ja")});
       assert.equal(await page.evaluate(()=>s.lang),"zh");
@@ -119,6 +156,7 @@ async function checkBrowser(){
       await page.evaluate(()=>window.atelierReady);
       assert.deepEqual(await page.evaluate(()=>[getLang(),s.lang]),["ja","zh"]);
       assert.equal(await page.evaluate(()=>{$("outputAuto").click();return s.lang}),"en");
+      await checkTransfer(page,backup);
       if(!online)assert.equal(requests.length,0);
       assert.equal(errors.length,0,errors.join("; "));
       await page.context().close();
