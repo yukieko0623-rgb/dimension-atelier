@@ -456,7 +456,7 @@ function arbitrateAndBuildIR(ctx) {
           ),
       lights,
     );
-    if (cold)
+    if (cold && !meta.blownHighlights)
       add(
         irPair(
           "锁住暗部原有色相与色温，亮部克制，白色保持中性，避免整体泛黄",

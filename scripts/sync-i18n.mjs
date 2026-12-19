@@ -8,6 +8,21 @@ const source = sourceLabels(styles,roles,pools,json("src/data/director-details.j
 const ui=json("src/i18n/ui/zh-CN.json");
 // Display terminology only. Compiler strings and backup keys stay unchanged.
 const englishLabels = {
+  "桌对面平视近摄": "Eye-level close-up from across the table",
+  "杯子与脸部集中构图": "Focus on the cup and face",
+  "双手捧杯看向镜头": "Hold a cup in both hands and look at the camera",
+  "天窗强白逆光": "Intense white backlight from a skylight",
+  "大脸与上半身特写": "Upper-body close-up with the face filling the frame",
+  "清冷平静微表情": "Subtle, cool composure",
+  "手指轻搭在颊侧": "Rest fingertips lightly against the cheek",
+  "侧前方轻俯拍": "Three-quarter view from slightly above",
+  "人物与书架、桌面形成多层构图": "Layer the tabletop, figure and bookshelves in depth",
+  "翻阅书籍或行程本": "Leaf through a book or travel planner",
+  "深夜蓝紫卧室与玩偶书架": "Midnight bedroom in blue and violet with plush toys on a bookshelf",
+  "清冷静谧的电子日常": "Quiet evening in the cool glow of a screen",
+  "侧前方平视": "Eye-level three-quarter view",
+  "前后玫瑰花枝包围式肖像": "Portrait with roses in the foreground and background",
+  "玻璃感圆眼轻微惊讶": "Round, glassy eyes widened in surprise",
   "锐影色块·独立动画": "Indie Animation · Crisp Cel-shading",
   "粉棕祭坛·桌搭收藏系": "Pastel Fan Collection Desk",
   "电影光影半厚涂": "Cinematic Light · Semi-impasto",
@@ -160,6 +175,13 @@ const traditionalTerms = {
   "分支機構": "分支"
 };
 const traditionalLabels = {
+  "{n} 套 · {covers} 张封面": "{n} 套 · {covers} 張封面",
+  "高曝留白·琉璃彩线赛璐璐": "高曝留白·琉璃彩線賽璐璐",
+  "暗室冷光·色块厚涂梦核": "暗室冷光·色塊厚塗夢核",
+  "古董童话·茶墨水彩薄纱": "古董童話·茶墨水彩薄紗",
+  "高曝光 · 彩线 · 硬边阴影": "高曝光 · 彩線 · 硬邊陰影",
+  "湿润水彩一直铺到纸边，蔷薇和透光蕾丝自然围拢人物。": "水彩濕染一直延伸到紙邊，薔薇與透光蕾絲自然環繞人物。",
+  "古典童话 · 水彩 · 欧根纱": "古典童話 · 水彩 · 歐根紗",
   "扩写侧重（可多选）": "擴寫重點（可複選）",
   "微表情与动作张力": "細微表情與動作張力",
   "克制微调": "克制微調",

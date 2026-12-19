@@ -195,7 +195,12 @@
     "dappledLightChromaticPainterly": "斑駁日影×清透色散半厚塗",
     "woodlandCabinPineMatteInk": "林間木屋×墨綠手繪平塗",
     "patisserieGlassOrnateFrame": "甜點玻璃杯×精裝邊框插畫",
-    "porcelainPaleCrimsonCrispLine": "冷白瓷肌×深緋銳線肖像"
+    "porcelainPaleCrimsonCrispLine": "冷白瓷肌×深緋銳線肖像",
+    "backlitCrushedGoldGlaze": "逆光碎金·琉璃華彩",
+    "highKeyGlazeCrispLineCel": "高曝留白·琉璃彩線賽璐璐",
+    "overcastSoftMistLightNovel": "陰天柔霧·靜謐輕小說",
+    "darkroomColdGlowImpastoDream": "暗室冷光·色塊厚塗夢核",
+    "antiqueFairytaleSepiaWatercolor": "古董童話·茶墨水彩薄紗"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -355,7 +360,12 @@
     "dappledLightChromaticPainterly": "樹隙光斑 · 高光邊緣的稜鏡色散",
     "woodlandCabinPineMatteInk": "松綠斜影 · 木紋與短排線",
     "patisserieGlassOrnateFrame": "巨杯沿坐姿 · 金線卷草收藏卡",
-    "porcelainPaleCrimsonCrispLine": "冷灰紫筆觸 · 深緋寶石瞳"
+    "porcelainPaleCrimsonCrispLine": "冷灰紫筆觸 · 深緋寶石瞳",
+    "backlitCrushedGoldGlaze": "碎金焦散 · 寶石折光",
+    "highKeyGlazeCrispLineCel": "日光漂白 · 刀鋒高光",
+    "overcastSoftMistLightNovel": "陰天窗光 · 霧紫與淺木色",
+    "darkroomColdGlowImpastoDream": "冰藍溢光 · 深夜扁刷厚塗",
+    "antiqueFairytaleSepiaWatercolor": "茶棕遊絲 · 珠光薄紗"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -3895,5 +3905,19 @@
     "经典标杆 · 3.5头身酷萌（默认）": "經典酷萌 · 3.5 頭身（預設）",
     "高挑潮酷 · 4头身大长腿": "高挑俐落 · 4 頭身",
     "呆萌团子 · 2.5头身软萌": "圓潤可愛 · 2.5 頭身"
+  },
+  "descriptions": {
+    "backlitCrushedGoldGlaze": "午後陽光穿過玻璃，在髮梢和指尖跳動。",
+    "highKeyGlazeCrispLineCel": "暖杏色細邊劃開純白眩光與冷灰髮影，眼睫依然清晰。",
+    "overcastSoftMistLightNovel": "低反差的天光輕輕鋪過髮絲和紙頁，帶出舊書房的靜氣。",
+    "darkroomColdGlowImpastoDream": "冷光從暗處漫上臉頰，五官與背景共用鬆動的扁刷筆觸。",
+    "antiqueFairytaleSepiaWatercolor": "水彩濕染一直延伸到紙邊，薔薇與透光蕾絲自然環繞人物。"
+  },
+  "tags": {
+    "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
+    "highKeyGlazeCrispLineCel": "高曝光 · 彩線 · 硬邊陰影",
+    "overcastSoftMistLightNovel": "柔霧 · 漫射光 · 莫蘭迪",
+    "darkroomColdGlowImpastoDream": "夢核 · 厚塗 · 膠片顆粒",
+    "antiqueFairytaleSepiaWatercolor": "古典童話 · 水彩 · 歐根紗"
   }
 }

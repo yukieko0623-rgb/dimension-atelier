@@ -363,6 +363,8 @@ function resolveHairGuard(ctx, ir, compact = false) {
     ["pixel", "chibi", "sketch"].includes(medium)
   )
     return null;
+  const hairGuard = ir.style.meta.hairGuard;
+  if (hairGuard?.z && hairGuard?.e) return irPair(hairGuard.z, hairGuard.e);
   const moving =
     /跑|跃|跳|飞|风|漂浮|失重|转身|吹|奔|\b(?:run|jump|fly|wind(?!ow)|float|breeze|twirl)/i.test(
       craftText(ir.scene, ir.action, ir.pose),

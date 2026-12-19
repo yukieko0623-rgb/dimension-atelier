@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 158 套，封面与例图均已覆盖 52 套，待补 106 套。
-已有封面 62 套，缺封面 96 套。已有例图 52 套，缺例图 106 套。
+共 163 套，封面与例图均已覆盖 52 套，待补 111 套。
+已有封面 67 套，缺封面 96 套。已有例图 52 套，缺例图 111 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -113,3 +113,8 @@
 | woodlandCabinPineMatteInk | 林间木屋×墨绿手绘平涂 | 绘本与手作 | 自由导演区 | 例图 |
 | patisserieGlassOrnateFrame | 甜点玻璃杯×精装边框插画 | 幻想与古典 | 精装版式区 | 例图 |
 | porcelainPaleCrimsonCrispLine | 冷白瓷肌×深绯锐线肖像 | 精致肖像 | 自由导演区 | 例图 |
+| backlitCrushedGoldGlaze | 逆光碎金·琉璃华彩 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| highKeyGlazeCrispLineCel | 高曝留白·琉璃彩线赛璐璐 | 精致肖像 | 自由导演区 | 例图 |
+| overcastSoftMistLightNovel | 阴天柔雾·静谧轻小说 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| darkroomColdGlowImpastoDream | 暗室冷光·色块厚涂梦核 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| antiqueFairytaleSepiaWatercolor | 古董童话·茶墨水彩薄纱 | 绘本与手作 | 自由导演区 | 例图 |

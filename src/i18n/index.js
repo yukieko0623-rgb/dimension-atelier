@@ -62,7 +62,7 @@ const AtelierI18n = (() => {
   function indexCatalog(){
     dictionary=new Map();
     current=packs[locale]?.catalog||labels;
-    for(const group of ["pools","branches","modules","traits","categories","styles","roles"]){
+    for(const group of ["pools","branches","modules","traits","categories","styles","roles","descriptions","tags"]){
       for(const [key,z] of Object.entries(labels[group])){
         const value=current[group]?.[key]||z;
         dictionary.set(z,value);
@@ -106,6 +106,8 @@ const AtelierI18n = (() => {
     };
     let m=text.match(/^显示\s*(\d+)\s*套$/);
     if(m)return t("显示 {n} 套",{n:m[1]});
+    m=text.match(/^(\d+) 套 · (\d+) 张封面$/);
+    if(m)return t("{n} 套 · {covers} 张封面",{n:m[1],covers:m[2]});
     m=text.match(/^复制 (.+) 提示词$/);
     if(m)return t("复制 {name} 提示词",{name:m[1]});
     m=text.match(/^(\d+) 种画风 · (\d+) 张例图（当前显示 (\d+) 张）$/);
@@ -196,7 +198,7 @@ const AtelierI18n = (() => {
     indexCatalog();
     storage.put("atelier_ui_lang",lang);
     document.documentElement.lang=lang;
-    document.title=t("次元工坊 v4.4.0 · 三端工作台");
+    document.title=t("次元工坊 v4.5.0 · 三端工作台");
     $("uiLocale").value=lang;
     $("languageIssue").hidden=true;
     updateOutput();

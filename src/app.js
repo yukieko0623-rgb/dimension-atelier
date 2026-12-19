@@ -48,7 +48,7 @@ function zoneFilter42(st) {
   const zone = $("zones42").dataset.zone || "all";
   return zone === "all" || zone42(st) === zone;
 }
-function zones42(list) {
+function zones42() {
   const bar = $("zones42");
   for (const b of bar.querySelectorAll("button")) {
     const z = b.dataset.zone;
@@ -62,7 +62,6 @@ function zones42(list) {
       $("styles").scrollTop = 0;
     };
   }
-  $("count42").textContent = "显示 " + list.length + " 套";
 }
 function badge42(b, x) {
   b.dataset.zone = zone42(x);
@@ -1278,6 +1277,8 @@ function renderStyleChoices() {
           st.name,
           st.en,
           tStyleName(st),
+          AtelierI18n.display(ATELIER.directorDetails[st.id]?.tags),
+          AtelierI18n.display(ATELIER.directorDetails[st.id]?.description),
           tCategory(styleCategory(st)),
           st.z,
           st.id,
@@ -1290,9 +1291,11 @@ function renderStyleChoices() {
           .toLowerCase()
           .includes(q)),
   );
-  zones42(list);
+  zones42();
   const priority = (x) => (x.id === featuredStyleId ? 3 : zone42(x) === "kit" ? 2 : enhanced42(x) ? 1 : 0);
   const covers = new Map(list.map((st) => [st, styleCover(st)]));
+  const coverCount = list.filter((st) => covers.get(st)).length;
+  $("count42").textContent = list.length + " 套 · " + coverCount + " 张封面";
   list.sort((a, b) => {
     if (Boolean(covers.get(a)) !== Boolean(covers.get(b))) return covers.get(a) ? -1 : 1;
     return priority(b) - priority(a);
@@ -1353,6 +1356,9 @@ function renderStyleChoices() {
     " · " +
     examples(st.id).length +
     " 张例图";
+  const info = ATELIER.directorDetails[st.id];
+  if (info?.description) $("styleNote").append(el("span", info.description, "style-description"));
+  if (info?.tags) $("styleNote").append(el("span", info.tags, "style-tags"));
 }
 function specialPreset() {
   const st = s.styles.find((x) => x.id === s.style);
@@ -1907,7 +1913,7 @@ $("resetPools").onclick = () => {
   }
 };
 $("backup").onclick = () =>
-  download("Atelier_v440_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v450_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];

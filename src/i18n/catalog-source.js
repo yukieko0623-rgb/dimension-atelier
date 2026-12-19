@@ -1,10 +1,13 @@
 // Shared by the browser and Node validators. Keys are never written to an Atelier backup.
 function sourceLabels(styles, roles, pools, details) {
-  const labels = { categories:{}, roles:{}, styles:{}, subtitles:{}, pools:{}, branches:{}, modules:{}, traits:{} };
+  const labels = { categories:{}, roles:{}, styles:{}, subtitles:{}, pools:{}, branches:{}, modules:{}, traits:{}, descriptions:{}, tags:{} };
   for (const s of styles) {
     labels.categories[s.category] = s.category;
     labels.styles[s.id] = s.name;
-    labels.subtitles[s.id] = details[s.id]?.subtitle ?? s.category;
+    const detail = details[s.id];
+    labels.subtitles[s.id] = detail?.subtitle ?? s.category;
+    if (detail?.description) labels.descriptions[s.id] = detail.description;
+    if (detail?.tags) labels.tags[s.id] = detail.tags;
     for (const trait of s.styleTraits || [])
       for (const item of [trait, ...trait.options]) labels.traits[item.label] = item.label;
   }

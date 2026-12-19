@@ -843,6 +843,12 @@ dialog::backdrop {
 .active41 #ratio {
   min-width: 0;
 }
+#styleNote .style-description, #styleNote .style-tags {
+  display: block;
+  margin-top: 0.35em;
+  line-height: 1.5;
+}
+#styleNote .style-tags { font-weight: 600; }
 #zones42 {
   display: grid;
   grid-template-columns: 0.74fr 1.2fr 1.2fr;

@@ -12,19 +12,32 @@ import {checkMeta} from "./meta.mjs";
 // Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
 const builtWeb=process.argv.includes("--built-web");
 const glass="patisserieGlassOrnateFrame";
+const newDirectors=[
+  "backlitCrushedGoldGlaze","highKeyGlazeCrispLineCel","overcastSoftMistLightNovel",
+  "darkroomColdGlowImpastoDream","antiqueFairytaleSepiaWatercolor"
+];
 const illustrated=[
+  ...newDirectors,
   "morningPastelShoujo","inkSplatterCollageDaily","dappledLightChromaticPainterly",
   "woodlandCabinPineMatteInk",glass,"porcelainPaleCrimsonCrispLine"
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.equal(styles.length,158);
-  assert.equal(styles.filter(st=>st.zone==="director").length,152);
+  assert.equal(styles.length,163);
+  assert.equal(styles.filter(st=>st.zone==="director").length,157);
   assert.equal(styles.filter(st=>st.zone==="kit").length,6);
-  assert.equal(Object.keys(covers).length,62);
+  assert.equal(Object.keys(covers).length,67);
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
+  const pools=json("src/data/pools.json").general;
+  for(const id of newDirectors){
+    const style=styles.find(st=>st.id===id);
+    for(const [key,value] of Object.entries(style.profile)){
+      const keys={action:["single","mido","elumi"],expression:["expr","exprM","exprE"]}[key]??[key];
+      for(const pool of keys)assert(pools[pool].some(item=>item.z===value),id+" "+pool);
+    }
+  }
   for(const id of illustrated){
     assert.equal(styles.find(st=>st.id===id)?.zone,id===glass?"kit":"director");
     assert.equal(covers[id],"assets/covers/"+id+".webp");
@@ -79,7 +92,8 @@ async function checkBrowser(){
   const baseline={...frozenHashes,...json("tests/nano-positive.json")};
   for(const id of illustrated)delete frozenHashes[id];
   assert.equal(Object.keys(frozenHashes).length,152);
-  assert.equal(Object.keys(baseline).length,158);
+  assert.equal(Object.keys(baseline).length,163);
+  const addedIds=[...Object.keys(additions),...newDirectors];
   const browser=await chromium.launch(process.platform==="win32"?{channel:"msedge"}:{});
   try{
     for(const online of builtWeb?[true]:[true,false]){
@@ -128,7 +142,7 @@ async function checkBrowser(){
         const wait=page.waitForEvent("download");
         await page.evaluate(()=>$("backup").click());
         const download=await wait;
-        assert.equal(download.suggestedFilename(),"Atelier_v440_Backup.json");
+        assert.equal(download.suggestedFilename(),"Atelier_v450_Backup.json");
         const stream=await download.createReadStream(), chunks=[];
         for await(const b of stream)chunks.push(b);
         return Buffer.concat(chunks);
@@ -188,13 +202,14 @@ async function checkBrowser(){
           const card=$("styles").querySelector('[data-style-id="'+id+'"]');
           return [zone42(st),!!styleCover(st),card?.textContent.includes(tStyleName(st)),
             card?.querySelector(".sub")?.textContent];
-        }),Object.keys(additions));
+        }),addedIds);
         const labels=lang==="zh-CN"?null:json("src/i18n/catalog/"+lang+".json");
-        const details=await page.evaluate(ids=>ids.map(id=>ATELIER.directorDetails[id].subtitle),Object.keys(additions));
-        for(const [i,id] of Object.keys(additions).entries()){
+        const details=await page.evaluate(ids=>ids.map(id=>ATELIER.directorDetails[id].subtitle),addedIds);
+        for(const [i,id] of addedIds.entries()){
           assert.deepEqual(cards[i].slice(0,3),[id===glass?"kit":"director",true,true],lang+" "+id);
           assert(cards[i][3].startsWith(labels?.subtitles[id]??details[i]),lang+" "+id+" subtitle");
         }
+        await checkDirectors(page,labels);
         const hashes=await page.evaluate(compileAll,frozenHashes);
         const diff=Object.keys(baseline).filter(id=>hashes[id]!==baseline[id]);
         assert.deepEqual(diff,[],mode+" "+lang+" compiler differences "+diff.slice(0,4));
@@ -209,8 +224,9 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const priorCount=lang==="en"?152:149;
-        legacy.styles=legacy.styles.filter(x=>priorCount===152?!illustrated.includes(x.id):!Object.hasOwn(additions,x.id));
+        const removed=lang==="en"?illustrated:lang==="ja"?newDirectors:addedIds;
+        const priorCount=lang==="en"?152:lang==="ja"?158:149;
+        legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id));
         assert.equal(legacy.styles.length,priorCount);
         const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test legacy import"});
@@ -218,7 +234,7 @@ async function checkBrowser(){
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         assert.equal(digest(await backup()),digest(expected),lang+" upgrade from "+priorCount+" styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v440_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v450_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
@@ -238,6 +254,71 @@ async function checkBrowser(){
       await page.context().close();
     }
   }finally{await browser.close()}
+}
+
+async function checkDirectors(page,labels){
+  const checks=await page.evaluate(async ids=>{
+    const prev=s, checks=[];
+    try {
+      for(const id of ids){
+        s=clone(prev);
+        s.style=id;
+        s.mode="create";
+        s.selected=["lisette"];
+        s.locks={outfit:true};
+        s.values.outfit="经典原设服装";
+        setMode221("guided");
+        normalize();
+        specialPreset();
+        normalize();
+        const style=s.styles.find(st=>st.id===id);
+        for(const [key,,pool] of fields()){
+          const field=pool==="single"?"action":pool==="expr"?"expression":key;
+          if(field!=="outfit" && (!style.profile[field] || s.values[key]!==style.profile[field]))
+            throw Error(id+" preset "+field);
+        }
+        for(const mode of ["create","transfer","meta"]){
+          const ctx=resolveContext({...s,mode});
+          const ir=arbitrateAndBuildIR(ctx);
+          const mj=compileMJ(ir);
+          if(!mj.includes(ATELIER.directorDetails[id].mj) ||
+              !(mode==="transfer" ? / --iw (1\.75|1\.0)$/.test(mj) : mj.includes("--v 9 --raw")))
+            throw Error(id+" MJ "+mode);
+          for(const lang of ["zh","en"]){
+            const dna=(lang==="zh"?style.z:style.e).slice(0,-1);
+            const nano=compileNanoBanana(ir,lang);
+            if(nano.negative||nanoExcluded(nano.positive)||!nano.positive.includes(dna)||
+                !compileGPT(ir,lang).positive.includes(dna))
+              throw Error(id+" "+mode+" "+lang+" DNA or Nano exclusion");
+          }
+        }
+        s.values.scene=defaults.scene[0].z;
+        s.locks.scene=true;
+        specialPreset();
+        if(s.values.scene!==defaults.scene[0].z)throw Error(id+" scene lock");
+        renderStyleChoices();
+        await Promise.resolve();
+        const info=ATELIER.directorDetails[id];
+        const tags=$("styleNote").querySelector(".style-tags").textContent;
+        const description=$("styleNote").querySelector(".style-description").textContent;
+        $("styleSearch").value=tags;
+        renderStyleChoices();
+        if(!$("styles").querySelector('[data-style-id="'+id+'"]'))throw Error(id+" tag search");
+        $("styleSearch").value="";
+        checks.push({id,tags,description,info});
+      }
+    } finally {
+      s=prev;
+      $("styleSearch").value="";
+      renderStyleChoices();
+    }
+    return checks;
+  },newDirectors);
+  for(const {id,tags,description,info} of checks){
+    assert.equal(tags,labels?.tags[id]??info.tags);
+    assert.equal(description,labels?.descriptions[id]??info.description);
+  }
+  assert.match(await page.textContent("#count42"),/163.*67/);
 }
 
 async function checkDailyShots(page){

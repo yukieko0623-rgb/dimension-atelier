@@ -34,5 +34,35 @@
   "porcelainPaleCrimsonCrispLine": {
     "subtitle": "冷灰紫笔触 · 深绯宝石瞳",
     "mj": "minimalist half-length portrait on pure white, crisp dark pen lines, broken hair strokes, cool violet-grey ruffle shadows, porcelain pale skin, diagonal blush hatching, languid half-lidded eyes, dense separated lashes, deep crimson jewel irises and roses"
+  },
+  "backlitCrushedGoldGlaze": {
+    "subtitle": "碎金焦散 · 宝石折光",
+    "description": "午后阳光穿过玻璃，在发梢和指尖跳动。",
+    "tags": "逆光 · 赛璐璐 · 琉璃",
+    "mj": "luxurious Japanese light novel color illustration, translucent cel shading with selective semi-impasto, blazing afternoon backlight, dancing dust, rippling glass caustics like crushed gold, amber hairlines fading into golden rim light, feathery peach-gold highlights and cool violet shadows, layered gemstone eyes with scattered white glints, matte skin, sharp curved reflections on clear jelly almond nails"
+  },
+  "highKeyGlazeCrispLineCel": {
+    "subtitle": "日光漂白 · 刀锋高光",
+    "description": "暖杏色细边划开纯白眩光与冷灰发影，眼睫依然清晰。",
+    "tags": "高曝光 · 彩线 · 硬边阴影",
+    "mj": "high-exposure Japanese optical cel illustration, fierce high side backlight bleaching hair and shoulders into white air, hairline peach dispersion, authentic local hair hues, muted deep teal-grey and violet-grey hard shadow planes cut by pure white geometric blades, tapered colored lines dissolving in glare, wispy bangs and broken brows, upswept eyes with fine brown lash fans, matte porcelain skin, glassy almond nails"
+  },
+  "overcastSoftMistLightNovel": {
+    "subtitle": "阴天窗光 · 雾紫与浅木色",
+    "description": "低反差的天光轻轻铺过发丝和纸页，带出旧书房的静气。",
+    "tags": "柔雾 · 漫射光 · 莫兰迪",
+    "mj": "serene Japanese light novel illustration, diffuse overcast window light, thin mist and quiet bookish atmosphere, low contrast Morandi grey moon white pale lilac and aged wood, even cool grey-brown hairlines, delicate painterly modeling over smooth cel shading, silken hair, powdery porcelain skin with cherry blossom blush, gentle lashes, calm clear eyes, subtle pearly nails"
+  },
+  "darkroomColdGlowImpastoDream": {
+    "subtitle": "冰蓝溢光 · 深夜扁刷厚涂",
+    "description": "冷光从暗处漫上脸颊，五官与背景共用松动的扁刷笔触。",
+    "tags": "梦核 · 厚涂 · 胶片颗粒",
+    "mj": "midnight Japanese dreamcore impasto, broad visible flat-brush gouache and acrylic planes, soft lost edges, deep teal and slate-blue room shadows, near-white ice-blue screen glare, pale lavender bloom on hair folds and skin, tiny coral or turquoise glows, face painted in violet-grey planes, misty lashes and wet eyes reflecting cold white light, intimate lo-fi camcorder grain"
+  },
+  "antiqueFairytaleSepiaWatercolor": {
+    "subtitle": "茶棕游丝 · 珠光薄纱",
+    "description": "湿润水彩一直铺到纸边，蔷薇和透光蕾丝自然围拢人物。",
+    "tags": "古典童话 · 水彩 · 欧根纱",
+    "mj": "intricate full-bleed antique European fairytale book illustration, roses and floating motes curling to the paper edges, hairline sepia penwork, wet transparent watercolor and luminous oil glazes, liquid silk hair with curling pearl-lit wisps, sheer organza and antique openwork lace, nacreous layered silk folds, porcelain doll face, peach under-eye blush, feathered tea-brown lashes, watery glass-bead eyes, parted lips"
   }
 }

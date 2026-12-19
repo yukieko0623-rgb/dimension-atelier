@@ -1,0 +1,202 @@
+[
+  {
+    "id": "backlitCrushedGoldGlaze",
+    "name": "逆光碎金·琉璃华彩",
+    "en": "Backlit Crushed Gold Glaze",
+    "z": "高精日系轻小说彩插，清透赛璐璐底色叠加局部精细半厚涂。晴朗午后的强逆光照亮跃动的细尘，玻璃折射与水波把阳光聚成游移的碎金焦散。极细的暖棕与金茶色线稿在亮侧逐渐淡入暖金轮廓光。蓬松发束分出细密飘丝，暖桃金过曝亮面紧邻清澈冷紫暗面。清亮的大眼睛里，虹膜如宝石层层折射，大小错落的白点映在各层切面。柔润哑光肌肤衬出可见指尖的高透明果冻杏仁甲，甲面弧顶闪着一道锐利镜光。",
+    "e": "Finely rendered Japanese light novel color plate with translucent cel shading and selective semi-impasto. Strong afternoon backlight catches dancing dust while glass and rippling water focus sunlight into shifting flecks of gold. Hairline amber and warm brown strokes fade into a golden rim. Airy locks lift into fine strands with blown peach-gold planes against clear violet shadows. Large luminous eyes refract light through layers of jewel facets dotted with unevenly spaced white glints. Soft matte skin sets off the visible fingertips, where a sharp curved reflection traces each translucent jelly almond nail.",
+    "neg": "opaque hair shadows, dull glass, waxy skin, heavy black outlines",
+    "profile": {
+      "scene": "咖啡馆窗边",
+      "camera": "桌对面平视近摄",
+      "shot": "坐姿半身近景",
+      "light": "金色午后逆光",
+      "mood": "暖阳下的安静生活",
+      "composition": "杯子与脸部集中构图",
+      "pose": "侧身坐在窗边桌前",
+      "action": "双手捧杯看向镜头",
+      "expression": "温柔满足的浅笑"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ],
+      "hairGuard": {
+        "z": "发束走向清楚，细丝在金光中散开",
+        "e": "coherent locks with airy strands fanning into gold light"
+      },
+      "blownHighlights": true
+    },
+    "category": "电影感与光学幻想",
+    "ratio": "2:3"
+  },
+  {
+    "id": "highKeyGlazeCrispLineCel",
+    "name": "高曝留白·琉璃彩线赛璐璐",
+    "en": "High-Key Glaze Crisp-Line Cel",
+    "z": "现代日系高曝光光学彩插，强烈日光从高位侧后方漂白轮廓，以极简彩线赛璐璐刻画大特写的细节。白金色强光把背景化成纯白空气光幕，亮侧发束与肩缘过曝至近白，明暗交界只留极窄的暖桃杏色色散光边。发色以角色固有色为基底，浅发保持本色的明度与低彩度。背光侧发冠与大中型发束压入扎实偏深的冷青灰或深冷灰紫硬边阴影，暗面切出刀锋般锐利的纯白几何亮块。极细彩线随提按收尖，在强光中漂白消融。空气碎刘海透出断续细眉，清冷微挑的眼尾缀着分束外翘的暖深棕尖细上下睫毛。干爽哑光瓷肌与可见指尖透明果冻杏仁甲上的锋利弧形镜光形成脆亮反差。",
+    "e": "High-exposure Japanese optical illustration with fierce sunlight bleaching the silhouette from high behind one shoulder. Minimal colored-line cel shading resolves extreme close-up detail. White-gold light turns the air into a pure white backdrop. Hair and shoulders clip to white along the lit edge with a hairline fringe of peach-apricot dispersion at the terminator. Local hair hues stay true, with pale hair luminous and muted. Deep restrained teal-grey or violet-grey hard shadows anchor the shaded crown and larger locks, sliced by razor-sharp white geometric highlights. Fine pressure-sensitive colored strokes taper and dissolve into the glare. Wispy bangs reveal thin broken brows above cool upswept eyes with pointed fans of warm dark brown upper and lower lashes. Dry matte porcelain skin contrasts with crisp specular arcs on translucent jelly almond nails wherever fingertips show.",
+    "neg": "uniform contour weight, evenly lit turnaround, flat frontal lighting, dyed hair, glossy skin",
+    "profile": {
+      "scene": "纯白冷调肖像背景",
+      "camera": "平视面部近摄",
+      "shot": "大脸与上半身特写",
+      "light": "天窗强白逆光",
+      "mood": "冷峻优雅",
+      "composition": "手与面部特写构图",
+      "pose": "主脸居中，手势靠近脸颊",
+      "action": "手指轻搭在颊侧",
+      "expression": "清冷平静微表情"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ],
+      "hairGuard": {
+        "z": "发冠按固有色分面，发梢融入白光",
+        "e": "faceted local hair tones with tips dissolving in white light"
+      },
+      "blownHighlights": true
+    },
+    "category": "精致肖像",
+    "ratio": "2:3"
+  },
+  {
+    "id": "overcastSoftMistLightNovel",
+    "name": "阴天柔雾·静谧轻小说",
+    "en": "Overcast Soft-Mist Light Novel",
+    "z": "静谧的日系轻小说插画，阴天窗边般清冷柔和的漫射天光把远近层次笼进薄雾。莫兰迪冷灰、月白、雾紫与复古浅原木色调和成低饱和色盘，留着古典书卷的静气。匀净纤细的冷灰棕彩线贯穿全画，轻薄半厚涂融入平滑赛璐璐。发丝顺着丝绸般的柔光垂落，粉雾瓷白肌肤轻扫淡樱腮红。纤柔上睫映着沉静清澈的眼眸，可见指尖的甲面只透出一层温润珠光。明暗相近，空气清透。",
+    "e": "Quiet Japanese light novel illustration lit by cool diffuse skylight like an overcast window, with a thin mist between planes. Muted Morandi greys, moon white, hazy lilac and pale aged wood evoke the hush of an old library. Even grey-brown hairlines run through light layers of painterly modeling over smooth cel shading. Silken strands fall in soft bands of light. A dusting of cherry blossom pink warms powdery porcelain skin. Delicate upper lashes shade clear contemplative eyes. Visible fingernails catch a subdued pearl sheen. Close tonal values keep the air luminous and still.",
+    "neg": "harsh spotlight, heavy ink contours, neon colors, deep crushed shadows",
+    "profile": {
+      "scene": "植物窗边阅读角",
+      "camera": "侧前方轻俯拍",
+      "shot": "坐姿半身近景",
+      "light": "阴天自然漫射光",
+      "mood": "静观阅读",
+      "composition": "人物与书架、桌面形成多层构图",
+      "pose": "侧身坐在窗边桌前",
+      "action": "翻阅书籍或行程本",
+      "expression": "若有所思的自然神情"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ],
+      "hairGuard": {
+        "z": "发丝顺着头形织出柔和丝光",
+        "e": "silken strands following the shape of the head"
+      }
+    },
+    "category": "电影感与光学幻想",
+    "ratio": "2:3"
+  },
+  {
+    "id": "darkroomColdGlowImpastoDream",
+    "name": "暗室冷光·色块厚涂梦核",
+    "en": "Darkroom Cold-Glow Impasto Dreamcore",
+    "z": "现代日系深夜梦核数字厚涂，宽扁刷以水粉和丙烯般的厚实色面塑形。笔触果断松弛，色块交叠处自然界定轮廓。低明度深青灰蓝阴影吞入室内细节，家电或屏幕般的冰蓝冷光在光源中心过曝成刺眼的近白色。发丝、衣褶与肌肤外缘晕开柔和淡蓝和浅薰衣草紫溢光，暗处零星透出珊瑚橘或青绿微光。正脸与五官延续同一扁刷肌理，浅紫灰软色块衔接鼻梁与面颊，低反差雾色眼睫下，水润朦胧的瞳孔映着一小片冷白光。细微低保真胶片颗粒带来深夜手持录像的私密感。",
+    "e": "Contemporary Japanese midnight dreamcore digital impasto. Broad flat brushes build weighty gouache and acrylic planes with loose decisive strokes, defining edges where colors meet. Deep low-key teal and slate-blue shadows swallow room details. Icy light like the glow of an appliance or screen burns almost white at its core. Pale blue and lavender bloom spills across hair, folds and the edges of skin, with small coral or turquoise glows in the dark. The same flat brush models the entire face, joining nose and cheek with soft violet-grey patches. Misty low-contrast lashes soften damp hazy eyes reflecting a patch of cold white light. Fine lo-fi film grain lends the intimacy of a late-night camcorder recording.",
+    "neg": "ink contours, vector edges, polished airbrushed face, daylight, crisp graphic eyelashes",
+    "profile": {
+      "scene": "深夜蓝紫卧室与玩偶书架",
+      "camera": "斜上方室内俯拍",
+      "shot": "坐姿中景",
+      "light": "彩色电子屏幕柔光",
+      "mood": "清冷静谧的电子日常",
+      "composition": "脸部双手与发光道具三角构图",
+      "pose": "坐姿肩膀放松",
+      "action": "双手自然使用手机",
+      "expression": "困倦冷淡轻张嘴"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression",
+        "shadow",
+        "reflect",
+        "optics"
+      ],
+      "hairGuard": {
+        "z": "扁刷沿发束走向铺色，发缘轻轻晕开",
+        "e": "flat brush strokes following the locks into softly glowing edges"
+      },
+      "blownHighlights": true
+    },
+    "category": "电影感与光学幻想",
+    "ratio": "2:3"
+  },
+  {
+    "id": "antiqueFairytaleSepiaWatercolor",
+    "name": "古董童话·茶墨水彩薄纱",
+    "en": "Antique Fairytale Sepia Watercolor",
+    "z": "欧洲古典童话绘本风的高密度全出血插画，画面延伸至纸边，前景蔷薇花枝、浮尘或水波顺势环绕主体。极细茶棕钢笔游丝穿过透明湿润的水彩晕染，薄层油彩般的光泽从纸纹间浮起。发缕如液态丝绸轻盈流动，空气里卷起纤细游丝，珠光顺着发梢滑落。衣料层层透光，半透明欧根纱、古董镂空蕾丝与多层丝绸褶皱泛出珍珠母贝虹彩。面容有古典人偶的空灵纤弱感，哑光瓷白肌肤在眼下晕开桃粉，暖茶棕上下睫毛细如羽丝，水润虹膜透着浅色玻璃珠的光泽，小巧双唇微启。",
+    "e": "Intricate full-bleed European fairytale illustration painted to the paper edges. Foreground rose sprays, drifting motes or ripples curl naturally around the subject. Fine sepia pen filaments weave through wet transparent watercolor blooms with the sheen of thin oil glazes over paper grain. Hair flows like liquid silk, trailing curling wisps and moving pearly glints. Light passes through sheer organza, antique openwork lace and layered silk folds with the iridescence of mother-of-pearl. A delicate antique doll face has matte porcelain skin, peach blush beneath the eyes, feathery tea-brown upper and lower lashes, luminous glass-bead irises with pale watery reflections and small parted lips.",
+    "neg": "rigid picture frame, decorative border, opaque washes, thick black ink, synthetic fabric",
+    "profile": {
+      "scene": "古董玫瑰茶室",
+      "camera": "侧前方平视",
+      "shot": "半身中近景",
+      "light": "透光花瓣、金色逆光",
+      "mood": "梦幻童话",
+      "composition": "前后玫瑰花枝包围式肖像",
+      "pose": "侧身站立或自然转头",
+      "action": "一手轻扶花枝",
+      "expression": "玻璃感圆眼轻微惊讶"
+    },
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "发束流畅，卷曲游丝从发梢自然散开",
+        "e": "flowing locks trailing fine curling wisps"
+      }
+    },
+    "category": "绘本与手作",
+    "ratio": "2:3"
+  }
+]
