@@ -299,8 +299,10 @@
       : "";
     for (const [k] of views) {
       let im = $3("charImg30" + k);
-      im.hidden = !refs[k];
-      if (refs[k]) im.src = refs[k];
+      im.alt = tRoleName(r);
+      im.hidden = !isPictureSource(refs[k]);
+      if (!im.hidden) im.src = refs[k];
+      else im.removeAttribute("src");
     }
   }
   $3("charLoad30").onclick = loadChar;

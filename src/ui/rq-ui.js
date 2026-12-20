@@ -281,6 +281,7 @@
     let fig = make("figure"),
       im = make("img");
     im.loading = "lazy";
+    im.addEventListener("error", () => im.remove());
     im.src = paths[r.data];
     im.alt = "RQ 实验原图 " + (i + 1);
     let cap = make(

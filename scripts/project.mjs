@@ -190,7 +190,29 @@ export function verify(styles, assets, official) {
   }
   return used;
 }
-export function build(mode) {
+// Center X/Y, square crop side, and sheet width in original pixels, keyed by role.
+const portraitCrops = {
+  mido: [730,165,315,2496], elumi: [300,237,330,2496],
+  lisette: [400,419,258,2720], koran: [400,420,317,2720],
+  flotte: [400,435,240,2720], fina: [396,428,263,2720],
+  leona: [400,479,235,2720], lilo: [396,442,244,2720],
+};
+
+async function liteAvatars(official) {
+  const { default: sharp } = await import("sharp");
+  const avatars = {};
+  for (const { id, img } of official) {
+    if (id === "customrole") continue;
+    const [x, y, side] = portraitCrops[id];
+    const face = await sharp(at(img)).extract({
+      left: Math.round(x - side / 2), top: Math.round(y - side / 2), width: side, height: side,
+    }).resize(96, 96).webp({ quality: 82 }).toBuffer();
+    avatars[id] = "data:image/webp;base64," + face.toString("base64");
+  }
+  return avatars;
+}
+
+export async function build(mode) {
   if (!["web", "extension", "full", "lite"].includes(mode)) throw Error("Unknown target " + mode);
   const offline = mode === "full" || mode === "lite";
   const dest = "dist/" + mode + "/";
@@ -235,6 +257,11 @@ export function build(mode) {
       else write(dest + file, JSON.stringify(pack));
     }
   }
+  if (mode === "lite") {
+    // Check every nested field before adding the only permitted inline images.
+    if (/data:image\//i.test(JSON.stringify(data))) throw Error("Unexpected embedded image in Lite data");
+    data.avatars = await liteAvatars(official);
+  } else data.portraitCrops = portraitCrops;
   const code = json("src/scripts.json").map(name => read("src/" + name + ".js"))
     .join("\n;\n") +
     (mode === "extension" ? "\n;\n" + read("extension/panel.js") : "") +

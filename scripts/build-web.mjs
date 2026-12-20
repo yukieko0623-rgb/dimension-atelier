@@ -1,2 +1,2 @@
 import { build } from "./project.mjs";
-build("web");
+await build("web");

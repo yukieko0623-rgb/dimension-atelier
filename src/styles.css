@@ -584,6 +584,11 @@ dialog::backdrop {
   border-radius: 10px;
   background: var(--bg);
 }
+.role .face4 img { display:block; width:100%; height:100%; object-fit:cover; }
+.face4.initial {
+  display:grid; place-items:center; font-size:19px; font-weight:650;
+  background:linear-gradient(140deg,#704660,#302138); color:#ffead7;
+}
 #charImages30 img[hidden],
 .output [hidden] {
   display: none !important;

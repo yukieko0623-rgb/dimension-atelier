@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | 在线版 | [打开次元工坊](https://dimension-atelier.pages.dev) | 即开即用。自托管可下载 `Dimension-Atelier-i18n-web.zip`，解压到静态网站或本地 HTTP 服务器。 |
 | Chrome / Edge 侧边栏插件 | `Dimension-Atelier-Extension.zip` | 与对话页面并排使用，图片和语言包均在本地，不读取网页内容。 |
-| 无图轻量单文件 + 独立图包 | `Atelier_Lite.html`，可选 `Atelier_Covers_Pack.zip` | 双击离线打开，保留全部画风和五语界面。没有图包时浏览画风名称卡。 |
+| 轻量单文件 + 独立图包 | `Atelier_Lite.html`，可选 `Atelier_Covers_Pack.zip` | 双击离线打开，保留全部画风和五语界面。内嵌 8 张 96×96 角色头像，不含三视图、画风封面或例图。无图包时，全部内置画风只显示名称卡，旧存档中的图片仍保留在备份内。 |
 | 全图典藏单文件 | `Atelier_Full.html` | 双击即可离线使用全部封面、例图和角色三视图。原 `Atelier_Public.html` 从本版起更名。 |
 
 在 [v4.6.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) 下载所需文件及 `SHA256SUMS.txt`。不同版本、文件路径和浏览器可能各自保存数据，切换前请先导出 JSON 备份。
@@ -64,7 +64,7 @@ npm run verify:release
 | 单独构建命令 | 产物 |
 | --- | --- |
 | `npm run build:offline` | 全图典藏单文件，兼容旧命令 `npm run offline` |
-| `npm run build:lite` | 无图轻量单文件，内含 Brotli 解码器及其许可声明 |
+| `npm run build:lite` | 轻量单文件，内含 Brotli 解码器及其许可声明 |
 | `npm run build:covers` | 独立图包 |
 | `npm run build:extension` | `dist/extension/` 和插件 ZIP |
 

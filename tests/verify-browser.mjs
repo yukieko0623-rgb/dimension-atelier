@@ -85,8 +85,8 @@ async function checkBrowser(){
   catch {try {({chromium}=createRequire(process.execPath)("playwright"))}
     catch{throw Error("Install Playwright and Chromium or use --static for data checks only.")}}
   if(!builtWeb){
-    build("web");
-    build("full");
+    await build("web");
+    await build("full");
   }
   const additions=json("tests/director-additions.json");
   const frozenHashes={...json("tests/v421.json"),...additions};

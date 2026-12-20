@@ -48,7 +48,7 @@ async function extension() {
   const { default: sharp } = await import("sharp");
   const manifest = json("extension/manifest.json");
   if (manifest.version !== json("package.json").version) throw Error("Extension version mismatch");
-  build("extension");
+  await build("extension");
   for (const file of ["manifest.json", "background.js"]) write("dist/extension/" + file, read("extension/" + file));
   for (const [size, file] of Object.entries(manifest.icons)) {
     const icon = await sharp(at("extension/icon.svg")).resize(Number(size)).png().toBuffer();
@@ -61,9 +61,9 @@ switch (process.argv[2]) {
   case "extension": await extension(); break;
   case "covers": await covers(); break;
   case "release": {
-    build("web");
-    build("full");
-    build("lite");
+    await build("web");
+    await build("full");
+    await build("lite");
     await covers();
     await zipDirectory(webZip, "dist/web");
     await extension();

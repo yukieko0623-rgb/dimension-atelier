@@ -255,16 +255,6 @@ const concise4 = [
 ];
 const faceMap4 = new Map(),
   sheetKeys4 = new Map();
-const focus4 = [
-  [730, 165, 315],
-  [300, 237, 330],
-  [400, 419, 258],
-  [400, 420, 317],
-  [400, 435, 240],
-  [396, 428, 263],
-  [400, 479, 235],
-  [396, 442, 244],
-];
 for (const [i, r] of ROLES_V4.entries()) {
   const sheet = paths[r.img] || "";
   Object.assign(r, {
@@ -273,9 +263,11 @@ for (const [i, r] of ROLES_V4.entries()) {
     z: r.identity.z + "。" + r.classicOutfit.z,
     e: r.identity.e + ". " + r.classicOutfit.e,
   });
-  if (sheet) sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
-  const [x, y, w] = focus4[i];
-  if (sheet) faceMap4.set(sheet, [(i < 2 ? 2496 : 2720) / w, 0.5 - x / w, 0.5 - y / w]);
+  if (sheet) {
+    sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
+    const [x, y, side, width] = ATELIER.portraitCrops[r.id];
+    faceMap4.set(sheet, [width / side, 0.5 - x / side, 0.5 - y / side]);
+  }
   atoms[r.id] = [
     r.identity,
     r.classicOutfit,
@@ -290,29 +282,50 @@ roles0.splice(
   ...ROLES_V4,
   official.find((r) => r.id === "customrole"),
 );
-function portrait4(src) {
-  const pos = faceMap4.get(src),
-    img = picture(src);
-  if (!pos) return img;
-  img.loading = "lazy";
+// Portrait thumbnails are display-only. Never export them as reference sheets.
+function portrait4(role) {
+  const src = ATELIER.avatars?.[role.id] ?? role.img;
+  if (!src && !ROLES_V4.some(r => r.id === role.id)) return null;
   const box = el("span", null, "face4");
-  img.style.cssText =
-    "position:absolute;max-width:none;width:" +
-    pos[0] * 100 +
-    "%;height:auto;left:" +
-    pos[1] * 100 +
-    "%;top:" +
-    pos[2] * 100 +
-    "%;border-radius:0";
+  box.dataset.original = "";
+  box.dataset.roleId = role.id;
+  const badge = () => {
+    box.classList.add("initial");
+    box.textContent = Array.from(tRoleName(role))[0] || "·";
+  };
+  if (!isPictureSource(src)) {
+    badge();
+    return box;
+  }
+  const img = el("img");
+  img.alt = tRoleName(role);
+  img.loading = ATELIER.avatars ? "eager" : "lazy";
+  img.decoding = "async";
+  img.addEventListener("error", badge, {once:true});
+  const pos = faceMap4.get(src);
+  if (pos) Object.assign(img.style, {
+    position:"absolute", maxWidth:"none", width:pos[0] * 100 + "%", height:"auto",
+    left:pos[1] * 100 + "%", top:pos[2] * 100 + "%", borderRadius:"0",
+  });
   box.append(img);
+  img.src = src;
   return box;
 }
+document.addEventListener("atelier:locale", () => {
+  for (const box of document.querySelectorAll(".face4[data-role-id]")) {
+    const role = s.roles.find(r => r.id === box.dataset.roleId);
+    if (!role) continue;
+    const name = tRoleName(role);
+    if (box.firstElementChild) box.firstElementChild.alt = name;
+    else box.textContent = Array.from(name)[0] || "·";
+  }
+});
 function storeValue4(k, v) {
   return (k === "img" || k === "sheet") && sheetKeys4.has(v) ? sheetKeys4.get(v) : v;
 }
 function loadValue4(k, v) {
   if ((k === "img" || k === "sheet") && typeof v === "string" && v.startsWith("atelier:sheet:"))
-    return ROLES_V4.find((x) => "atelier:sheet:" + x.id === v)?.img || v;
+    return ROLES_V4.find((x) => "atelier:sheet:" + x.id === v)?.img ?? v;
   return v;
 }
 function migrateRoster4(p) {
@@ -370,9 +383,11 @@ function migrateIR(p) {
 
   for (const r of p.roles) {
     const file = "assets/roles/" + r.id + ".webp";
+    const token = "atelier:sheet:" + r.id;
     if (paths[file] || ATELIER.mode === "lite") {
-      if (r.img === file) r.img = paths[file] || "";
-      if (r.references30?.sheet === file) r.references30.sheet = paths[file] || "";
+      if (r.img === file || r.img === token) r.img = paths[file] || "";
+      if (r.references30?.sheet === file || r.references30?.sheet === token)
+        r.references30.sheet = paths[file] || "";
     }
     Object.assign(r, normalizeRole(r));
   }
@@ -870,12 +885,15 @@ function picture(src) {
   const im = el("img");
   im.loading = "lazy";
   im.decoding = "async";
-  im.alt = "画风示例";
+  im.alt = "";
   if (isPictureSource(src) || coverCards.local(src)) im.src = src;
   im.onerror = () => {
     if (coverCards.local(src)) im.remove();
     else if (!im.id) im.replaceWith(placeholder("图片暂缺"));
-    else im.hidden = true;
+    else {
+      im.hidden = true;
+      im.removeAttribute("src");
+    }
   };
   return im;
 }
@@ -1243,14 +1261,18 @@ function allGallery() {
   return [...GALLERY, ...(s.gallery || [])];
 }
 function gallerySrc(g) {
-  return GALLERY_ASSETS[g.id] || g.img || "";
+  if (Object.hasOwn(GALLERY_ASSETS, g.id)) return GALLERY_ASSETS[g.id] || "";
+  if (ATELIER.mode === "lite" && byId.has(g.style) && g.kind !== "自定义例图") return "";
+  return isPictureSource(g.img) ? g.img : "";
 }
 function examples(id) {
   return allGallery().filter((g) => g.style === id);
 }
 const failedUploads = new WeakMap();
 function styleCover(st) {
-  if (isPictureSource(st.img) && st.img !== failedUploads.get(st)) {
+  // Old backups may contain embedded covers. Only the pack supplies Lite's built-in previews.
+  const externalOnly = ATELIER.mode === "lite" && byId.has(st.id);
+  if (!externalOnly && isPictureSource(st.img) && st.img !== failedUploads.get(st)) {
     if (st.img.startsWith("data:")) return st.img;
     if (paths[st.img]) return paths[st.img];
   }
@@ -1481,7 +1503,8 @@ function render() {
         },
         "role" + (s.selected.includes(r.id) ? " active" : ""),
       );
-      if (r.img) b.append(portrait4(r.img));
+      const portrait = portrait4(r);
+      if (portrait) b.append(portrait);
       b.append(el("span", r.name));
       b.setAttribute("aria-pressed", s.selected.includes(r.id));
       return b;
@@ -1713,8 +1736,8 @@ function renderLibrary() {
       let d = el("div", null, "record"),
         info = el("div", null, "role");
       let cover = type === "style" ? styleCover(r) : r.img;
-      if (cover && (type === "role" || coverCards.visible(cover)))
-        info.append(type === "role" ? portrait4(cover) : picture(cover));
+      const image = type === "role" ? portrait4(r) : cover && coverCards.visible(cover) && picture(cover);
+      if (image) info.append(image);
       info.append(el("span", r.name));
       let controls = el("div", null, "actions");
       controls.append(btn("编辑", () => edit(type, r.id)));
@@ -1778,9 +1801,10 @@ function edit(type, id) {
   }
   const atoms = type === "role" ? roleEditor(root, draft) : null;
   let imagebox = el("div", null, "wide"),
-    preview = picture(draft.img);
+    preview = picture(type === "style" && ATELIER.mode === "lite" && byId.has(id) ? "" : draft.img);
   preview.className = "preview";
-  if (!draft.img) preview.hidden = true;
+  if (!preview.hasAttribute("src")) preview.hidden = true;
+  if (type === "role") preview.alt = draft.name;
   let fi = el("input");
   fi.type = "file";
   fi.accept = "image/*";
@@ -1948,6 +1972,10 @@ function savePhoto(src, title) {
   a.remove();
 }
 let currentGallery = null;
+$("bigImage").addEventListener("error", () => {
+  $("bigImage").hidden = $("downloadImage").hidden = true;
+  $("bigImage").removeAttribute("src");
+});
 function showImage(g) {
   currentGallery = g;
   $("imageTitle").textContent = g.title;

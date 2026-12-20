@@ -10,7 +10,7 @@ Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 
 | --- | --- | --- |
 | Web | [Live studio](https://dimension-atelier.pages.dev) | Instant access. For self-hosting, extract `Dimension-Atelier-i18n-web.zip` to a static HTTP server. |
 | Chrome / Edge side panel | `Dimension-Atelier-Extension.zip` | Keep the studio beside your chat. Images and languages are bundled. The extension has no page access. |
-| Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. Names appear by default when images are absent. |
+| Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. It embeds eight 96×96 avatars only. Built-in styles use name cards until you add the cover pack. Old image overrides stay in your backup. |
 | Full | `Atelier_Full.html` | Double-click to use the entire library offline, including covers, gallery examples and character sheets. This replaces `Atelier_Public.html`. |
 
 Get the files and `SHA256SUMS.txt` from the [v4.6.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
