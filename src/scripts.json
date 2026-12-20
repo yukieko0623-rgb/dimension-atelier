@@ -12,6 +12,7 @@
   "compiler/nano-banana",
   "compiler/meta",
   "compiler/engine",
+  "ui/covers",
   "app",
   "ui/shortcuts",
   "ui/expansions",

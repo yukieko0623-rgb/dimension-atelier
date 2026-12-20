@@ -3,7 +3,8 @@ import {pathToFileURL} from "node:url";
 import {createHash} from "node:crypto";
 import assert from "node:assert/strict";
 import path from "node:path";
-import {statSync} from "node:fs";
+import { checkCards } from "./cards.mjs";
+import {existsSync,statSync} from "node:fs";
 import {at,build,read,json,catalog} from "../scripts/project.mjs";
 import {compileAll} from "./compile.mjs";
 import {checkTransfer} from "./transfer.mjs";
@@ -84,8 +85,8 @@ async function checkBrowser(){
   catch {try {({chromium}=createRequire(process.execPath)("playwright"))}
     catch{throw Error("Install Playwright and Chromium or use --static for data checks only.")}}
   if(!builtWeb){
-    build(false);
-    build(true);
+    build("web");
+    build("full");
   }
   const additions=json("tests/director-additions.json");
   const frozenHashes={...json("tests/v421.json"),...additions};
@@ -94,7 +95,8 @@ async function checkBrowser(){
   assert.equal(Object.keys(frozenHashes).length,152);
   assert.equal(Object.keys(baseline).length,163);
   const addedIds=[...Object.keys(additions),...newDirectors];
-  const browser=await chromium.launch(process.platform==="win32"?{channel:"msedge"}:{});
+  const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
+    process.platform==="win32" ? {channel:"msedge"} : {});
   try{
     for(const online of builtWeb?[true]:[true,false]){
       const mode=online?"web":"file";
@@ -111,7 +113,7 @@ async function checkBrowser(){
         if(u.host!=="local.test"||!file.startsWith(at("dist/web")+path.sep))return r.abort();
         return r.fulfill({path:file});
       });
-      await page.goto(online?"https://local.test/atelier/index.html":pathToFileURL(at("dist/Atelier_Public.html")).href);
+      await page.goto(online?"https://local.test/atelier/index.html":pathToFileURL(at("dist/Atelier_Full.html")).href);
       await page.evaluate(()=>window.atelierReady);
       assert.equal(await page.evaluate(()=>getLang()),"zh-TW");
       if(online)assert.deepEqual(requests.filter(x=>x.includes("/i18n/")).sort(),
@@ -142,7 +144,7 @@ async function checkBrowser(){
         const wait=page.waitForEvent("download");
         await page.evaluate(()=>$("backup").click());
         const download=await wait;
-        assert.equal(download.suggestedFilename(),"Atelier_v450_Backup.json");
+        assert.equal(download.suggestedFilename(),"Atelier_v460_Backup.json");
         const stream=await download.createReadStream(), chunks=[];
         for await(const b of stream)chunks.push(b);
         return Buffer.concat(chunks);
@@ -162,6 +164,12 @@ async function checkBrowser(){
         }),[language,language,language,true]);
         for(const w of [1280,390]){
           await page.setViewportSize({width:w,height:844});
+          if(!builtWeb) {
+            await checkCards(page,mode+" "+lang+" "+w);
+            await page.locator("#textCards").check();
+            await checkCards(page,mode+" text "+lang+" "+w,false);
+            await page.locator("#textCards").uncheck();
+          }
           const issues=await page.evaluate(()=>{
             const issues=[];
             const check=()=>{if(document.documentElement.scrollWidth>innerWidth+1)issues.push("page")};
@@ -234,19 +242,34 @@ async function checkBrowser(){
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         assert.equal(digest(await backup()),digest(expected),lang+" upgrade from "+priorCount+" styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v450_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v460_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
         assert.equal(errors.length,0,errors.join("; "));
         console.log(mode,lang,"✓ 1280/390 · "+Object.keys(baseline).length+" compiler snapshots · backup");
       }
+      await page.locator("#textCards").check();
       await page.evaluate(async()=>{$("zh").click();await setLang("ja")});
       assert.equal(await page.evaluate(()=>s.lang),"zh");
       await page.reload();
       await page.evaluate(()=>window.atelierReady);
       assert.deepEqual(await page.evaluate(()=>[getLang(),s.lang]),["ja","zh"]);
+      assert(await page.locator("#textCards").isChecked());
+      assert.equal(await page.locator("#styles img").count(),0);
+      await page.locator("#textCards").uncheck();
       assert.equal(await page.evaluate(()=>{$("outputAuto").click();return s.lang}),"en");
+      if (online && !builtWeb) {
+        // Invalid image data must leave a name card.
+        const broken = await page.evaluate(() => {
+          const img = document.querySelector("#styles img");
+          const id = img.closest(".choice").dataset.styleId;
+          img.src = "data:image/webp;base64,AAAA";
+          return id;
+        });
+        await page.waitForFunction(id => !document.querySelector('[data-style-id="'+id+'"] img'), broken);
+        assert(await page.locator('[data-style-id="'+broken+'"] .type-card strong').isVisible());
+      }
       await checkTransfer(page,backup);
       await checkMeta(page,backup);
       if(!online)assert.equal(requests.length,0);

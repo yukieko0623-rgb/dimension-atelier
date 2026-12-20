@@ -266,16 +266,16 @@ const focus4 = [
   [396, 442, 244],
 ];
 for (const [i, r] of ROLES_V4.entries()) {
-  const sheet = paths[r.img];
+  const sheet = paths[r.img] || "";
   Object.assign(r, {
     img: sheet,
     references30: { sheet },
     z: r.identity.z + "。" + r.classicOutfit.z,
     e: r.identity.e + ". " + r.classicOutfit.e,
   });
-  sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
+  if (sheet) sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
   const [x, y, w] = focus4[i];
-  faceMap4.set(sheet, [(i < 2 ? 2496 : 2720) / w, 0.5 - x / w, 0.5 - y / w]);
+  if (sheet) faceMap4.set(sheet, [(i < 2 ? 2496 : 2720) / w, 0.5 - x / w, 0.5 - y / w]);
   atoms[r.id] = [
     r.identity,
     r.classicOutfit,
@@ -370,9 +370,9 @@ function migrateIR(p) {
 
   for (const r of p.roles) {
     const file = "assets/roles/" + r.id + ".webp";
-    if (paths[file]) {
-      if (r.img === file) r.img = paths[file];
-      if (r.references30?.sheet === file) r.references30.sheet = paths[file];
+    if (paths[file] || ATELIER.mode === "lite") {
+      if (r.img === file) r.img = paths[file] || "";
+      if (r.references30?.sheet === file) r.references30.sheet = paths[file] || "";
     }
     Object.assign(r, normalizeRole(r));
   }
@@ -871,9 +871,10 @@ function picture(src) {
   im.loading = "lazy";
   im.decoding = "async";
   im.alt = "画风示例";
-  if (isPictureSource(src)) im.src = src;
+  if (isPictureSource(src) || coverCards.local(src)) im.src = src;
   im.onerror = () => {
-    if (!im.id) im.replaceWith(placeholder("图片暂缺"));
+    if (coverCards.local(src)) im.remove();
+    else if (!im.id) im.replaceWith(placeholder("图片暂缺"));
     else im.hidden = true;
   };
   return im;
@@ -1253,7 +1254,7 @@ function styleCover(st) {
     if (st.img.startsWith("data:")) return st.img;
     if (paths[st.img]) return paths[st.img];
   }
-  return paths[assets.covers[st.id]] || "";
+  return coverCards.mounted.get(st.id) || paths[assets.covers[st.id]] || "";
 }
 function renderStyleChoices() {
   let category = $("styleCategory"),
@@ -1301,7 +1302,7 @@ function renderStyleChoices() {
     return priority(b) - priority(a);
   });
   $("styles").replaceChildren(
-    ...list.map((x) => {
+    ...list.map((x, index) => {
       let b = btn(
         "",
         () => {
@@ -1311,18 +1312,8 @@ function renderStyleChoices() {
         },
         "choice" + (s.style === x.id ? " active" : ""),
       );
-      const cover = covers.get(x);
-      if (cover) {
-        const img = picture(cover);
-        if (cover === x.img && cover.startsWith("data:")) {
-          img.onerror = () => {
-            if (!img.isConnected || x.img !== cover) return;
-            failedUploads.set(x, cover);
-            renderStyleChoices();
-          };
-        }
-        b.append(img);
-      } else b.append(placeholder(x.name));
+      // Covered styles sort first, even when the preview toggle is off.
+      b.append(coverCards.preview(x, covers.get(x), index < 9));
       if (x.id === laceId421) b.classList.add("lace421");
       if (x.stylePools) {
         b.classList.add("cover41");
@@ -1722,7 +1713,8 @@ function renderLibrary() {
       let d = el("div", null, "record"),
         info = el("div", null, "role");
       let cover = type === "style" ? styleCover(r) : r.img;
-      if (cover) info.append(type === "role" ? portrait4(cover) : picture(cover));
+      if (cover && (type === "role" || coverCards.visible(cover)))
+        info.append(type === "role" ? portrait4(cover) : picture(cover));
       info.append(el("span", r.name));
       let controls = el("div", null, "actions");
       controls.append(btn("编辑", () => edit(type, r.id)));
@@ -1736,7 +1728,7 @@ function renderLibrary() {
         );
       if (type === "role" && r.references30?.sheet)
         controls.append(btn("合并三视图", () => savePhoto(r.references30.sheet, r.name + "-三视图")));
-      if (cover && r.references30?.sheet !== cover)
+      if (cover && r.references30?.sheet !== cover && (type !== "style" || coverCards.visible(cover)))
         controls.append(btn("参考图", () => savePhoto(cover, r.name + "-参考图")));
       controls.append(
         btn("删除", () => {
@@ -1913,7 +1905,7 @@ $("resetPools").onclick = () => {
   }
 };
 $("backup").onclick = () =>
-  download("Atelier_v450_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v460_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];
@@ -1948,7 +1940,7 @@ function savePhoto(src, title) {
     title.replace(/[\\/:*?"<>|]/g, "_") +
     (src.startsWith("data:image/png")
       ? ".png"
-      : src.startsWith("data:image/webp") || src.endsWith(".webp")
+      : src.startsWith("data:image/webp") || src.endsWith(".webp") || src.startsWith("blob:")
         ? ".webp"
         : ".jpg");
   document.body.append(a);
@@ -1959,7 +1951,10 @@ let currentGallery = null;
 function showImage(g) {
   currentGallery = g;
   $("imageTitle").textContent = g.title;
-  $("bigImage").src = gallerySrc(g);
+  const src = gallerySrc(g);
+  $("bigImage").hidden = $("downloadImage").hidden = !src;
+  if (src) $("bigImage").src = src;
+  else $("bigImage").removeAttribute("src");
   $("studyNotes").hidden = !g.analysis;
   $("studyAnalysis").textContent = g.analysis || "";
   $("studySuggestion").textContent = g.suggestion || "";
@@ -2027,18 +2022,17 @@ function renderGallery() {
     ...list.map((x) => {
       let d = el("article", null, "galleryItem"),
         p = btn("", () => showImage(x), "photo");
-      let im = picture(gallerySrc(x));
-      im.loading = "lazy";
-      im.alt = x.title;
-      p.append(im);
-      let meta = el("div", null, "meta"),
-        st = s.styles.find((y) => y.id === x.style);
+      const st = s.styles.find(y => y.id === x.style), src = gallerySrc(x);
+      if (src) {
+        const im = picture(src);
+        im.alt = x.title;
+        p.append(im);
+      } else p.append(coverCards.typography(st || {name:x.title}));
+      let meta = el("div", null, "meta");
       meta.append(el("p", x.title), el("small", (st?.name || "未归类") + " · " + x.kind));
       let controls = el("div", null, "actions");
-      controls.append(
-        btn("套用", () => useGallery(x, true)),
-        btn("保存图", () => savePhoto(gallerySrc(x), x.title)),
-      );
+      controls.append(btn("套用", () => useGallery(x, true)));
+      if (src) controls.append(btn("保存图", () => savePhoto(src, x.title)));
       if (x.img)
         controls.append(
           btn("删除", () => {

@@ -6,7 +6,7 @@
     <meta name="author" content="StarryYuki (@yukieko0623-rgb)" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <link rel="icon" href="data:," />
-    <title>次元工坊 v4.5.0 · 三端工作台</title>
+    <title>次元工坊 v4.6.0 · 三端工作台</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -23,9 +23,9 @@
         </select>
       </label>
       <small id="languageIssue" hidden role="alert">语言包加载失败 / Language pack unavailable</small>
-      <div class="eyebrow">DIMENSION ATELIER / 04.5.0</div>
+      <div class="eyebrow">DIMENSION ATELIER / 04.6.0</div>
       <h1>次元工坊</h1>
-      <p>v4.5.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
+      <p>v4.6.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
       <div class="public-credit">
         © 2026 StarryYuki ·
         <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
@@ -66,6 +66,10 @@
                 <input id="styleSearch" placeholder="搜索画风名称 / 关键词" aria-label="搜索画风" />
                 <select id="styleCategory" aria-label="画风分类"></select>
               </div>
+              <label class="card-toggle">
+                <input type="checkbox" id="textCards" role="switch" />
+                隐藏预览图，仅看画风名称卡
+              </label>
               <div id="styles" class="choices"></div>
               <div class="actions spaced">
                 <button id="stylePreset" class="small">套用当前画风的推荐参数</button>
@@ -74,7 +78,7 @@
               </div>
               <p id="styleNote" class="muted spaced"></p>
             </div>
-            <div class="panel">
+            <div class="panel" id="castPanel">
               <div class="sectionhead">
                 <h2>02 角色</h2>
                 <div class="actions">
@@ -96,7 +100,7 @@
                 内置示范角色为作者原创 OC（保留所有权利），仅限工坊内预览测试；商用、二改分发或挪作他用前请先通过「＋新增角色」或「自定义角色」替换为你的角色。
               </p>
             </div>
-            <div class="panel">
+            <div class="panel" id="paramPanel">
               <div class="sectionhead">
                 <h2>03 随机参数</h2>
                 <button class="primary" id="reroll">⟳ 全部抽卡</button>
@@ -163,7 +167,7 @@
               </div>
             </div>
           </div>
-          <div class="output">
+          <div class="output" id="promptPanel">
             <div class="panel">
               <div class="sectionhead">
                 <h2>三端工作台</h2>
@@ -367,6 +371,12 @@
         </div>
       </section>
       <section id="settings" class="tab hidden">
+        <div id="coverTools" class="panel" hidden>
+          <button id="mountCovers" type="button">挂载本地图包文件夹（covers）</button>
+          <input id="coverFolder" type="file" webkitdirectory multiple accept="image/*" hidden />
+          <p class="muted spaced">把 covers 文件夹放在 Lite 文件旁可自动加载。手动选择仅在本次打开时有效。</p>
+          <div id="coverStatus" data-original role="status"></div>
+        </div>
         <details class="panel rights" id="repository">
           <summary>开源协议与 OC 版权声明</summary>
           <p>
@@ -409,13 +419,13 @@
             的浏览器打开。部分手机内置预览不执行脚本，可改用电脑浏览器，或使用支持本地网页的浏览器。无需联网即可抽卡、编辑和导出。
           </p>
           <p class="spaced">
-            在线版按需加载图片，离线版内嵌全部公开素材。自定义资料保存在当前浏览器内，请定期备份。
+            在线版按需加载图片，全图版内嵌全部公开素材。自定义资料保存在当前浏览器内，请定期备份。
           </p>
           <button class="spaced" id="resetAll">恢复全部默认设置</button>
         </div>
       </section>
       <div class="footer">
-        DIMENSION ATELIER · v4.5.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
+        DIMENSION ATELIER · v4.6.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
       </div>
       <div class="public-credit footer-credit">
         © 2026 StarryYuki (@yukieko0623-rgb) ·
@@ -424,7 +434,7 @@
     </main>
 
     <dialog id="rq10-dialog">
-      <div class="rqa" style="justify-content: space-between; align-items: center">
+      <div class="rqa dialog-heading">
         <h2>RQ10A · 现实融合型Q版导演</h2>
         <button id="rq10-close">关闭</button>
       </div>
@@ -496,7 +506,7 @@
     </dialog>
 
     <dialog id="rq10c-dialog">
-      <div class="wc-row" style="justify-content: space-between">
+      <div class="wc-row dialog-heading">
         <h2>RQ10C · 全局衣装联动</h2>
         <button id="rq10c-close">关闭</button>
       </div>

@@ -113,7 +113,7 @@
         wow: 25,
         rare: 5,
         tier: "auto",
-        secret: true,
+        secret: ATELIER.mode !== "extension",
         seed: null,
         recent: [],
         fusion: "",

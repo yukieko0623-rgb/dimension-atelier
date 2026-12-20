@@ -1,3 +1,13 @@
+// Keep the historical replay readers unchanged without inline JSON scripts.
+for (const [id, value] of Object.entries(ATELIER.directors)) {
+  const node = document.createElement("div");
+  node.hidden = true;
+  node.dataset.original = "";
+  node.id = id;
+  node.textContent = JSON.stringify(value);
+  document.body.append(node);
+}
+delete ATELIER.directors;
 const pair = (z, e) => ({ z, e });
 const parse = (s) =>
   s

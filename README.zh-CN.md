@@ -1,31 +1,27 @@
 # 次元工坊 · Dimension Atelier
-[English](./README.md) | **简体中文**
 
-> 零依赖、纯本地运行的 AI 绘画提示词工作台。内置双区 163 套画风档案、三端提示词编译器与五语界面，开箱即用。
->
-> *A zero-dependency, local-first AI art prompt studio featuring 163 curated styles, a 3-platform prompt compiler (ChatGPT / Nano Banana / Midjourney V9), and a 5-language UI.*
+[**立即在线体验**](https://dimension-atelier.pages.dev) · [下载 v4.6.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) · [English](./README.md)
 
-🌐 **在线体验（GitHub Pages）**：[立即打开次元工坊](https://yukieko0623-rgb.github.io/dimension-atelier/)  
-📦 **离线单文件版**：前往 [v4.5.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.5.0) 下载 `Atelier_Public.html`，双击即可在浏览器离线使用。
+本地运行的 AI 绘画提示词工作台，内置 163 套画风、五语界面与三端提示词编译器。无需账号或 API 密钥。
 
----
+## 多形态下载与选用指南
 
-## v4.5.0 更新亮点
+| 形态 | 入口或文件 | 适用场景 |
+| --- | --- | --- |
+| 在线版 | [打开次元工坊](https://dimension-atelier.pages.dev) | 即开即用。自托管可下载 `Dimension-Atelier-i18n-web.zip`，解压到静态网站或本地 HTTP 服务器。 |
+| Chrome / Edge 侧边栏插件 | `Dimension-Atelier-Extension.zip` | 与对话页面并排使用，图片和语言包均在本地，不读取网页内容。 |
+| 无图轻量单文件 + 独立图包 | `Atelier_Lite.html`，可选 `Atelier_Covers_Pack.zip` | 双击离线打开，保留全部画风和五语界面。没有图包时浏览画风名称卡。 |
+| 全图典藏单文件 | `Atelier_Full.html` | 双击即可离线使用全部封面、例图和角色三视图。原 `Atelier_Public.html` 从本版起更名。 |
 
-自由导演区新增 **5 套画风**，全库现有 **163 套画风、67 张 WebP 封面**。有封面的画风优先展示。可按本地化标签搜索，套用推荐场景、景别和光影，也可以锁定自己的选择。
+在 [v4.6.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) 下载所需文件及 `SHA256SUMS.txt`。不同版本、文件路径和浏览器可能各自保存数据，切换前请先导出 JSON 备份。
 
-| 中文 | English |
-| --- | --- |
-| 逆光碎金·琉璃华彩 | Backlit Crushed Gold Glaze |
-| 高曝留白·琉璃彩线赛璐璐 | High-Key Glaze Crisp-Line Cel |
-| 阴天柔雾·静谧轻小说 | Overcast Soft-Mist Light Novel |
-| 暗室冷光·色块厚涂梦核 | Darkroom Cold-Glow Impasto Dreamcore |
-| 古董童话·茶墨水彩薄纱 | Antique Fairytale Sepia Watercolor |
+**Lite 图包使用方法**　将图包解压到 HTML 同目录，确认图片路径为 `./covers/*.webp`，刷新即可。也可在「备份 / 帮助」手动选择解压后的 covers 文件夹，仅本次打开有效。图包补齐 67 张封面，其余 96 套保留五语名称卡。在筛选栏勾选「隐藏预览图，仅看画风名称卡」后，浏览器会记住选择。
 
-* 简体中文、繁体中文、英语、日语和韩语均已同步画风名、简介、标签与推荐设定。
-* 自由创作、风格迁移和元提示词均沿用 ChatGPT、Nano Banana 与 Midjourney V9 编译器。五套新画风在三种模式下均通过 Nano Banana 中英文纯正向检查。
+### 三步加载 Chrome / Edge 侧边栏插件
 
----
+1. 将插件 ZIP 解压到固定文件夹，确认其中有 `manifest.json`。
+2. 在支持侧边栏的新版桌面浏览器中打开 `chrome://extensions` 或 `edge://extensions`，开启「开发者模式」。
+3. 点击「加载已解压的扩展程序」，选择该文件夹。固定并点击工坊图标即可打开侧边栏。
 
 ## 界面预览
 
@@ -53,44 +49,26 @@
 
 ---
 
-## 快速开始
+## 构建与验证
 
-### 方式一：直接使用（推荐）
-1. **在线版**：直接访问 [GitHub Pages 在线地址](https://yukieko0623-rgb.github.io/dimension-atelier/)。
-2. **离线版**：在 [v4.5.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.5.0) 下载单文件 `Atelier_Public.html`，断网也能在电脑/手机浏览器直接运行。
-3. **自托管版**：从 [v4.5.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.5.0) 下载 `Dimension-Atelier-i18n-web.zip`（206 个文件），解压后将内容部署到静态网站或本地 HTTP 服务器。
+使用 Node 22.14 或更高版本，先执行 `npm install`。Cloudflare Pages 继续使用 Node 22、构建命令 `npm run build` 和输出目录 `dist/web`。该命令只生成网页文件及缓存配置 `_headers`。
 
-### 方式二：本地构建与二次开发
-```bash
-# 同步素材与封面（拖入新实测图后运行）
-node scripts/sync-assets.mjs
-
-# 根据简体中文源词条更新繁中词包，并校验五语词典
-node scripts/sync-i18n.mjs --write
-
-# 仅校验词典与静态数据
-node scripts/verify.mjs --static
-
-# 构建在线版与离线单文件版
-node scripts/build-web.mjs
-node scripts/build-offline.mjs
-
-# 运行静态检查、网页版和离线版浏览器回归
-node scripts/verify.mjs
+```sh
+npx playwright install chromium
+npm run verify
+npm run build
+npm run build:release
+npm run verify:release
 ```
 
----
+| 单独构建命令 | 产物 |
+| --- | --- |
+| `npm run build:offline` | 全图典藏单文件，兼容旧命令 `npm run offline` |
+| `npm run build:lite` | 无图轻量单文件，内含 Brotli 解码器及其许可声明 |
+| `npm run build:covers` | 独立图包 |
+| `npm run build:extension` | `dist/extension/` 和插件 ZIP |
 
-## 文件校验（SHA-256）
-
-发布页同时提供 `SHA256SUMS.txt`，可用于核对下载文件。
-
-| 文件 | SHA-256 |
-| :--- | :--- |
-| `Atelier_Public.html` | `b25b89d649127d87dd0cd70e04220372187cabfa993a3b9c4172d56a52d421d0` |
-| `Dimension-Atelier-i18n-web.zip` | `0d3d2fb3017e23c93316f49aada05c41f11bed7477cb8cbba39f2cc5eba4c721` |
-
----
+完整发布构建另含网页部署包，并将五件产物的校验值写入 `dist/SHA256SUMS.txt`。维护素材可运行 `npm run sync`，更新繁中词包可运行 `npm run i18n`。只检查词典与静态数据可运行 `npm run verify -- --static`。
 
 ## 素材声明与补图进度
 

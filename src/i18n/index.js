@@ -198,12 +198,12 @@ const AtelierI18n = (() => {
     indexCatalog();
     storage.put("atelier_ui_lang",lang);
     document.documentElement.lang=lang;
-    document.title=t("次元工坊 v4.5.0 · 三端工作台");
+    document.title=t("次元工坊 v4.6.0 · 三端工作台");
     $("uiLocale").value=lang;
     $("languageIssue").hidden=true;
     updateOutput();
-    if($("styleSearch").value)renderStyleChoices();
-    if($("gallerySearch").value)renderGallery();
+    renderStyleChoices();
+    if($("gallerySearch").value || (ATELIER.mode==="lite" && $("galleryGrid").childElementCount))renderGallery();
     for(const n of document.querySelectorAll(".replay-language"))n.hidden=lang==="zh-CN";
     walk(document.body);
     startObserver();

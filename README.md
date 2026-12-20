@@ -1,29 +1,27 @@
 # Dimension Atelier (次元工坊)
 
-**English** | [简体中文](./README.zh-CN.md)
+[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v4.6.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) · [简体中文](./README.zh-CN.md)
 
-A zero-dependency, local-first AI art prompt studio with **163 art styles**, a **5-language UI**, and **3-platform prompt compilers**. No backend, no API keys, no installation — open it in your browser and start creating.
+Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 163 styles in five interface languages. No account, API key or backend is required.
 
-[**Live Demo**](https://yukieko0623-rgb.github.io/dimension-atelier/) · [**Download v4.5.0**](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.5.0) · [**中文说明**](./README.zh-CN.md)
+## Choose a download
 
----
+| Edition | Open or download | Best for |
+| --- | --- | --- |
+| Web | [Live studio](https://dimension-atelier.pages.dev) | Instant access. For self-hosting, extract `Dimension-Atelier-i18n-web.zip` to a static HTTP server. |
+| Chrome / Edge side panel | `Dimension-Atelier-Extension.zip` | Keep the studio beside your chat. Images and languages are bundled. The extension has no page access. |
+| Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. Names appear by default when images are absent. |
+| Full | `Atelier_Full.html` | Double-click to use the entire library offline, including covers, gallery examples and character sheets. This replaces `Atelier_Public.html`. |
 
-## What’s new in v4.5.0
+Get the files and `SHA256SUMS.txt` from the [v4.6.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
 
-Five new **Free Director** styles bring the library to **163 styles** with **67 WebP covers**. Covered styles appear first. Search by a translated tag, then apply the recommended scene, shot and lighting or lock your own choices.
+**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides 67 covers. The other 96 styles retain their localized name cards. **Show style names only** hides all style previews and remembers the setting locally.
 
-| 中文 | English |
-| --- | --- |
-| 逆光碎金·琉璃华彩 | Backlit Crushed Gold Glaze |
-| 高曝留白·琉璃彩线赛璐璐 | High-Key Glaze Crisp-Line Cel |
-| 阴天柔雾·静谧轻小说 | Overcast Soft-Mist Light Novel |
-| 暗室冷光·色块厚涂梦核 | Darkroom Cold-Glow Impasto Dreamcore |
-| 古董童话·茶墨水彩薄纱 | Antique Fairytale Sepia Watercolor |
+### Load the side panel in three steps
 
-* Names, descriptions, tags and suggested settings are available in Simplified Chinese, Traditional Chinese, English, Japanese and Korean.
-* Free Creation, Style Transfer and Meta-Prompt use the existing ChatGPT, Nano Banana and Midjourney V9 compilers. All five additions pass positive-only Nano Banana checks in Chinese and English across all three modes.
-
----
+1. Extract the extension ZIP to a permanent directory containing `manifest.json`.
+2. Open `chrome://extensions` or `edge://extensions` in a current desktop browser and enable **Developer mode**.
+3. Click **Load unpacked**, select that directory, then pin and click the studio icon to open the side panel.
 
 ## Preview
 ![Main interface and dual-zone style library](docs/preview-main.png)
@@ -41,32 +39,19 @@ Five new **Free Director** styles bring the library to **163 styles** with **67 
 
 ---
 
-## Quick Start
+## Build and test
 
-### Option 1 — Online Demo (Fastest)
-Open the live site directly in your browser:
-**https://yukieko0623-rgb.github.io/dimension-atelier/**
+Use Node 22.14+ and run `npm install`. Cloudflare Pages uses **`npm run build` → `dist/web`** on Node 22. The web build only writes that folder, including `_headers`.
 
-### Option 2 — Offline Single File (Recommended)
-1. Go to the [**v4.5.0 Release**](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.5.0).
-2. Download **`Atelier_Public.html`**.
-3. Double-click the file to open it in any modern browser — works offline with no extra setup.
+```sh
+npx playwright install chromium
+npm run verify
+npm run build
+npm run build:release
+npm run verify:release
+```
 
-### Option 3 — Self-Hosted Static Site
-Download and extract **`Dimension-Atelier-i18n-web.zip`** (206 files) from the [v4.5.0 release page](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.5.0), then deploy it to any static web host or local HTTP server.
-
----
-
-## Checksums (SHA-256)
-
-For verification, `SHA256SUMS.txt` is also attached to the release page.
-
-| File | SHA-256 |
-| :--- | :--- |
-| `Atelier_Public.html` | `b25b89d649127d87dd0cd70e04220372187cabfa993a3b9c4172d56a52d421d0` |
-| `Dimension-Atelier-i18n-web.zip` | `0d3d2fb3017e23c93316f49aada05c41f11bed7477cb8cbba39f2cc5eba4c721` |
-
----
+Use `build:offline`, `build:lite`, `build:covers` or `build:extension` with `npm run` for individual targets. The complete release adds the web ZIP and writes all five SHA-256 digests to `dist/SHA256SUMS.txt`. Only Lite bundles a Brotli decoder. Its notices are included in the HTML.
 
 ## Three-Tier Licensing
 

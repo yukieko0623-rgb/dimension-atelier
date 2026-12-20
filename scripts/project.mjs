@@ -1,3 +1,5 @@
+import { createRequire } from "node:module";
+import { brotliCompressSync } from "node:zlib";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -188,17 +190,19 @@ export function verify(styles, assets, official) {
   }
   return used;
 }
-export function build(offline) {
-  const styles = catalog(),
-    assets = json(indexFile),
-    official = json("src/data/roles.official.json");
+export function build(mode) {
+  if (!["web", "extension", "full", "lite"].includes(mode)) throw Error("Unknown target " + mode);
+  const offline = mode === "full" || mode === "lite";
+  const dest = "dist/" + mode + "/";
+  const styles = catalog(), assets = json(indexFile), official = json("src/data/roles.official.json");
   const used = verify(styles, assets, official);
-  // Reuse identical gallery bytes for covers in the single-file release.
-  const paths = {},
-    aliases = {},
-    first = new Map();
+  const paths = {}, aliases = {}, first = new Map();
   for (const file of used) {
-    if (!offline) {
+    if (mode === "lite") {
+      if (file.startsWith("assets/covers/")) paths[file] = file.replace("assets/", "./");
+      continue;
+    }
+    if (mode !== "full") {
       paths[file] = file;
       continue;
     }
@@ -209,86 +213,80 @@ export function build(offline) {
       paths[file] = value;
     }
   }
+  const pkg = json("package.json");
   const data = {
-    styles,
-    assets,
-    official,
-    paths,
-    aliases,
-    repository: "https://github.com/yukieko0623-rgb/dimension-atelier",
+    mode, styles, assets, official, paths, aliases, repository: pkg.repository,
     directorDetails: json("src/data/director-details.json"),
+    directors: Object.fromEntries(["d05-data", "rq10-data", "rq10c-data"].map(id =>
+      [id, json("src/data/directors/" + id + ".json")])),
     notes: json("src/data/analysis.json"),
     compat: json("src/data/compatibility.json"),
     pools: json("src/data/pools.json"),
   };
-  const locales = {};
-  for(const lang of ["zh-CN","zh-TW","en","ja","ko"]){
-    locales[lang]={};
+  if (!offline) fs.rmSync(at(dest), { recursive: true, force: true });
+  if (offline) data.locales = {};
+  for (const lang of ["zh-CN","zh-TW","en","ja","ko"]) {
+    if (offline) data.locales[lang] = {};
     for (const group of ["ui","catalog"]) {
-      if(lang==="zh-CN"&&group==="catalog")continue;
-      const file="i18n/"+group+"/"+lang+".json";
-      const pack=json("src/"+file);
-      if(offline) locales[lang][group]=pack;
-      else write("dist/web/"+file,JSON.stringify(pack));
+      if (lang === "zh-CN" && group === "catalog") continue;
+      const file = "i18n/" + group + "/" + lang + ".json";
+      const pack = json("src/" + file);
+      if (offline) data.locales[lang][group] = pack;
+      else write(dest + file, JSON.stringify(pack));
     }
   }
-  if(offline)data.locales=locales;
-  const code = json("src/scripts.json")
-    .map((name) => read("src/" + name + ".js"))
-    .join("\n;\n") + "\n;window.atelierReady = AtelierI18n.start();";
+  const code = json("src/scripts.json").map(name => read("src/" + name + ".js"))
+    .join("\n;\n") +
+    (mode === "extension" ? "\n;\n" + read("extension/panel.js") : "") +
+    "\n;window.atelierReady = AtelierI18n.start();";
   new Script(code);
-  const directors = ["d05-data", "rq10-data", "rq10c-data"]
-    .map((id) => {
-      const d = json("src/data/directors/" + id + ".json");
-      return (
-        '<script type="application/json" id="' +
-        id +
-        '">' +
-        JSON.stringify(d).replaceAll("<", "\\u003c") +
-        "</script>"
-      );
-    })
-    .join("\n");
-  const js = "const ATELIER=" + JSON.stringify(data) + ";\n" + code;
+  const payload = JSON.stringify(data);
+  const js = mode === "lite" ? liteScript(payload, code) : "const ATELIER=" + payload + ";\n" + code;
   const css = read("src/styles.css");
-  let html = read("src/index.html").replace(
-    '<script src="app.js"></script>',
-    () =>
-      directors +
-      "\n" +
-      (offline
-        ? "<script>" + js.replace(/<\/script/gi, "<\\/script") + "</script>"
-        : '<script src="app.js"></script>'),
-  );
+  let html = read("src/index.html");
   if (offline) {
-    html = html.replace(
-      /<link rel="stylesheet" href="styles.css"\s*\/?>/,
-      () => "<style>" + css + "</style>",
-    );
-    write("dist/Atelier_Public.html", html);
+    const output = mode === "lite" ? "dist/Atelier_Lite.html" : "dist/Atelier_Full.html";
+    html = html.replace('<link rel="stylesheet" href="styles.css" />', () => "<style>" + css + "</style>")
+      .replace('<script src="app.js"></script>', () => "<script>" + js.replace(/<\/script/gi, "<\\/script") + "</script>");
+    if (mode === "lite" && Buffer.byteLength(html) >= 1500000)
+      throw Error("Lite exceeds 1.5 MB: " + Buffer.byteLength(html));
+    write(output, html);
+    console.log(output, Buffer.byteLength(html), "bytes");
+    return;
+  }
+  if (mode === "extension") {
+    html = html.replace("<body>", '<body class="da-extension">');
   } else {
-    for (const name of ["LICENSE", "LICENSE-DATA.md", "OC_RIGHTS.md"])
-      if (fs.existsSync(at(name))) write("dist/web/" + name, read(name));
-    // The ZIP cannot contain its own digest. Keep the tables in the repository only.
-    const tag = "v" + json("package.json").version;
-    const sums = data.repository + "/releases/download/" + tag + "/SHA256SUMS.txt";
+    write(dest + "_headers", read("src/_headers"));
+    const tag = "v" + pkg.version;
     for (const name of ["README.md", "README.zh-CN.md"]) {
       const doc = read(name)
-        // Preview images and the progress report live in the tagged source tree.
-        .replaceAll("](docs/", "](" + data.repository + "/raw/" + tag + "/docs/")
-        .replace("](./REPLACEMENT_TODO.md)", "](" + data.repository + "/blob/" + tag + "/REPLACEMENT_TODO.md)")
-        .replace(/^\| (?:File|文件) \| SHA-256 \|(?:\r?\n\|[^\n]*)+/m,
-          "[SHA256SUMS.txt](" + sums + ")");
-      write("dist/web/" + name, doc);
+        .replaceAll("](docs/", "](" + pkg.repository + "/raw/" + tag + "/docs/")
+        .replace("](./REPLACEMENT_TODO.md)", "](" + pkg.repository + "/blob/" + tag + "/REPLACEMENT_TODO.md)");
+      write(dest + name, doc);
     }
-    for (const file of used) write("dist/web/" + file, fs.readFileSync(at(file)));
-    write("dist/web/styles.css", css);
-    write("dist/web/app.js", js);
-    write("dist/web/index.html", html);
   }
-  console.log(
-    offline ? "dist/Atelier_Public.html" : "dist/web",
-    styles.length + " 套画风",
-    used.size + " 个素材文件",
-  );
+  for (const name of ["LICENSE", "LICENSE-DATA.md", "OC_RIGHTS.md"]) write(dest + name, read(name));
+  for (const file of used) write(dest + file, fs.readFileSync(at(file)));
+  write(dest + "styles.css", css);
+  write(dest + "app.js", js);
+  write(dest + "index.html", html);
+  console.log(dest, styles.length + " 套画风", used.size + " 个素材文件");
+}
+
+// Compress only JSON. Lite runs the same plain application scripts, even on file://.
+function liteScript(payload, code) {
+  const require = createRequire(import.meta.url);
+  const esbuild = require("esbuild");
+  const app = esbuild.transformSync(code, { minify: true, charset: "utf8" }).code;
+  const decoder = esbuild.buildSync({
+    entryPoints: [require.resolve("brotli/decompress")],
+    bundle: true, write: false, minify: true, globalName: "unpackBrotli",
+  }).outputFiles[0].text;
+  const bytes = Buffer.from(payload);
+  const packed = brotliCompressSync(bytes).toString("base64");
+  const notice = read("scripts/decoder-notices.txt");
+  return "/*\n" + notice + "\n*/\n" + decoder +
+    'const ATELIER=JSON.parse(new TextDecoder().decode(unpackBrotli(Uint8Array.from(atob("' +
+    packed + '"),c=>c.charCodeAt(0)),' + bytes.length + ')));\n' + app;
 }

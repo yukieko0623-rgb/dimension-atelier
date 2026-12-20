@@ -277,6 +277,7 @@
   };
   const gallery = $("gallery");
   D.images.forEach((r, i) => {
+    if (!paths[r.data]) return;
     let fig = make("figure"),
       im = make("img");
     im.loading = "lazy";

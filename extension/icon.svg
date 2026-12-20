@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="foil" x2="0.7" y2="1">
+      <stop stop-color="#fff1ca"/><stop offset="1" stop-color="#f19bb8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="30" fill="#302138"/>
+  <path fill="url(#foil)" d="M58 13C65 48 70 56 105 64 70 72 65 80 58 115 51 80 46 72 11 64 46 56 51 48 58 13ZM97 12Q99 27 114 29 99 31 97 46 95 31 80 29 95 27 97 12Z"/>
+  <path fill="#5c334d" d="M58 42 72 64 58 86 44 64Z"/>
+</svg>

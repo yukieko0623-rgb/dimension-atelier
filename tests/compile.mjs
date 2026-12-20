@@ -31,6 +31,7 @@ export function compileAll(frozen = {}) {
       compileGPT(ir,"zh"), compileGPT(ir,"en"),
       compileNanoBanana(ir,"zh"), compileNanoBanana(ir,"en"), compileMJ(ir)
     ];
+    if (!outputs[4].includes(" --v 9 --raw")) throw Error("Expected MJ V9 for "+style.id);
     for (const result of outputs.slice(2,4)) checkNano(result,style.id);
     // Preserve the pre-screening snapshots as well as checking the public compiler below.
     if (frozen[style.id]) {

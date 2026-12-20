@@ -175,12 +175,6 @@ nav button {
   position: relative;
   background: #fff;
 }
-.choice img {
-  width: 100%;
-  height: 100px;
-  object-fit: cover;
-  display: block;
-}
 .choice .name {
   display: block;
   padding: 8px;
@@ -385,9 +379,6 @@ summary {
   .choices {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .choice img {
-    height: 112px;
-  }
   .output textarea {
     min-height: 270px;
   }
@@ -438,10 +429,6 @@ summary {
   max-height: 500px;
   overflow: auto;
   padding: 2px;
-}
-.choice img {
-  height: 116px;
-  object-position: center 40%;
 }
 .choice .name {
   font-size: 12px;
@@ -1471,9 +1458,6 @@ header button, nav button, .panel button, dialog button { max-width:100%; height
 #styles .choice { align-self:stretch; display:flex; flex-direction:column; align-items:stretch; min-width:0; }
 #styles .choice :is(.name,.sub) { white-space:normal; overflow-wrap:anywhere; }
 #styles .badge42 { max-width:calc(100% - 38px); white-space:normal; }
-#styles .placeholder { padding:29px 6px 6px; text-align:center; width:100%; overflow-wrap:anywhere; }
-#styles .placeholder span {font-size:12px;line-height:1.25;white-space:normal;overflow:visible;}
-#styles .choice img { flex:none; }
 .pill { white-space:normal; max-width:100%; }
 #outputLabel { flex-basis:100%;font-size:12px; }
 .replay-language { padding:8px 12px; margin-bottom:10px; background:#f8edf2; border-left:3px solid var(--accent); }
@@ -1491,7 +1475,100 @@ dialog :is(label,button,summary) { white-space:normal; overflow-wrap:anywhere; }
   .filterbar {grid-template-columns:minmax(0,1fr);}
   #copy {flex-basis:100%;}
   nav button {flex:1 1 40%;}
-  #styles .placeholder {height:132px;}
-  #styles .choice img {height:132px;}
 }
 
+
+/* The title and the image share the same reserved 2:3 surface. */
+.card-toggle {
+  display:flex; align-items:center; gap:8px; width:fit-content;
+  font-size:13px; cursor:pointer; margin:0 0 10px 2px;
+}
+.card-toggle input {
+  appearance:none; margin:0; width:32px; height:19px; padding:2px;
+  border:0; border-radius:20px; background:#847989; flex:none;
+}
+.card-toggle input::before {
+  content:""; display:block; width:15px; height:15px;
+  border-radius:50%; background:white; transition:transform .16s ease;
+}
+.card-toggle input:checked { background:var(--accent); }
+.card-toggle input:checked::before { transform:translateX(13px); }
+.type-card {
+  display:flex; flex:none; position:relative; isolation:isolate;
+  width:100%; aspect-ratio:2 / 3; min-width:0; container-type:inline-size;
+  flex-direction:column; align-items:center; justify-content:center;
+  padding:0 8%; text-align:center; color:#fff1e6;
+  background:
+    repeating-linear-gradient(118deg,#ffddbd06 0 1px,transparent 1px 4px),
+    radial-gradient(ellipse at 4% 0%,hsl(var(--hue) 32% 47% / .78),transparent 72%),
+    radial-gradient(ellipse at 100% 100%,#b5667844,transparent 66%),
+    linear-gradient(155deg,#362642,#1e192a);
+}
+.type-card::before {
+  content:""; position:absolute; inset:5% 7%; border:1px solid #edc59f66;
+  box-shadow:0 0 0 3px #271b292e,0 0 0 4px #efc7aa24;
+}
+.type-card strong, .type-card small {
+  width:100%; padding-inline:4%; overflow-wrap:anywhere; text-wrap:balance;
+}
+.type-card strong {
+  font:600 14px/1.35 Georgia,"Songti SC","Noto Serif CJK SC",serif;
+  font-size:clamp(12px,11cqi,20px); letter-spacing:.02em;
+}
+.type-card small {
+  color:#f4cfbc; font-size:10px; font-size:clamp(10px,7.5cqi,13px); line-height:1.35;
+}
+.type-card small::before {
+  content:"✦"; display:block; margin:6px auto; width:60%; color:#f7c5ad;
+  background:linear-gradient(90deg,#f5bf9977 38%,transparent 38% 62%,#f5bf9977 62%) center/100% 1px no-repeat;
+}
+#styles .type-card img {
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;
+  opacity:0; transition:opacity .24s ease;
+}
+#styles .type-card img.ready { opacity:1; }
+#styles .choice { justify-content:flex-start; }
+#styles .choice .name { width:100%; }
+#styles .choice:not(:has(img)) { align-self:start; }
+#styles .choice:not(:has(img)) .name { display:none; }
+#styles .choice.active { box-shadow:0 0 0 1px var(--accent); }
+#bigImage[hidden] { display:none; }
+.dialog-heading { justify-content:space-between; align-items:center; }
+#panelLinks { display:none; }
+@media (min-width:761px) and (max-width:960px) {
+  #styles.choices { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (prefers-reduced-motion:reduce) {
+  #styles .type-card img, .card-toggle input::before { transition:none; }
+}
+@media (max-width:780px) {
+  .da-extension header { padding:10px 12px; }
+  .da-extension header details { border:0; padding:0; }
+  .da-extension header summary { width:fit-content; cursor:pointer; color:#f3bed1; font-size:12px; margin-top:6px; }
+  .da-extension header details button { display:block; width:100%; margin:6px 0 !important; }
+  .da-extension #workshops30 button { padding:6px 3px; font-size:13px; }
+  .da-extension header h1 { font-size:19px; }
+  .da-extension header p, .da-extension header .public-credit { display:none; }
+  .da-extension header .locale-switch { top:12px; right:12px; }
+  .da-extension .wrap { padding:8px 8px 24px; }
+  .da-extension nav { gap:4px; margin:0 0 5px; }
+  .da-extension nav button { flex:1 1 30%; padding:5px 2px; font-size:11px; }
+  .da-extension #panelLinks {
+    display:flex; gap:4px; position:sticky; top:0; z-index:8;
+    background:var(--bg); padding:6px 0;
+  }
+  .da-extension #panelLinks button {
+    flex:1; min-width:0; padding:7px 1px; color:#ffdfd2;
+    background:#392b41; border-color:#61405b; font-size:12px;
+  }
+  .da-extension #panelLinks button:lang(en) { text-transform:capitalize; }
+  .da-extension #panelLinks button:hover { background:#743f60; }
+  .da-extension #studio:is(.transfer,.meta) :is([data-jump="paramPanel"],[data-jump="castPanel"]) { display:none; }
+  .da-extension :is(#styleLibrary,#castPanel,#paramPanel,#promptPanel) { scroll-margin-top:52px; }
+  .da-extension .panel { padding:10px; }
+  .da-extension #styles { grid-template-columns:repeat(2,minmax(0,1fr)); max-height:55vh; gap:7px; }
+  .da-extension .filterbar { grid-template-columns:1.25fr 1fr; gap:5px; margin:6px 0; }
+  .da-extension :is(select,input:not([type="checkbox"],[type="radio"])) { padding:7px; }
+  .da-extension .fields { grid-template-columns:minmax(0,1fr); }
+  .da-extension #studio .output #prompt { min-height:26vh; }
+}

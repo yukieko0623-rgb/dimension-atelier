@@ -1,2 +1,2 @@
 import { build } from "./project.mjs";
-build(true);
+build(process.argv.includes("--lite") ? "lite" : "full");

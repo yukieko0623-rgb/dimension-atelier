@@ -1,7 +1,7 @@
 {
-  "次元工坊 v4.5.0 · 三端工作台": "Dimension Atelier v4.5.0 · Prompt Studio",
+  "次元工坊 v4.6.0 · 三端工作台": "Dimension Atelier v4.6.0 · Prompt Studio",
   "次元工坊": "Dimension Atelier",
-  "v4.5.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9": "v4.5.0 · ChatGPT / Nano Banana / Midjourney V9",
+  "v4.6.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9": "v4.6.0 · ChatGPT / Nano Banana / Midjourney V9",
   "© Dimension Atelier 作者 ·": "© 2026 StarryYuki ·",
   "项目仓库": "GitHub",
   "✦ 生图控制台": "✦ Studio",
@@ -114,9 +114,9 @@
   "使用方法": "How to use",
   "选择角色与画风 → 全部抽卡或手动选参数 → 复制提示词 → 在 ChatGPT 或其他生图工具中粘贴，上传角色参考图并生成。": "Choose characters and a style. Use Reroll All or set options manually. Paste the prompt into ChatGPT or another image tool, attach your references and generate the image.",
   "手机：把 HTML 文件保存在文件 App 或下载文件夹，使用支持本地 HTML 与 JavaScript 的浏览器打开。部分手机内置预览不执行脚本，可改用电脑浏览器，或使用支持本地网页的浏览器。无需联网即可抽卡、编辑和导出。": "On mobile, open the offline HTML in a browser that supports local JavaScript. Some file previews cannot run it.",
-  "在线版按需加载图片，离线版内嵌全部公开素材。自定义资料保存在当前浏览器内，请定期备份。": "The web version loads images as needed. The offline file includes all public assets. Back up local data regularly. Auto uses Chinese for Chinese interfaces and English otherwise. Choose a language to override it.",
+  "在线版按需加载图片，全图版内嵌全部公开素材。自定义资料保存在当前浏览器内，请定期备份。": "The web version loads images as needed. The Full file includes all public assets. Back up local data regularly. Auto uses Chinese for Chinese interfaces and English otherwise. Choose a language to override it.",
   "恢复全部默认设置": "Reset all settings",
-  "DIMENSION ATELIER · v4.5.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥": "DIMENSION ATELIER · v4.5.0 · Runs locally · No account or API key",
+  "DIMENSION ATELIER · v4.6.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥": "DIMENSION ATELIER · v4.6.0 · Runs locally · No account or API key",
   "RQ10A · 现实融合型Q版导演": "RQ10A · Chibi street photography",
   "关闭": "Close",
   "主：Q版次元街拍实景 / 站台陪伴；辅助：冷影晴光（仅光影）。四固定模块逐字节保留。新编译是静态兼容性候选，不代表成图已验收。": "Chibi characters in real street scenes with cinematic lighting. Four fixed modules are preserved verbatim. New combinations have passed static checks only.",
@@ -2108,5 +2108,14 @@
   "两位角色观看鳐鱼游过，持导览图者惊叹，持票者回应。": "Watch a ray swim past",
   "两位角色发现一群银色小鱼，持导览图者欣赏，持票者回应。": "Spot a school of silver fish",
   "两位角色在博物馆走廊欣赏远处的陶瓷展品，持参观折页者感叹，持票者回应。": "Admire a ceramic exhibit",
-  "两位角色在博物馆走廊商量下一处展厅，持折页者看导览，持票者回应。": "Plan the next gallery visit"
+  "两位角色在博物馆走廊商量下一处展厅，持折页者看导览，持票者回应。": "Plan the next gallery visit",
+  "隐藏预览图，仅看画风名称卡": "Show style names only",
+  "挂载本地图包文件夹（covers）": "Choose local covers folder",
+  "把 covers 文件夹放在 Lite 文件旁可自动加载。手动选择仅在本次打开时有效。": "Place covers beside the Lite file for automatic loading. A manual selection lasts until you close or reload the page.",
+  "本次已挂载 {n} 张封面": "Covers loaded for this session: {n}",
+  "没有找到匹配的 WebP 封面": "No matching WebP covers found",
+  "选画风": "Styles",
+  "选角色": "Cast",
+  "调参数": "Settings",
+  "高级导演工具": "Director tools"
 }
