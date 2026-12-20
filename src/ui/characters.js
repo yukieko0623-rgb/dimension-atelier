@@ -196,7 +196,8 @@
   $3("avExport30").onclick = () => download("头像提示词.txt", $3("avPrompt30").value);
   $3("avRefs30").onclick = () => {
     let r = s.roles.find((r) => r.id === av().role);
-    if (r.img) savePhoto(r.img, r.name + "-参考图");
+    const ref = roleReference4(r);
+    if (ref) savePhoto(ref, r.name + "-参考图");
     else AtelierI18n.alert("该角色尚无参考图");
   };
   const imp = el("div", null, "panel");
@@ -281,7 +282,7 @@
     refs = { ...(r?.references30 || {}) };
     $3("charName30").value = r?.name || "";
     $3("charDesc301").value = r?.z || "";
-    if (r?.img && !Object.keys(refs).length) refs.original = r.img;
+    if (r && uploadedPortrait4(r) && !Object.keys(refs).length) refs.original = r.img;
     $3("charJSON30").value = r
       ? JSON.stringify(
           {
@@ -374,13 +375,16 @@
         img:
           refs.original ||
           refs.front ||
-          (existing?.img && existing.img !== existing.references30?.sheet ? existing.img : "") ||
+          (existing && uploadedPortrait4(existing)) ||
           refs.sheet ||
           refs.side ||
           refs.back ||
           refs.extra ||
           "",
       };
+      if (r && builtInPortrait4(r)) {
+        data.customPortrait = !!(refs.original || refs.front || uploadedPortrait4(r));
+      }
       if (r) Object.assign(r, data);
       else {
         r = { id: uid(), ...data };
@@ -568,7 +572,8 @@
   $3("pairRefs302").onclick = () => {
     for (let k of ["a", "b"]) {
       let r = s.roles.find((r) => r.id === pairState().v[k]);
-      if (r?.img) savePhoto(r.img, k + "-" + r.name);
+      const ref = roleReference4(r);
+      if (ref) savePhoto(ref, k + "-" + r.name);
     }
   };
   let pairImage = null;

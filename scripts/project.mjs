@@ -190,15 +190,15 @@ export function verify(styles, assets, official) {
   }
   return used;
 }
-// Center X/Y, square crop side, and sheet width in original pixels, keyed by role.
+// Center X/Y and square crop side in original pixels, keyed by role.
 const portraitCrops = {
-  mido: [730,165,315,2496], elumi: [300,237,330,2496],
-  lisette: [400,419,258,2720], koran: [400,420,317,2720],
-  flotte: [400,435,240,2720], fina: [396,428,263,2720],
-  leona: [400,479,235,2720], lilo: [396,442,244,2720],
+  mido: [730,165,315], elumi: [300,237,330],
+  lisette: [400,419,258], koran: [400,420,317],
+  flotte: [400,435,240], fina: [396,428,263],
+  leona: [400,479,235], lilo: [396,442,244],
 };
 
-async function liteAvatars(official) {
+async function buildAvatars(official) {
   const { default: sharp } = await import("sharp");
   const avatars = {};
   for (const { id, img } of official) {
@@ -260,8 +260,8 @@ export async function build(mode) {
   if (mode === "lite") {
     // Check every nested field before adding the only permitted inline images.
     if (/data:image\//i.test(JSON.stringify(data))) throw Error("Unexpected embedded image in Lite data");
-    data.avatars = await liteAvatars(official);
-  } else data.portraitCrops = portraitCrops;
+  }
+  data.avatars = await buildAvatars(official);
   const code = json("src/scripts.json").map(name => read("src/" + name + ".js"))
     .join("\n;\n") +
     (mode === "extension" ? "\n;\n" + read("extension/panel.js") : "") +

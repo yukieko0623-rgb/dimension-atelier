@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
+import { createServer } from "node:http";
 import os from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -10,6 +11,7 @@ import { chromium } from "playwright";
 import { at, json, read } from "../scripts/project.mjs";
 import { checkCards } from "./cards.mjs";
 import { compileAll } from "./compile.mjs";
+import { checkLegacyAvatars } from "./avatars.mjs";
 import { checkLiteAssets } from "./lite-assets.mjs";
 
 const manifest = json("dist/extension/manifest.json");
@@ -88,11 +90,30 @@ async function decodeAll(page, prefix) {
 async function checkOffline(tmp) {
   const browser = await chromium.launch({ channel:"chromium" });
   try {
+    // Browser-managed image downloads need a real HTTP response, outside page routing.
+    const types = {".html":"text/html",".js":"text/javascript",".css":"text/css",
+      ".json":"application/json",".webp":"image/webp"};
+    const server = createServer((req,res) => {
+      const file = path.resolve(at("dist/web"), "." + req.url);
+      const mime = types[path.extname(file)];
+      if (!file.startsWith(at("dist/web")+path.sep) || !mime || !fs.statSync(file,{throwIfNoEntry:false})?.isFile())
+        return res.writeHead(404).end();
+      res.writeHead(200,{"Content-Type":mime}).end(fs.readFileSync(file));
+    });
+    await new Promise((resolve,reject) => server.once("error",reject).listen(0,"127.0.0.1",resolve));
+    try {
+      const web = await browser.newPage({acceptDownloads:true});
+      await web.goto("http://127.0.0.1:"+server.address().port+"/index.html");
+      await web.evaluate(() => window.atelierReady);
+      await checkLegacyAvatars(web);
+      await web.close();
+    } finally { server.close(); }
     const full = await browser.newPage({offline:true});
     const fullOK = track(full);
     await full.goto(pathToFileURL(at("dist/" + names[0])).href);
     await full.evaluate(() => window.atelierReady);
     await decodeAll(full,"data:image/webp;base64,");
+    await checkLegacyAvatars(full);
     fullOK();
     await full.close();
     const lite = path.join(tmp,names[1]);
@@ -138,6 +159,7 @@ async function checkOffline(tmp) {
     await auto.evaluate(() => window.atelierReady);
     assert.equal(await auto.evaluate(() => s.extra), "legacy assets fixture");
     await decodeAll(auto,"./covers/");
+    await checkLegacyAvatars(auto);
     autoOK();
     console.log("Full file:// × 67 · Lite file:// × 163 snapshots · no covers / folder × 2 / automatic × 67 ✓");
   } finally { await browser.close(); }
@@ -209,6 +231,7 @@ async function checkExtension() {
     });
     await page.click("#copy");
     assert(await page.evaluate(() => window.fallback));
+    await checkLegacyAvatars(page);
     clean();
     console.log("MV3 service worker · 5 locales × 360/380/420 × 800 · 2 columns · 3 platforms · clipboard/fallback · zero errors ✓");
   } finally { await context.close(); }

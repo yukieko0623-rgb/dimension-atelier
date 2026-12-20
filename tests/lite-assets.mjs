@@ -1,29 +1,8 @@
 import assert from "node:assert/strict";
-import { json } from "../scripts/project.mjs";
+import { checkAvatars, ids } from "./avatars.mjs";
 import { checkCards } from "./cards.mjs";
 
-const ids = json("src/data/roles.official.json").filter(r => r.id !== "customrole").map(r => r.id);
 const retained = ["reality", "pop", "story", "gothic"];
-assert.equal(ids.length, 8);
-
-async function checkAvatars(page) {
-  const roles = await page.evaluate(async () => {
-    const result = [];
-    for (const box of document.querySelectorAll("#roles .face4")) {
-      const id = box.dataset.roleId, img = box.querySelector("img");
-      if (!img) throw Error("Missing avatar: " + id);
-      await img.decode();
-      const role = s.roles.find(r => r.id === id);
-      if (!img.complete || img.naturalWidth !== 96 || img.naturalHeight !== 96 ||
-          !img.getBoundingClientRect().width || img.alt !== tRoleName(role) ||
-          !img.src.startsWith("data:image/webp;base64,") || img.src !== ATELIER.avatars[id])
-        throw Error("Invalid avatar: " + id);
-      result.push(id);
-    }
-    return result;
-  });
-  assert.deepEqual(roles, ids);
-}
 
 async function noStyleImages(page, label) {
   // Force off-screen lazy images to resolve too. Missing optional files must remove the node.
@@ -56,12 +35,6 @@ export async function checkLiteAssets(page) {
     await page.evaluate(lang => setLang(lang),lang);
     await checkAvatars(page);
   }
-  await page.evaluate(() => {
-    $("roles").querySelector('[data-role-id="koran"] img').src = "data:image/webp;base64,AAAA";
-  });
-  await page.waitForFunction(() => $("roles").querySelector(".initial")?.textContent === "可");
-  assert.equal(await page.locator("#roles .initial img").count(),0);
-
   // Reproduce the pre-patch mixed store: four inline portraits, four symbolic sheets,
   // and old image overrides in style and gallery records, without any user's data.
   const backup = await page.evaluate(retained => {
@@ -121,5 +94,5 @@ export async function checkLiteAssets(page) {
     tab("studio");
   },retained);
   await noStyleImages(page,"Lite after workshop, editor and gallery");
-  console.log("Lite ✓ 8 avatars × 5 locales · badge · 163 text cards · clean / import / restore · zero broken images");
+  console.log("Lite ✓ 8 avatars × 5 locales · 163 text cards · clean / import / restore · zero broken images");
 }

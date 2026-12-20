@@ -253,8 +253,7 @@ const concise4 = [
     "Plum double buns, crystal flowers and tassels, brass forehead goggles and amethyst eyes",
   ],
 ];
-const faceMap4 = new Map(),
-  sheetKeys4 = new Map();
+const sheetKeys4 = new Map();
 for (const [i, r] of ROLES_V4.entries()) {
   const sheet = paths[r.img] || "";
   Object.assign(r, {
@@ -263,11 +262,7 @@ for (const [i, r] of ROLES_V4.entries()) {
     z: r.identity.z + "。" + r.classicOutfit.z,
     e: r.identity.e + ". " + r.classicOutfit.e,
   });
-  if (sheet) {
-    sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
-    const [x, y, side, width] = ATELIER.portraitCrops[r.id];
-    faceMap4.set(sheet, [width / side, 0.5 - x / side, 0.5 - y / side]);
-  }
+  if (sheet) sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
   atoms[r.id] = [
     r.identity,
     r.classicOutfit,
@@ -282,33 +277,44 @@ roles0.splice(
   ...ROLES_V4,
   official.find((r) => r.id === "customrole"),
 );
-// Portrait thumbnails are display-only. Never export them as reference sheets.
+// Legacy img values can be old thumbnails or whole sheets. Only explicit uploads
+// override a built-in portrait. New and custom roles keep their own image.
+function builtInPortrait4(role) {
+  return Object.hasOwn(ATELIER.avatars, role.id) ? ATELIER.avatars[role.id] : "";
+}
+function uploadedPortrait4(role) {
+  if (!isPictureSource(role.img)) return "";
+  if (!builtInPortrait4(role)) return role.img;
+  return role.customPortrait === true && role.img.startsWith("data:") &&
+    role.img !== role.references30?.sheet && !sheetKeys4.has(role.img) ? role.img : "";
+}
+function roleReference4(role) {
+  if (!role) return "";
+  return uploadedPortrait4(role) || role.references30?.sheet || "";
+}
 function portrait4(role) {
-  const src = ATELIER.avatars?.[role.id] ?? role.img;
-  if (!src && !ROLES_V4.some(r => r.id === role.id)) return null;
+  const original = builtInPortrait4(role);
+  const src = uploadedPortrait4(role) || original;
+  if (!src) return null;
   const box = el("span", null, "face4");
   box.dataset.original = "";
   box.dataset.roleId = role.id;
-  const badge = () => {
-    box.classList.add("initial");
-    box.textContent = Array.from(tRoleName(role))[0] || "·";
-  };
-  if (!isPictureSource(src)) {
-    badge();
-    return box;
-  }
   const img = el("img");
   img.alt = tRoleName(role);
-  img.loading = ATELIER.avatars ? "eager" : "lazy";
+  img.loading = "eager";
   img.decoding = "async";
-  img.addEventListener("error", badge, {once:true});
-  const pos = faceMap4.get(src);
-  if (pos) Object.assign(img.style, {
-    position:"absolute", maxWidth:"none", width:pos[0] * 100 + "%", height:"auto",
-    left:pos[1] * 100 + "%", top:pos[2] * 100 + "%", borderRadius:"0",
+  img.addEventListener("error", () => {
+    if (original) {
+      // An invalid override must not replace an official face with an initial.
+      if (img.getAttribute("src") !== original) img.src = original;
+      else img.remove();
+    } else {
+      box.classList.add("initial");
+      box.textContent = Array.from(tRoleName(role))[0] || "·";
+    }
   });
-  box.append(img);
   img.src = src;
+  box.append(img);
   return box;
 }
 document.addEventListener("atelier:locale", () => {
@@ -317,7 +323,7 @@ document.addEventListener("atelier:locale", () => {
     if (!role) continue;
     const name = tRoleName(role);
     if (box.firstElementChild) box.firstElementChild.alt = name;
-    else box.textContent = Array.from(name)[0] || "·";
+    else if (box.classList.contains("initial")) box.textContent = Array.from(name)[0] || "·";
   }
 });
 function storeValue4(k, v) {
@@ -384,10 +390,15 @@ function migrateIR(p) {
   for (const r of p.roles) {
     const file = "assets/roles/" + r.id + ".webp";
     const token = "atelier:sheet:" + r.id;
-    if (paths[file] || ATELIER.mode === "lite") {
-      if (r.img === file || r.img === token) r.img = paths[file] || "";
-      if (r.references30?.sheet === file || r.references30?.sheet === token)
-        r.references30.sheet = paths[file] || "";
+    if (builtInPortrait4(r)) {
+      // Restore missing or obsolete sheet links across editions. Leave uploads intact.
+      const sheet = paths[file] || "";
+      if (r.img === file || r.img === token) r.img = sheet;
+      const saved = r.references30?.sheet;
+      if (saved !== sheet && !(isPictureSource(saved) && saved.startsWith("data:"))) {
+        r.references30 ??= {};
+        r.references30.sheet = sheet;
+      }
     }
     Object.assign(r, normalizeRole(r));
   }
@@ -1735,7 +1746,7 @@ function renderLibrary() {
     for (let r of arr) {
       let d = el("div", null, "record"),
         info = el("div", null, "role");
-      let cover = type === "style" ? styleCover(r) : r.img;
+      let cover = type === "style" ? styleCover(r) : roleReference4(r);
       const image = type === "role" ? portrait4(r) : cover && coverCards.visible(cover) && picture(cover);
       if (image) info.append(image);
       info.append(el("span", r.name));
@@ -1801,7 +1812,8 @@ function edit(type, id) {
   }
   const atoms = type === "role" ? roleEditor(root, draft) : null;
   let imagebox = el("div", null, "wide"),
-    preview = picture(type === "style" && ATELIER.mode === "lite" && byId.has(id) ? "" : draft.img);
+    preview = picture(type === "role" ? roleReference4(draft) :
+      ATELIER.mode === "lite" && byId.has(id) ? "" : draft.img);
   preview.className = "preview";
   if (!preview.hasAttribute("src")) preview.hidden = true;
   if (type === "role") preview.alt = draft.name;
@@ -1821,6 +1833,7 @@ function edit(type, id) {
         c.height = Math.round(im.height * scale);
         c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
         draft.img = c.toDataURL("image/jpeg", 0.86);
+        if (type === "role" && builtInPortrait4(draft)) draft.customPortrait = true;
         preview.src = draft.img;
         preview.hidden = false;
       };
@@ -1835,6 +1848,7 @@ function edit(type, id) {
     fi,
     btn("移除参考图", () => {
       draft.img = "";
+      if (type === "role") delete draft.customPortrait;
       preview.hidden = true;
       fi.value = "";
     }),
