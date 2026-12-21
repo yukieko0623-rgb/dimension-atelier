@@ -1,6 +1,6 @@
 # Dimension Atelier (次元工坊)
 
-[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v4.6.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) · [简体中文](./README.zh-CN.md)
+[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v4.7.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.0) · [简体中文](./README.zh-CN.md)
 
 Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 176 styles in five interface languages. No account, API key or backend is required.
 
@@ -13,7 +13,7 @@ Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 
 | Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. It embeds nine 96×96 avatars only. Built-in styles use name cards until you add the cover pack. Old image overrides stay in your backup. |
 | Full | `Atelier_Full.html` | Double-click to use the entire library offline, including covers, gallery examples and character sheets. This replaces `Atelier_Public.html`. |
 
-Get the files and `SHA256SUMS.txt` from the [v4.6.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
+Get the files and `SHA256SUMS.txt` from the [v4.7.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
 
 **Avatar prompts** — Choose Chinese or English for solo and paired portraits. The default follows the interface language until you choose a language. Character Studio saves an optional English description with each character file. If it is empty, the prompt uses the Chinese description and shows a reminder.
 

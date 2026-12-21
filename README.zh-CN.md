@@ -1,6 +1,6 @@
 # 次元工坊 · Dimension Atelier
 
-[**立即在线体验**](https://dimension-atelier.pages.dev) · [下载 v4.6.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) · [English](./README.md)
+[**立即在线体验**](https://dimension-atelier.pages.dev) · [下载 v4.7.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.0) · [English](./README.md)
 
 本地运行的 AI 绘画提示词工作台，内置 176 套画风、五语界面与三端提示词编译器。无需账号或 API 密钥。
 
@@ -13,7 +13,7 @@
 | 轻量单文件 + 独立图包 | `Atelier_Lite.html`，可选 `Atelier_Covers_Pack.zip` | 双击离线打开，保留全部画风和五语界面。内嵌 9 张 96×96 角色头像，不含三视图、画风封面或例图。无图包时，全部内置画风只显示名称卡，旧存档中的图片仍保留在备份内。 |
 | 全图典藏单文件 | `Atelier_Full.html` | 双击即可离线使用全部封面、例图和角色三视图。原 `Atelier_Public.html` 从本版起更名。 |
 
-在 [v4.6.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) 下载所需文件及 `SHA256SUMS.txt`。不同版本、文件路径和浏览器可能各自保存数据，切换前请先导出 JSON 备份。
+在 [v4.7.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.0) 下载所需文件及 `SHA256SUMS.txt`。不同版本、文件路径和浏览器可能各自保存数据，切换前请先导出 JSON 备份。
 
 **头像提示词**　单人和双人头像均可切换中文或英文，初始跟随界面语言，手动选择后会记住偏好。角色工坊支持在档案中保存英文描述。留空时，英文提示词会沿用中文描述并显示提醒。
 

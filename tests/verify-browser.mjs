@@ -188,7 +188,7 @@ async function checkBrowser(){
         const wait=page.waitForEvent("download");
         await page.evaluate(()=>$("backup").click());
         const download=await wait;
-        assert.equal(download.suggestedFilename(),"Atelier_v460_Backup.json");
+        assert.equal(download.suggestedFilename(),"Atelier_v470_Backup.json");
         const stream=await download.createReadStream(), chunks=[];
         for await(const b of stream)chunks.push(b);
         return Buffer.concat(chunks);
@@ -287,7 +287,7 @@ async function checkBrowser(){
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         assert.equal(digest(await backup()),digest(expected),lang+" upgrade from "+priorCount+" styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v460_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v470_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
