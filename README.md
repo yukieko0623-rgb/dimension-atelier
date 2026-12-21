@@ -2,7 +2,7 @@
 
 [**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v4.6.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) · [简体中文](./README.zh-CN.md)
 
-Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 163 styles in five interface languages. No account, API key or backend is required.
+Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 176 styles in five interface languages. No account, API key or backend is required.
 
 ## Choose a download
 
@@ -15,7 +15,7 @@ Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 
 
 Get the files and `SHA256SUMS.txt` from the [v4.6.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
 
-**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides 67 covers. The other 96 styles retain their localized name cards. **Show style names only** hides all style previews and remembers the setting locally.
+**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides 80 covers. The other 96 styles retain their localized name cards. **Show style names only** hides all style previews and remembers the setting locally.
 
 ### Load the side panel in three steps
 
@@ -30,7 +30,8 @@ Get the files and `SHA256SUMS.txt` from the [v4.6.0 release](https://github.com/
 
 ## Highlights
 
-* **Dual-Zone Style Library (163 Styles):** Choose from 157 Free Director styles and 6 Curated Layout styles. Lock individual slots or use Roll All to randomize unlocked choices.
+* **Dual-Zone Style Library (176 Styles):** Choose from 168 Free Director styles and 8 Curated Layout styles. Lock individual slots or use Roll All to randomize unlocked choices.
+* **New layouts** — Four-Season Prism Split keeps one face aligned across four strips of seasonal light. Beverage Gijinka Street Poster offers six drink presets and custom headlines and themes. Keep the character’s original hair and eye colors or match them to the drink.
 * **Style Transfer** — Lock the reference image’s structure or allow moderate reshaping, then keep the original palette or use the target style’s colors. The studio compiles separate prompts for ChatGPT, Nano Banana, and Midjourney V9. Nano Banana uses only positive descriptions and filters out negations in both English and Chinese.
 * **3-Platform Prompt Compilers:** Tailored prompt compilation for **ChatGPT** (Chinese / English), **Nano Banana** (pure positive narrative), and **Midjourney V9**.
 * **5-Language UI × Decoupled Output:** Full interface localization across `简体中文` / `繁體中文` / `English` / `日本語` / `한국어`, while prompt outputs remain on stable Chinese/English baselines.

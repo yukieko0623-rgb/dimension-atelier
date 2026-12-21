@@ -109,6 +109,7 @@ function resolveContext(state = s) {
       return { ...base, ...metaOptions(state), ratio: style.aspect || style.ratio };
     return {
       ...base,
+      mjVersion: ATELIER.directorDetails[style.id]?.mjVersion,
       fidelity: state.fidelity,
       colorStrategy: state.colorStrategy,
       extraNote: state.extraNote?.trim() || "",

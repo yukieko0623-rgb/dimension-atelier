@@ -5,7 +5,7 @@ export async function checkCards(page, context, withImages = true) {
     const cards = [...document.querySelectorAll("#styles .choice")];
     const issues = [];
     const bad = (id, problem) => issues.push(id + " " + problem);
-    if (cards.length !== 163) bad("catalog", cards.length);
+    if (cards.length !== 176) bad("catalog", cards.length);
     let covers = 0;
     for (const card of cards) {
       const id = card.dataset.styleId, st = s.styles.find(x => x.id === id);
@@ -33,7 +33,7 @@ export async function checkCards(page, context, withImages = true) {
       if (!img || img.loading !== (eager ? "eager" : "lazy") || img.decoding !== "async" ||
           img.getAttribute("fetchpriority") !== (eager ? "high" : "auto")) bad(id,"priority");
     }
-    if (withImages && covers !== 67) bad("covers",covers);
+    if (withImages && covers !== 80) bad("covers",covers);
     return issues;
   }, withImages);
   assert.deepEqual(issues, [], context + " " + issues.slice(0, 8).join(", "));

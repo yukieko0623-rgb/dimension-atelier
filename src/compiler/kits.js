@@ -9,6 +9,13 @@ function modules41(style, state) {
       pool.options[0];
     if (item) out[pool.id] = item;
   }
+  if (style.id === "beverage_gijinka_poster" && out.beverageTheme?.id === "custom") {
+    const title = String(data.values.headline || "").replace(/[^A-Za-z0-9 '&+!-]/g, " ")
+      .replace(/-{2,}/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
+    const theme = String(data.values.themeName || "").replace(/[^\p{L}\p{M}\p{N} '&+-]/gu, " ")
+      .replace(/-{2,}/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
+    out.beverageTheme = { ...out.beverageTheme, title: title || "SPECIAL BLEND", theme: theme || title || "SPECIAL BLEND" };
+  }
   return out;
 }
 function buildStyle41(ctx) {
@@ -37,6 +44,49 @@ function buildStyle41(ctx) {
   );
   const subject = [];
   switch (id) {
+    case "four_season_prism_split":
+      scene = P(
+        "冬、春、夏、秋自左至右各占四分之一，三条竖线前后是同一个连续的面部",
+        "Winter, spring, summer and autumn run left to right in equal quarters across a single continuous face",
+      );
+      camera = P("歪头侧倾，画幅紧贴头颈至锁骨", "Tilt the head and crop tightly from the crown to the collarbones");
+      composition = get("prismFocus");
+      lighting = [P(
+        "银白逆光穿透四栏，冰蓝、樱粉、灿黄和绯红分别映入该栏的发丝、皮肤与衣料",
+        "Silver backlight shines through four filters, tinting hair, skin and cloth ice blue, pink, gold and crimson in their respective strips",
+      )];
+      guard = P(
+        "三条白线只切换季节光色，五官与轮廓跨线连续，严禁四人拼图或直立证件照。",
+        "Change only seasonal light at the dividers. Align the face and silhouette exactly across them. Avoid separate portraits or a stiff passport pose.",
+      );
+      break;
+    case "beverage_gijinka_poster": {
+      const { title, theme, label, zh, en } = m.beverageTheme;
+      classic = false;
+      textmode = "exact";
+      lettering = P(
+        "海报大字准确拼写为“" + title + "”，巨字顶天立地，左右自然裁切，穿插于人物身后",
+        'Spell the headline "' + title + '" in giant letters behind the figure, filling the height and cropping at both sides',
+      );
+      scene = P("满版出血纯色底板，印刷圆点仅点缀局部背景", "Full-bleed solid backdrop with halftone dots confined to background patches");
+      camera = P("约 4.5–5 头身，厚底大靴完整入画", "Compact 4.5–5 head proportions, chunky platform boots fully in frame");
+      subject.push(
+        P("主题为“" + (theme || label) + "”，配色取" + zh,
+          "Theme: " + (theme || title) + ". Palette: " + en),
+        get("colorMode"),
+      );
+      cloth = P(
+        "主题街头冬装搭配堆堆袜、厚底大靴和立体原料造型斜挎包",
+        "Themed winter streetwear with slouch socks, chunky boots and a sculpted ingredient-shaped crossbody bag",
+      );
+      action = P("双手捧着同款热饮，蒸汽卷成云团", "Cradle the matching hot drink as steam curls into clouds");
+      lighting = [P("以专色对比和单层硬边投影塑形，肤色与衣料平滑纯净", "Model smooth skin and fabrics with contrasting spot colors and one hard shadow plane")];
+      guard = P(
+        "禁止做旧黄纸、粗糙噪点和外边框，皮肤与衣服上不铺网点，英文大字按指定拼写。",
+        "Avoid aged paper, coarse noise, outer borders and dots on skin or clothing. Spell the headline exactly as given.",
+      );
+      break;
+    }
     case "linelessCreamAvatar":
       core = P(
         "日系奶油 Q 版剪纸头像，形体完全由相邻哑光色块的干净边缘界定，细腻的复古纸面微颗粒均匀铺满色面。",
@@ -260,12 +310,28 @@ function buildStyle41(ctx) {
     const seed = Object.hasOwn(atoms, r.id) ? atoms[r.id] : null,
       key = meta.simplifyRole ? "chibiIdentity" : "identity",
       base = seed?.[meta.simplifyRole ? 2 : 0];
-    const identity = sidePair(seed && r[key].z === base.z && r[key].e === base.e ? seed[4] : r[key]);
+    const original = seed && r[key].z === base.z && r[key].e === base.e;
+    const identity = sidePair(original ? seed[4] : r[key]);
     if (id !== "dessertPlateFlatlay") {
       identity.z = identity.z.replace("深蓝星空瞳带金色四角星芒", "深蓝瞳").replace("星芒紫瞳", "紫瞳");
       identity.e = identity.e
         .replace(" with golden four-point glints", "")
         .replace("violet starry", "violet");
+    }
+    if (m.colorMode?.id === "gijinka") {
+      // Treat editable character text as a shape reference. The palette comes from the drink.
+      const silhouette = !original ? identity.z : identity.z
+        .replace(/^(粉色|银白|浅冰蓝|暖栗棕|暖金|暖橘|绯红|梅子紫)/, "")
+        .replace(/橘色猫耳/, "猫耳")
+        .replace(/、[^、]*瞳与?/, "、")
+        .replace(/、+$/, "").replace(/、、/g, "、");
+      const shape = !original ? identity.e : identity.e
+        .replace(/^(pink|ice-blue|chestnut|blonde|orange|crimson|plum) |silver-white /i, "")
+        .replace(/, [^,]*?\beyes\b(?: and |$|, )/i, ", ")
+        .replace(/, $/, "");
+      identity.z = "五官与发型轮廓参考（" + silhouette + "），发瞳着色采用" + m.beverageTheme.zh;
+      identity.e = "Shape reference for features and hair silhouette (" + shape +
+        "), render hair and irises in " + m.beverageTheme.en;
     }
     if (silver) {
       identity.z = identity.z.replace(/^(粉色|银白|浅冰蓝|暖栗棕|暖金|暖橘|绯红|梅子紫)/, "");
@@ -310,7 +376,7 @@ function buildStyle41(ctx) {
         "Coherent locks with distinct layers separating hair tips from crystal wings",
       );
   }
-  if (ctx.anti && cast.length > 1)
+  if (ctx.anti && cast.length > 1 && m.colorMode?.id !== "gijinka")
     subject.push(
       P(
         "各角色的发色、瞳色和标志配饰一一对应，人物轮廓清晰分离",
@@ -349,14 +415,18 @@ function buildStyle41(ctx) {
     exempt: meta.negExempt,
     guardrails: { z: [], e: [] },
     negative: { z: negative, e: negative },
-    constraints: { solo: false, sheet: false, wordless: textmode === "none" },
-    blocked: false,
+    constraints: { solo: id === "four_season_prism_split", sheet: false, wordless: textmode === "none" },
+    blocked: id === "four_season_prism_split" && cast.length !== 1,
     filtered: [],
     craftGuards,
   };
 }
 function reference41(ir, k, nano = false) {
   if (!ir.hasCharRef) return "";
+  if (ir.style.modules?.colorMode?.id === "gijinka")
+    return k === "e"
+      ? "Use the reference for facial features and hair silhouette alone. Paint hair and irises in the drink palette."
+      : "参考图仅锁定五官与标志发型剪影，发色和瞳色按饮品主题重新配色。";
   if (ir.style.id === laceId421) return laceReference421(k, nano);
   if (ir.zone42 === "director") return refDirector42(k, nano);
   const zh = ir.silver

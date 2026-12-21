@@ -14090,6 +14090,109 @@
           }
         ]
       }
+    ],
+    "four_season_prism_split": [
+      {
+        "id": "prismFocus",
+        "label": "前景折光",
+        "type": "single",
+        "defaultRandom": true,
+        "initial": "prismFocus_1",
+        "options": [
+          {
+            "id": "prismFocus_1",
+            "label": "水珠映花",
+            "zh": "眼前的水珠倒映各栏花朵，较小的露珠沿发梢悬垂",
+            "en": "Large droplets reflect each strip’s flowers in front of the face, with smaller beads on hair tips"
+          },
+          {
+            "id": "prismFocus_2",
+            "label": "虹光穿花",
+            "zh": "花瓣贴近镜头，水滴折出细长虹光横掠面颊",
+            "en": "Petals drift near the lens as droplets cast slender rainbow flares across the cheeks"
+          }
+        ]
+      }
+    ],
+    "beverage_gijinka_poster": [
+      {
+        "id": "beverageTheme",
+        "label": "特饮/甜品主题",
+        "type": "single",
+        "defaultRandom": true,
+        "initial": "beverageTheme_1",
+        "options": [
+          {
+            "id": "beverageTheme_1",
+            "label": "樱桃摩卡",
+            "zh": "樱桃红、摩卡棕与奶油白",
+            "en": "cherry red, mocha brown and cream",
+            "title": "CHERRY MOCHA"
+          },
+          {
+            "id": "beverageTheme_2",
+            "label": "白色拿铁",
+            "zh": "奶泡白、燕麦米与浅咖色",
+            "en": "milk foam white, oat beige and light coffee",
+            "title": "WHITE LATTE"
+          },
+          {
+            "id": "beverageTheme_3",
+            "label": "蜂蜜柠檬茶",
+            "zh": "蜂蜜金、柠檬黄与茶叶绿",
+            "en": "honey gold, lemon yellow and tea green",
+            "title": "HONEY LEMON TEA"
+          },
+          {
+            "id": "beverageTheme_4",
+            "label": "开心果拿铁",
+            "zh": "开心果绿、奶白与烤坚果棕",
+            "en": "pistachio green, milk white and toasted nut brown",
+            "title": "PISTACHIO LATTE"
+          },
+          {
+            "id": "beverageTheme_5",
+            "label": "蓝莓摩卡",
+            "zh": "蓝莓紫、靛蓝与可可棕",
+            "en": "blueberry violet, indigo and cocoa brown",
+            "title": "BLUEBERRY MOCHA"
+          },
+          {
+            "id": "beverageTheme_6",
+            "label": "黑芝麻拿铁",
+            "zh": "芝麻黑、银灰与乳白",
+            "en": "sesame black, silver gray and milk white",
+            "title": "BLACK SESAME LATTE"
+          },
+          {
+            "id": "custom",
+            "label": "自定义特饮或甜品",
+            "zh": "主题原料的主色与奶油色",
+            "en": "the signature ingredient colors paired with cream"
+          }
+        ]
+      },
+      {
+        "id": "colorMode",
+        "label": "发色瞳色模式",
+        "type": "single",
+        "defaultRandom": false,
+        "initial": "keep_oc",
+        "options": [
+          {
+            "id": "keep_oc",
+            "label": "本色联名",
+            "zh": "保留角色原发色、瞳色与标志发饰，主题配色用于冬装、斜挎包和热饮",
+            "en": "Keep the original hair and eye colors and signature hair ornaments. Apply the palette to the winter outfit, bag and hot drink"
+          },
+          {
+            "id": "gijinka",
+            "label": "彻底拟人",
+            "zh": "保留角色五官与标志发型剪影，发色、瞳色和冬装统一换成主题配色",
+            "en": "Preserve facial features and the signature hairstyle silhouette. Recolor hair, eyes and winter outfit together in the theme palette"
+          }
+        ]
+      }
     ]
   },
   "branches": {

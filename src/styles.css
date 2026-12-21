@@ -771,6 +771,18 @@ dialog::backdrop {
   padding: 10px;
   min-width: 0;
 }
+.p41cell:has(#pool41-beverageTheme, #pool41-colorMode, #pool41-prismFocus) .p41head {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+}
+.p41cell:has(#pool41-beverageTheme, #pool41-colorMode, #pool41-prismFocus) .p41head label {
+  overflow-wrap: anywhere;
+}
+.p41cell > label {
+  display: block;
+  margin-top: 8px;
+}
+.p41cell > input,
 .p41cell select {
   margin: 8px 0 4px;
   width: 100%;

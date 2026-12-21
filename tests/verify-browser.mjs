@@ -13,6 +13,23 @@ import {checkMeta} from "./meta.mjs";
 // Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
 const builtWeb=process.argv.includes("--built-web");
 const glass="patisserieGlassOrnateFrame";
+const newStyles = [
+  "mist_blue_ink_wash",
+  "vintage_crimson_doll_impasto",
+  "starlight_flat_gouache",
+  "anime_genga_sheet",
+  "overcast_alley_photo_cel",
+  "overexposed_prism_iris",
+  "pastel_blue_comic_doodle",
+  "warm_sepia_moe_card",
+  "liquid_chrome_dusk_photo",
+  "overexposed_mist_concept",
+  "whisper_wash_ink_drip",
+  "four_season_prism_split",
+  "beverage_gijinka_poster"
+];
+const newKits = newStyles.slice(-2);
+const allDirectors = newStyles.slice(0,-2);
 const newDirectors=[
   "backlitCrushedGoldGlaze","highKeyGlazeCrispLineCel","overcastSoftMistLightNovel",
   "darkroomColdGlowImpastoDream","antiqueFairytaleSepiaWatercolor"
@@ -24,20 +41,28 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.equal(styles.length,163);
-  assert.equal(styles.filter(st=>st.zone==="director").length,157);
-  assert.equal(styles.filter(st=>st.zone==="kit").length,6);
-  assert.equal(Object.keys(covers).length,67);
+  assert.equal(styles.length,176);
+  assert.equal(styles.filter(st=>st.zone==="director").length,168);
+  assert.equal(styles.filter(st=>st.zone==="kit").length,8);
+  assert.equal(Object.keys(covers).length,80);
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
   const pools=json("src/data/pools.json").general;
-  for(const id of newDirectors){
+  for(const id of [...newDirectors,...allDirectors]){
     const style=styles.find(st=>st.id===id);
     for(const [key,value] of Object.entries(style.profile)){
       const keys={action:["single","mido","elumi"],expression:["expr","exprM","exprE"]}[key]??[key];
       for(const pool of keys)assert(pools[pool].some(item=>item.z===value),id+" "+pool);
     }
+  }
+  for(const id of newStyles){
+    assert.equal(styles.find(st=>st.id===id)?.zone,newKits.includes(id)?"kit":"director");
+    assert.equal(covers[id],"assets/covers/"+id+".webp");
+    const image=sharp(at(covers[id])), {format,width,height}=await image.metadata();
+    assert.equal(format,"webp");
+    assert(width>0 && height>0 && Math.max(width,height)<=2400);
+    await image.raw().toBuffer();
   }
   for(const id of illustrated){
     assert.equal(styles.find(st=>st.id===id)?.zone,id===glass?"kit":"director");
@@ -62,6 +87,15 @@ if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.jso
       assert(g.options.every(o=>o.label&&o.zh&&o.en));
     }
     delete pools.stylePools[glass];
+    for(const id of newKits){
+      const groups=pools.stylePools[id];
+      assert.deepEqual(groups.map(g=>g.id),id===newKits[0]?["prismFocus"]:["beverageTheme","colorMode"]);
+      for(const g of groups){
+        assert(g.options.some(o=>o.id===g.initial));
+        assert(g.options.every(o=>o.label&&o.zh&&o.en));
+      }
+      delete pools.stylePools[id];
+    }
     for(const [key,[start,count]] of Object.entries(dailyPools)){
       const pool=pools.general[key];
       assert.equal(pool.length,start+count);
@@ -93,8 +127,8 @@ async function checkBrowser(){
   const baseline={...frozenHashes,...json("tests/nano-positive.json")};
   for(const id of illustrated)delete frozenHashes[id];
   assert.equal(Object.keys(frozenHashes).length,152);
-  assert.equal(Object.keys(baseline).length,163);
-  const addedIds=[...Object.keys(additions),...newDirectors];
+  assert.equal(Object.keys(baseline).length,176);
+  const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
   try{
@@ -214,7 +248,7 @@ async function checkBrowser(){
         const labels=lang==="zh-CN"?null:json("src/i18n/catalog/"+lang+".json");
         const details=await page.evaluate(ids=>ids.map(id=>ATELIER.directorDetails[id].subtitle),addedIds);
         for(const [i,id] of addedIds.entries()){
-          assert.deepEqual(cards[i].slice(0,3),[id===glass?"kit":"director",true,true],lang+" "+id);
+          assert.deepEqual(cards[i].slice(0,3),[id===glass||newKits.includes(id)?"kit":"director",true,true],lang+" "+id);
           assert(cards[i][3].startsWith(labels?.subtitles[id]??details[i]),lang+" "+id+" subtitle");
         }
         await checkDirectors(page,labels);
@@ -232,8 +266,9 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const removed=lang==="en"?illustrated:lang==="ja"?newDirectors:addedIds;
-        const priorCount=lang==="en"?152:lang==="ja"?158:149;
+        const removed=lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
+          lang==="ja"?[...newDirectors,...newStyles]:addedIds;
+        const priorCount=lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
         legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id));
         assert.equal(legacy.styles.length,priorCount);
         const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
@@ -305,6 +340,7 @@ async function checkDirectors(page,labels){
           const ir=arbitrateAndBuildIR(ctx);
           const mj=compileMJ(ir);
           if(!mj.includes(ATELIER.directorDetails[id].mj) ||
+              (ATELIER.directorDetails[id].mjVersion===9 && !mj.includes("--v 9")) ||
               !(mode==="transfer" ? / --iw (1\.75|1\.0)$/.test(mj) : mj.includes("--v 9 --raw")))
             throw Error(id+" MJ "+mode);
           for(const lang of ["zh","en"]){
@@ -336,12 +372,12 @@ async function checkDirectors(page,labels){
       renderStyleChoices();
     }
     return checks;
-  },newDirectors);
+  },[...newDirectors,...allDirectors]);
   for(const {id,tags,description,info} of checks){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/163.*67/);
+  assert.match(await page.textContent("#count42"),/176.*80/);
 }
 
 async function checkDailyShots(page){

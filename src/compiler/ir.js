@@ -403,6 +403,10 @@ function arbitrateAndBuildIR(ctx) {
       }
   let textmode = style.hard303 ? "none" : ctx.textmode;
   let lettering = null;
+  if (id === "anime_genga_sheet") {
+    textmode = "exact";
+    lettering = irPair("红笔手写编号 A1 和 END", "Handwritten production marks A1 and END in red");
+  }
   if (crimson) {
     textmode = "exact";
     lettering = irPair("仅左「酔」、右「知」", "Only 酔 on the left and 知 on the right");
@@ -515,6 +519,11 @@ function arbitrateAndBuildIR(ctx) {
   // Match the original English source before wardrobe filtering changes its punctuation.
   const details = ATELIER.directorDetails[id];
   if (details && ctx.source.e === builtins.get(id)?.e) ir.style.mj = details.mj;
+  if (details?.avoid) {
+    for (const k of ["z", "e"]) {
+      if (ctx.source[k] === builtins.get(id)?.[k]) guards[k].unshift(details.avoid[k]);
+    }
+  }
   separateOrbits4(ir);
   ir.craftGuards = craftConstraints(ctx, ir);
   if (ctx.unlocked42) return mix42(ctx, ir);

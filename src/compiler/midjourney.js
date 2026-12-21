@@ -23,7 +23,9 @@ function compileMJ(ir, lang = "en") {
       ir.curated && "framed in signature editorial graphic layout",
       ir.extraNote.replace(/--iw\s+\S+/gi, "").trim(),
     ];
-    return phrases.filter(Boolean).join(", ") + " --iw " + (strict ? "1.75" : "1.0");
+    // Earlier transfer presets rely on their original image-weight suffix.
+    const version = ir.mjVersion === 9 ? " --v 9" : "";
+    return phrases.filter(Boolean).join(", ") + version + " --iw " + (strict ? "1.75" : "1.0");
   }
   if (ir.blocked) return blockNotice.e;
   const vivid = ir.style.mj || readCore(ir, "en");

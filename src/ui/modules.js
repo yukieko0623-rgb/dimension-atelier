@@ -62,7 +62,7 @@
     const data = saved(st);
     if (data.locks[pool.id]) return;
     const prev = modules41(st, s)[pool.id],
-      list = pool.options.filter((x) => x.id !== prev?.id);
+      list = pool.options.filter((x) => x.id !== prev?.id && x.id !== "custom");
     if (list.length) data.values[pool.id] = list[Math.floor(Math.random() * list.length)].id;
   }
   const baseRoll = roll,
@@ -85,6 +85,10 @@
     const st = current();
     if (!st) return baseApply();
     const data = saved(st);
+    if (st.id === "beverage_gijinka_poster" && !data.locks.beverageTheme) {
+      delete data.values.headline;
+      delete data.values.themeName;
+    }
     for (const p of st.stylePools) if (!data.locks[p.id]) delete data.values[p.id];
     specialPreset();
     render();
@@ -195,7 +199,31 @@
       const row = el("div", null, "p41head");
       row.append(label, dice, lock);
       box.append(row, sel);
-      if (p.type === "linkedKit")
+      if (p.id === "beverageTheme") {
+        if (item.id === "custom") {
+          for (const [key, caption, placeholder] of [
+            ["headline", "英文海报大字", "MATCHA LATTE"],
+            ["themeName", "自定义主题名", "Matcha latte"],
+          ]) {
+            const label = el("label", caption);
+            const input = el("input");
+            input.id = label.htmlFor = "pool41-" + key;
+            input.maxLength = 60;
+            input.placeholder = placeholder;
+            input.value = data.values[key] || "";
+            input.addEventListener("input", () => {
+              data.values[key] = input.value;
+              updatePreview4();
+              persist();
+            });
+            box.append(label, input);
+          }
+        } else box.append(el("small", item.title, "muted"));
+      } else if (p.id === "colorMode") {
+        box.append(el("small", item.id === "keep_oc"
+          ? "保留原发色、瞳色与标志发饰。"
+          : "保留五官与发型，发色、瞳色和冬装随主题换色。", "muted"));
+      } else if (p.type === "linkedKit")
         box.append(el("small", "联动瓷盘、服装、品尝动作和四角水果", "muted"));
       else if (item.label.endsWith("）") || item.label.length > 15)
         box.append(

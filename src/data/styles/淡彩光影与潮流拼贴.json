@@ -1,0 +1,435 @@
+[
+  {
+    "id": "mist_blue_ink_wash",
+    "name": "雾蓝淡彩水墨风",
+    "en": "Mist-Blue Pastel Wash",
+    "category": "绘本与手作",
+    "z": "东方高调淡彩水墨与轻盈数字水彩插画风格，大面积通透洁白水彩纸留白，纤细柔和的灰蓝与淡紫灰彩色细线稿，雾蓝、淡雾紫、月白与柔樱粉低饱和叠染，水雾感边缘自然扩散，高明度清透背光与细腻水彩纸肌理。",
+    "e": "High-key Eastern pastel ink-wash and airy watercolor illustration on bright luminous paper, expansive clean paper space, delicate tinted slate-blue and lavender-gray linework, translucent layered washes of mist blue, pale violet-gray, moon white, and blush pink, soft blooming wash edges, gentle diffused glow, fine watercolor paper grain.",
+    "neg": "heavy black outlines, opaque paint",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "纯白冷调肖像背景",
+      "camera": "侧前方平视",
+      "shot": "半身肖像",
+      "light": "柔和粉彩漫射光",
+      "mood": "极简而宁静",
+      "composition": "环境留白构图",
+      "pose": "侧身站立或自然转头",
+      "action": "迎风回头",
+      "expression": "温柔凝视"
+    }
+  },
+  {
+    "id": "vintage_crimson_doll_impasto",
+    "name": "复古酒红人偶油彩",
+    "en": "Vintage Crimson Doll Impasto",
+    "category": "精致肖像",
+    "z": "日系独立人气画师复古香槟酒红人偶油彩厚涂插画风格，精细手绘深棕细线稿融合可见油画笔触厚涂，深暗酒红流动旋涡底色搭配古董香槟米白荷叶边、暗红波点复古丝带蝴蝶结与半透明白色蕾丝，可见扁刷油彩肌理与银白高光笔触，圆润精致的陶瓷人偶少女神韵，柔粉腮红与鼻尖微光，凌乱卷翘纤细手绘睫毛，头颈至锁骨的微倾贴脸特写构图。",
+    "e": "Japanese indie artist vintage crimson-champagne porcelain-doll impasto illustration, fine sketchy sepia linework blended with visible oil-paint flat-brush texture, deep swirling burgundy backdrop contrasting antique champagne-ivory ruffles, burgundy polka-dot satin ribbons, and airy white lace, tactile painterly hair strokes with silvery-white highlights, delicate ceramic-doll maiden proportions, rosy blush with a tiny specular nose glint, wispy hand-drawn curled eyelashes, intimate tilted head-and-collarbone close-up.",
+    "neg": "flat TV cel shading, photorealism",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "朦胧光学背景",
+      "camera": "轻微侧倾的面对面近摄",
+      "shot": "面部特写",
+      "light": "暗红漫射光与硬边暗影",
+      "mood": "梦幻童话",
+      "composition": "斜向紧凑面部特写",
+      "pose": "肩颈放松自然侧倾",
+      "action": "歪头呆呆地看镜头",
+      "expression": "安静凝视"
+    }
+  },
+  {
+    "id": "starlight_flat_gouache",
+    "name": "星芒色块厚涂",
+    "en": "Starlight Flat-Plane Gouache",
+    "category": "电影感与光学幻想",
+    "z": "风格化厚重水粉刀画与块面厚涂二次元插画风格，粗犷果断的平头画刷与刮刀厚涂技法，棱角分明的大块硬边几何平切色块与厚实可见的手工颜料笔触，冷冽冰蓝轮廓光强烈撞击暖褐基调暗部，深邃幽蓝星空与悬浮晶莹玻璃球星云散景，前景飞散粗粝粉笔与油画棒质感的琥珀金与长春花蓝手绘星芒，高光边缘泛出青橙色散光晕。",
+    "e": "Stylized opaque-gouache palette-knife anime close-up illustration, bold flat-brush strokes and crisp angular geometric color blocks shaping hair and fabric folds, tactile poster-paint texture, icy-blue rim light clashing against rich warm umber shadows, deep starry cosmos with reflective glass-orb nebula bokeh, expressive rough chalk and oil-pastel amber-gold and periwinkle hand-drawn star bursts across the foreground, subtle cyan-orange chromatic edge fringing.",
+    "neg": "soft gradients, uniform outlines",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "深蓝星夜幻想空间",
+      "camera": "微倾斜正面近摄",
+      "shot": "胸像近景",
+      "light": "晶体折射与星芒",
+      "mood": "梦幻神秘宝石感",
+      "composition": "斜向紧凑面部特写",
+      "pose": "肩颈放松自然侧倾",
+      "action": "肩膀轻转歪头看镜头",
+      "expression": "安静凝视"
+    }
+  },
+  {
+    "id": "anime_genga_sheet",
+    "name": "动画修正原画稿",
+    "en": "Anime Key-Animation Genga",
+    "category": "动画与漫画",
+    "z": "真实日本TV动画制作现场纯白线稿修正原画手绘扫描风格，洁白平滑动画作画纸顶部配有圆形与长圆定位孔，四周印有纤细矩形摄影安全框线、中心十字对位标及红笔手写A1与END编号，利落锋利的深黑石墨铅笔主轮廓线搭配纤细锐利的红、蓝、绿三色彩铅单线阴影分区指示线，双颊饰有稀疏平行斜线粉红腮红排线，大面积保留纯净洁白纸面留白，眼眸保留几何高亮分色标注。",
+    "e": "Authentic scanned Japanese TV anime key-animation genga sheet on crisp bright white production paper, top peg-bar holes, thin rectangular camera frame border, registration crosshairs, red handwritten A1 and END production marks, sharp expressive dark graphite pencil main contours paired with fine red, blue, and green single-line colored-pencil shadow trace lines, sparse parallel diagonal pink blush hatching, expansive clean white paper space, geometric color-coded iris highlight zones.",
+    "neg": "full-color fills, colored pencil painting",
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border",
+        "text"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "白色单色墨线留白",
+      "camera": "正面平面展示",
+      "shot": "完整作品构图",
+      "light": "柔和均匀纸面光",
+      "mood": "极简而宁静",
+      "composition": "中心人物构图",
+      "pose": "侧身站立或自然转头",
+      "action": "肩膀轻转歪头看镜头",
+      "expression": "平静微腮红凝视"
+    }
+  },
+  {
+    "id": "overcast_alley_photo_cel",
+    "name": "实拍冷灰巷弄拼贴",
+    "en": "Overcast Alley Photo-Cel",
+    "category": "现实融合",
+    "z": "现代日系实拍冷灰巷弄跨次元拼贴插画风格，由材质截然分明的前后两层构成：底层为阴天微颗粒35mm胶片实拍老旧日系居民后巷，呈现水泥墙壁、架空管线、波纹铁皮雨棚、晾晒素色衣物与自然广角景深，前景叠贴冷灰低饱和哑光平涂二次元人物，具备粗细起伏的浓黑手绘墨线轮廓、简洁硬边二分灰调阴影与平实哑光发块，贴近镜头的上半身中近景微俯拍视角，形成鲜明的二维插画贴纸叠加真实照片的跨次元反差。",
+    "e": "Mixed-media overcast alley photo-composite anime illustration built from two starkly distinct layers: the backdrop is a candid grainy 35mm overcast film photograph of a weathered Japanese residential back alley with concrete pipes, corrugated roofs, hanging laundry, and natural depth of field, layered sharply in the foreground is a flat matte 2D cel-shaded anime character drawn with varied-weight black ink contours, crisp two-tone muted slate shadows, and solid matte hair shapes, tight upper-body candid high-angle framing creating stark flat-sticker-on-photograph contrast.",
+    "neg": "2.5D blending, glossy 3D character",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "日本老街与狭窄巷弄",
+      "camera": "略高机位前倾街拍近摄",
+      "shot": "半身中近景",
+      "light": "柔和灰白漫射光与平涂阴影",
+      "mood": "日常陪伴感",
+      "composition": "斜向透视线引导视线",
+      "pose": "侧身站立或自然转头",
+      "action": "侧肩回头看镜头",
+      "expression": "抬眼自然微笑"
+    }
+  },
+  {
+    "id": "overexposed_prism_iris",
+    "name": "白昼过曝棱镜晶瞳",
+    "en": "Overexposed Prism-Iris Close-Up",
+    "category": "精致肖像",
+    "z": "现代日系白昼过曝棱镜晶瞳微距特写插画风格，纯净亮白留白背景，仰视贴脸微距构图，强烈斜射白昼日光带与柔和斑驳圆形散景光斑掠过面部、鼻尖与发丝，受光区发丝呈现出耀眼白昼过曝纯白高光并过渡到高饱和清透宝石色，极度纤细锐利的精修细线稿，万花筒棱镜折射质感的多彩晶透彩虹虹膜，纤长羽毛状分簇亮白与同色微翘上下睫毛，通透瓷白肤质配淡雅樱粉腮红与鼻尖水润高光。",
+    "e": "High-key overexposed sunlit anime macro close-up on a pure luminous white background, upward intimate framing, intense diagonal daylight beams and soft dappled bokeh spots washing across the face and hair, radiant overexposed highlights turning sunlit hair sections bright white while preserving vivid jewel-like color gradients, ultra-fine crisp delicate lineart, sparkling crystalline kaleidoscope rainbow prism irises, long feathery white-tipped and tinted eyelashes, translucent porcelain skin with soft rosy blush and glossy specular highlights.",
+    "neg": "opaque eyes, flat lighting",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "纯白冷调肖像背景",
+      "camera": "低机位仰视",
+      "shot": "大脸特写",
+      "light": "斜射暖白光、灰蓝影",
+      "mood": "梦幻神秘宝石感",
+      "composition": "面部占主画面·近摄透视",
+      "pose": "自然站立微微仰头",
+      "action": "抬头看云",
+      "expression": "安静凝视"
+    }
+  },
+  {
+    "id": "pastel_blue_comic_doodle",
+    "name": "轻蓝纯底漫符插画",
+    "en": "Airy Pastel Comic-Doodle Cel",
+    "category": "动画与漫画",
+    "z": "现代日系轻蓝纯底漫符插画风格，纯净浅粉蓝实色背景衬托鲜活可爱的胸像特写，利落流畅、富有弹性且收笔尖锐的深黑手绘细墨线勾勒发梢与衣褶，高明度通透轻薄平涂搭配极浅的淡紫灰与浅天蓝二分赛璐璐阴影，白皙脸颊饰有细密整齐的平行粉红斜线腮红排线，人物四周空白处点缀俏皮手绘漫画情绪小符号，如小汗滴、轻快双短线与手绘星点，洋溢轻快灵动的日系轻漫日常氛围。",
+    "e": "Crisp Japanese light-manga cel anime bust illustration on a solid pastel sky-blue backdrop, expressive fine black ink lineart with sharp tapered ends, airy high-key flat fills accented by pale lilac-gray and baby-blue two-tone cel shadows, delicate parallel pink diagonal blush hatching across the cheeks, playful hand-drawn manga mood doodles such as tiny sweat drops, motion ticks, and sparkles floating around the character, breezy charming comic aesthetic.",
+    "neg": "busy scenery, heavy gradients",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "浅蓝图形留白",
+      "camera": "正面平视中近景",
+      "shot": "胸像近景",
+      "light": "浅灰蓝漫画平涂光影",
+      "mood": "清新自然",
+      "composition": "中心面部与情绪符号构图",
+      "pose": "肩颈放松自然侧倾",
+      "action": "微微歪头打招呼",
+      "expression": "俏皮微笑"
+    }
+  },
+  {
+    "id": "warm_sepia_moe_card",
+    "name": "暖棕柔框日常萌绘",
+    "en": "Warm-Sepia Framed Moe Card",
+    "category": "萌系绘本与Q版插画",
+    "z": "现代日系暖棕柔框日常萌绘插画风格，洁白宽外边距画布中央嵌入柔和圆角的浅奶黄渐变淡薄荷绿卡片底板，人物背后紧贴底卡投射一层柔和淡紫灰平面剪影投影，全图统一采用温润匀称的暖深棕色纤细线稿，干净明亮的低对比赛璐璐平涂搭配发顶圆润块状高光，双颊点缀细密竖向粉红小腮红排线与暖桃红晕，眼眸圆润清澈，亲切可爱的微俯视广角近景构图，洋溢温馨治愈的轻小说番外彩页氛围。",
+    "e": "Warm slice-of-life moe anime card illustration featuring a rounded pale cream-to-mint pastel backdrop centered inside a bright white border, soft pale lavender flat drop shadow cast behind the character, smooth warm sepia-brown thin lineart throughout, clean bright low-contrast cel shading with rounded light hair bands, delicate vertical pink cheek blush hatching and warm peach glow, bright clear expressive eyes, affectionate high-angle framing with cozy light-novel bonus-card charm.",
+    "neg": "harsh black lines, deep shadows",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "奶白纯色留白背景",
+      "camera": "略高机位广角前倾近摄",
+      "shot": "胸像近景",
+      "light": "柔白正面光与淡紫边缘反光",
+      "mood": "日常陪伴感",
+      "composition": "简洁背景与中心面部焦点",
+      "pose": "肩颈放松自然侧倾",
+      "action": "微微歪头打招呼",
+      "expression": "温柔微笑"
+    }
+  },
+  {
+    "id": "liquid_chrome_dusk_photo",
+    "name": "液态水银实拍炫酷拼贴",
+    "en": "Liquid-Chrome Dusk Photo-Cel",
+    "category": "现实融合",
+    "z": "现代日系液态水银实拍炫酷跨次元拼贴风格，由三层鲜明锐利的混合媒介构成：底层为蓝调时刻广角都市街景写实摄影，展现深蓝夜空、明亮顶棚冷白灯光与潮湿柏油地面暖黄倒影，前景为凌厉浓黑墨线勾勒的高反差二次元潮酷人物，带有强对比硬边亮面高光块面与精致平面服饰纹样，中前景之间高速飞溅环绕镜面液态水银与熔融镀铬金属流体丝带，精准折射扭曲都市灯光与细微棱镜虹彩，强烈倾斜广角低仰动态构图。",
+    "e": "High-impact three-layer mixed-media street-cool anime illustration in a tilted low-angle wide perspective: the backdrop is a realistic blue-hour urban dusk street photograph with deep twilight sky, bright canopy lights, and wet asphalt reflections, the foreground layers a sharp high-contrast 2D graphic anime character drawn with bold black ink outlines, stark glossy specular fold blocks, and crisp flat fabric patterns, sweeping dynamically through the frame are splashing ribbons of mirror-polished liquid mercury and molten chrome warping urban lights with subtle rainbow iridescence.",
+    "neg": "flat gray metal, blurred contours",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "雨后都市十字路口",
+      "camera": "斜向广角仰视",
+      "shot": "三分之二身",
+      "light": "蓝调时刻与暖灯",
+      "mood": "街头时装抓拍",
+      "composition": "斜向透视线引导视线",
+      "pose": "侧身站立或自然转头",
+      "action": "肩膀轻转歪头看镜头",
+      "expression": "安静凝视"
+    }
+  },
+  {
+    "id": "overexposed_mist_concept",
+    "name": "过曝雾光广角概念绘",
+    "en": "Overexposed Mist Concept Art",
+    "category": "电影绘景与复古叙事",
+    "z": "独立艺术电影感微线哑光厚涂与过曝雾光广角插画风格，采用电影概念原画般的松弛哑光色块与利落硬边折面笔触，仅在面部五官与关键转折处保留极细灰褐色碎线，其余发丝、宽大衣褶与远景建筑以低饱和哑光厚涂面块堆叠塑形，高明度过曝逆光穿射朦胧晴空雾气冲刷出柔和发白的空气辉光，天空呈清透微白淡晴空色，暗部为低饱和灰蓝、雾紫与暖米灰哑光硬影，受光与暗部锐利交界泛起细微橙红光学色散，富有空间纵深的广角高空斜俯动态视角。",
+    "e": "Indie animated-feature concept art illustration with whisper-thin minimal lines and matte painterly planes, crisp angular faceted brushwork shaping billowing fabric and distant architecture with ultra-fine muted sepia line accents reserved for facial features, luminous overexposed backlit sunlight diffusing through hazy pale-blue atmospheric mist to wash hair tips and shoulders in airy glow, low-saturation slate-blue, misty violet, and warm taupe matte hard shadows edged with subtle warm orange-red optical halation, sweeping wide-angle aerial depth.",
+    "neg": "uniform black outlines, royal blue sky, glossy highlights",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "高地草坡俯瞰城市与湖湾",
+      "camera": "高机位倾斜广角俯拍（Dutch Angle）",
+      "shot": "全身环境景",
+      "light": "清晨薄雾日光",
+      "mood": "安静旅途电影感",
+      "composition": "斜向透视线引导视线",
+      "pose": "侧身站立或自然转头",
+      "action": "抬头看云",
+      "expression": "安静凝视"
+    }
+  },
+  {
+    "id": "whisper_wash_ink_drip",
+    "name": "淡彩垂滴线稿水彩",
+    "en": "Whisper-Wash Ink & Drip",
+    "category": "绘本与手作",
+    "z": "诗意日系独立手绘淡彩垂滴线稿水彩插画风格，纤细略带手绘断续起伏的深灰橄榄炭黑钢笔细线勾勒发丝、衣褶与景物，大面积保留洁净纸白，施以极浅低饱和的奶油杏黄、浅雾天蓝与淡樱粉平涂水彩薄染，画面外沿保留粗糙自然的手工水彩刷边，景物边缘与人物下沿自然垂落细长透明水彩滴痕线条与浅水渍圈，空气中零星飘散手绘花瓣与微光小星点，松弛空灵的文艺绘本质感。",
+    "e": "Poetic Japanese indie hand-drawn ink and pastel watercolor drip illustration, delicate fine charcoal-olive pen lineart with organic breezy rhythm, expansive bright white watercolor paper space tinted with whisper-light low-saturation washes of creamy apricot, pale sky blue, and blush pink, rough hand-painted deckled watercolor edges paired with translucent downward-dripping watercolor streaks, faint water rings, and drifting delicate petals, serene airy storybook artistry.",
+    "neg": "hard digital border, opaque washes",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "奶白留白背景",
+      "camera": "侧前方平视",
+      "shot": "半身肖像",
+      "light": "柔和纸面漫反射光",
+      "mood": "极简而宁静",
+      "composition": "纵向画幅，人物居中略偏左，右侧留出一块素纸般的空隙。",
+      "pose": "侧身站立或自然转头",
+      "action": "撑伞回眸",
+      "expression": "温柔凝视"
+    }
+  },
+  {
+    "id": "four_season_prism_split",
+    "name": "四季分屏水滴棱镜",
+    "en": "Four-Season Prism Split",
+    "category": "虹彩光学与幻想珠宝",
+    "z": "现代日系高透明感四季分屏水滴棱镜插画风格，极致轻盈如丝的浅彩微透细线稿与透明水彩薄涂花瓣笔触，三条极细白色竖线将画面等宽划分为冬日冰蓝雪露山茶、春日柔粉樱花雨、夏日灿黄向日葵与秋日绯红彼岸花四条连贯光学季节栏，四栏色彩滤镜直接浸染居中单一人物的发丝、衣料、肤色边缘与双眸光泽，强烈逆光银白溢光，大量晶莹立体水珠、花瓣与彩虹棱镜光斑叠压前景，微倾紧致大特写构图，竖线两侧五官与轮廓严丝合缝浑然一体。",
+    "e": "High-transparency Japanese four-season vertical split prism floral anime close-up, whisper-fine translucent tinted lineart and airy watercolor-gouache petals, three hairline white vertical dividers splitting the canvas into four equal optical strips from left to right: winter ice-blue camellia, spring blush sakura, summer golden sunflower, and autumn crimson spider lily, seasonal color filters directly infusing the hair, clothing, skin edges, and eyes of one unified centered subject aligned across every divider, backlit silver rim glow, glistening water droplets, drifting petals, and rainbow prism flares layered over the foreground, intimate tilted close-up.",
+    "neg": "misaligned face, multiple portraits, stiff passport pose",
+    "zone": "kit",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "expression",
+        "outfit"
+      ]
+    },
+    "ratio": "2:3",
+    "aspect": "2:3",
+    "source": "精装 · #13",
+    "coverTitle": "四季花影与露珠",
+    "facialOverride": {
+      "zh": "浅彩细线在受光处融入银白光晕，双眼映出所在季节的花色。",
+      "en": "Fine tinted contours dissolve into silver light, with seasonal flowers reflected in the eyes."
+    },
+    "raw": "现代日系高透明感四季分屏水滴棱镜插画风格，极致轻盈如丝的浅彩微透细线稿与透明水彩薄涂花瓣笔触，三条极细白色竖线将画面等宽划分为冬日冰蓝雪露山茶、春日柔粉樱花雨、夏日灿黄向日葵与秋日绯红彼岸花四条连贯光学季节栏，四栏色彩滤镜直接浸染居中单一人物的发丝、衣料、肤色边缘与双眸光泽，强烈逆光银白溢光，大量晶莹立体水珠、花瓣与彩虹棱镜光斑叠压前景，微倾紧致大特写构图，竖线两侧五官与轮廓严丝合缝浑然一体。\n\n浅彩细线在受光处融入银白光晕，双眼映出所在季节的花色。\n\nHigh-transparency Japanese four-season vertical split prism floral anime close-up, whisper-fine translucent tinted lineart and airy watercolor-gouache petals, three hairline white vertical dividers splitting the canvas into four equal optical strips from left to right: winter ice-blue camellia, spring blush sakura, summer golden sunflower, and autumn crimson spider lily, seasonal color filters directly infusing the hair, clothing, skin edges, and eyes of one unified centered subject aligned across every divider, backlit silver rim glow, glistening water droplets, drifting petals, and rainbow prism flares layered over the foreground, intimate tilted close-up.\n\nFine tinted contours dissolve into silver light, with seasonal flowers reflected in the eyes.\n\nNegative: misaligned face, multiple portraits, stiff passport pose"
+  },
+  {
+    "id": "beverage_gijinka_poster",
+    "name": "特饮拟人潮流海报",
+    "en": "Beverage Gijinka Street Poster",
+    "category": "潮流平面",
+    "z": "现代日系特饮拟人潮流海报矢量感扁平插画风格，采用极度洁净平滑的现代数码平面设计与锋利平涂赛璐璐技法，满版出血纯色底板铺排顶天立地、边缘自然裁切的巨幅粗体几何英文主题大字，约五头身紧凑可爱的潮酷街头冬装人物居于前景并与巨字前后穿插，饱满顺滑、外粗内细的纯黑锐利矢量墨线轮廓，绝对洁净平滑的高辨识度专色平涂色块与干脆硬边单层阴影，规整印刷圆点网纹局部点缀背景底色，人物捧着对应主题热饮并背负立体主题造型斜挎包，四周漂浮白边粗线卡通原料贴纸、卷曲蒸汽云团与飞溅流体弧线。",
+    "e": "Modern Japanese beverage-gijinka streetwear graphic poster anime illustration with ultra-clean digital flat cel rendering, full-bleed solid spot-color backdrop filled edge-to-edge with colossal bold geometric block English typography overlapping behind a dynamic compact five-head-tall chibi-streetwear character in the foreground, smooth punchy varied-weight pure black vector ink outlines, crisp clean flat limited spot-color fills with sharp single-layer hard shadows, neat Ben-Day halftone dots accenting patches of the flat backdrop, character holding the matching themed hot drink with a sculpted novelty crossbody bag, surrounded by white-bordered comic ingredient stickers, curling steam clouds, and graphic splash flourishes.",
+    "neg": "aged paper, grain, outer frame, halftone on skin or clothes",
+    "zone": "kit",
+    "meta": {
+      "medium": "flat_print",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "text",
+        "grain"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "expression",
+        "outfit"
+      ]
+    },
+    "ratio": "2:3",
+    "aspect": "2:3",
+    "source": "精装 · #14",
+    "coverTitle": "樱桃摩卡",
+    "facialOverride": {
+      "zh": "纯黑流畅细线描绘五官，面颊以平滑专色塑形。",
+      "en": "Smooth fine black facial lines and clean solid spot colors across the cheeks."
+    },
+    "raw": "现代日系特饮拟人潮流海报矢量感扁平插画风格，采用极度洁净平滑的现代数码平面设计与锋利平涂赛璐璐技法，满版出血纯色底板铺排顶天立地、边缘自然裁切的巨幅粗体几何英文主题大字，约五头身紧凑可爱的潮酷街头冬装人物居于前景并与巨字前后穿插，饱满顺滑、外粗内细的纯黑锐利矢量墨线轮廓，绝对洁净平滑的高辨识度专色平涂色块与干脆硬边单层阴影，规整印刷圆点网纹局部点缀背景底色，人物捧着对应主题热饮并背负立体主题造型斜挎包，四周漂浮白边粗线卡通原料贴纸、卷曲蒸汽云团与飞溅流体弧线。\n\n纯黑流畅细线描绘五官，面颊以平滑专色塑形。\n\nModern Japanese beverage-gijinka streetwear graphic poster anime illustration with ultra-clean digital flat cel rendering, full-bleed solid spot-color backdrop filled edge-to-edge with colossal bold geometric block English typography overlapping behind a dynamic compact five-head-tall chibi-streetwear character in the foreground, smooth punchy varied-weight pure black vector ink outlines, crisp clean flat limited spot-color fills with sharp single-layer hard shadows, neat Ben-Day halftone dots accenting patches of the flat backdrop, character holding the matching themed hot drink with a sculpted novelty crossbody bag, surrounded by white-bordered comic ingredient stickers, curling steam clouds, and graphic splash flourishes.\n\nSmooth fine black facial lines and clean solid spot colors across the cheeks.\n\nNegative: aged paper, grain, outer frame, halftone on skin or clothes"
+  }
+]

@@ -33,6 +33,19 @@ export function compileAll(frozen = {}) {
     ];
     if (!outputs[4].includes(" --v 9 --raw")) throw Error("Expected MJ V9 for "+style.id);
     for (const result of outputs.slice(2,4)) checkNano(result,style.id);
+    if (details?.mjVersion === 9) {
+      const zh = outputs[0].positive;
+      const sections = ["画风与视觉语言","主体与穿搭","场景、动作与镜头","光影与色温控制","画风红线"];
+      if (!zh.startsWith("本次独立创作") ||
+          zh.match(/^【.+】$/gm)?.join("") !== sections.map(x => "【"+x+"】").join(""))
+        throw Error("ChatGPT structure: "+style.id);
+      if (outputs.slice(2,4).some(result => nanoExcluded(result.positive)))
+        throw Error("Nano exclusion: "+style.id);
+      for (const mode of ["transfer","meta"]) {
+        const mj = compileMJ(arbitrateAndBuildIR(resolveContext({...s,mode})));
+        if (!mj.includes(" --v 9")) throw Error("MJ V9 "+mode+": "+style.id);
+      }
+    }
     // Preserve the pre-screening snapshots as well as checking the public compiler below.
     if (frozen[style.id]) {
       const original = [outputs[0],outputs[1],composeNanoBanana(ir,"zh"),composeNanoBanana(ir,"en"),outputs[4]];

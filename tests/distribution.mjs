@@ -12,6 +12,7 @@ import { at, json, read } from "../scripts/project.mjs";
 import { checkCards } from "./cards.mjs";
 import { compileAll } from "./compile.mjs";
 import { checkLegacyAvatars } from "./avatars.mjs";
+import { checkKits } from "./new-kits.mjs";
 import { checkLiteAssets } from "./lite-assets.mjs";
 
 const manifest = json("dist/extension/manifest.json");
@@ -21,7 +22,7 @@ const bytes = name => fs.readFileSync(at("dist/" + name));
 const baseline = {
   ...json("tests/v421.json"), ...json("tests/director-additions.json"), ...json("tests/nano-positive.json"),
 };
-assert.equal(Object.keys(baseline).length,163);
+assert.equal(Object.keys(baseline).length,176);
 const names = ["Atelier_Full.html", "Atelier_Lite.html", "Atelier_Covers_Pack.zip",
   "Dimension-Atelier-i18n-web.zip", "Dimension-Atelier-Extension.zip"];
 assert.equal(read("dist/SHA256SUMS.txt"), names.map(name =>
@@ -82,7 +83,7 @@ async function decodeAll(page, prefix) {
   assert.deepEqual(loaded.sort(),Object.keys(covers).sort());
   await page.waitForFunction(() => {
     const images = [...document.querySelectorAll("#styles img.ready")];
-    return images.length === 67 && images.every(img => img.complete && img.naturalWidth > 0 &&
+    return images.length === 80 && images.every(img => img.complete && img.naturalWidth > 0 &&
       img.getClientRects().length && getComputedStyle(img).opacity === "1");
   });
 }
@@ -105,6 +106,7 @@ async function checkOffline(tmp) {
       const web = await browser.newPage({acceptDownloads:true});
       await web.goto("http://127.0.0.1:"+server.address().port+"/index.html");
       await web.evaluate(() => window.atelierReady);
+      await checkKits(web);
       await checkLegacyAvatars(web);
       await web.close();
     } finally { server.close(); }
@@ -113,6 +115,7 @@ async function checkOffline(tmp) {
     await full.goto(pathToFileURL(at("dist/" + names[0])).href);
     await full.evaluate(() => window.atelierReady);
     await decodeAll(full,"data:image/webp;base64,");
+    await checkKits(full);
     await checkLegacyAvatars(full);
     fullOK();
     await full.close();
@@ -125,13 +128,13 @@ async function checkOffline(tmp) {
     await page.evaluate(() => window.atelierReady);
     const hashes = await page.evaluate(compileAll, {});
     assert.deepEqual(Object.keys(baseline).filter(id => hashes[id] !== baseline[id]), []);
-    assert.equal(Object.keys(hashes).length,163);
+    assert.equal(Object.keys(hashes).length,176);
     assert.equal(await page.evaluate(() => Object.values(paths).some(v => v.startsWith("data:"))),false);
     await checkLiteAssets(page);
     const zip = await JSZip.loadAsync(bytes(names[2]),{checkCRC32:true});
     const folder = path.join(tmp,"covers");
     fs.mkdirSync(folder);
-    assert.equal(Object.keys(zip.files).length,68);
+    assert.equal(Object.keys(zip.files).length,81);
     assert.match(await zip.file("README.txt").async("string"), /Atelier_Lite\.html/);
     for (const file of Object.values(covers)) {
       const data = await zip.file(file.slice("assets/".length)).async("nodebuffer");
@@ -147,10 +150,10 @@ async function checkOffline(tmp) {
       await page.click('[data-tab="settings"]');
       await page.setInputFiles("#coverFolder",folder);
       await page.click('[data-tab="studio"]');
-      await page.waitForFunction(() => document.querySelectorAll('#styles img[src^="blob:"]').length === 67);
+      await page.waitForFunction(() => document.querySelectorAll('#styles img[src^="blob:"]').length === 80);
       await decodeAll(page,"blob:");
     }
-    assert.equal(await page.evaluate(() => new Set(revoked).size),67);
+    assert.equal(await page.evaluate(() => new Set(revoked).size),80);
     liteOK();
     await page.close();
     const auto = await liteContext.newPage();
@@ -159,9 +162,10 @@ async function checkOffline(tmp) {
     await auto.evaluate(() => window.atelierReady);
     assert.equal(await auto.evaluate(() => s.extra), "legacy assets fixture");
     await decodeAll(auto,"./covers/");
+    await checkKits(auto);
     await checkLegacyAvatars(auto);
     autoOK();
-    console.log("Full file:// × 67 · Lite file:// × 163 snapshots · no covers / folder × 2 / automatic × 67 ✓");
+    console.log("Full file:// × 80 · Lite file:// × 176 snapshots · no covers / folder × 2 / automatic × 80 ✓");
   } finally { await browser.close(); }
 }
 
@@ -231,6 +235,7 @@ async function checkExtension() {
     });
     await page.click("#copy");
     assert(await page.evaluate(() => window.fallback));
+    await checkKits(page);
     await checkLegacyAvatars(page);
     clean();
     console.log("MV3 service worker · 5 locales × 360/380/420 × 800 · 2 columns · 3 platforms · clipboard/fallback · zero errors ✓");

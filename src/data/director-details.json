@@ -64,5 +64,140 @@
     "description": "湿润水彩一直铺到纸边，蔷薇和透光蕾丝自然围拢人物。",
     "tags": "古典童话 · 水彩 · 欧根纱",
     "mj": "intricate full-bleed antique European fairytale book illustration, roses and floating motes curling to the paper edges, hairline sepia penwork, wet transparent watercolor and luminous oil glazes, liquid silk hair with curling pearl-lit wisps, sheer organza and antique openwork lace, nacreous layered silk folds, porcelain doll face, peach under-eye blush, feathered tea-brown lashes, watery glass-bead eyes, parted lips"
+  },
+  "mist_blue_ink_wash": {
+    "subtitle": "雾蓝 · 薄釉水彩",
+    "description": "雾蓝与樱粉在纸上洇开，几滴淡墨悬在留白里。",
+    "tags": "雾蓝 · 薄釉水彩",
+    "mj": "high-key eastern pastel ink-wash watercolor illustration, generous white watercolor paper space, delicate tinted blue-gray lineart, translucent mist blue lavender-gray blush pink washes, blooming soft edges, airy luminous glow",
+    "avoid": {
+      "z": "粗黑轮廓和厚实底色，角色代表色以半透明薄釉叠染，留白中点缀清透墨点",
+      "e": "heavy outlines and opaque fills. Glaze signature hues lightly and float ink droplets over the paper"
+    },
+    "mjVersion": 9
+  },
+  "vintage_crimson_doll_impasto": {
+    "subtitle": "酒红 · 扁刷油彩",
+    "description": "酒红漩涡衬着香槟色蕾丝，银白笔触点亮人偶的卷睫。",
+    "tags": "酒红 · 扁刷油彩",
+    "mj": "japanese indie artist vintage crimson champagne porcelain-doll impasto illustration, fine sketchy sepia linework with visible flat-brush oil paint texture, swirling dark burgundy backdrop, antique champagne ivory lace ruffles and burgundy polka-dot satin ribbons, wispy curled hand-drawn lashes, intimate tilted close-up",
+    "avoid": {
+      "z": "电视动画平涂与写实成熟脸，微张小嘴，头颈至锁骨大幅侧倾",
+      "e": "flat TV cel fills and realistic mature features. Part the lips slightly and tilt the head and neck steeply"
+    },
+    "mjVersion": 9
+  },
+  "starlight_flat_gouache": {
+    "subtitle": "刮刀 · 粉笔星芒",
+    "description": "冰蓝光切开暖褐色面，粉笔星芒掠过玻璃球。",
+    "tags": "刮刀 · 粉笔星芒",
+    "mj": "stylized opaque gouache palette-knife anime close-up, bold flat-brush strokes and crisp angular geometric shadow blocks, icy blue rim light vs warm umber shadows, chalky amber-gold and periwinkle hand-drawn star bursts, glass-orb nebula bokeh backdrop, subtle cyan-orange chromatic aberration",
+    "avoid": {
+      "z": "均匀勾边，线条仅勾五官转折，以硬边色面切出发束与衣褶",
+      "e": "uniform outlines. Reserve lines for facial accents and facet hair and folds with hard planes"
+    },
+    "mjVersion": 9
+  },
+  "anime_genga_sheet": {
+    "subtitle": "定位孔 · 彩铅分区",
+    "description": "石墨线勾出轮廓，三色彩铅在定位孔下标出阴影。",
+    "tags": "定位孔 · 彩铅分区",
+    "mj": "scanned japanese tv anime key-animation genga sheet on crisp white production paper, top peg-bar holes, thin camera frame border, handwritten red A1 END tags, registration crosshairs, sharp graphite pencil lineart with fine red blue green single-line shadow trace lines, sparse pink blush hatching, expansive clean white paper",
+    "avoid": {
+      "z": "全彩铺色和彩铅完稿，圆孔和长圆孔完整入画，分区线内保留纸白",
+      "e": "full-color fills and finished pencil painting. Show round and oblong peg holes and white interiors"
+    },
+    "mjVersion": 9
+  },
+  "overcast_alley_photo_cel": {
+    "subtitle": "阴天胶片 · 哑光平涂",
+    "description": "旧巷的胶片颗粒衬出人物平整的冷灰色块。",
+    "tags": "阴天胶片 · 哑光平涂",
+    "mj": "mixed-media photo-composite illustration, grainy overcast 35mm film photo of weathered japanese back alley with pipes corrugated roofs and laundry, foreground flat matte 2D cel-shaded anime character in tight upper-body high-angle shot, varied-weight black ink outlines, two-tone muted slate shadows, stark sticker-on-photo contrast",
+    "avoid": {
+      "z": "两层材质融合成半写实效果，保留实拍底片与哑光人物的分界",
+      "e": "semi-realistic blending. Keep a sharp boundary between film and matte cel"
+    },
+    "mjVersion": 9
+  },
+  "overexposed_prism_iris": {
+    "subtitle": "白昼微距 · 棱镜虹膜",
+    "description": "日光掠白发梢，虹膜里折出一圈彩虹。",
+    "tags": "白昼微距 · 棱镜虹膜",
+    "mj": "high-key overexposed sunlit anime macro close-up portrait on pure white background, upward angle, blinding diagonal daylight beam and dappled bokeh spots washing hair highlights into radiant white, ultra-fine crisp lineart, jeweled kaleidoscope rainbow prism eyes, long feathery white-tipped eyelashes, translucent porcelain skin",
+    "avoid": {
+      "z": "全头漂白，背光发束保留鲜明宝石色",
+      "e": "bleaching the entire head. Keep shaded locks in vivid jewel tones"
+    },
+    "mjVersion": 9
+  },
+  "pastel_blue_comic_doodle": {
+    "subtitle": "浅蓝 · 漫画符号",
+    "description": "浅蓝底上，细小汗滴和星点跟着表情跳动。",
+    "tags": "浅蓝 · 漫画符号",
+    "mj": "crisp japanese light-manga cel anime bust portrait on solid pastel sky-blue background, expressive sharp black ink lineart, airy flat colors with pale lilac-gray shadows, parallel pink diagonal blush hatching, playful hand-drawn manga mood doodles and sparkles",
+    "avoid": {
+      "z": "繁杂景物，情绪符号只落在浅蓝空白处",
+      "e": "busy scenery. Place doodles in the blue space"
+    },
+    "mjVersion": 9
+  },
+  "warm_sepia_moe_card": {
+    "subtitle": "暖棕线稿 · 圆角卡片",
+    "description": "人物探出奶黄薄荷圆角卡，身后落下一层淡紫剪影。",
+    "tags": "暖棕线稿 · 圆角卡片",
+    "mj": "warm slice-of-life moe anime card illustration inside a rounded pale cream-to-mint pastel frame on white border, soft lavender flat drop shadow behind character, thin warm sepia-brown lineart, clean low-contrast cel shading, vertical pink cheek blush lines, affectionate high-angle view",
+    "avoid": {
+      "z": "生硬黑线，人物微探出卡片上沿，白边完整",
+      "e": "harsh black lines. Let the figure peek above the card within a white margin"
+    },
+    "mjVersion": 9
+  },
+  "liquid_chrome_dusk_photo": {
+    "subtitle": "暮色街拍 · 镜面流体",
+    "description": "镀铬流带绕过墨线人物，映出湿路上的暮色灯火。",
+    "tags": "暮色街拍 · 镜面流体",
+    "mj": "high-impact three-layer mixed-media anime illustration, tilted low-angle wide shot, realistic blue-hour urban dusk street photo with canopy lights and wet asphalt reflections, sharp high-contrast 2D black-ink glossy anime character, splashing mirror-polished liquid mercury chrome ribbons reflecting city lights and iridescence",
+    "avoid": {
+      "z": "灰色哑光金属，铬带须反射街灯并与二维人物分层",
+      "e": "dull gray metal. Mirror city lights in chrome ribbons separate from the figure"
+    },
+    "mjVersion": 9
+  },
+  "overexposed_mist_concept": {
+    "subtitle": "雾光 · 广角俯拍",
+    "description": "高空俯瞰薄雾里的城市，逆光在哑光色面边缘泛红。",
+    "tags": "雾光 · 广角俯拍",
+    "mj": "indie anime feature film concept art illustration, ultra-minimal muted sepia line accents, matte painterly faceted brushwork, luminous overexposed backlit sunlight through hazy pale sky mist, low-saturation slate-blue and misty violet matte hard shadows with subtle warm orange-red halation, sweeping wide-angle aerial perspective",
+    "avoid": {
+      "z": "均匀粗黑描边、深宝蓝卡通天空与塑料高光",
+      "e": "uniform black outlines, royal blue cartoon skies and synthetic gloss"
+    },
+    "mjVersion": 9
+  },
+  "whisper_wash_ink_drip": {
+    "subtitle": "钢笔淡彩 · 水痕",
+    "description": "花瓣飘过毛边纸，淡彩沿着钢笔细线垂成水滴。",
+    "tags": "钢笔淡彩 · 水痕",
+    "mj": "poetic japanese indie hand-drawn ink and pastel watercolor drip illustration, delicate fine charcoal-olive pen lineart, generous white paper space, whisper-light low-saturation washes of cream apricot pale sky blue and blush pink, rough deckled watercolor borders, translucent downward watercolor drip streaks",
+    "avoid": {
+      "z": "硬直数码裁边，让滴痕从景物和衣摆下缘自然垂落",
+      "e": "digital borders. Let streaks drip from the scenery and hem"
+    },
+    "mjVersion": 9
+  },
+  "four_season_prism_split": {
+    "subtitle": "四季花影 · 水滴折光",
+    "description": "三条白线划开四季，花色和水珠的折光掠过同一张脸。",
+    "tags": "四季花影 · 水滴折光",
+    "mj": "high-transparency four-season vertical split floral anime close-up, three hairline white dividers for winter ice-blue camellia, spring pink sakura, summer golden sunflower, autumn crimson spider lily, seasonal light filters infusing hair and eyes of one centered tilted subject, whisper-fine translucent lineart, foreground water droplets and rainbow prism flares",
+    "mjVersion": 9
+  },
+  "beverage_gijinka_poster": {
+    "subtitle": "饮品配色 · 巨幅英字",
+    "description": "巨幅饮品字样衬托冬装造型，可保留角色本色或让发瞳一起换色。",
+    "tags": "饮品配色 · 巨幅英字",
+    "mj": "modern japanese beverage gijinka streetwear graphic poster anime illustration, full-bleed solid spot-color backdrop with giant bold geometric English typography behind character, compact five-head-tall chibi streetwear winter outfit with chunky boots and novelty crossbody bag holding themed hot drink, smooth bold black vector ink outlines, crisp flat cel shading, subtle halftone dots on background, floating white-bordered ingredient stickers and comic steam clouds",
+    "mjVersion": 9
   }
 }

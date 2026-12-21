@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 163 套，封面与例图均已覆盖 52 套，待补 111 套。
-已有封面 67 套，缺封面 96 套。已有例图 52 套，缺例图 111 套。
+共 176 套，封面与例图均已覆盖 52 套，待补 124 套。
+已有封面 80 套，缺封面 96 套。已有例图 52 套，缺例图 124 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -118,3 +118,16 @@
 | overcastSoftMistLightNovel | 阴天柔雾·静谧轻小说 | 电影感与光学幻想 | 自由导演区 | 例图 |
 | darkroomColdGlowImpastoDream | 暗室冷光·色块厚涂梦核 | 电影感与光学幻想 | 自由导演区 | 例图 |
 | antiqueFairytaleSepiaWatercolor | 古董童话·茶墨水彩薄纱 | 绘本与手作 | 自由导演区 | 例图 |
+| mist_blue_ink_wash | 雾蓝淡彩水墨风 | 绘本与手作 | 自由导演区 | 例图 |
+| vintage_crimson_doll_impasto | 复古酒红人偶油彩 | 精致肖像 | 自由导演区 | 例图 |
+| starlight_flat_gouache | 星芒色块厚涂 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| anime_genga_sheet | 动画修正原画稿 | 动画与漫画 | 自由导演区 | 例图 |
+| overcast_alley_photo_cel | 实拍冷灰巷弄拼贴 | 现实融合 | 自由导演区 | 例图 |
+| overexposed_prism_iris | 白昼过曝棱镜晶瞳 | 精致肖像 | 自由导演区 | 例图 |
+| pastel_blue_comic_doodle | 轻蓝纯底漫符插画 | 动画与漫画 | 自由导演区 | 例图 |
+| warm_sepia_moe_card | 暖棕柔框日常萌绘 | 萌系绘本与Q版插画 | 自由导演区 | 例图 |
+| liquid_chrome_dusk_photo | 液态水银实拍炫酷拼贴 | 现实融合 | 自由导演区 | 例图 |
+| overexposed_mist_concept | 过曝雾光广角概念绘 | 电影绘景与复古叙事 | 自由导演区 | 例图 |
+| whisper_wash_ink_drip | 淡彩垂滴线稿水彩 | 绘本与手作 | 自由导演区 | 例图 |
+| four_season_prism_split | 四季分屏水滴棱镜 | 虹彩光学与幻想珠宝 | 精装版式区 | 例图 |
+| beverage_gijinka_poster | 特饮拟人潮流海报 | 潮流平面 | 精装版式区 | 例图 |
