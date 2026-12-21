@@ -10,10 +10,12 @@
 | --- | --- | --- |
 | 在线版 | [打开次元工坊](https://dimension-atelier.pages.dev) | 即开即用。自托管可下载 `Dimension-Atelier-i18n-web.zip`，解压到静态网站或本地 HTTP 服务器。 |
 | Chrome / Edge 侧边栏插件 | `Dimension-Atelier-Extension.zip` | 与对话页面并排使用，图片和语言包均在本地，不读取网页内容。 |
-| 轻量单文件 + 独立图包 | `Atelier_Lite.html`，可选 `Atelier_Covers_Pack.zip` | 双击离线打开，保留全部画风和五语界面。内嵌 8 张 96×96 角色头像，不含三视图、画风封面或例图。无图包时，全部内置画风只显示名称卡，旧存档中的图片仍保留在备份内。 |
+| 轻量单文件 + 独立图包 | `Atelier_Lite.html`，可选 `Atelier_Covers_Pack.zip` | 双击离线打开，保留全部画风和五语界面。内嵌 9 张 96×96 角色头像，不含三视图、画风封面或例图。无图包时，全部内置画风只显示名称卡，旧存档中的图片仍保留在备份内。 |
 | 全图典藏单文件 | `Atelier_Full.html` | 双击即可离线使用全部封面、例图和角色三视图。原 `Atelier_Public.html` 从本版起更名。 |
 
 在 [v4.6.0 发布页](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0) 下载所需文件及 `SHA256SUMS.txt`。不同版本、文件路径和浏览器可能各自保存数据，切换前请先导出 JSON 备份。
+
+**头像提示词**　单人和双人头像均可切换中文或英文，初始跟随界面语言，手动选择后会记住偏好。角色工坊支持在档案中保存英文描述。留空时，英文提示词会沿用中文描述并显示提醒。
 
 **Lite 图包使用方法**　将图包解压到 HTML 同目录，确认图片路径为 `./covers/*.webp`，刷新即可。也可在「备份 / 帮助」手动选择解压后的 covers 文件夹，仅本次打开有效。图包补齐 80 张封面，其余 96 套保留五语名称卡。在筛选栏勾选「隐藏预览图，仅看画风名称卡」后，浏览器会记住选择。
 
@@ -84,9 +86,9 @@ npm run verify:release
 | :--- | :--- | :--- |
 | 程序源代码与构建脚本 | **[GNU AGPL-3.0](./LICENSE)** | 开源可用，修改及部署网络服务须按 AGPL-3.0 开源 |
 | 画风档案、提示词模板与选项池 | **[CC BY-NC-SA 4.0](./LICENSE-DATA.md)** | 署名、非商业性使用、相同方式共享 |
-| 内置 8 位原创示范角色（OC）及官方示范图 | **All Rights Reserved** | 保留所有权利，详见 [`OC_RIGHTS.md`](./OC_RIGHTS.md)，仅限工坊内预览测试与非商业署名试玩 |
+| 内置 9 位原创示范角色（OC）及官方示范图 | **All Rights Reserved** | 保留所有权利，详见 [`OC_RIGHTS.md`](./OC_RIGHTS.md)，仅限工坊内预览测试与非商业署名试玩 |
 
-> 内置示范角色名单：米朵（Mido）、艾露米（Elumi）、莉赛特（Lisette）、可兰（Koran）、芙洛缇（Flotte）、菲娜（Fina）、蕾奥娜（Leona）、梨落（Lilo）。
+> 内置示范角色名单：米朵（Mido）、艾露米（Elumi）、莉赛特（Lisette）、可兰（Koran）、芙洛缇（Flotte）、菲娜（Fina）、蕾奥娜（Leona）、梨落（Lilo）、馥芮白（Flat White）。
 
 ---
 

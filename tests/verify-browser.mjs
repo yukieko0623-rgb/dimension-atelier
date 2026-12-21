@@ -77,6 +77,16 @@ if(!builtWeb){
 const dailyPools={scene:[324,7],camera:[128,4],light:[177,4],pose:[78,1],composition:[157,5]};
 if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.json"))){
   let source=read(file).replaceAll("\r\n","\n");
+  if(file==="src/data/roles.official.json"){
+    // Keep the original eight records under their frozen checksum.
+    const roles=JSON.parse(source);
+    assert.equal(roles.filter(r=>r.id==="flatwhite").length,1);
+    for(const r of roles.filter(r=>r.id!=="customrole")){
+      assert(r.descriptionEn?.trim() && !/\p{Script=Han}/u.test(r.descriptionEn),r.id);
+      delete r.descriptionEn;
+    }
+    source=JSON.stringify(roles.filter(r=>r.id!=="flatwhite"),null,2)+"\n";
+  }
   if(file==="src/data/pools.json"){
     // Retain the original checksum for every pre-existing row and index.
     const pools=JSON.parse(source);

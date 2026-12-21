@@ -11,7 +11,7 @@ import { chromium } from "playwright";
 import { at, json, read } from "../scripts/project.mjs";
 import { checkCards } from "./cards.mjs";
 import { compileAll } from "./compile.mjs";
-import { checkLegacyAvatars } from "./avatars.mjs";
+import { checkLegacyAvatars, checkStudios } from "./avatars.mjs";
 import { checkKits } from "./new-kits.mjs";
 import { checkLiteAssets } from "./lite-assets.mjs";
 
@@ -107,6 +107,7 @@ async function checkOffline(tmp) {
       await web.goto("http://127.0.0.1:"+server.address().port+"/index.html");
       await web.evaluate(() => window.atelierReady);
       await checkKits(web);
+      await checkStudios(web);
       await checkLegacyAvatars(web);
       await web.close();
     } finally { server.close(); }
@@ -236,6 +237,7 @@ async function checkExtension() {
     await page.click("#copy");
     assert(await page.evaluate(() => window.fallback));
     await checkKits(page);
+    await checkStudios(page);
     await checkLegacyAvatars(page);
     clean();
     console.log("MV3 service worker · 5 locales × 360/380/420 × 800 · 2 columns · 3 platforms · clipboard/fallback · zero errors ✓");

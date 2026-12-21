@@ -1589,3 +1589,36 @@ dialog :is(label,button,summary) { white-space:normal; overflow-wrap:anywhere; }
   .da-extension .fields { grid-template-columns:minmax(0,1fr); }
   .da-extension #studio .output #prompt { min-height:26vh; }
 }
+
+.file-picker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0;
+  position: relative;
+}
+.file-picker input[type="file"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  clip-path: inset(50%);
+}
+.file-button {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--accent);
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.file-picker:hover .file-button,
+.file-picker:focus-within .file-button { border-color: var(--accent); }
+.file-picker:focus-within .file-button { outline: 2px solid var(--accent); }
+.file-picker .muted { overflow-wrap: anywhere; min-width: 0; }
+#avatar30 .prompt-language { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+#avatar30 .prompt-language button { flex: 1; }
+#characters30 .description-label { display: block; margin-top: 10px; }

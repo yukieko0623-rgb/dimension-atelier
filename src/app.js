@@ -218,6 +218,7 @@ const shortLooks4 = [
     "梅紫盘扣短袖与炭灰炼金围裙，腰侧挂紫色药剂瓶",
     "Short-sleeve plum frog-button top and charcoal alchemy apron with purple vials",
   ],
+  ["浅蓝白菱格扑克爱丽丝洋装与条纹蝴蝶结", "Blue and white argyle Alice dress with striped bows"],
 ];
 const concise4 = [
   [
@@ -251,6 +252,10 @@ const concise4 = [
   [
     "梅子紫双丸子头、流苏紫晶花饰、额前黄铜护目镜、紫水晶瞳",
     "Plum double buns, crystal flowers and tassels, brass forehead goggles and amethyst eyes",
+  ],
+  [
+    "银白冰蓝卷发、灰蓝瞳、白猫耳与冰蓝尾尖、右侧小礼帽",
+    "Silver and ice-blue waves, gray-blue eyes, white cat ears, blue-tipped tail and right-side top hat",
   ],
 ];
 const sheetKeys4 = new Map();
@@ -337,7 +342,7 @@ function loadValue4(k, v) {
 function migrateRoster4(p) {
   if (!["gpt", "nanobanana", "mj"].includes(p.targetPlatform)) p.targetPlatform = "gpt";
   p.useSignatureProp ??= false;
-  if (p.rosterVersion === 4) return;
+  if (p.rosterVersion >= 4) return;
   const reality = p.styles.find((x) => x.id === "reality");
   if (reality) for (const k of ["z", "e"]) if (reality[k] === oldReality4[k]) reality[k] = reality4[k];
   for (const base of roles0) {
@@ -386,11 +391,22 @@ function migrateIR(p) {
   p.hasCharRef ??= true;
   p.hairHandSafe ??= true;
   migrateRoster4(p);
-
+  // Version 4 saves predate Flat White. Keep existing records and their order intact.
+  if (p.rosterVersion < 5) {
+    if (!p.roles.some(r => r.id === "flatwhite")) {
+      const index = p.roles.findIndex(r => r.id === "customrole");
+      p.roles.splice(index < 0 ? p.roles.length : index, 0, clone(ROLES_V4.find(r => r.id === "flatwhite")));
+    }
+    p.rosterVersion = 5;
+  }
   for (const r of p.roles) {
     const file = "assets/roles/" + r.id + ".webp";
     const token = "atelier:sheet:" + r.id;
     if (builtInPortrait4(r)) {
+      const base = ROLES_V4.find(x => x.id === r.id);
+      // Only backfill an untouched appearance. An explicitly empty translation is intentional.
+      if (typeof r.descriptionEn !== "string" && r.z === base.z && r.e === base.e)
+        r.descriptionEn = base.descriptionEn;
       // Restore missing or obsolete sheet links across editions. Leave uploads intact.
       const sheet = paths[file] || "";
       if (r.img === file || r.img === token) r.img = sheet;
@@ -400,6 +416,7 @@ function migrateIR(p) {
         r.references30.sheet = sheet;
       }
     }
+    if (typeof r.descriptionEn !== "string") delete r.descriptionEn;
     Object.assign(r, normalizeRole(r));
   }
   for (const st of p.styles) {
@@ -555,7 +572,7 @@ const featuredStyleId = "rqRealityFusionStreetSnap";
 function fresh() {
   return {
     ...workbenchOptions(),
-    rosterVersion: 4,
+    rosterVersion: 5,
     targetPlatform: "gpt",
     useSignatureProp: false,
     hairHandSafe: true,
@@ -1779,6 +1796,22 @@ function renderLibrary() {
     }
   }
 }
+function filePicker(input) {
+  const label = el("label", null, "file-picker");
+  const status = el("span", "未选择文件", "muted");
+  status.setAttribute("aria-live", "polite");
+  input.addEventListener("change", () => {
+    const name = input.files[0]?.name;
+    status.toggleAttribute("data-original", !!name);
+    status.textContent = name || "未选择文件";
+  });
+  label.append(input, el("span", "选择文件", "file-button"), status);
+  return label;
+}
+function clearFile(input) {
+  input.value = "";
+  input.dispatchEvent(new Event("change"));
+}
 function edit(type, id) {
   let arr = type === "role" ? s.roles : s.styles,
     r = arr.find((x) => x.id === id),
@@ -1793,6 +1826,7 @@ function edit(type, id) {
     ["en", "英文名称", false],
     ["z", "中文完整描述", true],
     ["e", "英文完整描述", true],
+    ...(type === "role" ? [["descriptionEn", "英文描述", true]] : []),
     ...(type === "style"
       ? DW223.modules[draft.id]
         ? [
@@ -1845,12 +1879,12 @@ function edit(type, id) {
   imagebox.append(
     el("label", "上传或替换参考图（本地压缩存储）", "label"),
     preview,
-    fi,
+    filePicker(fi),
     btn("移除参考图", () => {
       draft.img = "";
       if (type === "role") delete draft.customPortrait;
       preview.hidden = true;
-      fi.value = "";
+      clearFile(fi);
     }),
   );
   root.append(imagebox);
@@ -1864,7 +1898,7 @@ function edit(type, id) {
         if (!draft.name || !draft.z) return AtelierI18n.alert("请填写名称及中文描述。");
         draft.en = draft.en || draft.name;
         draft.e = draft.e || draft.z;
-        if (type === "role") Object.assign(draft, normalizeRole(draft));
+        if (type === "role") Object.assign(draft, normalizeRole(draft), { description: draft.z });
         else draft.meta = getStyleMeta(draft);
         if (r) arr[arr.indexOf(r)] = draft;
         else arr.push(draft);

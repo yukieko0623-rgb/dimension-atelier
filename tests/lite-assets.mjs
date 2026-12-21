@@ -30,12 +30,12 @@ export async function checkLiteAssets(page) {
   assert.deepEqual(await page.evaluate(() => {
     const { avatars, ...payload } = ATELIER;
     return [Object.keys(avatars), new Set(Object.values(avatars)).size, /data:image\//i.test(JSON.stringify(payload))];
-  }), [ids,8,false]);
+  }), [ids,ids.length,false]);
   for (const lang of ["en","ja","ko","zh-TW","zh-CN"]) {
     await page.evaluate(lang => setLang(lang),lang);
     await checkAvatars(page);
   }
-  // Reproduce the pre-patch mixed store: four inline portraits, four symbolic sheets,
+  // Reproduce the pre-patch mixed store: five inline portraits, four symbolic sheets,
   // and old image overrides in style and gallery records, without any user's data.
   const backup = await page.evaluate(retained => {
     const state = clone(s);
@@ -94,5 +94,5 @@ export async function checkLiteAssets(page) {
     tab("studio");
   },retained);
   await noStyleImages(page,"Lite after workshop, editor and gallery");
-  console.log("Lite ✓ 8 avatars × 5 locales · 176 text cards · clean / import / restore · zero broken images");
+  console.log("Lite ✓ 9 avatars × 5 locales · 176 text cards · clean / import / restore · zero broken images");
 }

@@ -37,7 +37,7 @@
       renderLibrary();
       refreshImport();
     }
-    if (t === "avatar30") avatarRender();
+    if (t === "avatar30") switchPair(pairState().active);
   };
   $3("quickNewRole").onclick = () => {
     tab("characters30");
@@ -53,9 +53,8 @@
     ["series", "系列", ["单张头像", "统一系列：保持构图光线背景，仅改变表情"]],
     ["ratio", "画幅", ["1:1", "4:5", "3:4"]],
   ];
-  function controlsFor() {
-    let a = av(),
-      r = s.roles.find((x) => x.id === a.role),
+  function controlsFor(role = av().role) {
+    let r = s.roles.find((x) => x.id === role),
       pool = (k) => (s.pools[k] || []).map((x) => x.z).filter(Boolean),
       unique = (x) => [...new Set(x)];
     let map = {
@@ -109,6 +108,39 @@
   function av() {
     return s.avatar30 || (s.avatar30 = { role: s.selected[0], style: s.style, values: {}, locks: {} });
   }
+  function renderPortrait() {
+    if (pairState().active) pairRender();
+    else avatarRender();
+  }
+  function languageControls(textarea) {
+    const toggle = el("div", null, "prompt-language");
+    toggle.dataset.original = "";
+    for (const [lang, label] of [["zh", "中文"], ["en", "English"]]) {
+      const button = btn(label, () => {
+        av().lang = lang;
+        renderPortrait();
+        flushPersist();
+      });
+      button.dataset.lang = lang;
+      toggle.append(button);
+    }
+    const hint = el("p", null, "muted");
+    hint.setAttribute("aria-live", "polite");
+    textarea.before(toggle, hint);
+    return (...cast) => {
+      const lang = av().lang || (getLang().startsWith("zh") ? "zh" : "en");
+      for (const button of toggle.children) {
+        const active = button.dataset.lang === lang;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      }
+      hint.hidden = lang !== "en" || cast.every(r => r.descriptionEn?.trim());
+      hint.textContent = hint.hidden ? "" : "部分角色暂用中文描述，可在角色工坊补充英文描述。";
+      textarea.lang = lang;
+      return lang === "en";
+    };
+  }
+  const singleLanguage = languageControls($3("avPrompt30"));
   function avatarRender() {
     const a = av(),
       root = $3("avFields30");
@@ -166,18 +198,19 @@
       );
     let r = s.roles.find((r) => r.id === a.role),
       st = s.styles.find((r) => r.id === a.style);
+    const en = singleLanguage(r);
+    $3("avStatus30").textContent = "";
     $3("avPrompt30").value = [
-      "【头像专用画风】",
-      pure303(st, "zh"),
-      hard303(st, "zh"),
-      "仅继承视觉语言，不继承原画风的全身构图、多人或海报版式。若共享姿势与头像裁切冲突，保留表情与可见上半身动作。",
-      "【角色身份】",
-      r.name + "：" + r.z,
-      "【头像构图】",
-      ...controlsFor().map(([k, l]) => l + "：" + a.values[k]),
-      "独立单图，单人，面部清晰，圆形裁切安全区内保留眼睛与标志性头饰；背景不抢焦点。明确换装仅覆盖衣物。无文字、水印；正确人体结构。",
-      "【负面约束】",
-      st.negativeZh || st.neg || "",
+      en ? "[Portrait style]" : "【头像专用画风】",
+      portraitStyle(st, en),
+      en ? "Apply the visual style to a single portrait. Adapt the pose to the crop, retaining the expression and visible upper-body gestures."
+         : "仅继承视觉语言。按头像裁切调整姿势，保留表情与可见上半身动作。",
+      en ? "[Character identity]" : "【角色身份】",
+      portraitIdentity(r, en),
+      en ? "[Portrait composition]" : "【头像构图】",
+      ...controlsFor().map(([k, l]) => portraitField(k, l, a.values[k], r, s.pools, en)),
+      en ? "One image of one character. Keep the face clear, eyes and signature headwear inside the circular safe area. Subtle background, natural anatomy, pure illustration. Outfit changes affect clothing only."
+         : "独立单图，单人，面部清晰，圆形裁切安全区内保留眼睛与标志性头饰。背景简洁，人体结构自然，纯图像叙事。明确换装仅覆盖衣物。",
     ].join("\n");
     persist();
   }
@@ -201,7 +234,11 @@
     else AtelierI18n.alert("该角色尚无参考图");
   };
   const imp = el("div", null, "panel");
-  imp.innerHTML = `<h2>三视图导入与角色档案</h2><p class="muted">可上传一张合并三视图，或分别上传正面、侧面、背面。可直接填写描述保存，图片可选。离线不自动识图；可复制分析指令到 ChatGPT，上传原图后粘贴自然语言描述。JSON 仅用于档案迁移。</p><div class="fields spaced"><div><label>目标角色（新增或补充）</label><select id="charTarget30"></select></div><div><label>角色名称</label><input id="charName30"></div></div><div id="charImages30" class="fields spaced"></div><div class="actions spaced"><button id="charAnalyze30">复制 AI 分析指令</button><button id="charLoad30">载入现有档案</button></div><label>角色形象描述（直接输入或粘贴）</label><textarea id="charDesc301" rows="8" placeholder="发型、瞳色、经典服装、标志配件、气质等"></textarea><details><summary>高级编辑 / JSON 导入（可选）</summary><textarea id="charJSON30" rows="8" placeholder="粘贴角色档案 JSON"></textarea><button id="charImport301">读取 JSON 到编辑器</button></details><div class="actions spaced"><button class="primary" id="charSave30">保存角色 / 更新</button><button id="charExport30">导出角色档案</button></div><p id="charStatus30" class="status"></p>`;
+  imp.innerHTML = `<h2>三视图导入与角色档案</h2><p class="muted">可上传一张合并三视图，或分别上传正面、侧面、背面。可直接填写描述保存，图片可选。离线不自动识图；可复制分析指令到 ChatGPT，上传原图后粘贴自然语言描述。JSON 仅用于档案迁移。</p><div class="fields spaced"><div><label>目标角色（新增或补充）</label><select id="charTarget30"></select></div><div><label for="charName30">角色名称</label><input id="charName30"></div></div><div id="charImages30" class="fields spaced"></div><div class="actions spaced"><button id="charAnalyze30">复制 AI 分析指令</button><button id="charLoad30">载入现有档案</button></div><h3 class="spaced">角色形象描述（直接输入或粘贴）</h3>
+    <label class="description-label" for="charDesc301">中文描述</label>
+    <textarea id="charDesc301" rows="6" placeholder="发型、瞳色、经典服装、标志配件、气质等"></textarea>
+    <label class="description-label" for="charDescEn">英文描述</label>
+    <textarea id="charDescEn" rows="6" lang="en"></textarea><details><summary>高级编辑 / JSON 导入（可选）</summary><textarea id="charJSON30" rows="8" placeholder="粘贴角色档案 JSON"></textarea><button id="charImport301">读取 JSON 到编辑器</button></details><div class="actions spaced"><button class="primary" id="charSave30">保存角色 / 更新</button><button id="charExport30">导出角色档案</button></div><p id="charStatus30" class="status"></p>`;
   section.prepend(imp);
   let refs = {},
     pending = 0;
@@ -250,12 +287,12 @@
     };
     d.append(
       el("label", l),
-      f,
+      filePicker(f),
       im,
       btn("移除", () => {
         delete refs[k];
         im.hidden = true;
-        f.value = "";
+        clearFile(f);
       }),
       btn("下载", () => {
         if (refs[k]) savePhoto(refs[k], l);
@@ -277,10 +314,25 @@
     }
     sel.value = s.roles.some((r) => r.id === v) ? v : "";
   }
+  let imported = null;
+  const nameField = $3("charName30");
+  let defaultName = null;
+  function displayName(role) {
+    defaultName = tRoleName(role);
+    nameField.value = defaultName;
+  }
+  nameField.addEventListener("input", () => { defaultName = null; });
+  document.addEventListener("atelier:locale", () => {
+    if (nameField.value === defaultName)
+      displayName(s.roles.find(r => r.id === $3("charTarget30").value));
+    if (!avatar.classList.contains("hidden")) renderPortrait();
+  });
   function loadChar() {
+    imported = null;
     let r = s.roles.find((r) => r.id === $3("charTarget30").value);
     refs = { ...(r?.references30 || {}) };
-    $3("charName30").value = r?.name || "";
+    displayName(r);
+    $3("charDescEn").value = r?.descriptionEn || "";
     $3("charDesc301").value = r?.z || "";
     if (r && uploadedPortrait4(r) && !Object.keys(refs).length) refs.original = r.img;
     $3("charJSON30").value = r
@@ -289,6 +341,7 @@
             name: r.name,
             en: r.en,
             z: r.z,
+            descriptionEn: r.descriptionEn,
             e: r.e,
             identity: r.identity30 || {},
             wardrobe: r.wardrobe30 || [],
@@ -300,6 +353,7 @@
       : "";
     for (const [k] of views) {
       let im = $3("charImg30" + k);
+      clearFile(im.parentElement.querySelector("input"));
       im.alt = tRoleName(r);
       im.hidden = !isPictureSource(refs[k]);
       if (!im.hidden) im.src = refs[k];
@@ -310,25 +364,21 @@
   $3("charTarget30").onchange = loadChar;
   $3("charAnalyze30").onclick = async () => {
     $3("charStatus30").textContent = (await copyText(
-      "请分析我上传的角色参考图，只依据可见特征，输出一段可直接粘贴的中文角色形象描述。包括发型、瞳色、五官、体型、经典服装、标志配件及可见气质。区分固定身份与可替换服装，未知项不猜测，不绑定画风、姿势或背景。",
+      t("请仅依据上传的角色参考图中可见的特征，分别输出可直接粘贴的中文和英文外貌描述。包括发型、瞳色、五官、体型、经典服装、标志配件和气质。区分固定身份与可替换服装，省略未知项、画风、姿势和背景。"),
     ))
       ? "已复制，请同时上传参考图"
       : "复制失败";
   };
-  let imported = null;
-  const oldLoad = loadChar;
-  function resetLoad() {
-    imported = null;
-    oldLoad();
-  }
-  $3("charLoad30").onclick = resetLoad;
-  $3("charTarget30").onchange = resetLoad;
   $3("charImport301").onclick = () => {
     try {
       let d = JSON.parse($3("charJSON30").value);
-      if (typeof d.name !== "string" || typeof d.z !== "string") throw Error("需要 name 与 z");
+      d.z ??= d.description;
+      if (typeof d.name !== "string" || typeof d.z !== "string") throw Error(t("需要 name 与 z"));
       imported = d;
-      $3("charName30").value = d.name;
+      defaultName = null;
+      nameField.value = d.name;
+      $3("charDescEn").value = typeof d.descriptionEn === "string" ? d.descriptionEn :
+        typeof d.e === "string" && d.e !== d.z ? d.e : "";
       $3("charDesc301").value = d.z;
       for (const [k] of views) {
         let v = (d.references30 || {})[k] || (k === "original" ? d.img : "");
@@ -349,7 +399,8 @@
     try {
       let existing = s.roles.find((r) => r.id === $3("charTarget30").value),
         d = { ...(imported || {}), z: $3("charDesc301").value.trim() },
-        name = $3("charName30").value.trim();
+        descriptionEn = $3("charDescEn").value.trim(),
+        name = existing && nameField.value === defaultName ? existing.name : nameField.value.trim();
       if (existing && !imported) {
         d.en = existing.en;
         d.e = existing.z === d.z ? existing.e : d.z;
@@ -358,14 +409,16 @@
         d.accessories = existing.accessories30;
       }
       if (typeof name !== "string" || !name.trim() || typeof d.z !== "string" || !d.z.trim())
-        throw Error("需要名称与中文描述");
-      let r = s.roles.find((r) => r.id === $3("charTarget30").value);
-      if (r && !AtelierI18n.confirm("更新 " + r.name + " 的档案？")) return;
+        throw Error(t("需要名称与中文描述"));
+      let r = existing;
+      if (r && !window.confirm(t("更新 {name} 的档案？", { name: tRoleName(r) }))) return;
       let data = {
         name: name.trim(),
         en: (typeof d.en === "string" && d.en) || name,
         z: d.z,
-        e: (typeof d.e === "string" && d.e) || d.z,
+        description: d.z,
+        descriptionEn,
+        e: (typeof d.e === "string" && d.e !== d.z && d.e) || descriptionEn || d.z,
         identity30: d.identity || d.identity30 || {},
         wardrobe30: Array.isArray(d.wardrobe || d.wardrobe30) ? d.wardrobe || d.wardrobe30 : [],
         accessories30: Array.isArray(d.accessories || d.accessories30)
@@ -394,16 +447,16 @@
       renderLibrary();
       refreshImport();
       $3("charTarget30").value = r.id;
-      imported = null;
+      loadChar();
       flushPersist();
       $3("charStatus30").textContent = "已写入共享角色库；建议导出完整备份。";
     } catch (e) {
-      $3("charStatus30").textContent = "导入失败：" + e.message;
+      $3("charStatus30").textContent = t("导入失败：") + e.message;
     }
   };
   $3("charExport30").onclick = () => {
     let r = s.roles.find((r) => r.id === $3("charTarget30").value);
-    if (r) download(r.name + "-角色档案.json", JSON.stringify(r, null, 2), "application/json");
+    if (r) download(r.name + "-角色档案.json", JSON.stringify({ ...r, description: r.z }, null, 2), "application/json");
     else AtelierI18n.alert("请先保存角色");
   };
   nav.querySelector("[data-tab=library]").textContent = "画风管理";
@@ -420,6 +473,10 @@
   );
   avatar.prepend(modebar);
   avatar.append(pairPanel);
+  const pairLanguage = languageControls($3("pairPrompt302"));
+  const pairFile = $3("pairFile302");
+  const splitLabel = pairFile.nextElementSibling;
+  splitLabel.before(filePicker(pairFile));
   pairPanel.hidden = true;
   function pairState() {
     return s.pair302 || (s.pair302 = { v: {}, locks: {}, active: false });
@@ -430,24 +487,16 @@
     singleLayout.style.display = on ? "none" : "";
     pairPanel.hidden = !on;
     pairPanel.style.display = on ? "" : "none";
-    if (on) pairRender();
+    renderPortrait();
     persist();
   }
-  function pairOptions(role) {
-    let old = av().role;
-    try {
-      av().role = role;
-      return controlsFor();
-    } finally {
-      av().role = old;
-    }
-  }
+  const perCharacter = ["expression", "outfit", "pose", "angle", "accessory", "crop"];
   function pairRender() {
     let p = pairState(),
       v = p.v,
       root = $3("pairFields302");
     root.replaceChildren();
-    let fields = [];
+    let fields = [], shared = [];
     function field(k, l, opts, lock = true) {
       if (!opts.length) return;
       let d = el("div", null, "field"),
@@ -478,6 +527,8 @@
       d.append(bar);
       root.append(d);
       if (lock) fields.push([k, opts]);
+      if (["relation", "mode", "theme", "output", "bg", "light", "mood", "composition"].includes(k))
+        shared.push([k, l]);
     }
     let options = (x) => x.map((t) => [t, t]);
     let roles = s.roles.map((r) => [r.id, r.name]);
@@ -503,54 +554,25 @@
       options(["共享甜品", "共伞", "共享耳机", "日月呼应", "冷暖对照", "碰杯", "自由主题"]),
     );
     for (let side of ["a", "b"])
-      for (let [k, l, o] of pairOptions(v[side]))
-        if (["expression", "outfit", "pose", "angle", "accessory", "crop"].includes(k))
+      for (let [k, l, o] of controlsFor(v[side]))
+        if (perCharacter.includes(k))
           field(side + k, side.toUpperCase() + " · " + l, options(o));
-    for (let [k, l, o] of pairOptions(v.a))
+    for (let [k, l, o] of controlsFor(v.a))
       if (["bg", "light", "mood", "composition"].includes(k)) field(k, l, options(o));
     let a = s.roles.find((r) => r.id === v.a),
       b = s.roles.find((r) => r.id === v.b),
       st = s.styles.find((r) => r.id === v.style);
-    let describe = (r, side) =>
-      [
-        r?.name + "：" + r?.z,
-        ...pairOptions(v[side])
-          .filter(([k]) => ["expression", "outfit", "pose", "angle", "accessory", "crop"].includes(k))
-          .map(([k, l]) => l + "：" + v[side + k]),
+    const en = pairLanguage(a, b);
+    const describe = side => {
+      const role = side === "a" ? a : b;
+      return [
+        portraitIdentity(role, en),
+        ...controlsFor(role.id).filter(([k]) => perCharacter.includes(k))
+          .map(([k, l]) => portraitField(k, l, v[side + k], role, s.pools, en)),
       ].join("\n");
-    let common = [
-      "【共享画风】",
-      pure303(st, "zh"),
-      hard303(st, "zh"),
-      "仅继承视觉语言，不继承不相容的原版式。",
-      "【配对导演】",
-      v.relation + " / " + v.mode + " / " + v.theme,
-      "背景：" + v.bg + "；光线：" + v.light + "；氛围：" + v.mood + "；构图：" + v.composition,
-      "两个角色独立锁定身份与配件，明确换装仅替换衣物；互动道具与手部接触合理，面部与头饰处于各自圆形安全区。无文字、水印、额外人物。",
-      st?.negativeZh || st?.neg || "",
-    ].join("\n");
-    let output =
-      v.output === "两张独立 1:1"
-        ? [
-            common +
-              "\n【本次仅生成 A】\n" +
-              describe(a, "a") +
-              "\n1:1 单图，配对另一张的视线、色彩、比例和光线。",
-            common + "\n【本次仅生成 B】\n" + describe(b, "b") + "\n1:1 单图，与 A 图参考保持一致。",
-          ].join("\n\n—— 分别提交两段提示词 ——\n\n")
-        : common +
-          "\n【角色 A】\n" +
-          describe(a, "a") +
-          "\n【角色 B】\n" +
-          describe(b, "b") +
-          "\n" +
-          (v.output === "2:1 横向合图"
-            ? "2:1 横图，左 A 右 B，各占精确一半，各自完整 1:1 头像；中线不加边框，跨图互动可在边界呼应但不遮脸。"
-            : "1:1 双人同框，两个角色清晰可辨。");
-    if (st?.hard303 && v.output !== "两张独立 1:1")
-      output =
-        "【无法生成：版式冲突】此画风只允许一个角色实例；请选择两张独立 1:1，分别生成，或选择其他画风。";
-    $3("pairPrompt302").value = output;
+    };
+    $3("pairPrompt302").value = pairedPortrait(v, st, describe,
+      shared.map(([k, l]) => portraitField(k, l, v[k], a, s.pools, en)), en);
     $3("pairStatus302").textContent =
       v.a === v.b ? "当前选择同一角色两次，请确认是否有意使用同角色配对。" : "";
     $3("pairRoll302").onclick = () => {
@@ -621,10 +643,4 @@
       a.download = "头像-" + k + ".png";
       a.click();
     };
-  const pairOldTab = tab;
-  tab = function (t) {
-    pairOldTab(t);
-    if (t === "avatar30") switchPair(pairState().active);
-  };
-  switchPair(false);
 })();

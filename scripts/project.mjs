@@ -196,6 +196,7 @@ const portraitCrops = {
   lisette: [400,419,258], koran: [400,420,317],
   flotte: [400,435,240], fina: [396,428,263],
   leona: [400,479,235], lilo: [396,442,244],
+  flatwhite: [567,207,414],
 };
 
 async function buildAvatars(official) {
@@ -269,7 +270,13 @@ export async function build(mode) {
   new Script(code);
   const payload = JSON.stringify(data);
   const js = mode === "lite" ? liteScript(payload, code) : "const ATELIER=" + payload + ";\n" + code;
-  const css = read("src/styles.css");
+  const sourceCss = read("src/styles.css");
+  // Keep room under Lite's size ceiling using the same minifier as the application.
+  const css = mode === "lite"
+    ? createRequire(import.meta.url)("esbuild").transformSync(sourceCss, {
+        loader: "css", minifyWhitespace: true, charset: "utf8",
+      }).code
+    : sourceCss;
   let html = read("src/index.html");
   if (offline) {
     const output = mode === "lite" ? "dist/Atelier_Lite.html" : "dist/Atelier_Full.html";

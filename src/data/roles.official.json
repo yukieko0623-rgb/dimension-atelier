@@ -25,7 +25,8 @@
       "sheet": "assets/roles/mido.webp"
     },
     "z": "粉色长直日式姬发，平直齐刘海，两侧对称平切鬓角为利落厚色块，后发垂顺收束；红瞳；左侧深紫黑金条纹大蝴蝶结配深红玫瑰。象牙白高领荷叶边长袖衬衫，深紫黑金边鸢尾纹短披肩，酒红与深紫黑拼接背心裙配双层象牙白蕾丝裙摆、胸前酒红蝴蝶结与金框红菱形宝石胸针、背后酒红大蝴蝶结，象牙白过膝袜配酒红蝴蝶结与深棕玛丽珍鞋",
-    "e": "sleek long straight pastel-pink hime-cut hair grouped into smooth broad locks, neat blunt bangs, clean thick flat-cut cheek sidelocks, crimson red eyes, oversized dark purple-black gold-striped ribbon bow with a crimson rose on the left. ivory high-collar ruffled long-sleeve blouse, dark purple-black gold-trimmed fleur-de-lis capelet, burgundy and dark purple-black pinafore dress with double ivory lace hems, burgundy chest bow with gold-framed red diamond brooch, large back burgundy bow, ivory over-the-knee socks with burgundy bows and dark brown Mary Jane shoes"
+    "e": "sleek long straight pastel-pink hime-cut hair grouped into smooth broad locks, neat blunt bangs, clean thick flat-cut cheek sidelocks, crimson red eyes, oversized dark purple-black gold-striped ribbon bow with a crimson rose on the left. ivory high-collar ruffled long-sleeve blouse, dark purple-black gold-trimmed fleur-de-lis capelet, burgundy and dark purple-black pinafore dress with double ivory lace hems, burgundy chest bow with gold-framed red diamond brooch, large back burgundy bow, ivory over-the-knee socks with burgundy bows and dark brown Mary Jane shoes",
+    "descriptionEn": "Long straight pink Japanese hime-cut hair with blunt straight bangs, symmetrical sharp blunt-cut side locks rendered as crisp solid shapes, and smoothly gathered back hair; red eyes; a large dark purple-and-black gold-striped ribbon bow paired with a deep crimson rose on her left side. Ivory-white high-collar ruffled long-sleeve blouse, dark purple-and-black gold-trimmed short capelet patterned with iris motifs, burgundy and dark purple-and-black paneled pinafore dress featuring a double-layered ivory-white lace hem, a burgundy chest bow with a gold-framed red diamond-shaped gem brooch, and a large burgundy bow at the back; ivory-white over-the-knee socks trimmed with burgundy ribbon bows and dark-brown Mary Jane shoes."
   },
   {
     "id": "elumi",
@@ -53,7 +54,8 @@
       "sheet": "assets/roles/elumi.webp"
     },
     "z": "银白色长卷发，归并为少量宽大顺滑的连续波浪发束，整洁柔和刘海，发尾收束；深蓝星空瞳带金色四角星芒高光；右侧蓝色大蝴蝶结与白花发饰。白蓝金配色圣女服，白蓝金边四角星芒纹短披肩、胸前蓝色大蝴蝶结配金色四角星、白色荷叶边宽袖长袖上衣、白蓝多层长裙配金色四角星芒刺绣与花边裙摆，白短袜配蓝白金扣鞋",
-    "e": "smooth silver-white long wavy hair gathered into a few broad cohesive flowing locks, neat soft bangs, deep blue starry eyes with golden four-point star highlights, large blue ribbon bow and white flower hair ornament on the right. white, sky-blue and gold saint dress, white-and-blue gold-trimmed capelet with four-point star motifs, large blue chest bow with a gold four-point star, white wide-sleeved ruffled blouse, layered white-and-blue long skirt with gold star embroidery and scalloped hem, white socks and blue-white gold-buckled shoes"
+    "e": "smooth silver-white long wavy hair gathered into a few broad cohesive flowing locks, neat soft bangs, deep blue starry eyes with golden four-point star highlights, large blue ribbon bow and white flower hair ornament on the right. white, sky-blue and gold saint dress, white-and-blue gold-trimmed capelet with four-point star motifs, large blue chest bow with a gold four-point star, white wide-sleeved ruffled blouse, layered white-and-blue long skirt with gold star embroidery and scalloped hem, white socks and blue-white gold-buckled shoes",
+    "descriptionEn": "Long silvery-white wavy hair grouped into a few broad smooth continuous flowing waves with neat soft bangs and tapered gathered ends; deep-blue starry-sky eyes with gold four-pointed star highlights; a large blue ribbon bow and white flower hair ornament on her right side. White, blue, and gold saintess outfit: a white-and-blue gold-trimmed short capelet patterned with four-pointed stars, a large blue chest ribbon bow with a gold four-pointed star emblem, a white ruffled wide-sleeve long-sleeve blouse, a layered white-and-blue long skirt embroidered with gold four-pointed stars and a lace-trimmed hem, white ankle socks, and blue-and-white shoes with gold buckles."
   },
   {
     "id": "lisette",
@@ -81,7 +83,8 @@
       "sheet": "assets/roles/lisette.webp"
     },
     "z": "浅冰蓝色长发，整齐齐刘海，对称双低马尾配深蓝丝带蝴蝶结，发束顺滑收束；翡翠绿瞳；头戴象牙白圣殿深蓝金边圣女贝雷帽配白花与金十字徽。象牙白与圣殿深蓝金边圣女礼裙，象牙白金边短披肩配胸前金色十字扣，白衬衫长灯笼袖配金边袖口，深蓝金纹束腰与前后开叉长裙摆内衬象牙白金十字纹长裙，后腰深蓝大蝴蝶结，白袜与深蓝玛丽珍鞋",
-    "e": "smooth pale ice-blue long hair in symmetrical low twin-tails tied with dark navy ribbon bows, neat blunt bangs, emerald green eyes, ivory and deep-navy gold-trimmed saint beret adorned with a white flower and gold cross emblem. ivory and deep-navy gold-trimmed clerical saint gown, ivory gold-edged capelet with a gold cross clasp, white bishop-sleeve blouse with gold cuffs, navy gold-embroidered bodice and split overskirt over an ivory gold-cross underskirt, large navy back bow, white socks and navy Mary Jane shoes"
+    "e": "smooth pale ice-blue long hair in symmetrical low twin-tails tied with dark navy ribbon bows, neat blunt bangs, emerald green eyes, ivory and deep-navy gold-trimmed saint beret adorned with a white flower and gold cross emblem. ivory and deep-navy gold-trimmed clerical saint gown, ivory gold-edged capelet with a gold cross clasp, white bishop-sleeve blouse with gold cuffs, navy gold-embroidered bodice and split overskirt over an ivory gold-cross underskirt, large navy back bow, white socks and navy Mary Jane shoes",
+    "descriptionEn": "Long pale ice-blue hair with neat straight bangs, symmetrical low twin tails tied with dark-blue ribbon bows, and smoothly gathered hair strands; emerald-green eyes; an ivory-white and temple dark-blue gold-trimmed saintess beret adorned with a white flower and a gold cross emblem. Ivory-white and temple dark-blue gold-trimmed saintess dress: an ivory-white gold-trimmed short capelet fastened with a gold cross clasp at the chest, a white blouse with long lantern sleeves and gold-trimmed cuffs, a dark-blue gold-patterned corset bodice with a front-and-back slit overskirt layered over an ivory-white long underskirt patterned with gold crosses, a large dark-blue bow at the back waist, white socks, and dark-blue Mary Jane shoes."
   },
   {
     "id": "koran",
@@ -109,7 +112,8 @@
       "sheet": "assets/roles/koran.webp"
     },
     "z": "暖栗棕色中长直微内扣发，柔和齐刘海，后脑用深红丝带半扎星结，发束顺滑整洁；石榴红瞳。焦糖深褐宽檐星纹魔女帽配酒红帽带与金色星徽，焦糖深褐短披肩与暖酒红鎏金纹魔导长外套，象牙白衬衫与百褶短裙、胸前石榴红蝴蝶结，斜挎棕色腰带配法术卷轴与皮质腰包，白袜与焦糖棕系带短靴",
-    "e": "smooth warm chestnut-brown medium-long straight hair with softly curved ends, gentle bangs, half-up back hair tied with a deep crimson ribbon bow, garnet red eyes. wide-brimmed caramel-brown witch hat with burgundy band and gold star emblem, caramel-brown capelet over a warm burgundy gold-trimmed mage coat, ivory blouse and pleated mini-skirt, garnet chest bow, brown leather belt with spell scrolls and pouch, white socks and brown lace-up boots"
+    "e": "smooth warm chestnut-brown medium-long straight hair with softly curved ends, gentle bangs, half-up back hair tied with a deep crimson ribbon bow, garnet red eyes. wide-brimmed caramel-brown witch hat with burgundy band and gold star emblem, caramel-brown capelet over a warm burgundy gold-trimmed mage coat, ivory blouse and pleated mini-skirt, garnet chest bow, brown leather belt with spell scrolls and pouch, white socks and brown lace-up boots",
+    "descriptionEn": "Medium-long straight warm chestnut-brown hair softly curving inward at the ends, gentle straight bangs, and a half-up star knot tied at the back with a deep-red ribbon, with smooth neat strands; garnet-red eyes. Caramel dark-brown wide-brimmed star-patterned witch hat with a burgundy hatband and gold star emblem; caramel dark-brown short capelet and warm burgundy gilded-motif long mage coat; ivory-white shirt and pleated miniskirt with a garnet-red bow at the chest; crossbody brown belt carrying spell scrolls and a leather waist pouch; white socks and caramel-brown lace-up ankle boots."
   },
   {
     "id": "flotte",
@@ -137,7 +141,8 @@
       "sheet": "assets/roles/flotte.webp"
     },
     "z": "暖金色长发低盘典雅编发发髻，柔和刘海，右侧别金叶发簪，尖尖的精灵耳；冰蓝色瞳孔，佩戴金丝圆眼镜。森林墨绿鎏金边短披肩与立领短外套，胸前象牙白褶皱领结与绿宝石扣，深棕双层皮质腰带挂棕皮魔导书腰包与星轨金怀表，象牙白金纹百褶及膝裙，深棕连裤袜与深棕系带短靴",
-    "e": "warm blonde hair styled in an elegant low braided bun, soft bangs, golden leaf hairpin on the right, pointed elf ears, icy blue eyes, wearing thin round gold-rimmed glasses. forest-green gold-trimmed capelet and standing-collar cropped scholar jacket, ivory ruffled jabot with an emerald clasp, dark brown double leather belt holding a leather grimoire pouch and golden astrolabe pocket watch, ivory gold-patterned pleated knee-length skirt, dark brown tights and lace-up boots"
+    "e": "warm blonde hair styled in an elegant low braided bun, soft bangs, golden leaf hairpin on the right, pointed elf ears, icy blue eyes, wearing thin round gold-rimmed glasses. forest-green gold-trimmed capelet and standing-collar cropped scholar jacket, ivory ruffled jabot with an emerald clasp, dark brown double leather belt holding a leather grimoire pouch and golden astrolabe pocket watch, ivory gold-patterned pleated knee-length skirt, dark brown tights and lace-up boots",
+    "descriptionEn": "Long warm-golden hair styled in an elegant low braided bun with soft bangs, a gold leaf hairpin tucked on her right side, and pointed elf ears; ice-blue eyes framed by thin round gold-wire glasses. Deep forest-green gold-trimmed short capelet and stand-collar cropped jacket, an ivory-white ruffled jabot tie at the chest fastened with an emerald clasp, a double-layered dark-brown leather belt holding a brown leather grimoire waist pouch and a golden star-orbit pocket watch, an ivory-white gold-patterned pleated knee-length skirt, dark-brown tights, and dark-brown lace-up ankle boots."
   },
   {
     "id": "fina",
@@ -165,7 +170,8 @@
       "sheet": "assets/roles/fina.webp"
     },
     "z": "暖橘色整齐短波波头，头顶暖橘色猫耳与翘起的橘色猫尾；绿松石青色瞳孔；右侧偏戴迷你焦糖深棕鎏金丝带礼帽。魔术师燕尾短装：象牙白衬衫配绿松石青领结，米白马甲，焦糖深棕鎏金边燕尾短外套，暖橘色蓬松南瓜短裤配悲喜剧双面具腰饰与皮质小腰包，象牙白条纹过膝袜与深棕短靴",
-    "e": "neat warm-orange short bob hair, warm-orange cat ears on top of head and a lively orange cat tail, turquoise-cyan eyes, tilted mini caramel-brown top hat with gold ribbon on the right. magician tailcoat outfit: ivory blouse with turquoise bow tie, cream waistcoat, caramel-brown gold-trimmed cropped tailcoat, warm-orange puffy pumpkin shorts with comedy-tragedy mask charms and small leather belt pouch, ivory striped over-the-knee socks and dark brown ankle boots"
+    "e": "neat warm-orange short bob hair, warm-orange cat ears on top of head and a lively orange cat tail, turquoise-cyan eyes, tilted mini caramel-brown top hat with gold ribbon on the right. magician tailcoat outfit: ivory blouse with turquoise bow tie, cream waistcoat, caramel-brown gold-trimmed cropped tailcoat, warm-orange puffy pumpkin shorts with comedy-tragedy mask charms and small leather belt pouch, ivory striped over-the-knee socks and dark brown ankle boots",
+    "descriptionEn": "Neat warm-orange short bob hair, warm-orange cat ears on top and an upturned orange cat tail; turquoise-cyan eyes; a miniature caramel dark-brown top hat with gilded ribbon worn tilted on her right side. Magician tailcoat outfit: ivory-white shirt with a turquoise-cyan bow tie, cream waistcoat, caramel dark-brown short tailcoat with gold trim, fluffy warm-orange pumpkin shorts accented with comedy-and-tragedy mask waist charms and a small leather waist pouch, ivory striped over-the-knee socks, and dark-brown ankle boots."
   },
   {
     "id": "leona",
@@ -193,7 +199,8 @@
       "sheet": "assets/roles/leona.webp"
     },
     "z": "绯红色高马尾长发，脑后绑白色大蝴蝶结，顺滑齐刘海，发束收束利落；星芒紫色瞳孔。勇者轻旅装：绯红鎏金边短连帽披肩配胸前金色十字扣，绯红金边紧身马甲配象牙白七分袖衬衫，深棕皮质腰带配随身腰包与绯红金边侧开叉腰裙，深棕短裤，棕皮露指手套，象牙白中筒袜与深棕系带短靴",
-    "e": "sleek crimson-red hair tied in a high ponytail with a large white ribbon bow at the back, neat bangs, smooth cohesive locks, bright starlight-violet eyes. light hero travel attire: crimson gold-trimmed hooded short capelet with a gold cross clasp, crimson gold-edged corset vest over an ivory three-quarter-sleeve blouse, dark brown leather belt with pouch and split crimson overskirt, dark brown shorts, brown fingerless leather gloves, ivory mid-calf socks and brown lace-up boots"
+    "e": "sleek crimson-red hair tied in a high ponytail with a large white ribbon bow at the back, neat bangs, smooth cohesive locks, bright starlight-violet eyes. light hero travel attire: crimson gold-trimmed hooded short capelet with a gold cross clasp, crimson gold-edged corset vest over an ivory three-quarter-sleeve blouse, dark brown leather belt with pouch and split crimson overskirt, dark brown shorts, brown fingerless leather gloves, ivory mid-calf socks and brown lace-up boots",
+    "descriptionEn": "Long crimson-red hair tied into a high ponytail with a large white ribbon bow at the back of her head, smooth straight bangs, and neatly gathered strands; starry purple eyes. Hero's light travel outfit: a crimson gold-trimmed short hooded capelet fastened with a gold cross clasp at the chest, a crimson gold-trimmed fitted waistcoat layered over an ivory-white three-quarter-sleeve shirt, a dark-brown leather belt carrying a compact waist pouch and a crimson gold-trimmed side-slit waist skirt, dark-brown shorts, half-finger brown leather gloves, ivory-white mid-calf socks, and dark-brown lace-up ankle boots."
   },
   {
     "id": "lilo",
@@ -221,7 +228,38 @@
       "sheet": "assets/roles/lilo.webp"
     },
     "z": "梅子紫色整齐双丸子头配紫丝带流苏与紫水晶小花饰，柔和齐刘海，额前架着复古黄铜皮带炼金护目镜；明亮紫水晶瞳。梅子紫金边盘扣短袖中华风上衣，炭灰皮质炼金围裙（胸前挂荧光绿与紫色药剂试管、腰间系皮带与金色中国结紫晶吊坠、侧挂紫色药水瓶与皮质工具包），深紫百褶短裙，露指棕皮工匠手套，白中筒袜与深棕系带短靴",
-    "e": "neat plum-purple double hair buns tied with purple ribbon tassels and tiny amethyst crystal flower clips, soft bangs, vintage brass-and-leather alchemy goggles perched on forehead, bright amethyst-purple eyes. plum-purple gold-trimmed short-sleeve Chinese frog-closure top, charcoal leather alchemy apron with neon-green and purple potion vials across the chest, leather utility belt with a golden Chinese knot amethyst pendant, side purple potion flask and leather tool pouch, dark purple pleated mini-skirt, brown fingerless artisan gloves, white mid-calf socks and dark brown lace-up boots"
+    "e": "neat plum-purple double hair buns tied with purple ribbon tassels and tiny amethyst crystal flower clips, soft bangs, vintage brass-and-leather alchemy goggles perched on forehead, bright amethyst-purple eyes. plum-purple gold-trimmed short-sleeve Chinese frog-closure top, charcoal leather alchemy apron with neon-green and purple potion vials across the chest, leather utility belt with a golden Chinese knot amethyst pendant, side purple potion flask and leather tool pouch, dark purple pleated mini-skirt, brown fingerless artisan gloves, white mid-calf socks and dark brown lace-up boots",
+    "descriptionEn": "Neat plum-purple double hair buns adorned with purple ribbon tassels and small amethyst flower ornaments, soft straight bangs, and vintage brass leather-strapped alchemy goggles resting on her forehead; bright amethyst-purple eyes. Plum-purple gold-trimmed short-sleeve Chinese-style blouse with frog buttons, charcoal-gray leather alchemy apron holding glowing-green and purple potion vials across the chest, cinched with a waist belt accented by a golden Chinese knot amethyst pendant, a hanging purple potion bottle and leather tool pouch at the side, a deep-purple pleated miniskirt, half-finger brown leather artisan gloves, white mid-calf socks, and dark-brown lace-up ankle boots."
+  },
+  {
+    "id": "flatwhite",
+    "name": "馥芮白",
+    "en": "Flat White",
+    "longSleeveClassic": false,
+    "identity": {
+      "z": "银白色发梢与内层浅冰蓝渐变的及肩微卷中长发配轻盈齐刘海，头顶雪白蓬松猫耳（淡粉内耳）与尾尖渐变为浅冰蓝的蓬松雪白猫尾（靠近尾尖处系黑白条纹丝带蝴蝶结）；冰雾灰蓝色瞳孔；右侧偏戴迷你浅冰蓝丝带礼帽",
+      "e": "Silver-white shoulder-length wavy hair fading to pale ice-blue at the inner layers and tips with wispy straight bangs, fluffy snow-white cat ears with pale pink inner ears, and a fluffy snow-white cat tail fading to pale ice-blue at the tip tied with a black-and-white striped ribbon bow near the tip; misty ice-gray-blue eyes; a miniature pale ice-blue ribbon top hat worn tilted on her right side"
+    },
+    "classicOutfit": {
+      "z": "扑克爱丽丝洋装：领口系黑白条纹大蝴蝶结，浅蓝泡泡短袖配白蕾丝边与细蓝丝带结，分离式白色蕾丝腕饰配浅蓝细丝带结，白色荷叶边前襟纵向绣黑色扑克四花色，左胸别黑桃A扑克牌胸饰，浅蓝腰封配后腰白色荷叶边背带大蝴蝶结，浅蓝白菱形格纹蓬蓬伞裙饰白色蕾丝花边与黑白条纹小蝴蝶结，白色蕾丝边过膝长袜与点缀小巧白丝带结的黑色漆皮玛丽珍搭扣皮鞋",
+      "e": "Playing-card Alice dress: a large black-and-white striped bow at the collar, light-blue puff sleeves with white lace trim and thin blue ribbon bows, detached white lace wrist cuffs with thin blue ribbon bows, a white ruffled placket embroidered vertically with black playing-card suits, an Ace of Spades brooch on the left chest, a light-blue waist sash leading to a large white ruffled apron-strap bow at the back, a light-blue and white diamond-argyle puffy flared skirt with white lace trim and small black-and-white striped bows, white lace-trimmed over-the-knee socks, and glossy black Mary Jane buckled shoes with tiny white ribbon bows."
+    },
+    "chibiIdentity": {
+      "z": "银白冰蓝卷发、雪白猫耳与蓝尾尖、灰蓝瞳、右侧浅冰蓝小礼帽",
+      "e": "Silver curls with ice-blue tips, white cat ears and a blue-tipped tail, gray-blue eyes and a tiny ice-blue top hat on the right"
+    },
+    "signatureProp": {
+      "z": "黑桃A扑克牌",
+      "e": "an Ace of Spades playing card"
+    },
+    "img": "assets/roles/flatwhite.webp",
+    "references30": {
+      "sheet": "assets/roles/flatwhite.webp"
+    },
+    "z": "银白色发梢与内层浅冰蓝渐变的及肩微卷中长发配轻盈齐刘海，头顶雪白蓬松猫耳（淡粉内耳）与尾尖渐变为浅冰蓝的蓬松雪白猫尾（靠近尾尖处系黑白条纹丝带蝴蝶结）；冰雾灰蓝色瞳孔；右侧偏戴迷你浅冰蓝丝带礼帽。扑克爱丽丝洋装：领口系黑白条纹大蝴蝶结，浅蓝泡泡短袖配白蕾丝边与细蓝丝带结，分离式白色蕾丝腕饰配浅蓝细丝带结，白色荷叶边前襟纵向绣黑色扑克四花色，左胸别黑桃A扑克牌胸饰，浅蓝腰封配后腰白色荷叶边背带大蝴蝶结，浅蓝白菱形格纹蓬蓬伞裙饰白色蕾丝花边与黑白条纹小蝴蝶结，白色蕾丝边过膝长袜与点缀小巧白丝带结的黑色漆皮玛丽珍搭扣皮鞋",
+    "e": "Silver-white shoulder-length wavy hair fading to pale ice-blue at the inner layers and tips with wispy straight bangs, fluffy snow-white cat ears with pale pink inner ears, and a fluffy snow-white cat tail fading to pale ice-blue at the tip tied with a black-and-white striped ribbon bow near the tip; misty ice-gray-blue eyes; a miniature pale ice-blue ribbon top hat worn tilted on her right side. Playing-card Alice dress: a large black-and-white striped bow at the collar, light-blue puff sleeves with white lace trim and thin blue ribbon bows, detached white lace wrist cuffs with thin blue ribbon bows, a white ruffled placket embroidered vertically with black playing-card suits, an Ace of Spades brooch on the left chest, a light-blue waist sash leading to a large white ruffled apron-strap bow at the back, a light-blue and white diamond-argyle puffy flared skirt with white lace trim and small black-and-white striped bows, white lace-trimmed over-the-knee socks, and glossy black Mary Jane buckled shoes with tiny white ribbon bows.",
+    "description": "银白色发梢与内层浅冰蓝渐变的及肩微卷中长发配轻盈齐刘海，头顶雪白蓬松猫耳（淡粉内耳）与尾尖渐变为浅冰蓝的蓬松雪白猫尾（靠近尾尖处系黑白条纹丝带蝴蝶结）；冰雾灰蓝色瞳孔；右侧偏戴迷你浅冰蓝丝带礼帽。扑克爱丽丝洋装：领口系黑白条纹大蝴蝶结，浅蓝泡泡短袖配白蕾丝边与细蓝丝带结，分离式白色蕾丝腕饰配浅蓝细丝带结，白色荷叶边前襟纵向绣黑色扑克四花色，左胸别黑桃A扑克牌胸饰，浅蓝腰封配后腰白色荷叶边背带大蝴蝶结，浅蓝白菱形格纹蓬蓬伞裙饰白色蕾丝花边与黑白条纹小蝴蝶结，白色蕾丝边过膝长袜与点缀小巧白丝带结的黑色漆皮玛丽珍搭扣皮鞋",
+    "descriptionEn": "Silver-white shoulder-length wavy hair fading to pale ice-blue at the inner layers and tips with wispy straight bangs, fluffy snow-white cat ears with pale pink inner ears, and a fluffy snow-white cat tail fading to pale ice-blue at the tip tied with a black-and-white striped ribbon bow near the tip; misty ice-gray-blue eyes; a miniature pale ice-blue ribbon top hat worn tilted on her right side. Playing-card Alice dress: a large black-and-white striped bow at the collar, light-blue puff sleeves with white lace trim and thin blue ribbon bows, detached white lace wrist cuffs with thin blue ribbon bows, a white ruffled placket embroidered vertically with black playing-card suits, an Ace of Spades brooch on the left chest, a light-blue waist sash leading to a large white ruffled apron-strap bow at the back, a light-blue and white diamond-argyle puffy flared skirt with white lace trim and small black-and-white striped bows, white lace-trimmed over-the-knee socks, and glossy black Mary Jane buckled shoes with tiny white ribbon bows."
   },
   {
     "id": "customrole",

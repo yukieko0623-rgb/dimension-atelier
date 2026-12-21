@@ -10,10 +10,12 @@ Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 
 | --- | --- | --- |
 | Web | [Live studio](https://dimension-atelier.pages.dev) | Instant access. For self-hosting, extract `Dimension-Atelier-i18n-web.zip` to a static HTTP server. |
 | Chrome / Edge side panel | `Dimension-Atelier-Extension.zip` | Keep the studio beside your chat. Images and languages are bundled. The extension has no page access. |
-| Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. It embeds eight 96×96 avatars only. Built-in styles use name cards until you add the cover pack. Old image overrides stay in your backup. |
+| Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. It embeds nine 96×96 avatars only. Built-in styles use name cards until you add the cover pack. Old image overrides stay in your backup. |
 | Full | `Atelier_Full.html` | Double-click to use the entire library offline, including covers, gallery examples and character sheets. This replaces `Atelier_Public.html`. |
 
 Get the files and `SHA256SUMS.txt` from the [v4.6.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.6.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
+
+**Avatar prompts** — Choose Chinese or English for solo and paired portraits. The default follows the interface language until you choose a language. Character Studio saves an optional English description with each character file. If it is empty, the prompt uses the Chinese description and shows a reminder.
 
 **Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides 80 covers. The other 96 styles retain their localized name cards. **Show style names only** hides all style previews and remembers the setting locally.
 
@@ -62,9 +64,9 @@ This repository separates code, prompt data, and original character assets under
 | :--- | :--- | :--- |
 | Source code & build scripts | **GNU AGPL-3.0** | [`LICENSE`](./LICENSE) |
 | Style archives, prompt templates & option pools | **CC BY-NC-SA 4.0** | [`LICENSE-DATA.md`](./LICENSE-DATA.md) |
-| 8 built-in original characters (OCs) & official showcase art | **All Rights Reserved** | [`OC_RIGHTS.md`](./OC_RIGHTS.md) |
+| 9 built-in original characters (OCs) & official showcase art | **All Rights Reserved** | [`OC_RIGHTS.md`](./OC_RIGHTS.md) |
 
-> The 8 original demonstration characters and their official artwork remain under full copyright by **StarryYuki** and may not be reproduced, redistributed, or used commercially without explicit permission. Please review [`OC_RIGHTS.md`](./OC_RIGHTS.md) for details.
+> The 9 original demonstration characters (Mido, Elumi, Lisette, Koran, Flotte, Fina, Leona, Lilo and Flat White) and their official artwork remain under full copyright by **StarryYuki** and may not be reproduced, redistributed, or used commercially without explicit permission. Please review [`OC_RIGHTS.md`](./OC_RIGHTS.md) for details.
 
 ---
 

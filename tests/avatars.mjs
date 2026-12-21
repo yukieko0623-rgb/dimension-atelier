@@ -4,7 +4,7 @@ import fs from "node:fs";
 import { at, json } from "../scripts/project.mjs";
 
 export const ids = json("src/data/roles.official.json").filter(r => r.id !== "customrole").map(r => r.id);
-assert.equal(ids.length, 8);
+assert.equal(ids.length, 9);
 let baseline;
 
 export async function checkAvatars(page) {
@@ -24,7 +24,7 @@ export async function checkAvatars(page) {
     });
   },ids);
   const hashes = sources.map(src => createHash("sha256").update(Buffer.from(src.split(",")[1],"base64")).digest("hex"));
-  assert.equal(new Set(hashes).size,8);
+  assert.equal(new Set(hashes).size,ids.length);
   baseline ??= hashes;
   assert.deepEqual(hashes,baseline,"Portrait bytes differ between editions");
 }
@@ -37,6 +37,10 @@ export async function checkLegacyAvatars(page) {
     flushPersist();
     const state = JSON.parse(JSON.stringify(fresh(), storeValue4));
     const faces = ATELIER.avatars;
+    state.rosterVersion = 4;
+    state.roles = state.roles.filter(r => r.id !== "flatwhite");
+    for (const r of state.roles) delete r.descriptionEn;
+    Object.assign(state.roles.find(r => r.id === "fina"), {name:"My Fina", z:"我的描述", e:"My own look"});
     const old = {
       mido: faces.lilo, elumi: faces.koran, lisette: "assets/roles/lisette.webp",
       leona: "atelier:sheet:leona", koran: "", flotte: null, fina: "assets/roles/retired.webp",
@@ -58,6 +62,10 @@ export async function checkLegacyAvatars(page) {
   await checkAvatars(page);
   await page.evaluate(async ids => {
     const faces = ATELIER.avatars;
+    const saved = s.roles.find(r => r.id === "fina");
+    if (saved.name !== "My Fina" || saved.z !== "我的描述" || saved.e !== "My own look" || saved.descriptionEn ||
+        s.roles.filter(r => r.id === "flatwhite").length !== 1 ||
+        !s.roles.find(r => r.id === "mido").descriptionEn) throw Error("Lost legacy appearance");
     if (s.extra !== "keep my notes" || s.roles.find(r => r.id === "mido").img !== faces.lilo)
       throw Error("Stored data changed");
     for (const [id,src] of [["customrole",faces.elumi],["myRole",faces.mido]]) {
@@ -112,5 +120,112 @@ export async function checkLegacyAvatars(page) {
   await page.waitForFunction(() =>
     $("roles").querySelector('[data-role-id="koran"] img')?.src === ATELIER.avatars.koran);
   await checkAvatars(page);
-  console.log(mode,"✓ clean + legacy · 8 identical avatars · 0 badges / broken images · custom upload · reference isolation");
+  console.log(mode,"✓ clean + legacy · 9 identical avatars · 0 badges / broken images · custom upload · reference isolation");
+}
+
+// Disposable browser profile. Exercise the same controls used for clipboard and TXT output.
+export async function checkStudios(page) {
+  await page.setViewportSize({width:360,height:800});
+  await page.evaluate(async () => {
+    const assert = (ok, where) => { if (!ok) throw Error(where); };
+    const english = (text, id) => assert(text.trim() && !/[\p{Script=Han}]|undefined/u.test(text) &&
+      !nanoExcluded(text), id + " " + text.slice(0,100));
+    for (const role of ROLES_V4) {
+      english(role.descriptionEn, role.id);
+      assert(portraitIdentity(role,true).includes(role.descriptionEn),role.id);
+    }
+    for (const style of s.styles) english(portraitStyle(style,true),style.id);
+    for (const [id, lang] of [["mido","exprM"],["elumi","exprE"],["flatwhite","expr"]]) {
+      const role = s.roles.find(r => r.id === id);
+      for (const pool of [lang,"pose","light","mood","outfit"])
+        for (const {z} of s.pools[pool])
+          english(portraitOptionEn(pool === lang ? "expression" : pool,z,role,s.pools),z);
+    }
+    tab("characters30");
+    $("charTarget30").value = "flatwhite";
+    $("charLoad30").click();
+    for (const [lang,name,heading,front,choose] of [
+      ["zh-CN","馥芮白","三视图导入与角色档案","正面","选择文件"],
+      ["zh-TW","馥芮白","匯入三視圖與角色檔案","正面","選擇檔案"],
+      ["ko","플랫 화이트","삼면도 가져오기 및 캐릭터 파일","정면","파일 선택"],
+      ["ja","フラットホワイト","三面図インポートとキャラファイル","正面","ファイルを選択"],
+      ["en","Flat White","Three-View Import & Character Files","Front","Choose File"],
+    ]) {
+      await setLang(lang);
+      const studio = $("characters30").innerText;
+      if (lang === "ja") assert(!/3ビューインポート|役割名|バックナンバー|ロールファイル|ロール\/更新|高度の編集/.test(studio),studio);
+      if (lang === "en") assert(!/Three View Imports|combined three-view view|post uploading|character Name|Original character painting|Heads|Loading existing files|Putting or Paste/.test(studio),studio);
+      assert($("charName30").value === name && $("characters30").querySelector("h2").textContent === heading,lang+" studio");
+      assert($("charImg30front").parentElement.firstChild.textContent === front,lang+" front");
+      assert($("charImages30").querySelector(".file-button").textContent === choose,lang+" picker");
+      assert(document.documentElement.scrollWidth <= innerWidth,lang+" character overflow");
+      if (lang === "en") assert([...$("workshops30").children].map(b=>b.textContent).join("/") ===
+        "Style Studio/Avatar Studio/Character Studio","workshop titles");
+    }
+    $("charName30").value = "My custom name";
+    $("charName30").dispatchEvent(new Event("input"));
+    await setLang("ja");
+    assert($("charName30").value === "My custom name","unsaved name");
+    $("charTarget30").value = "";
+    $("charLoad30").click();
+    $("charJSON30").value = JSON.stringify({name:"Legacy",z:"旧外貌"});
+    $("charImport301").click();
+    assert($("charDesc301").value === "旧外貌" && !$("charDescEn").value, "old JSON");
+    $("charJSON30").value = JSON.stringify({name:"Sample",description:"短发",descriptionEn:"Short hair"});
+    $("charImport301").click();
+    assert($("charDescEn").value === "Short hair","bilingual import");
+    $("charDescEn").value = "Short silver hair";
+    $("charSave30").click();
+    assert($("charDescEn").value === "Short silver hair" && $("charDesc301").value === "短发","save");
+    const originalDownload = download, originalCopy = copyText;
+    try {
+      let copied, exported;
+      copyText = async text => { copied = text; return true; };
+      download = (_, text) => { exported = text; };
+      $("charExport30").click();
+      assert(JSON.parse(exported).descriptionEn === "Short silver hair","JSON export");
+      await $("charAnalyze30").onclick();
+      assert(copied.includes("中国語") && copied.includes("英語"),"bilingual instruction");
+      tab("avatar30");
+      assert($("avPrompt30").lang === "en","Japanese default");
+      await setLang("zh-CN");
+      assert($("avPrompt30").lang === "zh","Chinese default");
+      document.querySelector("#avatar30 .prompt-language [data-lang=en]").click();
+      const select = $("avFields30").querySelector("select");
+      select.value = "flatwhite";
+      select.onchange();
+      const check = async (prompt,copy,save) => {
+        const text = $(prompt).value;
+        english(text,prompt);
+        assert(document.documentElement.scrollWidth <= innerWidth,prompt+" overflow");
+        await $(copy).onclick();
+        $(save).click();
+        assert(copied === text && exported === text,prompt+" copy/export");
+      };
+      await check("avPrompt30","avCopy30","avExport30");
+      assert($("avPrompt30").value.includes("Flat White: Silver-white"),"flatwhite portrait");
+      s.roles.at(-1).descriptionEn = "";
+      s.avatar30.role = s.roles.at(-1).id;
+      tab("avatar30");
+      assert($("avPrompt30").value.includes("短发") && !$("avPrompt30").previousElementSibling.hidden,"fallback");
+      s.avatar30.role = "flatwhite";
+      $("avatar30").firstElementChild.lastElementChild.click();
+      for (const output of ["2:1 横向合图","两张独立 1:1","1:1 双人同框"]) {
+        Object.assign(s.pair302.v,{output,a:"flatwhite",b:"elumi",style:"reality"});
+        tab("avatar30");
+        await check("pairPrompt302","pairCopy302","pairExport302");
+        assert($("pairPrompt302").value.includes("Flat White") && $("pairPrompt302").value.includes("Elumi"), output);
+      }
+      document.querySelectorAll("#avatar30 .prompt-language [data-lang=zh]")[1].click();
+      assert($("pairPrompt302").value.includes("馥芮白"),"pair zh");
+      await setLang("en");
+      flushPersist();
+      assert(JSON.parse(localStorage.getItem(key)).avatar30.lang === "zh","remember manual choice");
+    } finally {
+      download = originalDownload;
+      copyText = originalCopy;
+      tab("studio");
+    }
+  });
+  console.log("Studios ✓ 9 identities · 176 English anchors · 5 locales · solo/pairs · JSON · copy/TXT · 360px");
 }
