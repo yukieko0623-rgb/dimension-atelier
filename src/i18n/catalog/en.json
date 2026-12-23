@@ -214,7 +214,8 @@
     "overexposed_mist_concept": "Overexposed Mist Concept Art",
     "whisper_wash_ink_drip": "Whisper-Wash Ink & Drip",
     "four_season_prism_split": "Four-Season Prism Split",
-    "beverage_gijinka_poster": "Beverage Gijinka Street Poster"
+    "beverage_gijinka_poster": "Beverage Gijinka Street Poster",
+    "harajuku_decora_pop_cel": "Harajuku Decora Pop-Cel"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -392,7 +393,8 @@
     "overexposed_mist_concept": "Sunlit mist · Aerial view",
     "whisper_wash_ink_drip": "Pen and wash · Water rings",
     "four_season_prism_split": "Seasonal blooms · Refraction",
-    "beverage_gijinka_poster": "Drink palettes · Oversized type"
+    "beverage_gijinka_poster": "Drink palettes · Oversized type",
+    "harajuku_decora_pop_cel": "Decora · Sticker pop"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -3965,7 +3967,8 @@
     "overexposed_mist_concept": "Seen from above, the misty city glows red along the edges of matte planes.",
     "whisper_wash_ink_drip": "Petals cross deckled paper as pale washes drip from fine ink lines.",
     "four_season_prism_split": "Three white lines divide four seasons of flowers and refracted light across one face.",
-    "beverage_gijinka_poster": "Oversized lettering frames winter streetwear. Keep the original hair and eyes or match both to the drink."
+    "beverage_gijinka_poster": "Oversized lettering frames winter streetwear. Keep the original hair and eyes or match both to the drink.",
+    "harajuku_decora_pop_cel": "Bold black ink defines playful half-lidded eyes. Glossy nails frame the cheek and echo a cascade of cartoon clips. White-edged die-cut stickers and a question bubble pop against saturated flat color."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -3985,6 +3988,7 @@
     "overexposed_mist_concept": "Sunlit mist · Aerial view",
     "whisper_wash_ink_drip": "Pen and wash · Water rings",
     "four_season_prism_split": "Seasonal blooms · Refraction",
-    "beverage_gijinka_poster": "Drink palettes · Oversized type"
+    "beverage_gijinka_poster": "Drink palettes · Oversized type",
+    "harajuku_decora_pop_cel": "Bold ink · Saturated cel shading · Half-lidded eyes · Cartoon clips · Nail art poses · White-bordered die-cut stickers"
   }
 }

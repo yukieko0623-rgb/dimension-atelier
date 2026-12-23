@@ -199,5 +199,16 @@
     "tags": "饮品配色 · 巨幅英字",
     "mj": "modern japanese beverage gijinka streetwear graphic poster anime illustration, full-bleed solid spot-color backdrop with giant bold geometric English typography behind character, compact five-head-tall chibi streetwear winter outfit with chunky boots and novelty crossbody bag holding themed hot drink, smooth bold black vector ink outlines, crisp flat cel shading, subtle halftone dots on background, floating white-bordered ingredient stickers and comic steam clouds",
     "mjVersion": 9
+  },
+  "harajuku_decora_pop_cel": {
+    "subtitle": "原宿满饰 · 贴纸波普",
+    "description": "锐利粗黑线勾出微眯的半睁眼，满头卡通发卡与贴脸亮面美甲遥相呼应。高饱和平涂衬着白边模切贴纸和问号气泡。",
+    "tags": "粗黑描边 · 高饱和平涂 · 半睁眼 · 卡通发卡 · 美甲手势 · 白边模切贴纸",
+    "mj": "Japanese Harajuku decora pop-cel sticker art, tilted tight head-and-shoulders portrait, crisp variable-weight deep black outlines, saturated flat cel colors, single hard-edged cool gray-violet shadows, geometric ribbon hair highlights, playful half-lidded eyes with emblem glints, diagonal blush hatching, dense cartoon hair clips and safety pins, glossy nail art and stacked rings touching cheek, solid bright pop backdrop, chunky white-bordered die-cut stickers, four-point sparkles, confetti and question-mark speech bubble",
+    "mjVersion": 9,
+    "guard": {
+      "z": "深黑墨线随轮廓收放，高饱和色块保持平整，阴影统一为硬边单层冷灰紫。用粗白边模切贴纸、四角星芒与问号气泡围住面部，发卡、美甲和戒指的图案取自所选角色。",
+      "e": "Vary the weight of deep black contours over saturated flat fills and a single layer of crisp cool gray-violet shadows. Frame the face with thick white die-cut borders, four-point sparks and a question-mark bubble. Derive the clips, nail art and rings from the chosen character’s motifs."
+    }
   }
 }

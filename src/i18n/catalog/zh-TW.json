@@ -214,7 +214,8 @@
     "overexposed_mist_concept": "過曝霧光廣角概念繪",
     "whisper_wash_ink_drip": "淡彩垂滴線稿水彩",
     "four_season_prism_split": "四季分屏水滴稜鏡",
-    "beverage_gijinka_poster": "特飲擬人潮流海報"
+    "beverage_gijinka_poster": "特飲擬人潮流海報",
+    "harajuku_decora_pop_cel": "原宿滿飾貼紙普普風"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -392,7 +393,8 @@
     "overexposed_mist_concept": "霧光 · 廣角俯拍",
     "whisper_wash_ink_drip": "鋼筆淡彩 · 水痕",
     "four_season_prism_split": "四季花影 · 水滴折光",
-    "beverage_gijinka_poster": "飲品配色 · 巨幅英字"
+    "beverage_gijinka_poster": "飲品配色 · 巨幅英字",
+    "harajuku_decora_pop_cel": "原宿滿飾 · 貼紙普普"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -3965,7 +3967,8 @@
     "overexposed_mist_concept": "高空俯瞰薄霧裡的城市，逆光在啞光色面邊緣泛紅。",
     "whisper_wash_ink_drip": "花瓣飄過毛邊紙，淡彩沿著鋼筆細線垂成水滴。",
     "four_season_prism_split": "三條白線劃開四季，花色和水珠的折光掠過同一張臉。",
-    "beverage_gijinka_poster": "巨幅飲品字樣襯托冬裝造型，可保留角色本色或讓發瞳一起換色。"
+    "beverage_gijinka_poster": "巨幅飲品字樣襯托冬裝造型，可保留角色本色或讓發瞳一起換色。",
+    "harajuku_decora_pop_cel": "俐落的粗黑線勾出微瞇的半睜眼，滿頭卡通髮夾與貼近臉頰的亮面美甲相互呼應。高飽和平塗襯著白邊軋型貼紙和問號對話框。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -3985,6 +3988,7 @@
     "overexposed_mist_concept": "霧光 · 廣角俯拍",
     "whisper_wash_ink_drip": "鋼筆淡彩 · 水痕",
     "four_season_prism_split": "四季花影 · 水滴折光",
-    "beverage_gijinka_poster": "飲品配色 · 巨幅英字"
+    "beverage_gijinka_poster": "飲品配色 · 巨幅英字",
+    "harajuku_decora_pop_cel": "粗黑描邊 · 高飽和平塗 · 半睜眼 · 卡通髮夾 · 美甲手勢 · 白邊軋型貼紙"
   }
 }

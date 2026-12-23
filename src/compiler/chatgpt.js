@@ -135,8 +135,10 @@ function compileGPT(ir, lang = "zh") {
   if (ir.antiCarryover)
     parts.push(
       t(
-        "本次独立创作，忽略上轮画面与设定，仅依据本条提示绘制。",
-        "Create a new image from this prompt alone, ignoring earlier scenes and settings.",
+        ir.style.meta.positiveOnly ? "本次独立创作，仅依据本条提示绘制。" :
+          "本次独立创作，忽略上轮画面与设定，仅依据本条提示绘制。",
+        ir.style.meta.positiveOnly ? "Create a new image from this prompt alone." :
+          "Create a new image from this prompt alone, ignoring earlier scenes and settings.",
       ),
     );
   const core = readCore(ir, lang),
@@ -149,6 +151,9 @@ function compileGPT(ir, lang = "zh") {
   const subject = [];
   if (ir.style.facialOverride)
     subject.push(...[reference41(ir, k), ir.style.facialOverride[k]].filter(Boolean));
+  else if (ir.hasCharRef && ir.style.meta.positiveOnly)
+    subject.push(t("参考图仅锁定角色身份，按上述画风绘制单张独立插画。",
+      "Use the reference for identity alone and draw a standalone illustration in the style above."));
   else if (ir.hasCharRef)
     subject.push(
       ir.constraints.sheet

@@ -25,6 +25,7 @@ const newStyles = [
   "liquid_chrome_dusk_photo",
   "overexposed_mist_concept",
   "whisper_wash_ink_drip",
+  "harajuku_decora_pop_cel",
   "four_season_prism_split",
   "beverage_gijinka_poster"
 ];
@@ -41,10 +42,10 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.equal(styles.length,176);
-  assert.equal(styles.filter(st=>st.zone==="director").length,168);
+  assert.equal(styles.length,177);
+  assert.equal(styles.filter(st=>st.zone==="director").length,169);
   assert.equal(styles.filter(st=>st.zone==="kit").length,8);
-  assert.equal(Object.keys(covers).length,80);
+  assert.equal(Object.keys(covers).length,81);
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
@@ -137,7 +138,7 @@ async function checkBrowser(){
   const baseline={...frozenHashes,...json("tests/nano-positive.json")};
   for(const id of illustrated)delete frozenHashes[id];
   assert.equal(Object.keys(frozenHashes).length,152);
-  assert.equal(Object.keys(baseline).length,176);
+  assert.equal(Object.keys(baseline).length,177);
   const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
@@ -188,7 +189,7 @@ async function checkBrowser(){
         const wait=page.waitForEvent("download");
         await page.evaluate(()=>$("backup").click());
         const download=await wait;
-        assert.equal(download.suggestedFilename(),"Atelier_v470_Backup.json");
+        assert.equal(download.suggestedFilename(),"Atelier_v471_Backup.json");
         const stream=await download.createReadStream(), chunks=[];
         for await(const b of stream)chunks.push(b);
         return Buffer.concat(chunks);
@@ -276,9 +277,9 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const removed=lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
+        const removed=lang==="zh-TW"?["harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
           lang==="ja"?[...newDirectors,...newStyles]:addedIds;
-        const priorCount=lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
+        const priorCount=lang==="zh-TW"?176:lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
         legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id));
         assert.equal(legacy.styles.length,priorCount);
         const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
@@ -287,7 +288,7 @@ async function checkBrowser(){
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         assert.equal(digest(await backup()),digest(expected),lang+" upgrade from "+priorCount+" styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v470_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v471_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
@@ -387,7 +388,7 @@ async function checkDirectors(page,labels){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/176.*80/);
+  assert.match(await page.textContent("#count42"),/177.*81/);
 }
 
 async function checkDailyShots(page){

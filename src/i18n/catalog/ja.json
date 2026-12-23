@@ -214,7 +214,8 @@
     "overexposed_mist_concept": "逆光霧ハイキー広角コンセプト",
     "whisper_wash_ink_drip": "淡彩しずく垂れペン画水彩",
     "four_season_prism_split": "四季スプリット水滴プリズム",
-    "beverage_gijinka_poster": "ドリンク擬人化ストリートポスター"
+    "beverage_gijinka_poster": "ドリンク擬人化ストリートポスター",
+    "harajuku_decora_pop_cel": "原宿デコラ・ポップセル"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -392,7 +393,8 @@
     "overexposed_mist_concept": "光る霧 · 広角俯瞰",
     "whisper_wash_ink_drip": "ペン淡彩 · 水の跡",
     "four_season_prism_split": "四季の花 · 水滴の屈折",
-    "beverage_gijinka_poster": "ドリンク配色 · 巨大な英字"
+    "beverage_gijinka_poster": "ドリンク配色 · 巨大な英字",
+    "harajuku_decora_pop_cel": "デコラ · ポップシール"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -3965,7 +3967,8 @@
     "overexposed_mist_concept": "薄霧の街を見下ろすと、マットな色面の縁に赤い逆光がにじむ。",
     "whisper_wash_ink_drip": "耳付きの紙に花びらが舞い、細いペン線から淡い絵の具が滴る。",
     "four_season_prism_split": "三本の白線が四季を分け、一人の顔に花の色と水滴の光が重なる。",
-    "beverage_gijinka_poster": "巨大な英字を背に冬のストリートコーデ。髪と瞳は元の色かドリンク色を選べる。"
+    "beverage_gijinka_poster": "巨大な英字を背に冬のストリートコーデ。髪と瞳は元の色かドリンク色を選べる。",
+    "harajuku_decora_pop_cel": "くっきりとした黒い太線で、いたずらっぽい半目を描く。髪いっぱいのキャラピンと頬に添えたつやつやのネイルが、高彩度のベタ塗りに映える。周りには白フチのダイカットシールと「？」の吹き出し。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -3985,6 +3988,7 @@
     "overexposed_mist_concept": "光る霧 · 広角俯瞰",
     "whisper_wash_ink_drip": "ペン淡彩 · 水の跡",
     "four_season_prism_split": "四季の花 · 水滴の屈折",
-    "beverage_gijinka_poster": "ドリンク配色 · 巨大な英字"
+    "beverage_gijinka_poster": "ドリンク配色 · 巨大な英字",
+    "harajuku_decora_pop_cel": "黒い太線 · 高彩度のベタ塗り · 半目 · キャラピン · ネイルポーズ · 白フチのダイカットシール"
   }
 }

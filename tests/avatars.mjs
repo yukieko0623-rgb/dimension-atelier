@@ -227,5 +227,5 @@ export async function checkStudios(page) {
       tab("studio");
     }
   });
-  console.log("Studios ✓ 9 identities · 176 English anchors · 5 locales · solo/pairs · JSON · copy/TXT · 360px");
+  console.log("Studios ✓ 9 identities · 177 English anchors · 5 locales · solo/pairs · JSON · copy/TXT · 360px");
 }

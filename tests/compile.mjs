@@ -33,6 +33,17 @@ export function compileAll(frozen = {}) {
     ];
     if (!outputs[4].includes(" --v 9 --raw")) throw Error("Expected MJ V9 for "+style.id);
     for (const result of outputs.slice(2,4)) checkNano(result,style.id);
+    if (style.id === "harajuku_decora_pop_cel") {
+      if (ir.version !== 1 || !nanoExcluded("别画水印") || !nanoExcluded("小别针，别画文字"))
+        throw Error("PromptIR version or exclusion screening changed");
+      for (const result of outputs.slice(0, 4)) {
+        if (result.negative || nanoExcluded(result.positive) || /馥芮白|Flat White/i.test(result.positive))
+          throw Error("Expected positive, cast-independent pop-cel content");
+      }
+      if (nanoExcluded(outputs[4]) || /Flat White/i.test(outputs[4]) ||
+          !outputs[0].positive.includes("硬边单层冷灰紫") || !outputs[0].positive.includes("问号气泡"))
+        throw Error("Pop-cel design or MJ parameters");
+    }
     if (details?.mjVersion === 9) {
       const zh = outputs[0].positive;
       const sections = ["画风与视觉语言","主体与穿搭","场景、动作与镜头","光影与色温控制","画风红线"];

@@ -1,8 +1,8 @@
 # Dimension Atelier (次元工坊)
 
-[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v4.7.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.0) · [简体中文](./README.zh-CN.md)
+[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v4.7.1](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.1) · [简体中文](./README.zh-CN.md)
 
-Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 176 styles in five interface languages. No account, API key or backend is required.
+Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 177 styles in five interface languages. No account, API key or backend is required.
 
 ## Choose a download
 
@@ -13,11 +13,13 @@ Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 
 | Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. It embeds nine 96×96 avatars only. Built-in styles use name cards until you add the cover pack. Old image overrides stay in your backup. |
 | Full | `Atelier_Full.html` | Double-click to use the entire library offline, including covers, gallery examples and character sheets. This replaces `Atelier_Public.html`. |
 
-Get the files and `SHA256SUMS.txt` from the [v4.7.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
+Get the files and `SHA256SUMS.txt` from the [v4.7.1 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v4.7.1). Back up your settings before switching editions. Local storage is specific to the browser and location.
 
 **Avatar prompts** — Choose Chinese or English for solo and paired portraits. The default follows the interface language until you choose a language. Character Studio saves an optional English description with each character file. If it is empty, the prompt uses the Chinese description and shows a reminder.
 
-**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides 80 covers. The other 96 styles retain their localized name cards. **Show style names only** hides all style previews and remembers the setting locally.
+**Restore missing styles and characters** in **Backup / Help** adds missing built-ins by ID. It keeps custom entries and edits to existing styles and characters. The counters track the 177 built-in styles and 9 characters separately.
+
+**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides 81 covers. The other 96 styles retain their localized name cards. **Show style names only** hides all style previews and remembers the setting locally.
 
 ### Load the side panel in three steps
 
@@ -32,7 +34,7 @@ Get the files and `SHA256SUMS.txt` from the [v4.7.0 release](https://github.com/
 
 ## Highlights
 
-* **Dual-Zone Style Library (176 Styles):** Choose from 168 Free Director styles and 8 Curated Layout styles. Lock individual slots or use Roll All to randomize unlocked choices.
+* **Dual-Zone Style Library (177 Styles):** Choose from 169 Free Director styles and 8 Curated Layout styles. Lock individual slots or use Roll All to randomize unlocked choices.
 * **New layouts** — Four-Season Prism Split keeps one face aligned across four strips of seasonal light. Beverage Gijinka Street Poster offers six drink presets and custom headlines and themes. Keep the character’s original hair and eye colors or match them to the drink.
 * **Style Transfer** — Lock the reference image’s structure or allow moderate reshaping, then keep the original palette or use the target style’s colors. The studio compiles separate prompts for ChatGPT, Nano Banana, and Midjourney V9. Nano Banana uses only positive descriptions and filters out negations in both English and Chinese.
 * **3-Platform Prompt Compilers:** Tailored prompt compilation for **ChatGPT** (Chinese / English), **Nano Banana** (pure positive narrative), and **Midjourney V9**.

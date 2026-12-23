@@ -431,5 +431,39 @@
       "en": "Smooth fine black facial lines and clean solid spot colors across the cheeks."
     },
     "raw": "现代日系特饮拟人潮流海报矢量感扁平插画风格，采用极度洁净平滑的现代数码平面设计与锋利平涂赛璐璐技法，满版出血纯色底板铺排顶天立地、边缘自然裁切的巨幅粗体几何英文主题大字，约五头身紧凑可爱的潮酷街头冬装人物居于前景并与巨字前后穿插，饱满顺滑、外粗内细的纯黑锐利矢量墨线轮廓，绝对洁净平滑的高辨识度专色平涂色块与干脆硬边单层阴影，规整印刷圆点网纹局部点缀背景底色，人物捧着对应主题热饮并背负立体主题造型斜挎包，四周漂浮白边粗线卡通原料贴纸、卷曲蒸汽云团与飞溅流体弧线。\n\n纯黑流畅细线描绘五官，面颊以平滑专色塑形。\n\nModern Japanese beverage-gijinka streetwear graphic poster anime illustration with ultra-clean digital flat cel rendering, full-bleed solid spot-color backdrop filled edge-to-edge with colossal bold geometric block English typography overlapping behind a dynamic compact five-head-tall chibi-streetwear character in the foreground, smooth punchy varied-weight pure black vector ink outlines, crisp clean flat limited spot-color fills with sharp single-layer hard shadows, neat Ben-Day halftone dots accenting patches of the flat backdrop, character holding the matching themed hot drink with a sculpted novelty crossbody bag, surrounded by white-bordered comic ingredient stickers, curling steam clouds, and graphic splash flourishes.\n\nSmooth fine black facial lines and clean solid spot colors across the cheeks.\n\nNegative: aged paper, grain, outer frame, halftone on skin or clothes"
+  },
+  {
+    "id": "harajuku_decora_pop_cel",
+    "name": "原宿满饰贴纸波普风",
+    "en": "Harajuku Decora Pop-Cel",
+    "category": "潮流亚文化与平面肖像",
+    "z": "现代日系原宿满饰贴纸波普赛璐璐插画风格，紧致贴脸的头肩微倾大特写构图，呈现出高饱和度、极度精致的亚文化潮流贴纸质感。线条采用干净利落、略带粗细起伏的深黑锐利墨线轮廓，上色为清爽明亮的高饱和赛璐璐平涂搭配干脆硬边单层阴影，发丝带有清晰的几何带状高光块。面部五官精致可爱，采用略带慵懒俏皮感的微眯半睁眼配浓黑上眼线，晶莹通透的瞳孔内部嵌有精致的主题小星芒与可爱符号高光，白皙脸颊轻扫柔和桃粉红晕并叠加细密整齐的平行斜线腮红排线，搭配俏皮的猫嘴或微鼓腮神态。刘海与头顶密密麻麻别满大量粗轮廓卡通发卡、金属小别针与呼应角色主题的精致迷你装饰扣；画面前景带有一只贴近面部的俏皮互动手势，指甲涂有呼应主题色的亮面美甲并佩戴多枚精致金属与卡通小戒指。背景为高饱和度的纯净亮色波普实色底板，四周与画面前景飘浮着大量带粗白边的卡通模切贴纸、闪亮四角星芒、彩色纸屑与可爱漫画气泡符号，整体色彩明快撞色、细节饱满、视觉冲击力极强。",
+    "e": "Modern Japanese Harajuku decora pop-cel sticker illustration style, tight tilted head-and-shoulders close-up portrait with vibrant high-saturation subculture graphic charm. Crisp, punchy dark ink outlines with subtle weight variation, clean flat cel-shading paired with sharp single-layer hard shadows, and glossy ribbon-like geometric hair highlights. Expressive playful half-lidded eyes with thick dark upper eyelashes, sparkling jewel-like irises featuring tiny thematic emblem highlights, soft peach-pink airbrushed cheek blush layered with neat parallel diagonal pink hatching lines, and a cheeky cat-mouth or pouty expression. Bangs and hair are richly decorated with a dense cluster of chunky outlined cute hairpins, safety pins, and thematic mini clips; an expressive close-up hand pose near the face showcasing glossy matching painted nails and chunky rings. Set against a vivid solid pop-color backdrop adorned with floating white-bordered die-cut cartoon stickers, four-pointed sparkles, colorful confetti, and cute comic speech icons, delivering crisp graphic punch and dense playful detail.",
+    "neg": "",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "positiveOnly": true
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "纯色漫画背景",
+      "camera": "微倾斜正面近摄",
+      "shot": "大脸与上半身特写",
+      "light": "明亮平涂与硬边阴影",
+      "mood": "冷静俏皮",
+      "composition": "白边贴纸斜向肖像构图",
+      "pose": "主脸居中，手势靠近脸颊",
+      "action": "手指轻搭在颊侧",
+      "expression": "慵懒半睁眼"
+    }
   }
 ]

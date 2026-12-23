@@ -5,17 +5,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -23,11 +20,47 @@ jobs:
           node-version: '24'
       - run: npm install --ignore-scripts --no-audit --no-fund
       - run: npx --no-install playwright install --with-deps chromium
-      - run: node scripts/verify.mjs
-      - run: node scripts/build-web.mjs
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
+      - run: npm run verify
+      - run: npm run build
+      - name: Check the site root
+        run: test -s dist/web/index.html && test -s dist/web/app.js && test -s dist/web/_headers
+      - id: upload
+        uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages
           path: dist/web
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+      # A finalized upload may not appear immediately in the run's artifact list.
+      - name: Wait for the uploaded Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_ID: ${{ needs.build.outputs.artifact_id }}
+        run: |
+          test -n "$EXPECTED_ID"
+          for delay in 0 1 2 4 8 16; do
+            sleep "$delay"
+            if ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" \
+              --jq '.artifacts[] | select(.expired == false and .size_in_bytes > 0) | .id') &&
+              [ "$ids" = "$EXPECTED_ID" ]; then
+              exit 0
+            fi
+          done
+          echo "::error::Expected one github-pages artifact with ID $EXPECTED_ID in run $GITHUB_RUN_ID"
+          exit 1
       - id: deploy
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages

@@ -59,7 +59,6 @@ function compileMJ(ir, lang = "en") {
     ir.ratio +
     " --v 9 --raw --s " +
     (stylize[ir.style.meta.medium] || 150) +
-    " --no " +
-    no.join(", ")
+    (ir.style.meta.positiveOnly ? "" : " --no " + no.join(", "))
   );
 }

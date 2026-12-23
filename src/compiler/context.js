@@ -23,6 +23,10 @@ function getStyleMeta(style) {
   return m;
 }
 // Standard text only. Return extracted exclusions separately to avoid negative cues in visual descriptions.
+// Keep editorial punctuation in the supplied bilingual anchors. Edited text still
+// passes through the standard clause splitter and all exclusion checks.
+const punctuatedAnchors = new Set(styles0.filter(st => st.meta?.positiveOnly)
+  .flatMap(st => [st.z, st.e, st.z.replace(/。$/, ""), st.e.replace(/[.]$/, "")]));
 function visualParts(input, lang) {
   const en = lang === "en",
     guards = [];
@@ -81,7 +85,10 @@ function visualParts(input, lang) {
     }
     if (clauses.length) out.push(clauses.join(en ? ", " : "，"));
   }
-  return { text: [...new Set(out)].join(en ? ". " : "。"), guards: guards.filter(Boolean) };
+  const cleaned = [...new Set(out)].join(en ? ". " : "。");
+  const original = text.replace(/[.。]$/, "");
+  const keep = punctuatedAnchors.has(text) && cleaned === original.replace(/[;；]/g, en ? "." : "。");
+  return { text: keep ? original : cleaned, guards: guards.filter(Boolean) };
 }
 function sanitizeVisualText(text, lang = "zh") {
   return visualParts(text, lang).text;
@@ -279,7 +286,7 @@ const negTags = {
   text: /^(?:unwanted |random |extra |unrelated |unintended |incidental |无关|额外|多余)?(?:text|lettering|文字|文字错误|字样)$/i,
 };
 function negatives(ctx, exempt) {
-  const parts = ctx.anti ? Object.entries(commonNeg).flatMap(([k, a]) => (exempt.has(k) ? [] : a)) : [];
+  const parts = ctx.anti && !ctx.meta.positiveOnly ? Object.entries(commonNeg).flatMap(([k, a]) => (exempt.has(k) ? [] : a)) : [];
   function filter(raw) {
     const a = String(raw || "")
       .split(/[,，;；、。\n]+/)

@@ -6,7 +6,7 @@
     <meta name="author" content="StarryYuki (@yukieko0623-rgb)" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <link rel="icon" href="data:," />
-    <title>次元工坊 v4.7.0 · 三端工作台</title>
+    <title>次元工坊 v4.7.1 · 三端工作台</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -23,9 +23,9 @@
         </select>
       </label>
       <small id="languageIssue" hidden role="alert">语言包加载失败 / Language pack unavailable</small>
-      <div class="eyebrow">DIMENSION ATELIER / 04.7.0</div>
+      <div class="eyebrow">DIMENSION ATELIER / 04.7.1</div>
       <h1>次元工坊</h1>
-      <p>v4.7.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
+      <p>v4.7.1 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
       <div class="public-credit">
         © 2026 StarryYuki ·
         <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
@@ -407,6 +407,14 @@
             <input type="file" accept=".json,application/json" id="importFile" hidden />
           </div>
           <div class="status" id="backupStatus"></div>
+          <div class="builtin-repair">
+            <div>
+              <h3 id="builtinCounts" data-original></h3>
+              <p class="muted" id="builtinHint">只补回缺失的内置条目，保留你添加和修改的内容。</p>
+            </div>
+            <button id="restoreBuiltins" aria-describedby="builtinHint">补齐内置画风和角色</button>
+          </div>
+          <div class="status" id="builtinStatus" data-original role="status"></div>
         </div>
         <div class="panel">
           <h2>使用方法</h2>
@@ -425,7 +433,7 @@
         </div>
       </section>
       <div class="footer">
-        DIMENSION ATELIER · v4.7.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
+        DIMENSION ATELIER · v4.7.1 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
       </div>
       <div class="public-credit footer-credit">
         © 2026 StarryYuki (@yukieko0623-rgb) ·

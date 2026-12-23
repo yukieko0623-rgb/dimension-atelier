@@ -519,6 +519,12 @@ function arbitrateAndBuildIR(ctx) {
   // Match the original English source before wardrobe filtering changes its punctuation.
   const details = ATELIER.directorDetails[id];
   if (details && ctx.source.e === builtins.get(id)?.e) ir.style.mj = details.mj;
+  if (meta.positiveOnly) {
+    if (details?.guard && ctx.source.z === builtins.get(id)?.z && ctx.source.e === builtins.get(id)?.e)
+      ir.guard = details.guard;
+    if (textmode === "none" && !ir.lettering)
+      ir.lettering = irPair("画面以图形符号叙事", "Tell the story through graphic symbols");
+  }
   if (details?.avoid) {
     for (const k of ["z", "e"]) {
       if (ctx.source[k] === builtins.get(id)?.[k]) guards[k].unshift(details.avoid[k]);

@@ -384,6 +384,11 @@ function workbenchOptions(config = {}) {
     metaStyle: mode === "meta" ? undefined : config.metaStyle,
   };
 }
+function prepareStyle(st) {
+  if (st.id === laceId421 && !st.laceVersion) upgradeLace421(st);
+  st.zone = zone42(st);
+  st.meta = getStyleMeta(st);
+}
 function migrateIR(p) {
   Object.assign(p, workbenchOptions(p));
   for (const st of upgradeStyles)
@@ -419,11 +424,7 @@ function migrateIR(p) {
     if (typeof r.descriptionEn !== "string") delete r.descriptionEn;
     Object.assign(r, normalizeRole(r));
   }
-  for (const st of p.styles) {
-    if (st.id === laceId421 && !st.laceVersion) upgradeLace421(st);
-    st.zone = zone42(st);
-    st.meta = getStyleMeta(st);
-  }
+  p.styles.forEach(prepareStyle);
   for (const [k, items] of Object.entries(defaults))
     if (!Array.isArray(p.pools[k]) || !p.pools[k].length) p.pools[k] = clone(items);
   // Pool indices are catalog keys. Append only the new rows once, keeping user edits and deletions.
@@ -850,14 +851,15 @@ function valid(p) {
     Array.isArray(p.favorites)
   );
 }
-function persistNow() {
+function persistNow(state = s) {
   if (unreadableState) {
     status("旧数据暂时无法读取，已保留原始存档。请导出备份后检查。");
     return;
   }
   try {
-    localStorage.setItem(key, JSON.stringify(s, storeValue4));
+    localStorage.setItem(key, JSON.stringify(state, storeValue4));
     storageWarn = false;
+    return true;
   } catch (e) {
     storageWarn = true;
     status("浏览器无法保存或空间不足，请导出 JSON 备份。");
@@ -1505,14 +1507,7 @@ function applyPreset() {
   render();
   status("已应用推荐参数；锁定项目保持不变。可自行调整画幅、服装和文字。");
 }
-function render() {
-  normalize();
-  $("hasCharRef").checked = s.hasCharRef !== false;
-  renderStyleChoices();
-  let special = ["chekiDraw", "crimsonCalligraphy", "candyDecora"].includes(s.style);
-  $("layout").parentElement.hidden = special;
-  $("textmode").parentElement.hidden = special;
-  $("reroll").disabled = s.style === "crimsonCalligraphy";
+function renderRoleChoices() {
   $("roles").replaceChildren(
     ...s.roles.map((r) => {
       let b = btn(
@@ -1538,6 +1533,16 @@ function render() {
       return b;
     }),
   );
+}
+function render() {
+  normalize();
+  $("hasCharRef").checked = s.hasCharRef !== false;
+  renderStyleChoices();
+  let special = ["chekiDraw", "crimsonCalligraphy", "candyDecora"].includes(s.style);
+  $("layout").parentElement.hidden = special;
+  $("textmode").parentElement.hidden = special;
+  $("reroll").disabled = s.style === "crimsonCalligraphy";
+  renderRoleChoices();
   $("fields").replaceChildren(
     ...fields().map(([k, l, p]) => {
       let d = el("div", null, "field"),
@@ -1697,6 +1702,7 @@ function tab(t) {
   document
     .querySelectorAll("#nav button")
     .forEach((n) => n.classList.toggle("active", n.dataset.tab === t));
+  if (t === "settings") showBuiltins();
   if (t === "library") renderLibrary();
   if (t === "pools") renderPools();
   if (t === "history") renderRecords();
@@ -1976,8 +1982,41 @@ $("resetPools").onclick = () => {
     renderPools();
   }
 };
+// Match by stable ID only. Renamed originals and same-name user entries are both valid.
+function missingBuiltins() {
+  const missing = (defaults, rows) => {
+    const ids = new Set(rows.map(row => row.id));
+    return defaults.filter(row => !ids.has(row.id));
+  };
+  return { styles: missing(styles0, s.styles), roles: missing(ROLES_V4, s.roles) };
+}
+function showBuiltins(message = "", counts = {}) {
+  const { styles, roles } = missingBuiltins();
+  $("builtinCounts").textContent = unreadableState ? "" : AtelierI18n.t(
+    "内置画风 {styles}/{totalStyles} · 内置角色 {roles}/{totalRoles}", {
+      styles: styles0.length - styles.length, totalStyles: styles0.length,
+      roles: ROLES_V4.length - roles.length, totalRoles: ROLES_V4.length,
+    });
+  if (unreadableState) message = "旧数据暂时无法读取，已保留原始存档。请导出备份后检查。";
+  $("builtinStatus").textContent = message ? AtelierI18n.t(message, counts) : "";
+}
+document.addEventListener("atelier:locale", () => showBuiltins());
+$("restoreBuiltins").onclick = () => {
+  if (unreadableState) return showBuiltins();
+  const { styles, roles } = clone(missingBuiltins());
+  if (!styles.length && !roles.length) return showBuiltins("内置画风和角色已齐全。");
+  styles.forEach(prepareStyle);
+  // Commit both lists together before updating the live collections.
+  if (!persistNow({ ...s, styles: s.styles.concat(styles), roles: s.roles.concat(roles) }))
+    return showBuiltins("未能保存，未补齐任何内容。请先导出 JSON 备份，再检查浏览器存储空间。");
+  s.styles.push(...styles);
+  s.roles.push(...roles);
+  if (styles.length) renderStyleChoices();
+  if (roles.length) renderRoleChoices();
+  showBuiltins("已补回 {styles} 套画风、{roles} 位角色。", { styles: styles.length, roles: roles.length });
+};
 $("backup").onclick = () =>
-  download("Atelier_v470_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v471_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];
@@ -1990,6 +2029,7 @@ $("importFile").onchange = async () => {
       s = p;
       render();
       $("backupStatus").textContent = "已导入备份。";
+      showBuiltins();
     }
   } catch (e) {
     $("backupStatus").textContent = "导入失败：" + e.message;
