@@ -1,5 +1,5 @@
 import { createRequire } from "node:module";
-import { brotliCompressSync } from "node:zlib";
+import { brotliCompressSync, constants } from "node:zlib";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -263,21 +263,32 @@ export async function build(mode) {
     if (/data:image\//i.test(JSON.stringify(data))) throw Error("Unexpected embedded image in Lite data");
   }
   data.avatars = await buildAvatars(official);
-  const code = json("src/scripts.json").map(name => read("src/" + name + ".js"))
+  const code = json("src/scripts.json").map(name => {
+    const source = read("src/" + name + ".js");
+    return mode === "lite" && name === "ui/scene-director"
+      ? compactSceneThemes(source, data)
+      : source;
+  })
     .join("\n;\n") +
     (mode === "extension" ? "\n;\n" + read("extension/panel.js") : "") +
     "\n;window.atelierReady = AtelierI18n.start();";
   new Script(code);
-  const payload = JSON.stringify(data);
+  // Compact JSON at the serialization boundary, preserving whitespace inside strings.
+  const payload = JSON.stringify(data, null, 0);
   const js = mode === "lite" ? liteScript(payload, code) : "const ATELIER=" + payload + ";\n" + code;
   const sourceCss = read("src/styles.css");
   // Keep room under Lite's size ceiling using the same minifier as the application.
   const css = mode === "lite"
     ? createRequire(import.meta.url)("esbuild").transformSync(sourceCss, {
-        loader: "css", minifyWhitespace: true, charset: "utf8",
+        loader: "css", ...liteText,
       }).code
     : sourceCss;
   let html = read("src/index.html");
+  if (mode === "lite") {
+    // Keep one separator between tags and preserve whitespace-sensitive content verbatim.
+    html = html.replace(/<(pre|textarea|script|style)\b[^>]*>[\s\S]*?<\/\1>|>\s+(?=<)/gi,
+      part => part.startsWith(">") ? "> " : part);
+  }
   if (offline) {
     const output = mode === "lite" ? "dist/Atelier_Lite.html" : "dist/Atelier_Full.html";
     html = html.replace('<link rel="stylesheet" href="styles.css" />', () => "<style>" + css + "</style>")
@@ -308,17 +319,35 @@ export async function build(mode) {
   console.log(dest, styles.length + " 套画风", used.size + " 个素材文件");
 }
 
+// The scene director embeds a large bilingual array. Include it in Lite's existing
+// compact JSON payload. Only strip trailing commas on separate lines outside strings.
+// Fall back to plain JS if the declaration ever stops being a literal array.
+function compactSceneThemes(source, data) {
+  return source.replace(/^(  const themes = )(\[\r?\n[\s\S]*?^  \]);$/m, (original, prefix, literal) => {
+    try {
+      data.sceneThemes = JSON.parse(literal.replace(/,(?=\r?\n *\])/g, ""));
+      return prefix + "ATELIER.sceneThemes;";
+    } catch {
+      return original;
+    }
+  });
+}
+
+const liteText = { minifyWhitespace: true, legalComments: "none", charset: "utf8" };
+
 // Compress only JSON. Lite runs the same plain application scripts, even on file://.
 function liteScript(payload, code) {
   const require = createRequire(import.meta.url);
   const esbuild = require("esbuild");
-  const app = esbuild.transformSync(code, { minify: true, charset: "utf8" }).code;
+  const app = esbuild.transformSync(code, { ...liteText, minifyIdentifiers: true, minifySyntax: true }).code;
   const decoder = esbuild.buildSync({
     entryPoints: [require.resolve("brotli/decompress")],
     bundle: true, write: false, minify: true, globalName: "unpackBrotli",
   }).outputFiles[0].text;
   const bytes = Buffer.from(payload);
-  const packed = brotliCompressSync(bytes).toString("base64");
+  const packed = brotliCompressSync(bytes, {
+    params: { [constants.BROTLI_PARAM_LGWIN]: 24, [constants.BROTLI_PARAM_MODE]: constants.BROTLI_MODE_TEXT },
+  }).toString("base64");
   const notice = read("scripts/decoder-notices.txt");
   return "/*\n" + notice + "\n*/\n" + decoder +
     'const ATELIER=JSON.parse(new TextDecoder().decode(unpackBrotli(Uint8Array.from(atob("' +

@@ -215,7 +215,17 @@
     "whisper_wash_ink_drip": "Whisper-Wash Ink & Drip",
     "four_season_prism_split": "Four-Season Prism Split",
     "beverage_gijinka_poster": "Beverage Gijinka Street Poster",
-    "harajuku_decora_pop_cel": "Harajuku Decora Pop-Cel"
+    "harajuku_decora_pop_cel": "Harajuku Decora Pop-Cel",
+    "iridescent_prism_bubble": "Iridescent Prism Bubble",
+    "lace_velvet_snow": "Intricate Lace & Velvet Snow",
+    "rooftop_grayscale_pencil": "Rooftop Grayscale Pencil Composite",
+    "cobalt_crimson_sunbeam": "Cobalt Crimson-Eye Sunbeam",
+    "loose_ink_urban_sketch": "Loose Ink-Wash Urban Sketch",
+    "sunny_anime_travel": "Sunny Real-World Anime Composite",
+    "golden_reed_film_bloom": "Golden-Hour Reed-Field Film Bloom",
+    "fisheye_peephole_composite": "Fisheye Peephole Real-World Composite",
+    "twilight_sakura_closeup": "Twilight Sakura Bokeh Close-up",
+    "snowy_night_composite": "Snowy Night Real-World Composite"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -394,7 +404,17 @@
     "whisper_wash_ink_drip": "Pen and wash · Water rings",
     "four_season_prism_split": "Seasonal blooms · Refraction",
     "beverage_gijinka_poster": "Drink palettes · Oversized type",
-    "harajuku_decora_pop_cel": "Decora · Sticker pop"
+    "harajuku_decora_pop_cel": "Decora · Sticker pop",
+    "iridescent_prism_bubble": "Prism · Gossamer",
+    "lace_velvet_snow": "Lace · Velvet",
+    "rooftop_grayscale_pencil": "Rooftop · Graphite",
+    "cobalt_crimson_sunbeam": "Cobalt · Sunbeam",
+    "loose_ink_urban_sketch": "Fine pen · White space",
+    "sunny_anime_travel": "Blue sky · Travel",
+    "golden_reed_film_bloom": "Reeds · Sunset",
+    "fisheye_peephole_composite": "Fisheye · Doorway",
+    "twilight_sakura_closeup": "Sakura · Twilight",
+    "snowy_night_composite": "Snowfall · Window light"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -3968,7 +3988,17 @@
     "whisper_wash_ink_drip": "Petals cross deckled paper as pale washes drip from fine ink lines.",
     "four_season_prism_split": "Three white lines divide four seasons of flowers and refracted light across one face.",
     "beverage_gijinka_poster": "Oversized lettering frames winter streetwear. Keep the original hair and eyes or match both to the drink.",
-    "harajuku_decora_pop_cel": "Bold black ink defines playful half-lidded eyes. Glossy nails frame the cheek and echo a cascade of cartoon clips. White-edged die-cut stickers and a question bubble pop against saturated flat color."
+    "harajuku_decora_pop_cel": "Bold black ink defines playful half-lidded eyes. Glossy nails frame the cheek and echo a cascade of cartoon clips. White-edged die-cut stickers and a question bubble pop against saturated flat color.",
+    "iridescent_prism_bubble": "Bubbles split peach light into ribbons of color.",
+    "lace_velvet_snow": "Crimson velvet and gold thread peek through white lace.",
+    "rooftop_grayscale_pencil": "Graphite hatching meets the grit of rooftop concrete.",
+    "cobalt_crimson_sunbeam": "A blade of gold crosses cobalt shadows and lights the eyes.",
+    "loose_ink_urban_sketch": "Broken ink lines and pale blue shadows sketch a street look.",
+    "sunny_anime_travel": "Sky blue fills the shadows as feet meet the road.",
+    "golden_reed_film_bloom": "Reeds blur into gold as sunlight traces the hair.",
+    "fisheye_peephole_composite": "A curved doorway frames a visitor on a sunlit path.",
+    "twilight_sakura_closeup": "Soft blossoms frame the face as gold filters through trees.",
+    "snowy_night_composite": "Snow falls by the bus stop as window light brushes a hem."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -3989,6 +4019,16 @@
     "whisper_wash_ink_drip": "Pen and wash · Water rings",
     "four_season_prism_split": "Seasonal blooms · Refraction",
     "beverage_gijinka_poster": "Drink palettes · Oversized type",
-    "harajuku_decora_pop_cel": "Bold ink · Saturated cel shading · Half-lidded eyes · Cartoon clips · Nail art poses · White-bordered die-cut stickers"
+    "harajuku_decora_pop_cel": "Bold ink · Saturated cel shading · Half-lidded eyes · Cartoon clips · Nail art poses · White-bordered die-cut stickers",
+    "iridescent_prism_bubble": "Prism · Gossamer",
+    "lace_velvet_snow": "Lace · Velvet",
+    "rooftop_grayscale_pencil": "Rooftop · Graphite",
+    "cobalt_crimson_sunbeam": "Cobalt · Sunbeam",
+    "loose_ink_urban_sketch": "Fine pen · White space",
+    "sunny_anime_travel": "Blue sky · Travel",
+    "golden_reed_film_bloom": "Reeds · Sunset",
+    "fisheye_peephole_composite": "Fisheye · Doorway",
+    "twilight_sakura_closeup": "Sakura · Twilight",
+    "snowy_night_composite": "Snowfall · Window light"
   }
 }

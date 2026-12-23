@@ -21,9 +21,9 @@ const { covers } = json("src/data/assets.json");
 for (const id of ["reality","pop","story","gothic"]) assert.equal(covers[id],"assets/covers/"+id+".webp");
 const bytes = name => fs.readFileSync(at("dist/" + name));
 const baseline = {
-  ...json("tests/v421.json"), ...json("tests/director-additions.json"), ...json("tests/nano-positive.json"),
+  ...json("tests/v421.json"), ...json("tests/director-additions.json"), ...json("tests/nano-positive.json"), ...json("tests/v480.json"),
 };
-assert.equal(Object.keys(baseline).length,177);
+assert.equal(Object.keys(baseline).length,187);
 const names = ["Atelier_Full.html", "Atelier_Lite.html", "Atelier_Covers_Pack.zip",
   "Dimension-Atelier-i18n-web.zip", "Dimension-Atelier-Extension.zip"];
 assert.equal(read("dist/SHA256SUMS.txt"), names.map(name =>
@@ -84,7 +84,7 @@ async function decodeAll(page, prefix) {
   assert.deepEqual(loaded.sort(),Object.keys(covers).sort());
   await page.waitForFunction(() => {
     const images = [...document.querySelectorAll("#styles img.ready")];
-    return images.length === 81 && images.every(img => img.complete && img.naturalWidth > 0 &&
+    return images.length === 91 && images.every(img => img.complete && img.naturalWidth > 0 &&
       img.getClientRects().length && getComputedStyle(img).opacity === "1");
   });
 }
@@ -117,6 +117,7 @@ async function checkOffline(tmp) {
     const fullOK = track(full);
     await full.goto(pathToFileURL(at("dist/" + names[0])).href);
     await full.evaluate(() => window.atelierReady);
+    const fullThemes = await full.evaluate(() => window.__director227.themes);
     await decodeAll(full,"data:image/webp;base64,");
     await checkKits(full);
     await checkLegacyAvatars(full);
@@ -130,9 +131,13 @@ async function checkOffline(tmp) {
     const liteOK = track(page,true);
     await page.goto(pathToFileURL(lite).href);
     await page.evaluate(() => window.atelierReady);
-    const hashes = await page.evaluate(compileAll, {});
-    assert.deepEqual(Object.keys(baseline).filter(id => hashes[id] !== baseline[id]), []);
-    assert.equal(Object.keys(hashes).length,177);
+    assert.deepEqual(await page.evaluate(() => window.__director227.themes), fullThemes);
+    for (const lang of ["en", "ja", "ko", "zh-TW", "zh-CN"]) {
+      await page.evaluate(lang => setLang(lang), lang);
+      assert.equal(await page.evaluate(() => getLang()), lang);
+      const hashes = await page.evaluate(compileAll, {});
+      assert.deepEqual(hashes, baseline, "Lite prompt snapshots " + lang);
+    }
     assert.equal(await page.evaluate(() => Object.values(paths).some(v => v.startsWith("data:"))),false);
     await checkLiteAssets(page);
     const zip = await JSZip.loadAsync(bytes(names[2]),{checkCRC32:true});
@@ -155,10 +160,10 @@ async function checkOffline(tmp) {
       await page.click('[data-tab="settings"]');
       await page.setInputFiles("#coverFolder",folder);
       await page.click('[data-tab="studio"]');
-      await page.waitForFunction(() => document.querySelectorAll('#styles img[src^="blob:"]').length === 81);
+      await page.waitForFunction(() => document.querySelectorAll('#styles img[src^="blob:"]').length === 91);
       await decodeAll(page,"blob:");
     }
-    assert.equal(await page.evaluate(() => new Set(revoked).size),81);
+    assert.equal(await page.evaluate(() => new Set(revoked).size),91);
     liteOK();
     await page.close();
     const auto = await liteContext.newPage();
@@ -171,7 +176,7 @@ async function checkOffline(tmp) {
     await checkLegacyAvatars(auto);
     await checkRestoreBuiltins(auto);
     autoOK();
-    console.log("Full file:// × 81 · Lite file:// × 177 snapshots · no covers / folder × 2 / automatic × 81 ✓");
+    console.log("Full file:// × 91 · Lite file:// × 187 snapshots × 5 locales · no covers / folder × 2 / automatic × 91 ✓");
   } finally { await browser.close(); }
 }
 

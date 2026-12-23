@@ -215,7 +215,17 @@
     "whisper_wash_ink_drip": "淡彩しずく垂れペン画水彩",
     "four_season_prism_split": "四季スプリット水滴プリズム",
     "beverage_gijinka_poster": "ドリンク擬人化ストリートポスター",
-    "harajuku_decora_pop_cel": "原宿デコラ・ポップセル"
+    "harajuku_decora_pop_cel": "原宿デコラ・ポップセル",
+    "iridescent_prism_bubble": "虹色プリズムとシャボン玉",
+    "lace_velvet_snow": "雪のレースとベルベットの童話",
+    "rooftop_grayscale_pencil": "屋上写真とグレーの鉛筆画",
+    "cobalt_crimson_sunbeam": "コバルトの影と紅い瞳の斜光",
+    "loose_ink_urban_sketch": "ペンと淡彩の街角スケッチ",
+    "sunny_anime_travel": "晴れた旅先の実写アニメ合成",
+    "golden_reed_film_bloom": "夕映えのススキと柔らかな光",
+    "fisheye_peephole_composite": "魚眼レンズ越しの田園とアニメ",
+    "twilight_sakura_closeup": "夕桜のぼけとクローズアップ",
+    "snowy_night_composite": "雪夜の街角と実写アニメ合成"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -394,7 +404,17 @@
     "whisper_wash_ink_drip": "ペン淡彩 · 水の跡",
     "four_season_prism_split": "四季の花 · 水滴の屈折",
     "beverage_gijinka_poster": "ドリンク配色 · 巨大な英字",
-    "harajuku_decora_pop_cel": "デコラ · ポップシール"
+    "harajuku_decora_pop_cel": "デコラ · ポップシール",
+    "iridescent_prism_bubble": "虹彩・薄絹",
+    "lace_velvet_snow": "レース・ベルベット",
+    "rooftop_grayscale_pencil": "屋上・黒鉛",
+    "cobalt_crimson_sunbeam": "コバルト・斜光",
+    "loose_ink_urban_sketch": "ペン・余白",
+    "sunny_anime_travel": "青空・旅写真",
+    "golden_reed_film_bloom": "ススキ・夕日",
+    "fisheye_peephole_composite": "魚眼・戸口",
+    "twilight_sakura_closeup": "桜・薄暮",
+    "snowy_night_composite": "雪夜・窓明かり"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -3968,7 +3988,17 @@
     "whisper_wash_ink_drip": "耳付きの紙に花びらが舞い、細いペン線から淡い絵の具が滴る。",
     "four_season_prism_split": "三本の白線が四季を分け、一人の顔に花の色と水滴の光が重なる。",
     "beverage_gijinka_poster": "巨大な英字を背に冬のストリートコーデ。髪と瞳は元の色かドリンク色を選べる。",
-    "harajuku_decora_pop_cel": "くっきりとした黒い太線で、いたずらっぽい半目を描く。髪いっぱいのキャラピンと頬に添えたつやつやのネイルが、高彩度のベタ塗りに映える。周りには白フチのダイカットシールと「？」の吹き出し。"
+    "harajuku_decora_pop_cel": "くっきりとした黒い太線で、いたずらっぽい半目を描く。髪いっぱいのキャラピンと頬に添えたつやつやのネイルが、高彩度のベタ塗りに映える。周りには白フチのダイカットシールと「？」の吹き出し。",
+    "iridescent_prism_bubble": "泡の膜が桃色の逆光を七色の帯に分ける。",
+    "lace_velvet_snow": "雪白のレースから紅い別珍と金糸がのぞく。",
+    "rooftop_grayscale_pencil": "鉛筆の斜線が屋上のコンクリートの粒と重なる。",
+    "cobalt_crimson_sunbeam": "一筋の金色の光が青い影を横切り瞳を照らす。",
+    "loose_ink_urban_sketch": "途切れた線と水色の影で街の装いを描く。",
+    "sunny_anime_travel": "空の青が影に映り、足元の影が道に重なる。",
+    "golden_reed_film_bloom": "穂が金色にぼけ、髪の縁に夕日が灯る。",
+    "fisheye_peephole_composite": "丸く歪む戸口が日なたの小道の来客を囲む。",
+    "twilight_sakura_closeup": "桜のぼけが顔を囲み、木々の間から金色の光が差す。",
+    "snowy_night_composite": "バス停に雪が降り、店の明かりが裾を照らす。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -3989,6 +4019,16 @@
     "whisper_wash_ink_drip": "ペン淡彩 · 水の跡",
     "four_season_prism_split": "四季の花 · 水滴の屈折",
     "beverage_gijinka_poster": "ドリンク配色 · 巨大な英字",
-    "harajuku_decora_pop_cel": "黒い太線 · 高彩度のベタ塗り · 半目 · キャラピン · ネイルポーズ · 白フチのダイカットシール"
+    "harajuku_decora_pop_cel": "黒い太線 · 高彩度のベタ塗り · 半目 · キャラピン · ネイルポーズ · 白フチのダイカットシール",
+    "iridescent_prism_bubble": "虹彩・薄絹",
+    "lace_velvet_snow": "レース・ベルベット",
+    "rooftop_grayscale_pencil": "屋上・黒鉛",
+    "cobalt_crimson_sunbeam": "コバルト・斜光",
+    "loose_ink_urban_sketch": "ペン・余白",
+    "sunny_anime_travel": "青空・旅写真",
+    "golden_reed_film_bloom": "ススキ・夕日",
+    "fisheye_peephole_composite": "魚眼・戸口",
+    "twilight_sakura_closeup": "桜・薄暮",
+    "snowy_night_composite": "雪夜・窓明かり"
   }
 }

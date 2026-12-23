@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 177 套，封面与例图均已覆盖 52 套，待补 125 套。
-已有封面 81 套，缺封面 96 套。已有例图 52 套，缺例图 125 套。
+共 187 套，封面与例图均已覆盖 52 套，待补 135 套。
+已有封面 91 套，缺封面 96 套。已有例图 52 套，缺例图 135 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -132,3 +132,13 @@
 | four_season_prism_split | 四季分屏水滴棱镜 | 虹彩光学与幻想珠宝 | 精装版式区 | 例图 |
 | beverage_gijinka_poster | 特饮拟人潮流海报 | 潮流平面 | 精装版式区 | 例图 |
 | harajuku_decora_pop_cel | 原宿满饰贴纸波普风 | 潮流亚文化与平面肖像 | 自由导演区 | 例图 |
+| iridescent_prism_bubble | 虹光棱镜泡影绘 | 虹彩光学与幻想珠宝 | 自由导演区 | 例图 |
+| lace_velvet_snow | 繁复蕾丝绒雪童话风 | 幻想与古典 | 自由导演区 | 例图 |
+| rooftop_grayscale_pencil | 实拍天台灰调铅笔拼贴 | 现实融合 | 自由导演区 | 例图 |
+| cobalt_crimson_sunbeam | 钴蓝炽瞳光束精绘 | 精致肖像 | 自由导演区 | 例图 |
+| loose_ink_urban_sketch | 松弛钢笔淡彩街拍风 | 绘本与手作 | 自由导演区 | 例图 |
+| sunny_anime_travel | 晴空实拍次元旅拍风 | 现实融合 | 自由导演区 | 例图 |
+| golden_reed_film_bloom | 逆光芒草柔焦电影绘 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| fisheye_peephole_composite | 鱼眼广角实拍破壁风 | 现实融合 | 自由导演区 | 例图 |
+| twilight_sakura_closeup | 暮色樱林柔光特写 | 精致肖像 | 自由导演区 | 例图 |
+| snowy_night_composite | 雪夜街角实拍破壁风 | 现实融合 | 自由导演区 | 例图 |

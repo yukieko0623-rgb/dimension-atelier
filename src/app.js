@@ -2016,7 +2016,7 @@ $("restoreBuiltins").onclick = () => {
   showBuiltins("已补回 {styles} 套画风、{roles} 位角色。", { styles: styles.length, roles: roles.length });
 };
 $("backup").onclick = () =>
-  download("Atelier_v471_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v480_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];

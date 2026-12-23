@@ -1,0 +1,332 @@
+[
+  {
+    "id": "iridescent_prism_bubble",
+    "name": "虹光棱镜泡影绘",
+    "en": "Iridescent Prism Bubble",
+    "category": "虹彩光学与幻想珠宝",
+    "z": "高明度日系插画，极细暖棕线融入过曝的金桃色逆光。半透明薄纱般的水彩赛璐璐泛起珠光，漂浮的虹彩肥皂泡折出明亮棱镜光条，星尘散景在远处闪烁。",
+    "e": "High-key Japanese anime illustration, hair-thin warm sepia-brown lineart melting into heavy overexposed golden-peach backlighting, translucent gossamer watercolor-cel rendering, pearlescent sheen, vivid prismatic rainbow light streaks, floating iridescent soap bubbles, shimmering stardust bokeh.",
+    "neg": "heavy black outlines, opaque bubbles and muddy shadows",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "温室花园",
+      "camera": "低机位仰拍",
+      "shot": "三分之二身",
+      "light": "黄昏橙金逆光",
+      "mood": "温馨治愈",
+      "composition": "对角线动态构图",
+      "pose": "自然站立",
+      "action": "伸手触碰悬浮道具",
+      "expression": "清澈好奇"
+    }
+  },
+  {
+    "id": "lace_velvet_snow",
+    "name": "繁复蕾丝绒雪童话风",
+    "en": "Intricate Lace & Velvet Snow",
+    "category": "幻想与古典",
+    "z": "日系童话精绘，用极繁密的发丝级钢笔线刻画层叠维多利亚蕾丝与雪白毛绒。BJD瓷偶般的脸颊在眼下透出柔红，粉雾象牙白与冰银蓝衬托深红丝绒和香槟金刺绣，漫射光轻覆纹理。",
+    "e": "Hyper-maximalist ultra-intricate Japanese fairy-tale illustration, extremely dense hair-thin pen-and-ink filigree lineart, multi-layered Victorian lace ruffles, fluffy snow-white fur trim, delicate BJD porcelain-doll aesthetic with rosy under-eye blush, soft misty ivory and pale silver-blue palette accented with deep crimson velvet and antique champagne gold, soft ethereal diffused glow.",
+    "neg": "simplified patterns, plastic skin and hard flash",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "雪地",
+      "camera": "高机位俯拍",
+      "shot": "全身",
+      "light": "柔和粉彩漫射光",
+      "mood": "浪漫宁静",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "持有包装礼物",
+      "expression": "微微害羞"
+    }
+  },
+  {
+    "id": "rooftop_grayscale_pencil",
+    "name": "实拍天台灰调铅笔拼贴",
+    "en": "Rooftop Grayscale Pencil Composite",
+    "category": "现实融合",
+    "z": "高空俯拍的35mm都市天台实景，风化混凝土和日照楼群保留胶片颗粒。人物如扁平二维纸片，以冷灰和炭黑粗粝铅笔排线叠墨线，锐利的深色实拍投影紧贴接触面。",
+    "e": "Surreal mixed-media photo-composite blending a raw 35mm film urban rooftop photograph with a flat 2D hand-drawn graphite pencil and ink anime cutout, gritty weathered concrete ledge and sunlit city blocks with authentic film grain, low-saturation monochrome-tinted sketchy pencil hatching character anchored by a sharp dark photographic cast shadow, steep aerial perspective.",
+    "neg": "painted buildings, volumetric figures and detached shadows",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "城市屋顶安全观景区",
+      "camera": "极高角度广角俯拍",
+      "shot": "全身",
+      "light": "硬边日光与蓝灰投影",
+      "mood": "怀旧胶片感",
+      "composition": "对角线动态构图",
+      "pose": "随动作自然决定",
+      "action": "安全坐着仰望",
+      "expression": "若有所思"
+    }
+  },
+  {
+    "id": "cobalt_crimson_sunbeam",
+    "name": "钴蓝炽瞳光束精绘",
+    "en": "Cobalt Crimson-Eye Sunbeam",
+    "category": "精致肖像",
+    "z": "轻小说封面级日系极近特写，精细线稿逐根勾勒发丝和上下浓睫，丝缎光带沿发束转折。深靛钴蓝暗面衬出炽热宝石晶瞳，一道锐利笔直的暖金斜光切过面部。",
+    "e": "Light-novel cover quality hyper-detailed Japanese anime extreme close-up, ultra-fine precision lineart rendering individual hair strands and dense eyelashes with silky highlight bands, high-contrast deep indigo-cobalt blue ambient shadows electrified by glowing jewel-like eyes, a single razor-sharp straight warm golden sunbeam slicing diagonally across the face for dramatic chiaroscuro contrast.",
+    "neg": "multiple beams, flat diffuse light and blurred lashes",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "咖啡馆窗边",
+      "camera": "第一人称平视",
+      "shot": "面部特写",
+      "light": "暮蓝阴影与暖金夕阳逆光",
+      "mood": "浪漫宁静",
+      "composition": "斜向紧凑面部特写",
+      "pose": "随动作自然决定",
+      "action": "手指轻搭在颊侧",
+      "expression": "安静凝视"
+    }
+  },
+  {
+    "id": "loose_ink_urban_sketch",
+    "name": "松弛钢笔淡彩街拍风",
+    "en": "Loose Ink-Wash Urban Sketch",
+    "category": "绘本与手作",
+    "z": "日系时尚杂志街头速写，黑色针管笔随手起落，断续笔触之间保留大幅洁白纸面。低饱和复古水彩和马克笔薄薄平铺，清朗日光下投出浅冷蓝色影子。",
+    "e": "Loose expressive Japanese fashion ink-and-wash urban sketch illustration, free-flowing sketchy black fineliner lineart with open-ended strokes and generous open white paper space, low-saturation vintage flat watercolor and marker washes, effortless editorial sketchbook aesthetic, crisp daylight flat washes with cool pale-blue cast shadows.",
+    "neg": "closed heavy contours, dense color fills and oil impasto",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "日本老街与狭窄巷弄",
+      "camera": "侧面抓拍",
+      "shot": "全身",
+      "light": "硬边日光与蓝灰投影",
+      "mood": "日常陪伴感",
+      "composition": "黄金分割",
+      "pose": "侧身回头",
+      "action": "整理服饰",
+      "expression": "自然放松"
+    }
+  },
+  {
+    "id": "sunny_anime_travel",
+    "name": "晴空实拍次元旅拍风",
+    "en": "Sunny Real-World Anime Composite",
+    "category": "现实融合",
+    "z": "盛夏手机广角旅拍，晴空下的街景、海滨坡道或山湖呈现锐利高饱和实景。清爽二维日系赛璐璐角色脚底紧接真实硬影，暗面接住蓝天反光，日照方向与背景一致。",
+    "e": "Vibrant mixed-media real-world anime travel photograph, razor-sharp high-saturation real-world summer daylight smartphone wide-angle photograph backdrop seamlessly composited with a clean crisp 2D Japanese anime cel-shaded character anchored by a realistic sharp cast shadow, bright natural sunlight and cool blue sky bounce light.",
+    "neg": "painted scenery, live-action faces and floating feet",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "海边堤坝",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "硬边日光与蓝灰投影",
+      "mood": "日常陪伴感",
+      "composition": "黄金分割",
+      "pose": "侧身回头",
+      "action": "轻轻转身让裙摆舒展",
+      "expression": "温柔微笑"
+    }
+  },
+  {
+    "id": "golden_reed_film_bloom",
+    "name": "逆光芒草柔焦电影绘",
+    "en": "Golden-Hour Reed-Field Film Bloom",
+    "category": "电影感与光学幻想",
+    "z": "日系动画电影静帧，黄昏低角度强逆光泛起柔焦镜头光晕和薄雾，大片秋日芒草化为奶油琥珀金散景。细线二维人物压暗成柔和剪影，发梢融进耀眼暖金轮廓光。",
+    "e": "Poetic Japanese cinematic anime film still, extreme golden-hour backlighting with heavy dreamy lens bloom and atmospheric film haze, vast soft-focus sunlit pampas grass reeds dissolving into creamy-amber bokeh, delicate fine anime lineart with moody backlit tones and brilliant low-angle sunset rim light melting into hair edges.",
+    "neg": "frontal fill, uniformly sharp reeds and solid black shadows",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "湖海岸边芒草地",
+      "camera": "侧面抓拍",
+      "shot": "上半身",
+      "light": "黄昏橙金逆光",
+      "mood": "浪漫宁静",
+      "composition": "黄金分割",
+      "pose": "自然站立",
+      "action": "安全岸边侧身沉思",
+      "expression": "平静疏离半垂眼"
+    }
+  },
+  {
+    "id": "fisheye_peephole_composite",
+    "name": "鱼眼广角实拍破壁风",
+    "en": "Fisheye Peephole Real-World Composite",
+    "category": "现实融合",
+    "z": "从昏暗木门内向晴朗乡野望去，超广角鱼眼产生强烈球面桶形畸变，弯曲木框和黑色暗角围住四周。高清实拍小径正中站着精绘二维动漫角色，视线直抵镜头。",
+    "e": "Surreal mixed-media fisheye peephole real-world anime composite, extreme wide-angle POV looking out from inside a dark rustic wooden doorway with pronounced spherical fisheye barrel distortion and heavy curved black lens vignette borders, hyper-realistic sunlit countryside photograph backdrop with a finely rendered 2D Japanese anime character centered on the path.",
+    "neg": "straight door frames, rectilinear perspective and off-center framing",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "乡间铁路道口",
+      "camera": "鱼眼广角",
+      "shot": "全身",
+      "light": "硬边日光与蓝灰投影",
+      "mood": "日常陪伴感",
+      "composition": "中心人物构图",
+      "pose": "自然站立",
+      "action": "双手捧杯看向镜头",
+      "expression": "自然期待"
+    }
+  },
+  {
+    "id": "twilight_sakura_closeup",
+    "name": "暮色樱林柔光特写",
+    "en": "Twilight Sakura Bokeh Close-up",
+    "category": "精致肖像",
+    "z": "现代日系动画长片级厚涂赛璐璐特写，暮色靛蓝天空与暗树间透出的暖金余晖相接。柔焦粉樱花枝从前景四周围成画框，琥珀粉轮廓光描亮脸颊，近镜手势营造透视互动。",
+    "e": "Modern Japanese anime feature-film quality close-up illustration, deep twilight indigo-blue sky meeting warm glowing golden sunset peeking through dark silhouetted trees, heavily framed around the foreground edges by soft-focus cherry blossom branches and glowing pink petals, refined painterly anime cel-shading with luscious warm amber-pink rim lighting, foreshortened gestures toward the viewer.",
+    "neg": "sharp blossoms obscuring the face, noon glare and distant framing",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "樱花公园",
+      "camera": "第一人称平视",
+      "shot": "面部特写",
+      "light": "暮蓝阴影与暖金夕阳逆光",
+      "mood": "浪漫宁静",
+      "composition": "居中人物与两侧樱花框景",
+      "pose": "随动作自然决定",
+      "action": "双手比心框住一只眼睛",
+      "expression": "俏皮微笑"
+    }
+  },
+  {
+    "id": "snowy_night_composite",
+    "name": "雪夜街角实拍破壁风",
+    "en": "Snowy Night Real-World Composite",
+    "category": "现实融合",
+    "z": "东亚冬夜街角手持实拍，积雪路面留有脚印，公交站牌旁便利店橱窗透出暖光，远处街灯与近镜飘雪虚化。二维动画赛璐璐角色整体曝光压低至夜景亮度，发缘与衣角承接微弱暖光。",
+    "e": "Atmospheric mixed-media snowy night real-world anime composite, gritty immersive handheld winter night street photograph with snow-covered pavement, glowing convenience store window, distant warm streetlights, and drifting out-of-focus snowflakes, seamlessly composited with a clean 2D Japanese anime cel-shaded character color-graded to match dim winter night ambient lighting and subtle warm light spill, East Asian bus stop and footprints in snow.",
+    "neg": "overbright figures, studio fill and painted streets",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "便利店门口",
+      "camera": "第一人称平视",
+      "shot": "全身",
+      "light": "冬夜飘雪与冷暖对比",
+      "mood": "日常陪伴感",
+      "composition": "黄金分割",
+      "pose": "自然站立",
+      "action": "双手捧纸杯小口喝热饮",
+      "expression": "安静自然的神情"
+    }
+  }
+]

@@ -215,7 +215,17 @@
     "whisper_wash_ink_drip": "淡彩垂滴線稿水彩",
     "four_season_prism_split": "四季分屏水滴稜鏡",
     "beverage_gijinka_poster": "特飲擬人潮流海報",
-    "harajuku_decora_pop_cel": "原宿滿飾貼紙普普風"
+    "harajuku_decora_pop_cel": "原宿滿飾貼紙普普風",
+    "iridescent_prism_bubble": "虹光稜鏡泡影繪",
+    "lace_velvet_snow": "繁複蕾絲絨雪童話風",
+    "rooftop_grayscale_pencil": "實拍天台灰調鉛筆拼貼",
+    "cobalt_crimson_sunbeam": "鈷藍熾瞳光束精繪",
+    "loose_ink_urban_sketch": "鬆弛鋼筆淡彩街拍風",
+    "sunny_anime_travel": "晴空實拍次元旅拍風",
+    "golden_reed_film_bloom": "逆光芒草柔焦電影繪",
+    "fisheye_peephole_composite": "魚眼廣角實拍破壁風",
+    "twilight_sakura_closeup": "暮色櫻林柔光特寫",
+    "snowy_night_composite": "雪夜街角實拍破壁風"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -394,7 +404,17 @@
     "whisper_wash_ink_drip": "鋼筆淡彩 · 水痕",
     "four_season_prism_split": "四季花影 · 水滴折光",
     "beverage_gijinka_poster": "飲品配色 · 巨幅英字",
-    "harajuku_decora_pop_cel": "原宿滿飾 · 貼紙普普"
+    "harajuku_decora_pop_cel": "原宿滿飾 · 貼紙普普",
+    "iridescent_prism_bubble": "虹彩 · 薄紗",
+    "lace_velvet_snow": "蕾絲 · 絲絨",
+    "rooftop_grayscale_pencil": "天台 · 石墨",
+    "cobalt_crimson_sunbeam": "鈷藍 · 斜光",
+    "loose_ink_urban_sketch": "鋼筆 · 留白",
+    "sunny_anime_travel": "晴空 · 旅拍",
+    "golden_reed_film_bloom": "芒草 · 暮金",
+    "fisheye_peephole_composite": "魚眼 · 門框",
+    "twilight_sakura_closeup": "櫻花 · 暮光",
+    "snowy_night_composite": "雪夜 · 窗光"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -3968,7 +3988,17 @@
     "whisper_wash_ink_drip": "花瓣飄過毛邊紙，淡彩沿著鋼筆細線垂成水滴。",
     "four_season_prism_split": "三條白線劃開四季，花色和水珠的折光掠過同一張臉。",
     "beverage_gijinka_poster": "巨幅飲品字樣襯托冬裝造型，可保留角色本色或讓發瞳一起換色。",
-    "harajuku_decora_pop_cel": "俐落的粗黑線勾出微瞇的半睜眼，滿頭卡通髮夾與貼近臉頰的亮面美甲相互呼應。高飽和平塗襯著白邊軋型貼紙和問號對話框。"
+    "harajuku_decora_pop_cel": "俐落的粗黑線勾出微瞇的半睜眼，滿頭卡通髮夾與貼近臉頰的亮面美甲相互呼應。高飽和平塗襯著白邊軋型貼紙和問號對話框。",
+    "iridescent_prism_bubble": "泡膜把桃金逆光折成七彩細帶。",
+    "lace_velvet_snow": "雪白蕾絲間露出紅絲絨與金繡。",
+    "rooftop_grayscale_pencil": "粗糲鉛筆排線與樓頂水泥顆粒相接。",
+    "cobalt_crimson_sunbeam": "一線金光斜切鈷藍暗部，照亮晶瞳。",
+    "loose_ink_urban_sketch": "幾筆斷線和淺藍投影勾出街頭穿搭。",
+    "sunny_anime_travel": "藍天反光落在角色暗面，腳影貼住路面。",
+    "golden_reed_film_bloom": "芒穗化成金色光斑，餘暉沿髮梢亮起。",
+    "fisheye_peephole_composite": "弧形暗門框圈住晴空與小徑中央的來客。",
+    "twilight_sakura_closeup": "虛化櫻枝環住臉龐，樹間漏出金光。",
+    "snowy_night_composite": "雪落在站牌旁，櫥窗暖光擦亮衣角。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -3989,6 +4019,16 @@
     "whisper_wash_ink_drip": "鋼筆淡彩 · 水痕",
     "four_season_prism_split": "四季花影 · 水滴折光",
     "beverage_gijinka_poster": "飲品配色 · 巨幅英字",
-    "harajuku_decora_pop_cel": "粗黑描邊 · 高飽和平塗 · 半睜眼 · 卡通髮夾 · 美甲手勢 · 白邊軋型貼紙"
+    "harajuku_decora_pop_cel": "粗黑描邊 · 高飽和平塗 · 半睜眼 · 卡通髮夾 · 美甲手勢 · 白邊軋型貼紙",
+    "iridescent_prism_bubble": "虹彩 · 薄紗",
+    "lace_velvet_snow": "蕾絲 · 絲絨",
+    "rooftop_grayscale_pencil": "天台 · 石墨",
+    "cobalt_crimson_sunbeam": "鈷藍 · 斜光",
+    "loose_ink_urban_sketch": "鋼筆 · 留白",
+    "sunny_anime_travel": "晴空 · 旅拍",
+    "golden_reed_film_bloom": "芒草 · 暮金",
+    "fisheye_peephole_composite": "魚眼 · 門框",
+    "twilight_sakura_closeup": "櫻花 · 暮光",
+    "snowy_night_composite": "雪夜 · 窗光"
   }
 }

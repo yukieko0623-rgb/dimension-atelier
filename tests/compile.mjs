@@ -1,6 +1,6 @@
 // Runs in a disposable page. The v4.2.1 baseline uses the same seed for each style.
 export function compileAll(frozen = {}) {
-  const prohibited = /\b(no|not|never|without|avoid\w*|omit\w*|none|neither|nor|negative|cannot|exclude\w*|remove\w*|forbid\w*)\b|n['’]t\b|不|无|勿|非|没|禁止|避免|拒绝|去除|移除|负面/i;
+  const prohibited = /\b(no|not|zero|never|without|avoid\w*|omit\w*|none|neither|nor|negative|cannot|exclude\w*|remove\w*|forbid\w*)\b|n['’]t\b|不|无|勿|非|没|禁止|避免|拒绝|去除|移除|负面/i;
   const checkNano = (result,id) => {
     if (!result.positive.trim() || result.negative || prohibited.test(result.positive))
       throw Error("Expected positive-only Nano output for "+id);

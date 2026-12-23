@@ -215,7 +215,17 @@
     "whisper_wash_ink_drip": "담채 물방울 드립 펜화 수채",
     "four_season_prism_split": "사계절 분할 물방울 프리즘",
     "beverage_gijinka_poster": "음료 의인화 스트리트 포스터",
-    "harajuku_decora_pop_cel": "하라주쿠 데코라 팝셀"
+    "harajuku_decora_pop_cel": "하라주쿠 데코라 팝셀",
+    "iridescent_prism_bubble": "무지개 프리즘 비눗방울",
+    "lace_velvet_snow": "눈꽃 레이스와 벨벳 동화",
+    "rooftop_grayscale_pencil": "옥상 실사와 회색 연필화",
+    "cobalt_crimson_sunbeam": "코발트빛 그늘과 붉은 눈동자",
+    "loose_ink_urban_sketch": "펜과 담채로 그린 거리",
+    "sunny_anime_travel": "맑은 여름 여행 실사 합성",
+    "golden_reed_film_bloom": "노을 역광 속 억새밭",
+    "fisheye_peephole_composite": "어안렌즈로 본 시골 실사 합성",
+    "twilight_sakura_closeup": "벚꽃 보케와 황혼의 클로즈업",
+    "snowy_night_composite": "눈 내리는 밤거리 실사 합성"
   },
   "subtitles": {
     "retroPixelLife": "픽셀 아트",
@@ -394,7 +404,17 @@
     "whisper_wash_ink_drip": "펜 담채 · 물자국",
     "four_season_prism_split": "사계절 꽃 · 물방울 굴절",
     "beverage_gijinka_poster": "음료 배색 · 대형 영문",
-    "harajuku_decora_pop_cel": "데코라 · 스티커 팝"
+    "harajuku_decora_pop_cel": "데코라 · 스티커 팝",
+    "iridescent_prism_bubble": "무지갯빛 · 얇은 베일",
+    "lace_velvet_snow": "레이스 · 벨벳",
+    "rooftop_grayscale_pencil": "옥상 · 흑연",
+    "cobalt_crimson_sunbeam": "코발트 · 사선광",
+    "loose_ink_urban_sketch": "펜 · 여백",
+    "sunny_anime_travel": "푸른 하늘 · 여행",
+    "golden_reed_film_bloom": "억새 · 석양",
+    "fisheye_peephole_composite": "어안 · 문틀",
+    "twilight_sakura_closeup": "벚꽃 · 황혼",
+    "snowy_night_composite": "눈 오는 밤 · 창빛"
   },
   "pools": {
     "scene.0": "일본의 옛 상점가와 좁은 골목",
@@ -3968,7 +3988,17 @@
     "whisper_wash_ink_drip": "거친 종이 가장자리에 꽃잎이 날리고 가느다란 펜선을 따라 담채가 방울져 흐른다.",
     "four_season_prism_split": "세 줄의 흰 선으로 나뉜 사계절의 꽃빛과 물방울이 한 얼굴 위에 겹친다.",
     "beverage_gijinka_poster": "커다란 영문 글자 앞에 겨울 스트리트 룩을 담고 머리와 눈은 원래 색이나 음료 색으로 고른다.",
-    "harajuku_decora_pop_cel": "날렵하고 굵은 검은 선으로 장난스레 반쯤 뜬 눈을 그려요. 머리를 가득 채운 캐릭터 핀과 뺨에 댄 손끝의 반짝이는 네일이 어우러져요. 채도 높은 단색 바탕에 흰 테두리 칼선 스티커와 물음표 말풍선을 띄워요."
+    "harajuku_decora_pop_cel": "날렵하고 굵은 검은 선으로 장난스레 반쯤 뜬 눈을 그려요. 머리를 가득 채운 캐릭터 핀과 뺨에 댄 손끝의 반짝이는 네일이 어우러져요. 채도 높은 단색 바탕에 흰 테두리 칼선 스티커와 물음표 말풍선을 띄워요.",
+    "iridescent_prism_bubble": "비눗방울이 복숭앗빛 역광을 일곱 빛깔로 나눈다.",
+    "lace_velvet_snow": "새하얀 레이스 사이로 붉은 벨벳과 금실이 비친다.",
+    "rooftop_grayscale_pencil": "연필 빗금이 옥상 콘크리트의 거친 결에 닿는다.",
+    "cobalt_crimson_sunbeam": "한 줄기 금빛이 푸른 그림자를 가르며 눈을 밝힌다.",
+    "loose_ink_urban_sketch": "끊어진 펜 선과 하늘색 그림자로 거리의 옷차림을 그린다.",
+    "sunny_anime_travel": "그늘에 하늘빛이 스며들고 발밑 그림자가 길에 닿는다.",
+    "golden_reed_film_bloom": "억새가 금빛으로 흐려지고 머리끝에 노을이 걸린다.",
+    "fisheye_peephole_composite": "휘어진 문틀이 햇살 가득한 길의 손님을 감싼다.",
+    "twilight_sakura_closeup": "흐릿한 벚꽃이 얼굴을 감싸고 나무 사이로 금빛이 샌다.",
+    "snowy_night_composite": "정류장에 눈이 내리고 가게 불빛이 옷자락을 스친다."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "역광 · 셀 채색 · 유리",
@@ -3989,6 +4019,16 @@
     "whisper_wash_ink_drip": "펜 담채 · 물자국",
     "four_season_prism_split": "사계절 꽃 · 물방울 굴절",
     "beverage_gijinka_poster": "음료 배색 · 대형 영문",
-    "harajuku_decora_pop_cel": "굵은 검은 선 · 고채도 셀 채색 · 반쯤 뜬 눈 · 캐릭터 핀 · 네일 포즈 · 흰 테두리 칼선 스티커"
+    "harajuku_decora_pop_cel": "굵은 검은 선 · 고채도 셀 채색 · 반쯤 뜬 눈 · 캐릭터 핀 · 네일 포즈 · 흰 테두리 칼선 스티커",
+    "iridescent_prism_bubble": "무지갯빛 · 얇은 베일",
+    "lace_velvet_snow": "레이스 · 벨벳",
+    "rooftop_grayscale_pencil": "옥상 · 흑연",
+    "cobalt_crimson_sunbeam": "코발트 · 사선광",
+    "loose_ink_urban_sketch": "펜 · 여백",
+    "sunny_anime_travel": "푸른 하늘 · 여행",
+    "golden_reed_film_bloom": "억새 · 석양",
+    "fisheye_peephole_composite": "어안 · 문틀",
+    "twilight_sakura_closeup": "벚꽃 · 황혼",
+    "snowy_night_composite": "눈 오는 밤 · 창빛"
   }
 }

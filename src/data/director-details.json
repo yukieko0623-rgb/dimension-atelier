@@ -210,5 +210,115 @@
       "z": "深黑墨线随轮廓收放，高饱和色块保持平整，阴影统一为硬边单层冷灰紫。用粗白边模切贴纸、四角星芒与问号气泡围住面部，发卡、美甲和戒指的图案取自所选角色。",
       "e": "Vary the weight of deep black contours over saturated flat fills and a single layer of crisp cool gray-violet shadows. Frame the face with thick white die-cut borders, four-point sparks and a question-mark bubble. Derive the clips, nail art and rings from the chosen character’s motifs."
     }
+  },
+  "iridescent_prism_bubble": {
+    "subtitle": "虹彩 · 薄纱",
+    "description": "泡膜把桃金逆光折成七彩细带。",
+    "tags": "虹彩 · 薄纱",
+    "mj": "high-key Japanese anime illustration, hair-thin warm sepia-brown lineart melting into heavy overexposed golden-peach backlighting, translucent gossamer watercolor-cel rendering, pearlescent sheen, vivid prismatic rainbow light streaks, floating iridescent soap bubbles, shimmering stardust bokeh",
+    "avoid": {
+      "z": "粗黑描边、浑浊泡膜与厚重暗部",
+      "e": "heavy black outlines, opaque bubbles and muddy shadows"
+    },
+    "mjVersion": 9
+  },
+  "lace_velvet_snow": {
+    "subtitle": "蕾丝 · 丝绒",
+    "description": "雪白蕾丝间露出红丝绒与金绣。",
+    "tags": "蕾丝 · 丝绒",
+    "mj": "hyper-maximalist ultra-intricate Japanese fairy-tale illustration, extremely dense hair-thin pen-and-ink filigree lineart, multi-layered Victorian lace ruffles, fluffy snow-white fur trim, delicate BJD porcelain-doll aesthetic with rosy under-eye blush, soft misty ivory and pale silver-blue palette accented with deep crimson velvet and antique champagne gold, soft ethereal diffused glow",
+    "avoid": {
+      "z": "简化花纹、塑胶皮肤与硬闪光",
+      "e": "simplified patterns, plastic skin and hard flash"
+    },
+    "mjVersion": 9
+  },
+  "rooftop_grayscale_pencil": {
+    "subtitle": "天台 · 石墨",
+    "description": "粗粝铅笔排线与楼顶水泥颗粒相接。",
+    "tags": "天台 · 石墨",
+    "mj": "surreal mixed-media photo-composite blending a raw 35mm film urban rooftop photograph with a flat 2D hand-drawn graphite pencil and ink anime cutout, gritty weathered concrete ledge and sunlit city blocks with authentic film grain, low-saturation monochrome-tinted sketchy pencil hatching character anchored by a sharp dark photographic cast shadow, steep aerial perspective",
+    "avoid": {
+      "z": "绘制楼群、立体人物与悬空投影",
+      "e": "painted buildings, volumetric figures and detached shadows"
+    },
+    "mjVersion": 9
+  },
+  "cobalt_crimson_sunbeam": {
+    "subtitle": "钴蓝 · 斜光",
+    "description": "一线金光斜切钴蓝暗部，照亮晶瞳。",
+    "tags": "钴蓝 · 斜光",
+    "mj": "light-novel cover quality hyper-detailed Japanese anime extreme close-up, ultra-fine precision lineart rendering individual hair strands and dense eyelashes with silky highlight bands, high-contrast deep indigo-cobalt blue ambient shadows electrified by glowing jewel-like eyes, a single razor-sharp straight warm golden sunbeam slicing diagonally across the face for dramatic chiaroscuro contrast",
+    "avoid": {
+      "z": "多道光束、漫光平照与模糊睫毛",
+      "e": "multiple beams, flat diffuse light and blurred lashes"
+    },
+    "mjVersion": 9
+  },
+  "loose_ink_urban_sketch": {
+    "subtitle": "钢笔 · 留白",
+    "description": "几笔断线和浅蓝投影勾出街头穿搭。",
+    "tags": "钢笔 · 留白",
+    "mj": "loose expressive Japanese fashion ink-and-wash urban sketch illustration, free-flowing sketchy black fineliner lineart with open-ended strokes and generous open white paper space, low-saturation vintage flat watercolor and marker washes, effortless editorial sketchbook aesthetic, crisp daylight flat washes with cool pale-blue cast shadows",
+    "avoid": {
+      "z": "封闭粗轮廓、满版重彩与油画厚涂",
+      "e": "closed heavy contours, dense color fills and oil impasto"
+    },
+    "mjVersion": 9
+  },
+  "sunny_anime_travel": {
+    "subtitle": "晴空 · 旅拍",
+    "description": "蓝天反光落在角色暗面，脚影贴住路面。",
+    "tags": "晴空 · 旅拍",
+    "mj": "vibrant mixed-media real-world anime travel photograph, razor-sharp high-saturation real-world summer daylight smartphone wide-angle photograph backdrop seamlessly composited with a clean crisp 2D Japanese anime cel-shaded character anchored by a realistic sharp cast shadow, bright natural sunlight and cool blue sky bounce light",
+    "avoid": {
+      "z": "手绘背景、人物真人化与脚底漂浮",
+      "e": "painted scenery, live-action faces and floating feet"
+    },
+    "mjVersion": 9
+  },
+  "golden_reed_film_bloom": {
+    "subtitle": "芒草 · 暮金",
+    "description": "芒穗化成金色光斑，余晖沿发梢亮起。",
+    "tags": "芒草 · 暮金",
+    "mj": "poetic Japanese cinematic anime film still, extreme golden-hour backlighting with heavy dreamy lens bloom and atmospheric film haze, vast soft-focus sunlit pampas grass reeds dissolving into creamy-amber bokeh, delicate fine anime lineart with moody backlit tones and brilliant low-angle sunset rim light melting into hair edges",
+    "avoid": {
+      "z": "正面补光、全景深草叶与纯黑死影",
+      "e": "frontal fill, uniformly sharp reeds and solid black shadows"
+    },
+    "mjVersion": 9
+  },
+  "fisheye_peephole_composite": {
+    "subtitle": "鱼眼 · 门框",
+    "description": "弧形暗门框圈住晴空与小径中央的来客。",
+    "tags": "鱼眼 · 门框",
+    "mj": "surreal mixed-media fisheye peephole real-world anime composite, extreme wide-angle POV looking out from inside a dark rustic wooden doorway with pronounced spherical fisheye barrel distortion and heavy curved black lens vignette borders, hyper-realistic sunlit countryside photograph backdrop with a finely rendered 2D Japanese anime character centered on the path",
+    "avoid": {
+      "z": "平直门框、普通透视与偏离中心的主体",
+      "e": "straight door frames, rectilinear perspective and off-center framing"
+    },
+    "mjVersion": 9
+  },
+  "twilight_sakura_closeup": {
+    "subtitle": "樱花 · 暮光",
+    "description": "虚化樱枝环住脸庞，树间漏出金光。",
+    "tags": "樱花 · 暮光",
+    "mj": "modern Japanese anime feature-film quality close-up illustration, deep twilight indigo-blue sky meeting warm glowing golden sunset peeking through dark silhouetted trees, heavily framed around the foreground edges by soft-focus cherry blossom branches and glowing pink petals, refined painterly anime cel-shading with luscious warm amber-pink rim lighting, foreshortened gestures toward the viewer",
+    "avoid": {
+      "z": "清晰前景遮脸、正午白光与远景构图",
+      "e": "sharp blossoms obscuring the face, noon glare and distant framing"
+    },
+    "mjVersion": 9
+  },
+  "snowy_night_composite": {
+    "subtitle": "雪夜 · 窗光",
+    "description": "雪落在站牌旁，橱窗暖光擦亮衣角。",
+    "tags": "雪夜 · 窗光",
+    "mj": "atmospheric mixed-media snowy night real-world anime composite, gritty immersive handheld winter night street photograph with snow-covered pavement, glowing convenience store window, distant warm streetlights, and drifting out-of-focus snowflakes, seamlessly composited with a clean 2D Japanese anime cel-shaded character color-graded to match dim winter night ambient lighting and subtle warm light spill, East Asian bus stop and footprints in snow",
+    "avoid": {
+      "z": "过亮人物、影棚补光与绘制街景",
+      "e": "overbright figures, studio fill and painted streets"
+    },
+    "mjVersion": 9
   }
 }
