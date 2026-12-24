@@ -1,0 +1,134 @@
+[
+  {
+    "id": "psychedelic_risograph_pop",
+    "name": "迷幻噪点波普绘",
+    "en": "Psychedelic Risograph Pop",
+    "category": "平面设计与手绘",
+    "z": "午夜黑蓝星空中，荧光粉、电光青、钴蓝与柠檬黄彩带卷成漩涡，同心圆光球沿发丝旋转。洋红与深紫细线勾勒仰起的脸，孔版套印的喷枪颗粒由密到疏铺过双颊。",
+    "e": "Psychedelic Japanese pop-art illustration in vibrant Risograph print style, stippled airbrush grain, fine screenprint speckle texture, high-saturation bubblegum pink, electric cyan, vivid cobalt blue, lemon yellow against a deep midnight-black starry sky, expressive magenta and deep plum colored ink lineart, swirling psychedelic ribbons and concentric target orbs.",
+    "neg": "heavy black contours and glossy plastic gradients",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "霓虹纹样背景",
+      "camera": "低机位仰拍",
+      "shot": "面部特写",
+      "light": "均匀平面高亮光",
+      "mood": "浪漫宁静",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "失重漂浮",
+      "expression": "安静自然的神情"
+    }
+  },
+  {
+    "id": "cobalt_pastel_grain_poster",
+    "name": "钴蓝粉彩噪点海报风",
+    "en": "Cobalt & Pastel Grain Poster",
+    "category": "精致肖像",
+    "z": "日系抒情唱片封面，饱和深钴蓝铺满纯色底，粉红、浅紫和冰蓝细线勾出侧脸与盛开的百合。干粉彩的粉末附着在纸纹里，喷枪微粒柔化花瓣与发梢的交界。",
+    "e": "Japanese lyric poster illustration in Cobalt & Pastel Grain style, indie album cover aesthetic, fine dry-pastel stippling and spray airbrush grain texture, pure deep velvety solid cobalt blue background, delicate pastel pink, pale lavender, and icy periwinkle blue fine-line art, dreamy botanical blossoms framing a close-up portrait, tactile chalky paper grain.",
+    "neg": "busy multicolor scenery and glossy impasto",
+    "zone": "director",
+    "meta": {
+      "medium": "watercolor",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "纯色漫画背景",
+      "camera": "平视近距离肖像",
+      "shot": "面部特写",
+      "light": "柔和均匀纸面光",
+      "mood": "浪漫宁静",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "把花束举至下巴附近凝视镜头",
+      "expression": "安静自然的神情"
+    }
+  },
+  {
+    "id": "sweet_die_cut_sticker_sheet",
+    "name": "甜品贴纸手账拼贴风",
+    "en": "Sweet Die-Cut Sticker Sheet",
+    "category": "平面设计与手绘",
+    "z": "俯视浅灰白哑光手账纸，每枚图案都留出白色模切边与粉色细边。日系纤细线稿透出清浅粉彩，主角抱着盛有奶油和樱桃的巨型雕花银勺，四周散落同款迷你人物、甜品与手写花体丝带贴纸。",
+    "e": "Sweet Japanese die-cut sticker sheet illustration on a clean light cool-gray matte paper background, overhead kawaii scrapbook stationery layout, soft pale-pink and white die-cut sticker borders around every element, delicate fine anime ink lineart, translucent pastel coloring, the character holding an ornate oversized silver dessert spoon with whipped cream and a glossy cherry, surrounded by a matching chibi mini sticker, dessert stickers, and a cursive ribbon banner with open light-gray paper space.",
+    "neg": "merged sticker outlines and heavy sculpted shadows",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "简洁角色立绘背景",
+      "camera": "高机位俯拍",
+      "shot": "全身",
+      "light": "柔和均匀纸面光",
+      "mood": "日常陪伴感",
+      "composition": "中心全身贴纸海报构图",
+      "pose": "随动作自然决定",
+      "action": "自然站立展示服饰",
+      "expression": "安静自然的神情"
+    }
+  },
+  {
+    "id": "ivory_porcelain_flash_cel",
+    "name": "奶油瓷偶硬边辉光风",
+    "en": "Ivory Porcelain Flash Cel",
+    "category": "精致肖像",
+    "z": "暖棕与暖灰极细线勾出奶油象牙白瓷偶，冰蓝缎带与扇贝蕾丝以硬边赛璐璐切面塑形。直打闪光灯在发顶晕开过曝辉光与淡虹彩弧带，胶片微粒掠过半睁的玻璃小瞳与羽状浅睫。暗橄榄灰边角衬出一颗漆红苹果。",
+    "e": "Ethereal vintage porcelain-doll illustration with razor-thin pale warm-brown and warm-gray ink linework, crisp hard-edged cel planes, luminous overexposed direct camera-flash bloom halation, subtle retro 35mm film grain, pastel rainbow prism highlight arc across airy bangs, narrow half-lidded translucent glass-like irises with tiny pupils, wispy individual feathery pale lashes, creamy ivory-white satin, ice-blue ribbons and fine white scalloped lace against a deep charcoal-olive vignette backdrop, a lacquer-red apple accent.",
+    "neg": "heavy black lashes, oversized pupils and blurred cel edges",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "深黑装饰背景",
+      "camera": "平视面部近摄",
+      "shot": "面部特写",
+      "light": "清爽硬边平涂与图形高光",
+      "mood": "浪漫宁静",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "侧身坐下，一手轻托下巴，另一只手自然留在身前。",
+      "expression": "慵懒半睁眼"
+    }
+  }
+]

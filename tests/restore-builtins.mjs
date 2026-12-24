@@ -27,7 +27,7 @@ export async function checkRestoreBuiltins(page) {
     for (const lang of ["en", "ja", "ko", "zh-TW", "zh-CN"]) {
       await setLang(lang);
       check(button.textContent === t("补齐内置画风和角色"), lang + " button");
-      check(counts().includes("183/187") && counts().includes("8/9"), lang + " counts");
+      check(counts().includes("187/191") && counts().includes("8/9"), lang + " counts");
       check(document.documentElement.scrollWidth <= innerWidth, lang + " overflow");
     }
     flushPersist();
@@ -46,10 +46,10 @@ export async function checkRestoreBuiltins(page) {
     }
     button.click();
     check(result() === "已补回 4 套画风、1 位角色。", result());
-    check(counts().includes("187/187") && counts().includes("9/9"), "catalog counts");
+    check(counts().includes("191/191") && counts().includes("9/9"), "catalog counts");
     check(snapshot({ ...s, styles: s.styles.slice(0, -4), roles: s.roles.slice(0, -1) }) === before, "existing data");
-    check(s.styles.length === 194 && s.styles.find(st => st.id === "story") !== original, "independent copies");
-    check($("zones42").querySelector('[data-zone="all"] span').textContent === "194", "style picker");
+    check(s.styles.length === 198 && s.styles.find(st => st.id === "story") !== original, "independent copies");
+    check($("zones42").querySelector('[data-zone="all"] span').textContent === "198", "style picker");
     check($("roles").querySelector('[data-role-id="flatwhite"] img')?.src === ATELIER.avatars.flatwhite, "portrait");
     const saved = snapshot(s);
     check(localStorage.getItem(key) === saved, "immediate save");
@@ -61,7 +61,7 @@ export async function checkRestoreBuiltins(page) {
   await page.evaluate(() => {
     tab("settings");
     const white = s.roles.find(r => r.id === "flatwhite");
-    if (s.styles.length !== 194 || missingBuiltins().styles.length || missingBuiltins().roles.length ||
+    if (s.styles.length !== 198 || missingBuiltins().styles.length || missingBuiltins().roles.length ||
         s.styles.find(st => st.id === "reality").name !== "My style" ||
         s.styles.find(st => st.id === "mine-6").z !== "custom 6" ||
         s.roles.find(r => r.id === "mine").img !== ATELIER.avatars.mido ||
@@ -69,5 +69,5 @@ export async function checkRestoreBuiltins(page) {
         white.references30.sheet !== (paths["assets/roles/flatwhite.webp"] || ""))
       throw Error("Restore: reload");
   });
-  console.log("Restore ✓ 183 + 4 built-ins + 7 custom · 9 roles · 5 locales · quota · repeat · reload");
+  console.log("Restore ✓ 187 + 4 built-ins + 7 custom · 9 roles · 5 locales · quota · repeat · reload");
 }

@@ -104,8 +104,12 @@ const combine = (items, z = "，", e = ", ") =>
 const pickPair = (rows, z) => rows?.find((x) => x.z === z);
 const isOpenIR = (mode) => ["open", "experiment"].includes(mode);
 function resolveContext(state = s) {
+  const original = state.styles.find(x => x.id === state.style) || state.styles[0];
+  const variant = ATELIER.directorDetails[original.id]?.variants?.find(
+    item => item.id === state.values?.fisheyeScene,
+  );
+  const style = variant?.e ? { ...original, z: variant.z, e: variant.e } : original;
   if (state.mode === "transfer" || state.mode === "meta") {
-    const style = state.styles.find((x) => x.id === state.style) || state.styles[0];
     const mj = style.e === builtins.get(style.id)?.e ? ATELIER.directorDetails[style.id]?.mj : "";
     const base = {
       mode: state.mode,
@@ -126,8 +130,7 @@ function resolveContext(state = s) {
     id = state.style,
     v = state.values,
     locks = { ...state.locks };
-  const style = state.styles.find((x) => x.id === id) || state.styles[0],
-    meta = getStyleMeta(style);
+  const meta = getStyleMeta(style);
   const unlocked42 = zone42(style) === "kit" && v._stylePools41?.[id]?.unlocked === true;
   if (unlocked42)
     meta.allowDirectorOverride.push("rendering", "lighting", "scene", "action", "camera", "outfit");

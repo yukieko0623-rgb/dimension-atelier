@@ -13,9 +13,10 @@ import {checkMeta} from "./meta.mjs";
 // Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
 const builtWeb=process.argv.includes("--built-web");
 const glass="patisserieGlassOrnateFrame";
+const v490 = Object.keys(json("tests/v490.json"));
 const v480 = Object.keys(json("tests/v480.json"));
 const newStyles = [
-  ...v480,
+  ...v480, ...v490,
   "mist_blue_ink_wash",
   "vintage_crimson_doll_impasto",
   "starlight_flat_gouache",
@@ -44,11 +45,11 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.deepEqual(styles.slice(177).map(st=>st.id),v480);
-  assert.equal(styles.length,187);
-  assert.equal(styles.filter(st=>st.zone==="director").length,179);
+  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490]);
+  assert.equal(styles.length,191);
+  assert.equal(styles.filter(st=>st.zone==="director").length,183);
   assert.equal(styles.filter(st=>st.zone==="kit").length,8);
-  assert.equal(Object.keys(covers).length,91);
+  assert.equal(Object.keys(covers).length,95);
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
@@ -138,10 +139,10 @@ async function checkBrowser(){
   }
   const additions=json("tests/director-additions.json");
   const frozenHashes={...json("tests/v421.json"),...additions};
-  const baseline={...frozenHashes,...json("tests/nano-positive.json"), ...json("tests/v480.json")};
+  const baseline={...frozenHashes,...json("tests/nano-positive.json"), ...json("tests/v480.json"), ...json("tests/v490.json")};
   for(const id of illustrated)delete frozenHashes[id];
   assert.equal(Object.keys(frozenHashes).length,152);
-  assert.equal(Object.keys(baseline).length,187);
+  assert.equal(Object.keys(baseline).length,191);
   const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
@@ -192,7 +193,7 @@ async function checkBrowser(){
         const wait=page.waitForEvent("download");
         await page.evaluate(()=>$("backup").click());
         const download=await wait;
-        assert.equal(download.suggestedFilename(),"Atelier_v480_Backup.json");
+        assert.equal(download.suggestedFilename(),"Atelier_v490_Backup.json");
         const stream=await download.createReadStream(), chunks=[];
         for await(const b of stream)chunks.push(b);
         return Buffer.concat(chunks);
@@ -280,7 +281,7 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const removed=lang==="zh-TW"?[...v480,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
+        const removed=lang==="zh-TW"?[...v480,...v490,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
           lang==="ja"?[...newDirectors,...newStyles]:addedIds;
         const priorCount=lang==="zh-TW"?176:lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
         legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id));
@@ -291,7 +292,7 @@ async function checkBrowser(){
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         assert.equal(digest(await backup()),digest(expected),lang+" upgrade from "+priorCount+" styles");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test import"});
-        await page.setInputFiles("#importFile",{name:"Atelier_v480_Backup.json",mimeType:"application/json",buffer:before});
+        await page.setInputFiles("#importFile",{name:"Atelier_v490_Backup.json",mimeType:"application/json",buffer:before});
         await page.waitForFunction(()=>!!$("backupStatus").textContent);
         const after=await backup();
         assert.equal(digest(after),digest(before),lang+" JSON round trip");
@@ -365,6 +366,29 @@ async function checkDirectors(page,labels){
               throw Error(id+" "+mode+" "+lang+" DNA or Nano exclusion");
           }
         }
+        if (id === "fisheye_peephole_composite") {
+          renderStyleChoices();
+          const compile = () => {
+            const ir = arbitrateAndBuildIR(resolveContext(s));
+            return [compileGPT(ir, "zh").positive, compileNanoBanana(ir, "en").positive];
+          };
+          const before = compile();
+          for (const [key, zh, en] of [
+            ["night", "夜景街头鱼眼", "Night street fisheye"],
+            ["gray", "灰调单色拼贴", "Grayscale monochrome collage"],
+            ["default", style.z.slice(0, -1), style.e.slice(0, -1)],
+          ]) {
+            const select = $("fisheyeScene");
+            select.value = key;
+            select.dispatchEvent(new Event("change"));
+            const [gpt, nano] = compile();
+            if (!gpt.includes(zh) || !nano.includes(en) || nanoExcluded(nano))
+              throw Error("Fisheye variant " + key);
+            if (key !== "default" && /sunlit countryside|Hard daylight/i.test(nano))
+              throw Error("Daylight leaked into " + key);
+          }
+          if (JSON.stringify(compile()) !== JSON.stringify(before)) throw Error("Fisheye reset");
+        }
         s.values.scene=defaults.scene[0].z;
         s.locks.scene=true;
         specialPreset();
@@ -391,7 +415,7 @@ async function checkDirectors(page,labels){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/187.*91/);
+  assert.match(await page.textContent("#count42"),/191.*95/);
 }
 
 async function checkDailyShots(page){

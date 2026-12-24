@@ -225,7 +225,11 @@
     "golden_reed_film_bloom": "노을 역광 속 억새밭",
     "fisheye_peephole_composite": "어안렌즈로 본 시골 실사 합성",
     "twilight_sakura_closeup": "벚꽃 보케와 황혼의 클로즈업",
-    "snowy_night_composite": "눈 내리는 밤거리 실사 합성"
+    "snowy_night_composite": "눈 내리는 밤거리 실사 합성",
+    "psychedelic_risograph_pop": "사이키델릭 리소그래프 팝",
+    "cobalt_pastel_grain_poster": "코발트 파스텔 입자 포스터",
+    "sweet_die_cut_sticker_sheet": "디저트 다이컷 스티커 다꾸",
+    "ivory_porcelain_flash_cel": "아이보리 도자기 인형 플래시 셀화"
   },
   "subtitles": {
     "retroPixelLife": "픽셀 아트",
@@ -414,7 +418,11 @@
     "golden_reed_film_bloom": "억새 · 석양",
     "fisheye_peephole_composite": "어안 · 문틀",
     "twilight_sakura_closeup": "벚꽃 · 황혼",
-    "snowy_night_composite": "눈 오는 밤 · 창빛"
+    "snowy_night_composite": "눈 오는 밤 · 창빛",
+    "psychedelic_risograph_pop": "리소그래프 · 네온",
+    "cobalt_pastel_grain_poster": "코발트 · 파스텔",
+    "sweet_die_cut_sticker_sheet": "다이컷 · 디저트",
+    "ivory_porcelain_flash_cel": "도자기 인형 · 직광"
   },
   "pools": {
     "scene.0": "일본의 옛 상점가와 좁은 골목",
@@ -3967,7 +3975,11 @@
     "头身比风味": "등신 비율",
     "经典标杆 · 3.5头身酷萌（默认）": "기본 · 3.5등신",
     "高挑潮酷 · 4头身大长腿": "늘씬한 4등신",
-    "呆萌团子 · 2.5头身软萌": "동글동글한 2.5등신"
+    "呆萌团子 · 2.5头身软萌": "동글동글한 2.5등신",
+    "鱼眼场景": "어안 장면",
+    "晴日乡间门框": "맑은 시골의 문간",
+    "夜景街头鱼眼": "야간 거리 어안 사진",
+    "灰调单色拼贴": "회색 단색 콜라주"
   },
   "descriptions": {
     "backlitCrushedGoldGlaze": "유리를 통과한 오후 햇살이 머리끝과 손끝에서 일렁입니다.",
@@ -3998,7 +4010,11 @@
     "golden_reed_film_bloom": "억새가 금빛으로 흐려지고 머리끝에 노을이 걸린다.",
     "fisheye_peephole_composite": "휘어진 문틀이 햇살 가득한 길의 손님을 감싼다.",
     "twilight_sakura_closeup": "흐릿한 벚꽃이 얼굴을 감싸고 나무 사이로 금빛이 샌다.",
-    "snowy_night_composite": "정류장에 눈이 내리고 가게 불빛이 옷자락을 스친다."
+    "snowy_night_composite": "정류장에 눈이 내리고 가게 불빛이 옷자락을 스친다.",
+    "psychedelic_risograph_pop": "네온 리본이 머리끝을 감싸고 뺨 위의 잉크 점은 점차 옅어진다.",
+    "cobalt_pastel_grain_poster": "짙은 코발트색 바탕에 연분홍과 얼음빛 푸른 백합이 옆얼굴을 감싼다.",
+    "sweet_die_cut_sticker_sheet": "무늬를 새긴 은수저 주위에 분홍 테두리를 두른 꼬마 캐릭터와 케이크를 배치한다.",
+    "ivory_porcelain_flash_cel": "직광 플래시가 레이스를 밝히고 유리알 같은 눈 위로 무지갯빛이 번진다."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "역광 · 셀 채색 · 유리",
@@ -4029,6 +4045,10 @@
     "golden_reed_film_bloom": "억새 · 석양",
     "fisheye_peephole_composite": "어안 · 문틀",
     "twilight_sakura_closeup": "벚꽃 · 황혼",
-    "snowy_night_composite": "눈 오는 밤 · 창빛"
+    "snowy_night_composite": "눈 오는 밤 · 창빛",
+    "psychedelic_risograph_pop": "리소그래프 · 네온",
+    "cobalt_pastel_grain_poster": "코발트 · 파스텔",
+    "sweet_die_cut_sticker_sheet": "다이컷 · 디저트",
+    "ivory_porcelain_flash_cel": "도자기 인형 · 직광"
   }
 }

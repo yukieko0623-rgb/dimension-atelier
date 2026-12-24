@@ -1401,6 +1401,24 @@ function renderStyleChoices() {
     " 张例图";
   const info = ATELIER.directorDetails[st.id];
   if (info?.description) $("styleNote").append(el("span", info.description, "style-description"));
+  if (info?.variants) {
+    const label = el("label", "鱼眼场景");
+    const select = el("select");
+    select.id = "fisheyeScene";
+    for (const item of info.variants) select.add(new Option(item.label, item.id));
+    select.value = s.values.fisheyeScene || "default";
+    select.onchange = () => {
+      const variant = info.variants[select.selectedIndex];
+      s.values.fisheyeScene = variant.id;
+      for (const key of ["scene", "light"]) {
+        const value = variant[key] || st.profile?.[key];
+        if (!s.locks[key] && s.pools[key].some(row => row.z === value)) s.values[key] = value;
+      }
+      render();
+    };
+    label.append(select);
+    $("styleNote").append(label);
+  }
   if (info?.tags) $("styleNote").append(el("span", info.tags, "style-tags"));
 }
 function specialPreset() {
@@ -1409,11 +1427,12 @@ function specialPreset() {
     s.ratio = st.ratio;
     s.layout = "normal";
     s.textmode = "none";
+    const variant = ATELIER.directorDetails[st.id].variants?.find(x => x.id === s.values.fisheyeScene);
     for (const [key, , pool] of fields()) {
       if (s.locks[key]) continue;
       const field = key.startsWith("expr:") ? "expression" :
         ["mido", "elumi", "single"].includes(pool) ? "action" : key;
-      const value = st.profile[field];
+      const value = variant?.[field] ?? st.profile[field];
       if (value && s.pools[pool]?.some((item) => item.z === value)) s.values[key] = value;
     }
     return;
@@ -2016,7 +2035,7 @@ $("restoreBuiltins").onclick = () => {
   showBuiltins("已补回 {styles} 套画风、{roles} 位角色。", { styles: styles.length, roles: roles.length });
 };
 $("backup").onclick = () =>
-  download("Atelier_v480_Backup.json", JSON.stringify(s), "application/json");
+  download("Atelier_v490_Backup.json", JSON.stringify(s), "application/json");
 $("restore").onclick = () => $("importFile").click();
 $("importFile").onchange = async () => {
   let f = $("importFile").files[0];

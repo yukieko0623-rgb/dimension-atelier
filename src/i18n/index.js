@@ -198,7 +198,7 @@ const AtelierI18n = (() => {
     indexCatalog();
     storage.put("atelier_ui_lang",lang);
     document.documentElement.lang=lang;
-    document.title=t("次元工坊 v4.8.0 · 三端工作台");
+    document.title=t("次元工坊 v4.9.0 · 三端工作台");
     $("uiLocale").value=lang;
     $("languageIssue").hidden=true;
     updateOutput();

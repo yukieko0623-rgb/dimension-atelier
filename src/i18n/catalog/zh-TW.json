@@ -225,7 +225,11 @@
     "golden_reed_film_bloom": "逆光芒草柔焦電影繪",
     "fisheye_peephole_composite": "魚眼廣角實拍破壁風",
     "twilight_sakura_closeup": "暮色櫻林柔光特寫",
-    "snowy_night_composite": "雪夜街角實拍破壁風"
+    "snowy_night_composite": "雪夜街角實拍破壁風",
+    "psychedelic_risograph_pop": "迷幻噪點波普繪",
+    "cobalt_pastel_grain_poster": "鈷藍粉彩噪點海報風",
+    "sweet_die_cut_sticker_sheet": "甜品貼紙手賬拼貼風",
+    "ivory_porcelain_flash_cel": "奶油瓷偶硬邊輝光風"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -414,7 +418,11 @@
     "golden_reed_film_bloom": "芒草 · 暮金",
     "fisheye_peephole_composite": "魚眼 · 門框",
     "twilight_sakura_closeup": "櫻花 · 暮光",
-    "snowy_night_composite": "雪夜 · 窗光"
+    "snowy_night_composite": "雪夜 · 窗光",
+    "psychedelic_risograph_pop": "孔版 · 霓虹",
+    "cobalt_pastel_grain_poster": "鈷藍 · 乾粉彩",
+    "sweet_die_cut_sticker_sheet": "模切 · 甜品",
+    "ivory_porcelain_flash_cel": "瓷偶 · 直閃"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -3967,7 +3975,11 @@
     "头身比风味": "頭身比例",
     "经典标杆 · 3.5头身酷萌（默认）": "經典酷萌 · 3.5 頭身（預設）",
     "高挑潮酷 · 4头身大长腿": "高挑俐落 · 4 頭身",
-    "呆萌团子 · 2.5头身软萌": "圓潤可愛 · 2.5 頭身"
+    "呆萌团子 · 2.5头身软萌": "圓潤可愛 · 2.5 頭身",
+    "鱼眼场景": "魚眼場景",
+    "晴日乡间门框": "晴日鄉間門框",
+    "夜景街头鱼眼": "夜景街頭魚眼",
+    "灰调单色拼贴": "灰調單色拼貼"
   },
   "descriptions": {
     "backlitCrushedGoldGlaze": "午後陽光穿過玻璃，在髮梢和指尖跳動。",
@@ -3998,7 +4010,11 @@
     "golden_reed_film_bloom": "芒穗化成金色光斑，餘暉沿髮梢亮起。",
     "fisheye_peephole_composite": "弧形暗門框圈住晴空與小徑中央的來客。",
     "twilight_sakura_closeup": "虛化櫻枝環住臉龐，樹間漏出金光。",
-    "snowy_night_composite": "雪落在站牌旁，櫥窗暖光擦亮衣角。"
+    "snowy_night_composite": "雪落在站牌旁，櫥窗暖光擦亮衣角。",
+    "psychedelic_risograph_pop": "霓虹彩帶捲過髮梢，孔版墨點在臉頰上漸漸散開。",
+    "cobalt_pastel_grain_poster": "百合貼近側臉，淺粉與冰藍的粉彩顆粒浮在深鈷藍上。",
+    "sweet_die_cut_sticker_sheet": "雕花銀勺斜穿紙面，粉白模切邊分開小人和櫻桃蛋糕。",
+    "ivory_porcelain_flash_cel": "直閃勾亮象牙白蕾絲，發頂虹彩映著玻璃般的小瞳。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -4029,6 +4045,10 @@
     "golden_reed_film_bloom": "芒草 · 暮金",
     "fisheye_peephole_composite": "魚眼 · 門框",
     "twilight_sakura_closeup": "櫻花 · 暮光",
-    "snowy_night_composite": "雪夜 · 窗光"
+    "snowy_night_composite": "雪夜 · 窗光",
+    "psychedelic_risograph_pop": "孔版 · 霓虹",
+    "cobalt_pastel_grain_poster": "鈷藍 · 乾粉彩",
+    "sweet_die_cut_sticker_sheet": "模切 · 甜品",
+    "ivory_porcelain_flash_cel": "瓷偶 · 直閃"
   }
 }

@@ -8,6 +8,10 @@ function sourceLabels(styles, roles, pools, details) {
     labels.subtitles[s.id] = detail?.subtitle ?? s.category;
     if (detail?.description) labels.descriptions[s.id] = detail.description;
     if (detail?.tags) labels.tags[s.id] = detail.tags;
+    if (detail?.variants) {
+      labels.traits["鱼眼场景"] = "鱼眼场景";
+      for (const item of detail.variants) labels.traits[item.label] = item.label;
+    }
     for (const trait of s.styleTraits || [])
       for (const item of [trait, ...trait.options]) labels.traits[item.label] = item.label;
   }

@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 187 套，封面与例图均已覆盖 52 套，待补 135 套。
-已有封面 91 套，缺封面 96 套。已有例图 52 套，缺例图 135 套。
+共 191 套，封面与例图均已覆盖 52 套，待补 139 套。
+已有封面 95 套，缺封面 96 套。已有例图 52 套，缺例图 139 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -142,3 +142,7 @@
 | fisheye_peephole_composite | 鱼眼广角实拍破壁风 | 现实融合 | 自由导演区 | 例图 |
 | twilight_sakura_closeup | 暮色樱林柔光特写 | 精致肖像 | 自由导演区 | 例图 |
 | snowy_night_composite | 雪夜街角实拍破壁风 | 现实融合 | 自由导演区 | 例图 |
+| psychedelic_risograph_pop | 迷幻噪点波普绘 | 平面设计与手绘 | 自由导演区 | 例图 |
+| cobalt_pastel_grain_poster | 钴蓝粉彩噪点海报风 | 精致肖像 | 自由导演区 | 例图 |
+| sweet_die_cut_sticker_sheet | 甜品贴纸手账拼贴风 | 平面设计与手绘 | 自由导演区 | 例图 |
+| ivory_porcelain_flash_cel | 奶油瓷偶硬边辉光风 | 精致肖像 | 自由导演区 | 例图 |

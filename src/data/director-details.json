@@ -297,7 +297,29 @@
       "z": "平直门框、普通透视与偏离中心的主体",
       "e": "straight door frames, rectilinear perspective and off-center framing"
     },
-    "mjVersion": 9
+    "mjVersion": 9,
+    "variants": [
+      {
+        "id": "default",
+        "label": "晴日乡间门框"
+      },
+      {
+        "id": "night",
+        "label": "夜景街头鱼眼",
+        "scene": "雨夜商业街",
+        "light": "雨夜霓虹与倒影",
+        "z": "夜景街头鱼眼实拍合成，霓虹灯牌与湿路倒影沿球面桶形畸变弯向黑色暗角，中央二维动漫角色的轮廓承接车灯与招牌染色。",
+        "e": "Night street fisheye photo composite, extreme barrel distortion curving neon signs and wet asphalt reflections around a central 2D anime character, headlight rim lighting and a circular black vignette."
+      },
+      {
+        "id": "gray",
+        "label": "灰调单色拼贴",
+        "scene": "日本老街与狭窄巷弄",
+        "light": "高对比黑白平面光",
+        "z": "灰调单色拼贴，鱼眼镜头把实拍街巷弯成环形，撕纸白边与灰阶网点叠出前后层次，黑白二维动漫角色位于圆形暗角中央。",
+        "e": "Grayscale monochrome collage with strong fisheye barrel distortion, curved photographic alley fragments, torn white paper edges and layered halftones around a central black-and-white 2D anime figure in a circular vignette."
+      }
+    ]
   },
   "twilight_sakura_closeup": {
     "subtitle": "樱花 · 暮光",
@@ -318,6 +340,50 @@
     "avoid": {
       "z": "过亮人物、影棚补光与绘制街景",
       "e": "overbright figures, studio fill and painted streets"
+    },
+    "mjVersion": 9
+  },
+  "psychedelic_risograph_pop": {
+    "subtitle": "孔版 · 霓虹",
+    "description": "霓虹彩带卷过发梢，孔版墨点在脸颊上渐渐散开。",
+    "tags": "孔版 · 霓虹",
+    "mj": "Psychedelic Japanese pop-art illustration in vibrant Risograph print style, stippled airbrush grain, fine screenprint speckle texture, high-saturation bubblegum pink, electric cyan, vivid cobalt blue, lemon yellow against a deep midnight-black starry sky, expressive magenta and deep plum colored ink lineart, swirling psychedelic ribbons and concentric target orbs",
+    "avoid": {
+      "z": "粗黑轮廓与光滑塑料渐变",
+      "e": "heavy black contours and glossy plastic gradients"
+    },
+    "mjVersion": 9
+  },
+  "cobalt_pastel_grain_poster": {
+    "subtitle": "钴蓝 · 干粉彩",
+    "description": "百合贴近侧脸，浅粉与冰蓝的粉彩颗粒浮在深钴蓝上。",
+    "tags": "钴蓝 · 干粉彩",
+    "mj": "Japanese lyric poster illustration in Cobalt & Pastel Grain style, indie album cover aesthetic, fine dry-pastel stippling and spray airbrush grain texture, pure deep velvety solid cobalt blue background, delicate pastel pink, pale lavender, and icy periwinkle blue fine-line art, dreamy botanical blossoms framing a close-up portrait, tactile chalky paper grain",
+    "avoid": {
+      "z": "杂色背景与厚重油亮笔触",
+      "e": "busy multicolor scenery and glossy impasto"
+    },
+    "mjVersion": 9
+  },
+  "sweet_die_cut_sticker_sheet": {
+    "subtitle": "模切 · 甜品",
+    "description": "雕花银勺斜穿纸面，粉白模切边分开小人和樱桃蛋糕。",
+    "tags": "模切 · 甜品",
+    "mj": "Sweet Japanese die-cut sticker sheet illustration on a clean light cool-gray matte paper background, overhead kawaii scrapbook stationery layout, soft pale-pink and white die-cut sticker borders around every element, delicate fine anime ink lineart, translucent pastel coloring, the character holding an ornate oversized silver dessert spoon with whipped cream and a glossy cherry, surrounded by a matching chibi mini sticker, dessert stickers, and a cursive ribbon banner with open light-gray paper space",
+    "avoid": {
+      "z": "粘连的贴纸边缘与厚重立体阴影",
+      "e": "merged sticker outlines and heavy sculpted shadows"
+    },
+    "mjVersion": 9
+  },
+  "ivory_porcelain_flash_cel": {
+    "subtitle": "瓷偶 · 直闪",
+    "description": "直闪勾亮象牙白蕾丝，发顶虹彩映着玻璃般的小瞳。",
+    "tags": "瓷偶 · 直闪",
+    "mj": "Ethereal vintage porcelain-doll illustration with razor-thin pale warm-brown and warm-gray ink linework, crisp hard-edged cel planes, luminous overexposed direct camera-flash bloom halation, subtle retro 35mm film grain, pastel rainbow prism highlight arc across airy bangs, narrow half-lidded translucent glass-like irises with tiny pupils, wispy individual feathery pale lashes, creamy ivory-white satin, ice-blue ribbons and fine white scalloped lace against a deep charcoal-olive vignette backdrop, a lacquer-red apple accent",
+    "avoid": {
+      "z": "粗黑睫毛、大瞳孔与模糊的明暗交界",
+      "e": "heavy black lashes, oversized pupils and blurred cel edges"
     },
     "mjVersion": 9
   }

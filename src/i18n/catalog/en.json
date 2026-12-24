@@ -225,7 +225,11 @@
     "golden_reed_film_bloom": "Golden-Hour Reed-Field Film Bloom",
     "fisheye_peephole_composite": "Fisheye Peephole Real-World Composite",
     "twilight_sakura_closeup": "Twilight Sakura Bokeh Close-up",
-    "snowy_night_composite": "Snowy Night Real-World Composite"
+    "snowy_night_composite": "Snowy Night Real-World Composite",
+    "psychedelic_risograph_pop": "Psychedelic Risograph Pop",
+    "cobalt_pastel_grain_poster": "Cobalt & Pastel Grain Poster",
+    "sweet_die_cut_sticker_sheet": "Sweet Die-Cut Sticker Sheet",
+    "ivory_porcelain_flash_cel": "Ivory Porcelain Flash Cel"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -414,7 +418,11 @@
     "golden_reed_film_bloom": "Reeds · Sunset",
     "fisheye_peephole_composite": "Fisheye · Doorway",
     "twilight_sakura_closeup": "Sakura · Twilight",
-    "snowy_night_composite": "Snowfall · Window light"
+    "snowy_night_composite": "Snowfall · Window light",
+    "psychedelic_risograph_pop": "Risograph · Neon",
+    "cobalt_pastel_grain_poster": "Cobalt · Dry pastel",
+    "sweet_die_cut_sticker_sheet": "Die-cut · Desserts",
+    "ivory_porcelain_flash_cel": "Porcelain · Flash"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -3967,7 +3975,11 @@
     "头身比风味": "Body proportions",
     "经典标杆 · 3.5头身酷萌（默认）": "Classic · 3.5 heads (default)",
     "高挑潮酷 · 4头身大长腿": "Tall · 4 heads",
-    "呆萌团子 · 2.5头身软萌": "Chibi · 2.5 heads"
+    "呆萌团子 · 2.5头身软萌": "Chibi · 2.5 heads",
+    "鱼眼场景": "Fisheye scene",
+    "晴日乡间门框": "Sunny country doorway",
+    "夜景街头鱼眼": "Night street fisheye",
+    "灰调单色拼贴": "Grayscale collage"
   },
   "descriptions": {
     "backlitCrushedGoldGlaze": "Afternoon light scatters through glass and dances across hair and fingertips.",
@@ -3998,7 +4010,11 @@
     "golden_reed_film_bloom": "Reeds blur into gold as sunlight traces the hair.",
     "fisheye_peephole_composite": "A curved doorway frames a visitor on a sunlit path.",
     "twilight_sakura_closeup": "Soft blossoms frame the face as gold filters through trees.",
-    "snowy_night_composite": "Snow falls by the bus stop as window light brushes a hem."
+    "snowy_night_composite": "Snow falls by the bus stop as window light brushes a hem.",
+    "psychedelic_risograph_pop": "Neon ribbons curl through the hair as printed dots fade across the cheeks.",
+    "cobalt_pastel_grain_poster": "Powdery pink and icy blue lilies frame a profile against deep cobalt.",
+    "sweet_die_cut_sticker_sheet": "An engraved silver spoon cuts diagonally across the sheet of pink-edged dessert stickers.",
+    "ivory_porcelain_flash_cel": "Direct flash catches ivory lace and casts a rainbow over glassy eyes."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -4029,6 +4045,10 @@
     "golden_reed_film_bloom": "Reeds · Sunset",
     "fisheye_peephole_composite": "Fisheye · Doorway",
     "twilight_sakura_closeup": "Sakura · Twilight",
-    "snowy_night_composite": "Snowfall · Window light"
+    "snowy_night_composite": "Snowfall · Window light",
+    "psychedelic_risograph_pop": "Risograph · Neon",
+    "cobalt_pastel_grain_poster": "Cobalt · Dry pastel",
+    "sweet_die_cut_sticker_sheet": "Die-cut · Desserts",
+    "ivory_porcelain_flash_cel": "Porcelain · Flash"
   }
 }

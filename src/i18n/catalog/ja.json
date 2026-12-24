@@ -225,7 +225,11 @@
     "golden_reed_film_bloom": "夕映えのススキと柔らかな光",
     "fisheye_peephole_composite": "魚眼レンズ越しの田園とアニメ",
     "twilight_sakura_closeup": "夕桜のぼけとクローズアップ",
-    "snowy_night_composite": "雪夜の街角と実写アニメ合成"
+    "snowy_night_composite": "雪夜の街角と実写アニメ合成",
+    "psychedelic_risograph_pop": "サイケデリック・リソグラフポップ",
+    "cobalt_pastel_grain_poster": "コバルトブルーのパステルポスター",
+    "sweet_die_cut_sticker_sheet": "スイーツの型抜きシール帳",
+    "ivory_porcelain_flash_cel": "アイボリーの磁器人形と直射フラッシュ"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -414,7 +418,11 @@
     "golden_reed_film_bloom": "ススキ・夕日",
     "fisheye_peephole_composite": "魚眼・戸口",
     "twilight_sakura_closeup": "桜・薄暮",
-    "snowy_night_composite": "雪夜・窓明かり"
+    "snowy_night_composite": "雪夜・窓明かり",
+    "psychedelic_risograph_pop": "リソグラフ・ネオン",
+    "cobalt_pastel_grain_poster": "コバルト・粉彩",
+    "sweet_die_cut_sticker_sheet": "型抜き・スイーツ",
+    "ivory_porcelain_flash_cel": "磁器人形・直射光"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -3967,7 +3975,11 @@
     "头身比风味": "頭身バランス",
     "经典标杆 · 3.5头身酷萌（默认）": "標準・3.5頭身（初期設定）",
     "高挑潮酷 · 4头身大长腿": "すらりとした4頭身",
-    "呆萌团子 · 2.5头身软萌": "ころんとした2.5頭身"
+    "呆萌团子 · 2.5头身软萌": "ころんとした2.5頭身",
+    "鱼眼场景": "魚眼のシーン",
+    "晴日乡间门框": "晴れた田舎の戸口",
+    "夜景街头鱼眼": "夜の街の魚眼写真",
+    "灰调单色拼贴": "グレーの単色コラージュ"
   },
   "descriptions": {
     "backlitCrushedGoldGlaze": "グラスを通った午後の光が、毛先や指先で揺らめく。",
@@ -3998,7 +4010,11 @@
     "golden_reed_film_bloom": "穂が金色にぼけ、髪の縁に夕日が灯る。",
     "fisheye_peephole_composite": "丸く歪む戸口が日なたの小道の来客を囲む。",
     "twilight_sakura_closeup": "桜のぼけが顔を囲み、木々の間から金色の光が差す。",
-    "snowy_night_composite": "バス停に雪が降り、店の明かりが裾を照らす。"
+    "snowy_night_composite": "バス停に雪が降り、店の明かりが裾を照らす。",
+    "psychedelic_risograph_pop": "毛先にネオンの帯が絡み、頬のインクの粒が次第に淡くなる。",
+    "cobalt_pastel_grain_poster": "深い青を背に、淡いピンクと水色の百合が横顔を縁取る。",
+    "sweet_die_cut_sticker_sheet": "彫刻入りの銀のスプーンを斜めに置き、白く縁取った小さな人物とケーキを散らす。",
+    "ivory_porcelain_flash_cel": "フラッシュに白いレースが輝き、ガラスの瞳の上に虹色の光が走る。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -4029,6 +4045,10 @@
     "golden_reed_film_bloom": "ススキ・夕日",
     "fisheye_peephole_composite": "魚眼・戸口",
     "twilight_sakura_closeup": "桜・薄暮",
-    "snowy_night_composite": "雪夜・窓明かり"
+    "snowy_night_composite": "雪夜・窓明かり",
+    "psychedelic_risograph_pop": "リソグラフ・ネオン",
+    "cobalt_pastel_grain_poster": "コバルト・粉彩",
+    "sweet_die_cut_sticker_sheet": "型抜き・スイーツ",
+    "ivory_porcelain_flash_cel": "磁器人形・直射光"
   }
 }

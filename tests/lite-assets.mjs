@@ -10,7 +10,7 @@ async function noStyleImages(page, label) {
   await page.waitForFunction(() => !document.querySelector("#styles img"));
   await checkCards(page, label, false);
   await checkAvatars(page);
-  assert.equal(await page.locator("#styles .type-card:visible").count(),187);
+  assert.equal(await page.locator("#styles .type-card:visible").count(),191);
   assert.equal(await page.locator("#styles img:visible").count(),0);
   const issues = await page.evaluate(async () => {
     const images = [...document.images];
@@ -94,5 +94,5 @@ export async function checkLiteAssets(page) {
     tab("studio");
   },retained);
   await noStyleImages(page,"Lite after workshop, editor and gallery");
-  console.log("Lite ✓ 9 avatars × 5 locales · 187 text cards · clean / import / restore · zero broken images");
+  console.log("Lite ✓ 9 avatars × 5 locales · 191 text cards · clean / import / restore · zero broken images");
 }
