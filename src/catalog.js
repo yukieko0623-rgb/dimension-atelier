@@ -79,7 +79,7 @@ const {
 } = compat;
 const GALLERY = assets.gallery,
   GALLERY_ASSETS = Object.fromEntries(GALLERY.map((g) => [g.id, paths[g.file]]));
-const upgradeStyles = styles0.filter((st) => st.zone === "kit" || Object.hasOwn(ATELIER.directorDetails, st.id));
+const upgradeStyles = styles0.filter((st) => st.restored305 || st.zone === "kit" || Object.hasOwn(ATELIER.directorDetails, st.id));
 function pure303(st, lang) {
   if (!st) return "";
   const base = styles0.find((x) => x.id === st.id),

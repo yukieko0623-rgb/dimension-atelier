@@ -77,7 +77,7 @@
     "merch": "角色周邊與手機掛件攝影",
     "bridal": "古典哥特婚紗肖像",
     "vintageMag": "暖棕復古攝影雜誌",
-    "ligne": "法式清線漫畫",
+    "ligne": "亞文化甜酷插畫風",
     "nouveau": "新藝術運動裝飾海報",
     "lacquer": "古典漆藝金箔裝飾",
     "custom": "自由畫風 / 完全自訂",
@@ -229,7 +229,14 @@
     "psychedelic_risograph_pop": "迷幻噪點波普繪",
     "cobalt_pastel_grain_poster": "鈷藍粉彩噪點海報風",
     "sweet_die_cut_sticker_sheet": "甜品貼紙手賬拼貼風",
-    "ivory_porcelain_flash_cel": "奶油瓷偶硬邊輝光風"
+    "ivory_porcelain_flash_cel": "奶油瓷偶硬邊輝光風",
+    "gouachePaperDream229": "雲絨紙境·水粉剪紙",
+    "maximalMechaStreet229": "機械重構·極繁潮流漫畫",
+    "dappledCinematicClose229": "幻影斑光·電影特寫",
+    "softFeatherLight229": "白羽浮光·柔塑幻想",
+    "mistyPaperPortrait229": "霧彩紙繪·古典少女",
+    "emotiveAnimeFrame229": "情緒爆發·動態漫畫",
+    "windGouacheVista229": "風色原野·水粉映画"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -270,7 +277,7 @@
     "merch": "攝影與設計",
     "bridal": "幻想與古典",
     "vintageMag": "潮流平面",
-    "ligne": "通用擴充",
+    "ligne": "甜酷 · 銀飾",
     "nouveau": "通用擴充",
     "lacquer": "通用擴充",
     "custom": "通用擴充",
@@ -422,7 +429,14 @@
     "psychedelic_risograph_pop": "孔版 · 霓虹",
     "cobalt_pastel_grain_poster": "鈷藍 · 乾粉彩",
     "sweet_die_cut_sticker_sheet": "模切 · 甜品",
-    "ivory_porcelain_flash_cel": "瓷偶 · 直閃"
+    "ivory_porcelain_flash_cel": "瓷偶 · 直閃",
+    "gouachePaperDream229": "繪本與手作",
+    "maximalMechaStreet229": "潮流平面",
+    "dappledCinematicClose229": "電影感與光學幻想",
+    "softFeatherLight229": "幻想與古典",
+    "mistyPaperPortrait229": "繪本與手作",
+    "emotiveAnimeFrame229": "動畫與漫畫",
+    "windGouacheVista229": "電影敘事與旅行生活"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -4014,7 +4028,8 @@
     "psychedelic_risograph_pop": "霓虹彩帶捲過髮梢，孔版墨點在臉頰上漸漸散開。",
     "cobalt_pastel_grain_poster": "百合貼近側臉，淺粉與冰藍的粉彩顆粒浮在深鈷藍上。",
     "sweet_die_cut_sticker_sheet": "雕花銀勺斜穿紙面，粉白模切邊分開小人和櫻桃蛋糕。",
-    "ivory_porcelain_flash_cel": "直閃勾亮象牙白蕾絲，發頂虹彩映著玻璃般的小瞳。"
+    "ivory_porcelain_flash_cel": "直閃勾亮象牙白蕾絲，發頂虹彩映著玻璃般的小瞳。",
+    "ligne": "輕盈線條勾勒層疊荷葉邊，冷銀鍊飾點亮黑與淡紫的撞色。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -4049,6 +4064,7 @@
     "psychedelic_risograph_pop": "孔版 · 霓虹",
     "cobalt_pastel_grain_poster": "鈷藍 · 乾粉彩",
     "sweet_die_cut_sticker_sheet": "模切 · 甜品",
-    "ivory_porcelain_flash_cel": "瓷偶 · 直閃"
+    "ivory_porcelain_flash_cel": "瓷偶 · 直閃",
+    "ligne": "甜酷 · 銀飾"
   }
 }

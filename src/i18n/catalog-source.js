@@ -4,8 +4,8 @@ function sourceLabels(styles, roles, pools, details) {
   for (const s of styles) {
     labels.categories[s.category] = s.category;
     labels.styles[s.id] = s.name;
-    const detail = details[s.id];
-    labels.subtitles[s.id] = detail?.subtitle ?? s.category;
+    const detail = s.display ?? details[s.id];
+    labels.subtitles[s.id] = detail?.subtitle ?? s.display?.tags ?? s.category;
     if (detail?.description) labels.descriptions[s.id] = detail.description;
     if (detail?.tags) labels.tags[s.id] = detail.tags;
     if (detail?.variants) {

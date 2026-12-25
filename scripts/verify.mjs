@@ -5,7 +5,18 @@ import { at, catalog, indexFile, json, read, report, verify } from "./project.mj
 const styles = catalog(),
   assets = json(indexFile),
   roles = json("src/data/roles.official.json");
-const used = verify(styles, assets, roles);
+const used = await verify(styles, assets, roles);
+const sections = json("src/data/sections.json");
+const directors = new Set(styles.filter(st => st.zone === "director").map(st => st.id));
+if (sections.length !== 8) throw Error("Expected eight director sections");
+const uiPacks = ["zh-CN", "zh-TW", "en", "ja", "ko"].map(lang => [lang, json("src/i18n/ui/" + lang + ".json")]);
+for (const { name, ids } of sections) {
+  for (const id of ids) if (!directors.delete(id)) throw Error("Duplicate or invalid director: " + id);
+  if (ids.filter(id => assets.covers[id]).length < 4) throw Error("Missing section covers: " + name);
+  for (const [lang, ui] of uiPacks)
+    if (!ui[name]) throw Error(lang + " section: " + name);
+}
+if (directors.size) throw Error("Unassigned directors: " + [...directors].join(", "));
 const pools = json("src/data/pools.json");
 const ids = new Set(styles.map((s) => s.id));
 for (const id of Object.keys(pools.stylePools)) if (!ids.has(id)) throw Error("专属模块未绑定 " + id);

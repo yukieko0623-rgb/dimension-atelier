@@ -152,6 +152,10 @@ export async function checkStudios(page) {
       ["en","Flat White","Three-View Import & Character Files","Front","Choose File"],
     ]) {
       await setLang(lang);
+      const preview = $("charPresetTranslation");
+      const phrase = {"zh-TW":"畫面左上方",ja:"画面左上",ko:"화면 왼쪽 위"}[lang];
+      assert(phrase ? preview.textContent.includes(phrase) && !preview.hidden : preview.hidden, lang+" preset");
+      assert($("charDesc301").value.includes("披散不扎发") && $("charDescEn").value.includes("upper-left of frame"),lang+" bob");
       const studio = $("characters30").innerText;
       if (lang === "ja") assert(!/3ビューインポート|役割名|バックナンバー|ロールファイル|ロール\/更新|高度の編集/.test(studio),studio);
       if (lang === "en") assert(!/Three View Imports|combined three-view view|post uploading|character Name|Original character painting|Heads|Loading existing files|Putting or Paste/.test(studio),studio);
@@ -203,7 +207,7 @@ export async function checkStudios(page) {
         assert(copied === text && exported === text,prompt+" copy/export");
       };
       await check("avPrompt30","avCopy30","avExport30");
-      assert($("avPrompt30").value.includes("Flat White: Silver-white"),"flatwhite portrait");
+      assert($("avPrompt30").value.includes("Flat White: Fluffy shoulder-length curly bob"),"flatwhite portrait");
       s.roles.at(-1).descriptionEn = "";
       s.avatar30.role = s.roles.at(-1).id;
       tab("avatar30");
@@ -227,5 +231,5 @@ export async function checkStudios(page) {
       tab("studio");
     }
   });
-  console.log("Studios ✓ 9 identities · 191 English anchors · 5 locales · solo/pairs · JSON · copy/TXT · 360px");
+  console.log("Studios ✓ 9 identities · 198 English anchors · 5 locales · solo/pairs · JSON · copy/TXT · 360px");
 }

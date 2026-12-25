@@ -2,8 +2,8 @@
   {
     "id": "ligne",
     "category": "通用扩展",
-    "name": "法式清线漫画",
-    "en": "French Ligne Claire",
+    "name": "亚文化甜酷插画风",
+    "en": "Subculture Sweet-Goth Illustration",
     "z": "法式清线漫画，均匀干净的轮廓线、明确封闭色块、极少排线和阴影，可信的简化建筑与日常道具，清晰叙事构图。",
     "e": "French ligne claire comic, clean consistent outlines, enclosed flat colors, minimal hatching or shading, simplified but believable settings and clear storytelling.",
     "neg": "heavy painterly rendering, muddy lines, CGI",
@@ -20,6 +20,10 @@
         "pose",
         "expression"
       ]
+    },
+    "display": {
+      "tags": "甜酷 · 银饰",
+      "description": "轻盈的轮廓线勾出层叠荷叶边，冷银链饰点亮黑与淡紫的撞色。"
     }
   },
   {

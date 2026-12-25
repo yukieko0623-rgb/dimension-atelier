@@ -173,7 +173,7 @@
     "chapelStory220": "성당 그림책과 강단 위 SD 캐릭터",
     "jewelGaze220": "수정 눈동자와 무지개 진주",
     "ornateHeartPortrait": "레이스 하트 프레임 초상",
-    "ligne": "프랑스식 클리어 라인 만화",
+    "ligne": "서브컬처 스위트 고스 일러스트",
     "nouveau": "아르누보 장식 포스터",
     "lacquer": "고전 옻칠 금박 장식",
     "custom": "자유 화풍과 전체 맞춤 설정",
@@ -229,7 +229,14 @@
     "psychedelic_risograph_pop": "사이키델릭 리소그래프 팝",
     "cobalt_pastel_grain_poster": "코발트 파스텔 입자 포스터",
     "sweet_die_cut_sticker_sheet": "디저트 다이컷 스티커 다꾸",
-    "ivory_porcelain_flash_cel": "아이보리 도자기 인형 플래시 셀화"
+    "ivory_porcelain_flash_cel": "아이보리 도자기 인형 플래시 셀화",
+    "gouachePaperDream229": "구름빛 과슈 종이 오리기",
+    "maximalMechaStreet229": "메카 재구성 · 맥시멀리즘 만화",
+    "dappledCinematicClose229": "얼룩진 빛 · 영화 클로즈업",
+    "softFeatherLight229": "흰 깃털 · 부드러운 환상",
+    "mistyPaperPortrait229": "안갯빛 종이 그림 · 고전 소녀",
+    "emotiveAnimeFrame229": "감정 폭발 · 역동적인 만화",
+    "windGouacheVista229": "바람 부는 들판 · 과슈 영화"
   },
   "subtitles": {
     "retroPixelLife": "픽셀 아트",
@@ -366,7 +373,7 @@
     "chapelStory220": "그림책과 SD 일러스트",
     "jewelGaze220": "무지갯빛과 판타지 보석",
     "ornateHeartPortrait": "장식 초상화",
-    "ligne": "일반",
+    "ligne": "스위트 고스 · 은장식",
     "nouveau": "일반",
     "lacquer": "일반",
     "custom": "일반",
@@ -422,7 +429,14 @@
     "psychedelic_risograph_pop": "리소그래프 · 네온",
     "cobalt_pastel_grain_poster": "코발트 · 파스텔",
     "sweet_die_cut_sticker_sheet": "다이컷 · 디저트",
-    "ivory_porcelain_flash_cel": "도자기 인형 · 직광"
+    "ivory_porcelain_flash_cel": "도자기 인형 · 직광",
+    "gouachePaperDream229": "그림책과 공예",
+    "maximalMechaStreet229": "트렌드 그래픽",
+    "dappledCinematicClose229": "시네마와 빛의 판타지",
+    "softFeatherLight229": "판타지와 고전",
+    "mistyPaperPortrait229": "그림책과 공예",
+    "emotiveAnimeFrame229": "애니메이션과 만화",
+    "windGouacheVista229": "시네마와 여행 일상"
   },
   "pools": {
     "scene.0": "일본의 옛 상점가와 좁은 골목",
@@ -4014,7 +4028,8 @@
     "psychedelic_risograph_pop": "네온 리본이 머리끝을 감싸고 뺨 위의 잉크 점은 점차 옅어진다.",
     "cobalt_pastel_grain_poster": "짙은 코발트색 바탕에 연분홍과 얼음빛 푸른 백합이 옆얼굴을 감싼다.",
     "sweet_die_cut_sticker_sheet": "무늬를 새긴 은수저 주위에 분홍 테두리를 두른 꼬마 캐릭터와 케이크를 배치한다.",
-    "ivory_porcelain_flash_cel": "직광 플래시가 레이스를 밝히고 유리알 같은 눈 위로 무지갯빛이 번진다."
+    "ivory_porcelain_flash_cel": "직광 플래시가 레이스를 밝히고 유리알 같은 눈 위로 무지갯빛이 번진다.",
+    "ligne": "가느다란 선으로 겹겹의 프릴을 그리고 검정과 연보라 위에 은빛 체인이 빛난다."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "역광 · 셀 채색 · 유리",
@@ -4049,6 +4064,7 @@
     "psychedelic_risograph_pop": "리소그래프 · 네온",
     "cobalt_pastel_grain_poster": "코발트 · 파스텔",
     "sweet_die_cut_sticker_sheet": "다이컷 · 디저트",
-    "ivory_porcelain_flash_cel": "도자기 인형 · 직광"
+    "ivory_porcelain_flash_cel": "도자기 인형 · 직광",
+    "ligne": "스위트 고스 · 은장식"
   }
 }

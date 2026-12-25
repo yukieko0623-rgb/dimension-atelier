@@ -57,6 +57,7 @@ function zones42() {
       (st) => z === "all" || zone42(st) === z,
     ).length;
     b.onclick = () => {
+      sectionBrowser.reset();
       bar.dataset.zone = z;
       renderStyleChoices();
       $("styles").scrollTop = 0;
@@ -254,8 +255,8 @@ const concise4 = [
     "Plum double buns, crystal flowers and tassels, brass forehead goggles and amethyst eyes",
   ],
   [
-    "银白冰蓝卷发、灰蓝瞳、白猫耳与冰蓝尾尖、右侧小礼帽",
-    "Silver and ice-blue waves, gray-blue eyes, white cat ears, blue-tipped tail and right-side top hat",
+    "银白冰蓝齐肩短卷波波头，披散至锁骨上方，发尾外翘、雪白猫耳与蓝尾尖、灰蓝瞳、右耳旁浅冰蓝小礼帽（画面左上方）",
+    "Loose silver-white curly bob above the collarbone with outward ice-blue tips, white cat ears and blue-tipped tail, misty ice-blue eyes, tiny ice-blue top hat by her right ear (upper-left of frame)",
   ],
 ];
 const sheetKeys4 = new Map();
@@ -264,7 +265,7 @@ for (const [i, r] of ROLES_V4.entries()) {
   Object.assign(r, {
     img: sheet,
     references30: { sheet },
-    z: r.identity.z + "。" + r.classicOutfit.z,
+    z: r.id === "flatwhite" ? r.z : r.identity.z + "。" + r.classicOutfit.z,
     e: r.identity.e + ". " + r.classicOutfit.e,
   });
   if (sheet) sheetKeys4.set(sheet, "atelier:sheet:" + r.id);
@@ -385,6 +386,11 @@ function workbenchOptions(config = {}) {
   };
 }
 function prepareStyle(st) {
+  if (st.id === "ligne") {
+    const current = byId.get(st.id);
+    if (st.name === "法式清线漫画") st.name = current.name;
+    if (st.en === "French Ligne Claire") st.en = current.en;
+  }
   if (st.id === laceId421 && !st.laceVersion) upgradeLace421(st);
   st.zone = zone42(st);
   st.meta = getStyleMeta(st);
@@ -409,6 +415,22 @@ function migrateIR(p) {
     const token = "atelier:sheet:" + r.id;
     if (builtInPortrait4(r)) {
       const base = ROLES_V4.find(x => x.id === r.id);
+      // Upgrade only matching factory values, preserving edited fields and uploaded sheets.
+      if (r.id === "flatwhite") {
+        const oldZh = "银白色发梢与内层浅冰蓝渐变的及肩微卷中长发配轻盈齐刘海，头顶雪白蓬松猫耳（淡粉内耳）与尾尖渐变为浅冰蓝的蓬松雪白猫尾（靠近尾尖处系黑白条纹丝带蝴蝶结）；冰雾灰蓝色瞳孔；右侧偏戴迷你浅冰蓝丝带礼帽";
+        const oldEn = "Silver-white shoulder-length wavy hair fading to pale ice-blue at the inner layers and tips with wispy straight bangs, fluffy snow-white cat ears with pale pink inner ears, and a fluffy snow-white cat tail fading to pale ice-blue at the tip tied with a black-and-white striped ribbon bow near the tip; misty ice-gray-blue eyes; a miniature pale ice-blue ribbon top hat worn tilted on her right side";
+        const prior = { z: oldZh + "。" + base.classicOutfit.z, e: oldEn + ". " + base.classicOutfit.e };
+        if (r.z === prior.z && r.e === prior.e) {
+          r.z = base.z;
+          r.e = base.e;
+          if (r.description === prior.z) r.description = base.description;
+          if (r.descriptionEn === prior.e) r.descriptionEn = base.descriptionEn;
+          if (r.identity?.z === oldZh && r.identity.e === oldEn) r.identity = clone(base.identity);
+          if (r.chibiIdentity?.z === "银白冰蓝卷发、雪白猫耳与蓝尾尖、灰蓝瞳、右侧浅冰蓝小礼帽" &&
+              r.chibiIdentity.e === "Silver curls with ice-blue tips, white cat ears and a blue-tipped tail, gray-blue eyes and a tiny ice-blue top hat on the right")
+            r.chibiIdentity = clone(base.chibiIdentity);
+        }
+      }
       // Only backfill an untouched appearance. An explicitly empty translation is intentional.
       if (typeof r.descriptionEn !== "string" && r.z === base.z && r.e === base.e)
         r.descriptionEn = base.descriptionEn;
@@ -1323,15 +1345,15 @@ function renderStyleChoices() {
   let q = $("styleSearch").value.trim().toLowerCase();
   let list = s.styles.filter(
     (st) =>
-      zoneFilter42(st) &&
+      zoneFilter42(st) && sectionBrowser.matches(st) &&
       (category.value === "全部分类" || styleCategory(st) === category.value) &&
       (!q ||
         [
           st.name,
           st.en,
           tStyleName(st),
-          AtelierI18n.display(ATELIER.directorDetails[st.id]?.tags),
-          AtelierI18n.display(ATELIER.directorDetails[st.id]?.description),
+          AtelierI18n.display((byId.get(st.id)?.display ?? ATELIER.directorDetails[st.id])?.tags),
+          AtelierI18n.display((byId.get(st.id)?.display ?? ATELIER.directorDetails[st.id])?.description),
           tCategory(styleCategory(st)),
           st.z,
           st.id,
@@ -1345,11 +1367,13 @@ function renderStyleChoices() {
           .includes(q)),
   );
   zones42();
+  sectionBrowser.update();
   const priority = (x) => (x.id === featuredStyleId ? 3 : zone42(x) === "kit" ? 2 : enhanced42(x) ? 1 : 0);
   const covers = new Map(list.map((st) => [st, styleCover(st)]));
   const coverCount = list.filter((st) => covers.get(st)).length;
   $("count42").textContent = list.length + " 套 · " + coverCount + " 张封面";
   list.sort((a, b) => {
+    if (a.id === "custom" || b.id === "custom") return Number(a.id === "custom") - Number(b.id === "custom");
     if (Boolean(covers.get(a)) !== Boolean(covers.get(b))) return covers.get(a) ? -1 : 1;
     return priority(b) - priority(a);
   });
@@ -1376,9 +1400,10 @@ function renderStyleChoices() {
         (x.stylePools ? (x.source || "精装").split(" · ").pop() + " " : "") + x.name,
         "name",
       );
-      const subtitle = ATELIER.directorDetails[x.id]?.subtitle ?? styleCategory(x);
+      const subtitle = byId.get(x.id)?.display?.tags ?? ATELIER.directorDetails[x.id]?.subtitle ?? styleCategory(x);
       const sub = el("span", subtitle + " · " + examples(x.id).length + "图", "sub");
-      if (byId.has(x.id)) sub.dataset.i18nSubtitle = x.id;
+      if (x.id === "custom") sub.textContent = "让您的模型自由发挥！";
+      else if (byId.has(x.id)) sub.dataset.i18nSubtitle = x.id;
       label.append(sub);
       badge42(b, x);
       b.append(label);
@@ -1399,7 +1424,7 @@ function renderStyleChoices() {
     " · " +
     examples(st.id).length +
     " 张例图";
-  const info = ATELIER.directorDetails[st.id];
+  const info = byId.get(st.id)?.display ?? ATELIER.directorDetails[st.id];
   if (info?.description) $("styleNote").append(el("span", info.description, "style-description"));
   if (info?.variants) {
     const label = el("label", "鱼眼场景");
@@ -2120,6 +2145,7 @@ function useGallery(g, preset = false) {
   specialPreset();
   closeImage();
   tab("studio");
+  sectionBrowser.reset();
   $("styleSearch").value = "";
   $("styleCategory").value = "全部分类";
   if (preset) applyPreset();
@@ -2196,7 +2222,13 @@ $("copySourcePrompt").onclick = async () => {
         : "复制失败，请从画风描述手动复制。",
     );
 };
-$("styleSearch").oninput = renderStyleChoices;
+$("styleSearch").oninput = () => {
+  sectionBrowser.reset();
+  $("zones42").dataset.zone = "all";
+  $("styleCategory").selectedIndex = 0;
+  renderStyleChoices();
+  $("styles").scrollTop = 0;
+};
 $("styleCategory").onchange = renderStyleChoices;
 $("stylePreset").onclick = applyPreset;
 $("viewStyleGallery").onclick = () => {
@@ -2606,6 +2638,7 @@ useGallery = function (g, preset = false) {
   else if (preset) profile27(branch27());
   closeImage();
   tab("studio");
+  sectionBrowser.reset();
   $("styleSearch").value = "";
   $("styleCategory").value = "全部分类";
   render();

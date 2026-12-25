@@ -173,7 +173,7 @@
     "chapelStory220": "Storybook Chapel Chibi Anime",
     "jewelGaze220": "Iridescent Jewel Gaze Anime",
     "ornateHeartPortrait": "Lace Heart Portrait",
-    "ligne": "French Ligne Claire",
+    "ligne": "Subculture Sweet-Goth Illustration",
     "nouveau": "Art Nouveau Ornament",
     "lacquer": "Lacquer and Gold Leaf",
     "custom": "Freeform Custom Style",
@@ -229,7 +229,14 @@
     "psychedelic_risograph_pop": "Psychedelic Risograph Pop",
     "cobalt_pastel_grain_poster": "Cobalt & Pastel Grain Poster",
     "sweet_die_cut_sticker_sheet": "Sweet Die-Cut Sticker Sheet",
-    "ivory_porcelain_flash_cel": "Ivory Porcelain Flash Cel"
+    "ivory_porcelain_flash_cel": "Ivory Porcelain Flash Cel",
+    "gouachePaperDream229": "Gouache Layered Paper Fantasy",
+    "maximalMechaStreet229": "Maximalist Mechanical Street Manga",
+    "dappledCinematicClose229": "Dappled Chiaroscuro Anime Close-Up",
+    "softFeatherLight229": "Luminous Soft-Form Fantasy",
+    "mistyPaperPortrait229": "Misty Pigment Paper Portrait",
+    "emotiveAnimeFrame229": "Expressive Dynamic Anime Frame",
+    "windGouacheVista229": "Windlit Gouache Landscape Anime"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -366,7 +373,7 @@
     "chapelStory220": "Storybooks & chibi",
     "jewelGaze220": "Iridescence & jewels",
     "ornateHeartPortrait": "Decorative portraits",
-    "ligne": "General",
+    "ligne": "Sweet goth · Silver",
     "nouveau": "General",
     "lacquer": "General",
     "custom": "General",
@@ -422,7 +429,14 @@
     "psychedelic_risograph_pop": "Risograph · Neon",
     "cobalt_pastel_grain_poster": "Cobalt · Dry pastel",
     "sweet_die_cut_sticker_sheet": "Die-cut · Desserts",
-    "ivory_porcelain_flash_cel": "Porcelain · Flash"
+    "ivory_porcelain_flash_cel": "Porcelain · Flash",
+    "gouachePaperDream229": "Picture books & crafts",
+    "maximalMechaStreet229": "Contemporary graphics",
+    "dappledCinematicClose229": "Cinema & optical fantasy",
+    "softFeatherLight229": "Fantasy & classics",
+    "mistyPaperPortrait229": "Picture books & crafts",
+    "emotiveAnimeFrame229": "Animation & comics",
+    "windGouacheVista229": "Film & travel stories"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -4014,7 +4028,8 @@
     "psychedelic_risograph_pop": "Neon ribbons curl through the hair as printed dots fade across the cheeks.",
     "cobalt_pastel_grain_poster": "Powdery pink and icy blue lilies frame a profile against deep cobalt.",
     "sweet_die_cut_sticker_sheet": "An engraved silver spoon cuts diagonally across the sheet of pink-edged dessert stickers.",
-    "ivory_porcelain_flash_cel": "Direct flash catches ivory lace and casts a rainbow over glassy eyes."
+    "ivory_porcelain_flash_cel": "Direct flash catches ivory lace and casts a rainbow over glassy eyes.",
+    "ligne": "Fine outlines trace layered ruffles, with cool silver chains catching the light against black and lilac."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -4049,6 +4064,7 @@
     "psychedelic_risograph_pop": "Risograph · Neon",
     "cobalt_pastel_grain_poster": "Cobalt · Dry pastel",
     "sweet_die_cut_sticker_sheet": "Die-cut · Desserts",
-    "ivory_porcelain_flash_cel": "Porcelain · Flash"
+    "ivory_porcelain_flash_cel": "Porcelain · Flash",
+    "ligne": "Sweet goth · Silver"
   }
 }

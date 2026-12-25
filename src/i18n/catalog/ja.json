@@ -173,7 +173,7 @@
     "chapelStory220": "聖堂の絵本・演壇のちびキャラ",
     "jewelGaze220": "水晶の瞳・虹色の真珠",
     "ornateHeartPortrait": "レースのハート枠ポートレート",
-    "ligne": "フランス風リーニュ・クレール",
+    "ligne": "サブカル甘辛ゴシックイラスト",
     "nouveau": "アールヌーヴォー装飾ポスター",
     "lacquer": "古典漆芸と金箔",
     "custom": "自由画風・フルカスタム",
@@ -229,7 +229,14 @@
     "psychedelic_risograph_pop": "サイケデリック・リソグラフポップ",
     "cobalt_pastel_grain_poster": "コバルトブルーのパステルポスター",
     "sweet_die_cut_sticker_sheet": "スイーツの型抜きシール帳",
-    "ivory_porcelain_flash_cel": "アイボリーの磁器人形と直射フラッシュ"
+    "ivory_porcelain_flash_cel": "アイボリーの磁器人形と直射フラッシュ",
+    "gouachePaperDream229": "雲の切り絵・ガッシュ",
+    "maximalMechaStreet229": "メカ再構築・マキシマル漫画",
+    "dappledCinematicClose229": "木漏れ日・映画的クローズアップ",
+    "softFeatherLight229": "白い羽・柔らかな幻想",
+    "mistyPaperPortrait229": "淡彩紙画・クラシカルな少女",
+    "emotiveAnimeFrame229": "感情の爆発・躍動する漫画",
+    "windGouacheVista229": "風渡る野原・ガッシュ映画"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -366,7 +373,7 @@
     "chapelStory220": "絵本とちびキャラ",
     "jewelGaze220": "虹色の光と幻想の宝石",
     "ornateHeartPortrait": "装飾ポートレート",
-    "ligne": "一般",
+    "ligne": "甘辛ゴシック・銀飾り",
     "nouveau": "一般",
     "lacquer": "一般",
     "custom": "一般",
@@ -422,7 +429,14 @@
     "psychedelic_risograph_pop": "リソグラフ・ネオン",
     "cobalt_pastel_grain_poster": "コバルト・粉彩",
     "sweet_die_cut_sticker_sheet": "型抜き・スイーツ",
-    "ivory_porcelain_flash_cel": "磁器人形・直射光"
+    "ivory_porcelain_flash_cel": "磁器人形・直射光",
+    "gouachePaperDream229": "絵本と手作り",
+    "maximalMechaStreet229": "トレンドグラフィック",
+    "dappledCinematicClose229": "映画と光のファンタジー",
+    "softFeatherLight229": "幻想と古典",
+    "mistyPaperPortrait229": "絵本と手作り",
+    "emotiveAnimeFrame229": "アニメと漫画",
+    "windGouacheVista229": "映画と旅の日常"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -4014,7 +4028,8 @@
     "psychedelic_risograph_pop": "毛先にネオンの帯が絡み、頬のインクの粒が次第に淡くなる。",
     "cobalt_pastel_grain_poster": "深い青を背に、淡いピンクと水色の百合が横顔を縁取る。",
     "sweet_die_cut_sticker_sheet": "彫刻入りの銀のスプーンを斜めに置き、白く縁取った小さな人物とケーキを散らす。",
-    "ivory_porcelain_flash_cel": "フラッシュに白いレースが輝き、ガラスの瞳の上に虹色の光が走る。"
+    "ivory_porcelain_flash_cel": "フラッシュに白いレースが輝き、ガラスの瞳の上に虹色の光が走る。",
+    "ligne": "細い輪郭線で重なるフリルを描き、黒と薄紫に銀のチェーンがきらめく。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -4049,6 +4064,7 @@
     "psychedelic_risograph_pop": "リソグラフ・ネオン",
     "cobalt_pastel_grain_poster": "コバルト・粉彩",
     "sweet_die_cut_sticker_sheet": "型抜き・スイーツ",
-    "ivory_porcelain_flash_cel": "磁器人形・直射光"
+    "ivory_porcelain_flash_cel": "磁器人形・直射光",
+    "ligne": "甘辛ゴシック・銀飾り"
   }
 }

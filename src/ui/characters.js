@@ -316,6 +316,25 @@
   }
   let imported = null;
   const nameField = $3("charName30");
+  const flatWhiteTranslations = {
+    "zh-TW": "銀白色蓬鬆齊肩短捲髮，波波頭輪廓止於鎖骨上方，整頭自然披散，髮尾微微外翹。髮梢與內層呈淺冰藍漸層，配輕盈空氣齊瀏海。頭頂雪白蓬鬆貓耳，內耳淡粉，右耳旁（畫面左上方）斜戴迷你淺冰藍絲帶禮帽。身後蓬鬆雪白的貓尾漸變至淺冰藍尾尖，僅在尾尖附近繫黑白條紋蝴蝶結。冰霧灰藍色眼瞳。撲克牌愛麗絲洋裝：領口繫黑白條紋大蝴蝶結，淺藍泡泡短袖鑲白蕾絲邊與細藍絲帶結，分離式白蕾絲腕飾配淺藍細絲帶結。白色荷葉邊前襟縱向繡黑色撲克牌四花色，左胸別黑桃 A 撲克牌胸針。淺藍腰封配後腰白色荷葉邊背帶大蝴蝶結，淺藍白菱格蓬蓬傘裙飾白蕾絲花邊與黑白條紋小蝴蝶結，白色蕾絲邊過膝襪配綴有小白絲帶結的黑色漆皮瑪莉珍扣帶鞋。",
+    ja: "銀白色のふんわりとした肩丈のカーリーボブ。鎖骨のすぐ上で毛先が自然に外へ跳ね、髪全体を下ろしている。毛先と内側は淡いアイスブルーのグラデーションで、前髪は軽いぱっつん。頭には内側が淡いピンクのふわふわした純白の猫耳。右耳のそば（画面左上）に淡いアイスブルーのシルクリボン付きミニシルクハットを斜めにかぶる。ふさふさした純白の猫のしっぽは先端に向かって淡いアイスブルーに染まり、先端近くだけに白黒の縞リボンを蝶結びにする。霧がかった氷のような灰青色の瞳。トランプ柄のアリスドレスは襟元に大きな白黒の縞リボン、淡い水色の半袖パフスリーブに白いレースと青い細リボン、独立した白いレースの手首飾りに水色の細リボン。白いフリルの前立てに黒いトランプの四つのスートを縦に刺繍し、左胸にスペードのエースのブローチ。水色のサッシュと背中の白いフリル付き肩ひもが腰の後ろで大きな蝶結びになる。水色と白の菱格子のふんわり広がるスカートに白いレースと白黒の小さな縞リボン。白いレース縁のニーハイソックスと小さな白いリボン付きの黒いエナメルのメリージェーンシューズ。",
+    ko: "쇄골 바로 위에서 끝나는 어깨 길이의 풍성한 은백색 웨이브 단발. 머리 전체를 풀어 내리고 끝은 자연스럽게 바깥으로 살짝 말린다. 모발 끝과 안쪽은 옅은 아이스 블루 그라데이션이며 가벼운 일자 앞머리가 이마를 덮는다. 머리 위에는 안쪽이 연분홍색인 복슬복슬한 순백의 고양이 귀가 있고, 오른쪽 귀 옆(화면 왼쪽 위)에 옅은 아이스 블루 실크 리본이 달린 미니 실크햇을 비스듬히 쓴다. 풍성한 흰 고양이 꼬리는 끝으로 갈수록 옅은 아이스 블루로 물들며 끝부분에만 흑백 줄무늬 리본을 나비 모양으로 묶는다. 얼음 안개처럼 은은한 회청색 눈동자. 트럼프 카드 테마의 앨리스 원피스는 목에 커다란 흑백 줄무늬 리본, 하늘색 퍼프 반소매에 흰 레이스와 가는 파란 리본, 분리형 흰 레이스 손목 장식에 가는 하늘색 리본이 달려 있다. 흰 프릴 앞섶에는 검은색 카드 문양 네 가지가 세로로 수놓여 있고 왼쪽 가슴에는 스페이드 에이스 카드 브로치가 있다. 하늘색 허리띠와 등 뒤의 흰 프릴 멜빵이 허리 뒤에서 커다란 나비 리본을 이룬다. 하늘색과 흰색 마름모 격자무늬의 풍성한 플레어스커트에 흰 레이스와 작은 흑백 줄무늬 리본을 장식한다. 흰 레이스 테두리의 니하이 양말과 작은 흰 리본이 달린 검은 에나멜 메리제인 버클 구두를 신는다.",
+  };
+  const preview = document.createElement("p");
+  preview.id = "charPresetTranslation";
+  preview.className = "muted";
+  preview.hidden = true;
+  $3("charDesc301").before(preview);
+  function showTranslation() {
+    const base = ROLES_V4.find(r => r.id === "flatwhite");
+    const matches = !imported && $3("charTarget30").value === base.id &&
+      $3("charDesc301").value === base.z && $3("charDescEn").value === base.descriptionEn;
+    preview.textContent = matches && flatWhiteTranslations[document.documentElement.lang] || "";
+    preview.hidden = !preview.textContent;
+  }
+  for (const id of ["charDesc301", "charDescEn"]) $3(id).addEventListener("input", showTranslation);
+  $3("charTarget30").addEventListener("change", showTranslation);
   let defaultName = null;
   function displayName(role) {
     defaultName = tRoleName(role);
@@ -323,6 +342,7 @@
   }
   nameField.addEventListener("input", () => { defaultName = null; });
   document.addEventListener("atelier:locale", () => {
+    showTranslation();
     if (nameField.value === defaultName)
       displayName(s.roles.find(r => r.id === $3("charTarget30").value));
     if (!avatar.classList.contains("hidden")) renderPortrait();
@@ -334,6 +354,7 @@
     displayName(r);
     $3("charDescEn").value = r?.descriptionEn || "";
     $3("charDesc301").value = r?.z || "";
+    showTranslation();
     if (r && uploadedPortrait4(r) && !Object.keys(refs).length) refs.original = r.img;
     $3("charJSON30").value = r
       ? JSON.stringify(
@@ -375,6 +396,7 @@
       d.z ??= d.description;
       if (typeof d.name !== "string" || typeof d.z !== "string") throw Error(t("需要 name 与 z"));
       imported = d;
+      showTranslation();
       defaultName = null;
       nameField.value = d.name;
       $3("charDescEn").value = typeof d.descriptionEn === "string" ? d.descriptionEn :

@@ -1,5 +1,19 @@
 # 更新日志 / Changelog
 
+## v5.0.0 · 2026-12-25
+
+- 恢复 7 套归档画风。190 套自由导演与 8 套精装版式现已全部配图，使用原创 OC 示范图与自由画风专属的紫色水晶问号卡，无第三方图片。自由画风固定排在末尾，提示「让您的模型自由发挥！」。
+- 通过 8 张 Steam 风格的视觉分区卡浏览自由导演画风。纯 CSS 将已有封面斜切拼贴，叠加主题渐变和居中胶囊标签，无需额外图片。Lite 无图时显示渐变背景，仍可全局搜索或一键查看全部画风。
+- 构建时逐张检查 198 张 WebP 封面，宽度必须为 512 px，单张上限 80,000 字节。统一压缩旧图，缩小完整版与独立封面包。五语字典共用键名、去重文本，构建时压缩数据，保留源码排版，Lite 控制在 1,500,000 字节以内。
+- 五语统一馥芮白（Flat White）的外貌预设，齐肩短卷发止于锁骨上方，披散不扎发，迷你礼帽偏戴在右耳旁。原「法式清线漫画」在五语中更名为「亚文化甜酷插画风」（Subculture Sweet-Goth Illustration）。
+- 移除 77 张旧封面的规格豁免。保留原有 191 套编译快照，为恢复的 7 套补充独立快照。新增繁中、日文和韩文 README。
+
+- Seven archived styles return. All 190 Free Director styles and 8 Curated Layouts now have covers. The library uses original character art and a purple crystal question mark for Freeform, with no third-party imagery. Freeform stays last and invites you to let your model get creative.
+- Browse eight Steam-inspired sections or search the entire library. CSS combines existing covers with diagonal cuts, tinted gradients and centered pill labels. Lite uses gradients when images are unavailable. One click restores the full list.
+- Every build checks all 198 WebP covers for a width of 512 px and a maximum of 80,000 bytes each. Re-encoding older covers reduces the Full file and cover pack. Shared dictionary keys, deduplicated strings and build-time compression keep Lite below 1,500,000 bytes while preserving readable source files.
+- All five languages now describe Flat White with a loose, curly bob just above the collarbone and a miniature hat by her right ear. The former French clear-line comic style is now called **Subculture Sweet-Goth Illustration** across locales.
+- Removed 77 legacy cover exemptions. Retained the original 191 compiler snapshots and added seven restoration snapshots. Added Traditional Chinese, Japanese and Korean guides.
+
 ## v4.9.0 · 2026-12-24
 
 - 画风由 187 套增至 191 套，自由导演 183 套，精装版式 8 套。新增 4 张自有 OC 封面，共 95 张。

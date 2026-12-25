@@ -9,7 +9,7 @@ import JSZip from "jszip";
 import sharp from "sharp";
 import { chromium } from "playwright";
 import { at, json, read } from "../scripts/project.mjs";
-import { checkCards } from "./cards.mjs";
+import { checkCards, checkSections } from "./cards.mjs";
 import { compileAll } from "./compile.mjs";
 import { checkLegacyAvatars, checkStudios } from "./avatars.mjs";
 import { checkRestoreBuiltins } from "./restore-builtins.mjs";
@@ -21,9 +21,9 @@ const { covers } = json("src/data/assets.json");
 for (const id of ["reality","pop","story","gothic"]) assert.equal(covers[id],"assets/covers/"+id+".webp");
 const bytes = name => fs.readFileSync(at("dist/" + name));
 const baseline = {
-  ...json("tests/v421.json"), ...json("tests/director-additions.json"), ...json("tests/nano-positive.json"), ...json("tests/v480.json"), ...json("tests/v490.json"),
+  ...json("tests/v421.json"), ...json("tests/director-additions.json"), ...json("tests/nano-positive.json"), ...json("tests/v480.json"), ...json("tests/v490.json"), ...json("tests/restored305.json"),
 };
-assert.equal(Object.keys(baseline).length,191);
+assert.equal(Object.keys(baseline).length,198);
 const names = ["Atelier_Full.html", "Atelier_Lite.html", "Atelier_Covers_Pack.zip",
   "Dimension-Atelier-i18n-web.zip", "Dimension-Atelier-Extension.zip"];
 assert.equal(read("dist/SHA256SUMS.txt"), names.map(name =>
@@ -84,7 +84,7 @@ async function decodeAll(page, prefix) {
   assert.deepEqual(loaded.sort(),Object.keys(covers).sort());
   await page.waitForFunction(() => {
     const images = [...document.querySelectorAll("#styles img.ready")];
-    return images.length === 95 && images.every(img => img.complete && img.naturalWidth > 0 &&
+    return images.length === 198 && images.every(img => img.complete && img.naturalWidth > 0 &&
       img.getClientRects().length && getComputedStyle(img).opacity === "1");
   });
 }
@@ -135,6 +135,7 @@ async function checkOffline(tmp) {
     for (const lang of ["en", "ja", "ko", "zh-TW", "zh-CN"]) {
       await page.evaluate(lang => setLang(lang), lang);
       assert.equal(await page.evaluate(() => getLang()), lang);
+      await checkSections(page);
       const hashes = await page.evaluate(compileAll, {});
       assert.deepEqual(hashes, baseline, "Lite prompt snapshots " + lang);
     }
@@ -160,10 +161,10 @@ async function checkOffline(tmp) {
       await page.click('[data-tab="settings"]');
       await page.setInputFiles("#coverFolder",folder);
       await page.click('[data-tab="studio"]');
-      await page.waitForFunction(() => document.querySelectorAll('#styles img[src^="blob:"]').length === 95);
+      await page.waitForFunction(() => document.querySelectorAll('#styles img[src^="blob:"]').length === 198);
       await decodeAll(page,"blob:");
     }
-    assert.equal(await page.evaluate(() => new Set(revoked).size),95);
+    assert.equal(await page.evaluate(() => new Set(revoked).size),198);
     liteOK();
     await page.close();
     const auto = await liteContext.newPage();
@@ -176,7 +177,7 @@ async function checkOffline(tmp) {
     await checkLegacyAvatars(auto);
     await checkRestoreBuiltins(auto);
     autoOK();
-    console.log("Full file:// × 95 · Lite file:// × 191 snapshots × 5 locales · no covers / folder × 2 / automatic × 95 ✓");
+    console.log("Full file:// × 198 · Lite file:// × 198 snapshots × 5 locales · no covers / folder × 2 / automatic × 198 ✓");
   } finally { await browser.close(); }
 }
 

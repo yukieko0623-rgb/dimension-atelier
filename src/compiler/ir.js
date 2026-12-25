@@ -126,6 +126,9 @@ function arbitrateAndBuildIR(ctx) {
       ["leona", "lilo", "koran"].includes(r.id)
     )
       identity = sidePair(seed[4]);
+    // Keep the saved wording intact while producing positive-only visual instructions.
+    if (r.id === "flatwhite" && identity.z === seed?.[0].z)
+      identity.z = identity.z.replace("披散不扎发", "头发完全自然披散");
     if (meta.simplifyRole && r.id === "lilo" && identity.z === seed?.[2].z)
       identity.z = identity.z.replace("与小锤轮廓", "");
     return {

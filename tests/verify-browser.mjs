@@ -3,7 +3,7 @@ import {pathToFileURL} from "node:url";
 import {createHash} from "node:crypto";
 import assert from "node:assert/strict";
 import path from "node:path";
-import { checkCards } from "./cards.mjs";
+import { checkCards, checkSections } from "./cards.mjs";
 import {existsSync,statSync} from "node:fs";
 import {at,build,read,json,catalog} from "../scripts/project.mjs";
 import {compileAll} from "./compile.mjs";
@@ -13,6 +13,7 @@ import {checkMeta} from "./meta.mjs";
 // Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
 const builtWeb=process.argv.includes("--built-web");
 const glass="patisserieGlassOrnateFrame";
+const restored = Object.keys(json("tests/restored305.json"));
 const v490 = Object.keys(json("tests/v490.json"));
 const v480 = Object.keys(json("tests/v480.json"));
 const newStyles = [
@@ -45,11 +46,12 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490]);
-  assert.equal(styles.length,191);
-  assert.equal(styles.filter(st=>st.zone==="director").length,183);
+  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored]);
+  assert.equal(styles.length,198);
+  assert.equal(styles.filter(st=>st.zone==="director").length,190);
   assert.equal(styles.filter(st=>st.zone==="kit").length,8);
-  assert.equal(Object.keys(covers).length,95);
+  assert.equal(styles.filter(st=>covers[st.id]).length,198);
+  assert.equal(Object.keys(covers).length,198);
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
@@ -82,6 +84,18 @@ if(!builtWeb){
 const dailyPools={scene:[324,7],camera:[128,4],light:[177,4],pose:[78,1],composition:[157,5]};
 if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.json"))){
   let source=read(file).replaceAll("\r\n","\n");
+  if (file === "src/data/styles/通用扩展.json") {
+    // Compare the original prompts and every other field against the frozen library.
+    const records = JSON.parse(source);
+    const renamed = records.find(st => st.id === "ligne");
+    assert.equal(renamed.name, "亚文化甜酷插画风");
+    assert.equal(renamed.en, "Subculture Sweet-Goth Illustration");
+    assert(renamed.display.tags && renamed.display.description);
+    delete renamed.display;
+    renamed.name = "法式清线漫画";
+    renamed.en = "French Ligne Claire";
+    source = JSON.stringify(records, null, 2) + "\n";
+  }
   if(file==="src/data/roles.official.json"){
     // Keep the original eight records under their frozen checksum.
     const roles=JSON.parse(source);
@@ -143,6 +157,9 @@ async function checkBrowser(){
   for(const id of illustrated)delete frozenHashes[id];
   assert.equal(Object.keys(frozenHashes).length,152);
   assert.equal(Object.keys(baseline).length,191);
+  assert.equal(restored.length,7);
+  Object.assign(baseline,json("tests/restored305.json"));
+  assert.equal(Object.keys(baseline).length,198);
   const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
@@ -266,6 +283,7 @@ async function checkBrowser(){
           assert.deepEqual(cards[i].slice(0,3),[id===glass||newKits.includes(id)?"kit":"director",true,true],lang+" "+id);
           assert(cards[i][3].startsWith(labels?.subtitles[id]??details[i]),lang+" "+id+" subtitle");
         }
+        await checkSections(page);
         await checkDirectors(page,labels);
         const hashes=await page.evaluate(compileAll,frozenHashes);
         const diff=Object.keys(baseline).filter(id=>hashes[id]!==baseline[id]);
@@ -284,7 +302,7 @@ async function checkBrowser(){
         const removed=lang==="zh-TW"?[...v480,...v490,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
           lang==="ja"?[...newDirectors,...newStyles]:addedIds;
         const priorCount=lang==="zh-TW"?176:lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
-        legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id));
+        legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id) && !restored.includes(x.id));
         assert.equal(legacy.styles.length,priorCount);
         const digest=b=>createHash("sha256").update(JSON.stringify(JSON.parse(b))).digest("hex");
         await page.evaluate(()=>{$("backupStatus").textContent="";s.extra="test legacy import"});
@@ -415,7 +433,7 @@ async function checkDirectors(page,labels){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/191.*95/);
+  assert.match(await page.textContent("#count42"),/198.*198/);
 }
 
 async function checkDailyShots(page){
@@ -473,9 +491,10 @@ async function checkStyleOrder(page){
   const order=await page.evaluate(()=>{
     const ids=()=>Array.from($("styles").children,n=>n.dataset.styleId);
     const prior=st=>st.id===featuredStyleId?3:zone42(st)==="kit"?2:enhanced42(st)?1:0;
-    const old=[...s.styles].sort((a,b)=>prior(b)-prior(a));
+    const old=s.styles.filter(st=>st.id!=="custom").sort((a,b)=>prior(b)-prior(a));
     const covered=st=>!!assets.covers[st.id];
     const expected=[...old.filter(covered),...old.filter(st=>!covered(st))].map(st=>st.id);
+    expected.push("custom");
     const actual=ids(), active=s.style;
     const target=s.styles.find(st=>st.id===active);
     $("zones42").querySelector('[data-zone="'+zone42(target)+'"]').click();

@@ -1,3 +1,4 @@
+import { encodeCover } from "./covers.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
@@ -58,7 +59,7 @@ if (jobs.size) {
   const sharp = require(modulePath);
   // Decode the entire batch before changing any published file.
   for (const [file, input] of jobs) {
-    const bytes = await sharp(input, { limitInputPixels: 64000000 })
+    const bytes = file.startsWith("assets/covers/") ? await encodeCover(input) : await sharp(input, { limitInputPixels: 64000000 })
       .rotate()
       .resize({ width: 2400, height: 2400, fit: "inside", withoutEnlargement: true })
       .webp({ quality: 90, effort: 5, smartSubsample: true })
@@ -67,7 +68,7 @@ if (jobs.size) {
   }
   for (const [file, bytes] of jobs) write(file, bytes);
 }
-verify(styles, assets, json("src/data/roles.official.json"));
+await verify(styles, assets, json("src/data/roles.official.json"));
 write(indexFile, JSON.stringify(assets, null, 2) + "\n");
 write("REPLACEMENT_TODO.md", report(styles, assets));
 console.log("已处理 " + jobs.size + " 份图片，原图保留在 incoming。");

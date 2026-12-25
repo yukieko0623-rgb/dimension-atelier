@@ -32,7 +32,7 @@ function zipDirectory(name, dir) {
 
 async function covers() {
   const assets = json(indexFile);
-  verify(catalog(), assets, json("src/data/roles.official.json"));
+  await verify(catalog(), assets, json("src/data/roles.official.json"));
   const entries = {
     "README.txt": "\uFEFF解压到 Atelier_Lite.html 同目录即可自动加载封面。也可在「备份 / 帮助」中选择 covers 文件夹。\r\n" +
       "Extract covers/ beside Atelier_Lite.html, or select the folder in Backup / Help.\r\n" +

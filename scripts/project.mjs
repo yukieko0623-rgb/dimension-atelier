@@ -1,3 +1,5 @@
+import { coverWidth, maxCoverBytes } from "./covers.mjs";
+import sharp from "sharp";
 import { createRequire } from "node:module";
 import { brotliCompressSync, constants } from "node:zlib";
 import fs from "node:fs";
@@ -145,7 +147,7 @@ export function report(styles, assets) {
     "",
   ].join("\n");
 }
-export function verify(styles, assets, official) {
+export async function verify(styles, assets, official) {
   const ids = new Set(styles.map((s) => s.id)),
     used = new Set(),
     galleryIds = new Set();
@@ -162,9 +164,14 @@ export function verify(styles, assets, official) {
       throw Error(file);
     used.add(file);
   }
+  for (const id of ids) if (!assets.covers[id]) throw Error("Missing cover: " + id);
   for (const [id, file] of Object.entries(assets.covers)) {
     if (!ids.has(id) || file !== "assets/covers/" + id + ".webp") throw Error(id);
     check(file, "covers");
+    const { width, format } = await sharp(at(file)).metadata();
+    const size = fs.statSync(at(file)).size;
+    if (format !== "webp" || width !== coverWidth || size > maxCoverBytes)
+      throw Error(file + " requires " + coverWidth + "px WebP up to " + maxCoverBytes + " bytes, got " + width + "px / " + size);
   }
   for (const g of assets.gallery) {
     if (
@@ -200,7 +207,6 @@ const portraitCrops = {
 };
 
 async function buildAvatars(official) {
-  const { default: sharp } = await import("sharp");
   const avatars = {};
   for (const { id, img } of official) {
     if (id === "customrole") continue;
@@ -218,7 +224,7 @@ export async function build(mode) {
   const offline = mode === "full" || mode === "lite";
   const dest = "dist/" + mode + "/";
   const styles = catalog(), assets = json(indexFile), official = json("src/data/roles.official.json");
-  const used = verify(styles, assets, official);
+  const used = await verify(styles, assets, official);
   const paths = {}, aliases = {}, first = new Map();
   for (const file of used) {
     if (mode === "lite") {
@@ -239,6 +245,7 @@ export async function build(mode) {
   const pkg = json("package.json");
   const data = {
     mode, styles, assets, official, paths, aliases, repository: pkg.repository,
+    sections: json("src/data/sections.json"),
     directorDetails: json("src/data/director-details.json"),
     directors: Object.fromEntries(["d05-data", "rq10-data", "rq10c-data"].map(id =>
       [id, json("src/data/directors/" + id + ".json")])),
@@ -274,8 +281,7 @@ export async function build(mode) {
     "\n;window.atelierReady = AtelierI18n.start();";
   new Script(code);
   // Compact JSON at the serialization boundary, preserving whitespace inside strings.
-  const payload = JSON.stringify(data, null, 0);
-  const js = mode === "lite" ? liteScript(payload, code) : "const ATELIER=" + payload + ";\n" + code;
+
   const sourceCss = read("src/styles.css");
   // Keep room under Lite's size ceiling using the same minifier as the application.
   const css = mode === "lite"
@@ -283,6 +289,12 @@ export async function build(mode) {
         loader: "css", ...liteText,
       }).code
     : sourceCss;
+  if (mode === "lite") {
+    data.css = css;
+    data.locales = packLocales(data.locales);
+  }
+  const payload = JSON.stringify(data);
+  const js = mode === "lite" ? liteScript(payload, code) : "const ATELIER=" + payload + ";\n" + code;
   let html = read("src/index.html");
   if (mode === "lite") {
     // Keep one separator between tags and preserve whitespace-sensitive content verbatim.
@@ -291,7 +303,7 @@ export async function build(mode) {
   }
   if (offline) {
     const output = mode === "lite" ? "dist/Atelier_Lite.html" : "dist/Atelier_Full.html";
-    html = html.replace('<link rel="stylesheet" href="styles.css" />', () => "<style>" + css + "</style>")
+    html = html.replace('<link rel="stylesheet" href="styles.css" />', () => "<style>" + (mode === "lite" ? "" : css) + "</style>")
       .replace('<script src="app.js"></script>', () => "<script>" + js.replace(/<\/script/gi, "<\\/script") + "</script>");
     if (mode === "lite" && Buffer.byteLength(html) >= 1500000)
       throw Error("Lite exceeds 1.5 MB: " + Buffer.byteLength(html));
@@ -304,7 +316,7 @@ export async function build(mode) {
   } else {
     write(dest + "_headers", read("src/_headers"));
     const tag = "v" + pkg.version;
-    for (const name of ["README.md", "README.zh-CN.md"]) {
+    for (const name of ["README.md", "README.zh-CN.md", "README.zh-TW.md", "README.ja.md", "README.ko.md"]) {
       const doc = read(name)
         .replaceAll("](docs/", "](" + pkg.repository + "/raw/" + tag + "/docs/")
         .replace("](./REPLACEMENT_TODO.md)", "](" + pkg.repository + "/blob/" + tag + "/REPLACEMENT_TODO.md)");
@@ -335,11 +347,41 @@ function compactSceneThemes(source, data) {
 
 const liteText = { minifyWhitespace: true, legalComments: "none", charset: "utf8" };
 
+// Store each key once across locales. A null cell repeats its own key.
+function packLocales(locales) {
+  function columns(dicts) {
+    const keys = Object.keys(dicts[0]);
+    return [keys, ...dicts.map(dict => keys.map(key => {
+      if (!Object.hasOwn(dict, key)) throw Error("Missing translation: " + key);
+      return dict[key] === key ? null : dict[key];
+    }))];
+  }
+  const packs = Object.values(locales);
+  const catalogs = packs.map(p => p.catalog).filter(Boolean);
+  const groups = Object.keys(catalogs[0]).map(group =>
+    [group, columns(catalogs.map(c => c[group]))]);
+  return [Object.keys(locales), columns(packs.map(p => p.ui)), groups];
+}
+
+// Serialized by the build and executed before the application reads its dictionaries.
+function restoreLite(data) {
+  const [languages, ui, groups] = data.locales;
+  const dict = ([keys, ...rows], index) =>
+    Object.fromEntries(keys.map((key, j) => [key, rows[index][j] ?? key]));
+  data.locales = Object.fromEntries(languages.map((lang, i) => {
+    const pack = { ui: dict(ui, i) };
+    if (i) pack.catalog = Object.fromEntries(groups.map(([k, table]) => [k, dict(table, i - 1)]));
+    return [lang, pack];
+  }));
+  document.querySelector("style").textContent = data.css;
+  delete data.css;
+}
+
 // Compress only JSON. Lite runs the same plain application scripts, even on file://.
 function liteScript(payload, code) {
   const require = createRequire(import.meta.url);
   const esbuild = require("esbuild");
-  const app = esbuild.transformSync(code, { ...liteText, minifyIdentifiers: true, minifySyntax: true }).code;
+  const app = esbuild.transformSync("(" + restoreLite.toString() + ")(ATELIER);\n" + code, { ...liteText, minifyIdentifiers: true, minifySyntax: true }).code;
   const decoder = esbuild.buildSync({
     entryPoints: [require.resolve("brotli/decompress")],
     bundle: true, write: false, minify: true, globalName: "unpackBrotli",

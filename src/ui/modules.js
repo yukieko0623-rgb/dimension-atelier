@@ -45,9 +45,8 @@
     previousChoices();
     syncActions();
   };
-  // These two original handlers captured the pre-registration function reference.
+  // The original category handler captured the pre-registration function reference.
   document.getElementById("styleCategory").onchange = renderStyleChoices;
-  document.getElementById("styleSearch").oninput = renderStyleChoices;
   syncActions();
 })();
 // Per-style state belongs to values so records, favorites and backups capture the same choices.
@@ -248,6 +247,7 @@
     s.style = entry.style;
     closeImage();
     tab("studio");
+    sectionBrowser.reset();
     $("styleSearch").value = "";
     $("styleCategory").value = "全部分类";
     render();
