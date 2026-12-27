@@ -272,9 +272,7 @@ export async function build(mode) {
   data.avatars = await buildAvatars(official);
   const code = json("src/scripts.json").map(name => {
     const source = read("src/" + name + ".js");
-    return mode === "lite" && name === "ui/scene-director"
-      ? compactSceneThemes(source, data)
-      : source;
+    return mode === "lite" ? compactTables(name, source, data) : source;
   })
     .join("\n;\n") +
     (mode === "extension" ? "\n;\n" + read("extension/panel.js") : "") +
@@ -331,14 +329,24 @@ export async function build(mode) {
   console.log(dest, styles.length + " 套画风", used.size + " 个素材文件");
 }
 
-// The scene director embeds a large bilingual array. Include it in Lite's existing
-// compact JSON payload. Only strip trailing commas on separate lines outside strings.
-// Fall back to plain JS if the declaration ever stops being a literal array.
-function compactSceneThemes(source, data) {
-  return source.replace(/^(  const themes = )(\[\r?\n[\s\S]*?^  \]);$/m, (original, prefix, literal) => {
+// Share Lite's Brotli dictionary with immutable bilingual tables. Only accept
+// named array literals, leaving executable expressions and other builds alone.
+function compactTables(name, source, data) {
+  const tables = {
+    app: ["shortLooks4", "concise4"],
+    "ui/blind-box": ["world", "concept", "event", "studies221"],
+    "ui/scene-director": ["themes"],
+    "ui/quality": ["q"],
+  }[name];
+  if (!tables) return source;
+  const declaration = /^( *)const (\w+) = (\[\r?\n[\s\S]*?^\1\]);$/gm;
+  return source.replace(declaration, (original, indent, key, literal) => {
+    if (!tables.includes(key)) return original;
     try {
-      data.sceneThemes = JSON.parse(literal.replace(/,(?=\r?\n *\])/g, ""));
-      return prefix + "ATELIER.sceneThemes;";
+      // Trailing commas before a closing bracket, on separate lines.
+      const table = JSON.parse(literal.replace(/,(?=\r?\n *\])/g, ""));
+      (data.tables ??= {})[key] = table;
+      return indent + "const " + key + " = ATELIER.tables." + key + ";";
     } catch {
       return original;
     }

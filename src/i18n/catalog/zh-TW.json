@@ -236,7 +236,11 @@
     "softFeatherLight229": "白羽浮光·柔塑幻想",
     "mistyPaperPortrait229": "霧彩紙繪·古典少女",
     "emotiveAnimeFrame229": "情緒爆發·動態漫畫",
-    "windGouacheVista229": "風色原野·水粉映画"
+    "windGouacheVista229": "風色原野·水粉映画",
+    "chibi_photo_overlay": "實景旅拍 Q 版二次元",
+    "gritty_fisheye_overlay": "暗黑魚眼實景二次元",
+    "morning_backlit_airy": "晨光柔霧清透插畫",
+    "glossy_luminous_pov": "水光輕厚塗 POV 插畫"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -436,7 +440,11 @@
     "softFeatherLight229": "幻想與古典",
     "mistyPaperPortrait229": "繪本與手作",
     "emotiveAnimeFrame229": "動畫與漫畫",
-    "windGouacheVista229": "電影敘事與旅行生活"
+    "windGouacheVista229": "電影敘事與旅行生活",
+    "chibi_photo_overlay": "實景 · 麻糬臉",
+    "gritty_fisheye_overlay": "魚眼 · 暗巷",
+    "morning_backlit_airy": "晨霧 · 逆光",
+    "glossy_luminous_pov": "水光 · 摸頭"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -3687,7 +3695,39 @@
     "action.15": "展示微小主題物件",
     "action.16": "按性格決定",
     "action.17": "自然等車",
-    "action.18": "自然即時表情"
+    "action.18": "自然即時表情",
+    "camera.132": "極端魚眼俯拍（帶黑邊暗角）",
+    "camera.133": "極低角度廣角仰拍",
+    "camera.134": "貼臉廣角少女第一人稱手部虛化",
+    "camera.135": "高空失重俯拍",
+    "scene.331": "貼滿塗鴉貼紙的深夜暗巷",
+    "scene.332": "亮起冷光的貼紙自動販賣機前",
+    "scene.333": "深夜老舊自助洗衣店",
+    "scene.334": "深夜公園鞦韆架",
+    "scene.335": "老舊磁磚浴缸內部",
+    "scene.336": "黃昏夕陽教室窗邊",
+    "scene.337": "女僕咖啡廳桌旁",
+    "mido.223": "少女第一人稱摸頭殺（纖細手部前景柔焦）",
+    "mido.224": "雙手胸前比愛心",
+    "mido.225": "暗巷撐牆比噓（前方指尖柔焦）",
+    "mido.226": "販賣機前抱膝蹲低",
+    "mido.227": "鞦韆向前踢腿（鞋底透視放大）",
+    "mido.228": "浴缸內蜷縮抱膝",
+    "elumi.223": "少女第一人稱摸頭殺（纖細手部前景柔焦）",
+    "elumi.224": "雙手胸前比愛心",
+    "elumi.225": "暗巷撐牆比噓（前方指尖柔焦）",
+    "elumi.226": "販賣機前抱膝蹲低",
+    "elumi.227": "鞦韆向前踢腿（鞋底透視放大）",
+    "elumi.228": "浴缸內蜷縮抱膝",
+    "single.212": "少女第一人稱摸頭殺（纖細手部前景柔焦）",
+    "single.213": "雙手胸前比愛心",
+    "single.214": "暗巷撐牆比噓（前方指尖柔焦）",
+    "single.215": "販賣機前抱膝蹲低",
+    "single.216": "鞦韆向前踢腿（鞋底透視放大）",
+    "single.217": "浴缸內蜷縮抱膝",
+    "exprM.101": "厭世倦怠半垂眼（細碎下睫毛）",
+    "exprE.100": "厭世倦怠半垂眼（細碎下睫毛）",
+    "expr.99": "厭世倦怠半垂眼（細碎下睫毛）"
   },
   "branches": {
     "雨后街头 · 心动俯拍": "雨後街頭 · 心動俯拍",
@@ -4029,7 +4069,11 @@
     "cobalt_pastel_grain_poster": "百合貼近側臉，淺粉與冰藍的粉彩顆粒浮在深鈷藍上。",
     "sweet_die_cut_sticker_sheet": "雕花銀勺斜穿紙面，粉白模切邊分開小人和櫻桃蛋糕。",
     "ivory_porcelain_flash_cel": "直閃勾亮象牙白蕾絲，發頂虹彩映著玻璃般的小瞳。",
-    "ligne": "輕盈線條勾勒層疊荷葉邊，冷銀鍊飾點亮黑與淡紫的撞色。"
+    "ligne": "輕盈線條勾勒層疊荷葉邊，冷銀鍊飾點亮黑與淡紫的撞色。",
+    "chibi_photo_overlay": "窗外雪林一閃而過，半睜著眼的小人窩在電車座位裡。",
+    "gritty_fisheye_overlay": "販賣機的冷光擦過黑色排線，鞋底在魚眼鏡頭前失焦。",
+    "morning_backlit_airy": "窗邊的晨光點亮細碎髮絲，近處的花朵化成柔和光斑。",
+    "glossy_luminous_pov": "手從鏡頭邊緣伸向髮頂，抬起的眼眸映著細碎窗光。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -4065,6 +4109,10 @@
     "cobalt_pastel_grain_poster": "鈷藍 · 乾粉彩",
     "sweet_die_cut_sticker_sheet": "模切 · 甜品",
     "ivory_porcelain_flash_cel": "瓷偶 · 直閃",
-    "ligne": "甜酷 · 銀飾"
+    "ligne": "甜酷 · 銀飾",
+    "chibi_photo_overlay": "實景 · 麻糬臉",
+    "gritty_fisheye_overlay": "魚眼 · 暗巷",
+    "morning_backlit_airy": "晨霧 · 逆光",
+    "glossy_luminous_pov": "水光 · 摸頭"
   }
 }

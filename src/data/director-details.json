@@ -386,5 +386,54 @@
       "e": "heavy black lashes, oversized pupils and blurred cel edges"
     },
     "mjVersion": 9
+  },
+  "chibi_photo_overlay": {
+    "subtitle": "实景 · 麻薯脸",
+    "description": "窗外雪林一闪而过，半睁着眼的小人窝在电车座位里。",
+    "tags": "实景 · 麻薯脸",
+    "mj": "Candid vertical travel phone photograph, minimalist 2D cel chibi overlay, 2.5 heads tall, wide round mochi face, sleepy half-lidded gradient oval eyes, tiny cat mouth, muted flat colors, thin gray-purple lines, ambient color spill and soft contact shadows",
+    "lighting": {
+      "z": "扁平角色充分吸收现场环境光与色温，随阴天冷灰、室内暖光或夜景暗调自然压低并调和明度与色彩，在地面、座椅或桌面等接触处投下柔和真实的接触影，让身体稳稳落在实景中",
+      "e": "Tint the flat figure with cool overcast light, warm indoor light or dim night tones as appropriate, matching exposure and casting a soft contact shadow on the ground, seat or tabletop"
+    },
+    "avoid": {
+      "z": "3D 渲染、厚涂写实、高精立绘、影棚摆拍与过度精修滤镜。保持极简扁平 2D 纸片小人与实景照片的反差，严守 2.5 头身、麻薯脸与极简慵懒呆萌神态",
+      "e": "3D characters, painterly realism, elaborate character renders, studio photography, heavy retouching"
+    },
+    "mjVersion": 9
+  },
+  "gritty_fisheye_overlay": {
+    "subtitle": "鱼眼 · 暗巷",
+    "description": "贩卖机的冷光擦过黑色排线，鞋底在鱼眼镜头前失焦。",
+    "tags": "鱼眼 · 暗巷",
+    "mj": "Gritty 180-degree circular fisheye night street photograph, dark vignette, raw 2D anime ink overlay, broken black pen contours, dense hatching, desaturated hard cel shadows, detached half-lidded gaze, exaggerated foreground lens blur, cold rim light and deep contact shadows",
+    "gpt": {
+      "lighting": "整体为深夜户外或室内清冷暗淡、高对比度的环境光。关键融合要求：尽管人物是粗粝 2D 黑线平涂画法，但全身色彩必须深度压暗并整体罩染一层环境暗调，绝不违和发亮；仅在身体轮廓边缘承接微弱、硬朗的 2D 块面高光呼应环境光源，人物与实景接触处投下深沉真实的物理接触阴影。",
+      "redLines": "严禁将角色画成 3D 渲染、厚涂写实或光滑精致的常规二次元立绘，必须严格保持粗粝毛糙黑线、细碎手绘排线与灰暗硬边平涂的 2D 纸片感；严禁把背景画成二次元手绘场景，背景必须是 100% 真实且带颗粒与色散的广角夜景照片；贴近镜头的前景手脚或道具必须呈现自然的广角透视放大与真实光学虚焦，严禁画得清晰均一。"
+    },
+    "mjVersion": 9
+  },
+  "morning_backlit_airy": {
+    "subtitle": "晨雾 · 逆光",
+    "description": "窗边的晨光点亮细碎发丝，近处的花朵化成柔和光斑。",
+    "tags": "晨雾 · 逆光",
+    "mj": "Airy backlit Japanese anime painting, diffused morning window light, warm white halation, delicate flyaway hair glowing against sheer curtains, pale gray linework, transparent watercolor glazes, cool slate shadows, f/1.2 creamy bokeh",
+    "gpt": {
+      "lighting": "强烈的晨间窗口逆光与漫射柔光。窗外射入微微过曝的暖白晨光，在人物耳廓、头顶发丝与衣物肩部勾勒出毛绒绒的白色光晕，逆光边缘产生明显的漫射光晕（Bloom）与微尘光斑；而人物背光面与室内阴影则保持清透柔和的冷灰蓝色，整体色彩轻盈洁净、低对比度、空气感十足。",
+      "redLines": "严禁出现高饱和刺眼色彩、生硬的粗黑描边或厚重暗沉的阴影；严禁让背景过于锐利抢戏，必须保留浓郁的大光圈前后景柔焦与强烈的晨光逆光发丝光晕；严禁画成生硬的赛璐璐平涂。"
+    },
+    "mjVersion": 9
+  },
+  "glossy_luminous_pov": {
+    "subtitle": "水光 · 摸头",
+    "description": "手从镜头边缘伸向发顶，抬起的眼眸映着细碎窗光。",
+    "tags": "水光 · 摸头",
+    "mj": "Glossy luminous Japanese anime painting, high-angle first-person POV, softly blurred viewer hand patting the head, upturned crystalline eyes, shy blush, silky hair, luminous satin folds, warm window light and creamy f/1.4 bokeh",
+    "gpt": {
+      "scene": "全视角严格采用女性第一人称亲密视角（POV，女友/少女同伴视角）微俯拍广角中近景，镜头高度略高于人物。画面边缘（如前景上方或侧下方）自然伸入一只被镜头柔和虚化的纤细白皙女性手部（手指修长细腻、带着温柔的少女手腕与衣袖，严格遵循第一人称解剖逻辑：从画面右侧伸入必为右手、从左侧伸入必为左手，大拇指始终自然朝向画面中线内侧，如轻揉发顶、轻抚脸颊、递出小物），与人物形成强烈的面对面亲密贴贴交互感。人物常略带害羞、傲娇、微嗔或羞涩笑意，迎着镜头仰视或抬眼，极具情绪代入感。",
+      "lighting": "明亮饱满的自然散射光、窗光或黄昏夕阳暖光。在发丝、瞳孔、缎面衣褶边缘勾勒出晶莹剔透的水润高光，面部与指尖透出暖粉微光，阴影过渡饱满立体，光影质感油润饱满。",
+      "redLines": "严禁画成扁平赛璐璐、粗糙黑线或暗沉粗糙风格，必须严格保持水润高光、立体缎面褶皱与宝石通透眼眸的精良半厚涂质感；前景伸入的女性 POV 手部必须纤细自然、符合同侧左右手解剖逻辑（右侧伸入为右手、左侧伸入为左手，大拇指朝向内侧）并带有光学柔焦，严禁反手、畸形或生硬；严禁生成任何文字、台词或漫画分栏。"
+    },
+    "mjVersion": 9
   }
 }

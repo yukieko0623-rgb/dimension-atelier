@@ -141,12 +141,13 @@ function compileGPT(ir, lang = "zh") {
           "Create a new image from this prompt alone, ignoring earlier scenes and settings.",
       ),
     );
+  const template = en ? null : ir.gpt;
   const core = readCore(ir, lang),
     detail = ir.style.visual.map((x) => x[k]).filter((x) => x && !core.includes(x));
   section(
     "画风与视觉语言",
     "Style and visual language",
-    [core, [...new Set(detail)].join(en ? "; " : "；")].filter(Boolean).join("\n"),
+    [template ? core + "。" : core, [...new Set(detail)].join(en ? "; " : "；")].filter(Boolean).join("\n"),
   );
   const subject = [];
   if (ir.style.facialOverride)
@@ -175,12 +176,17 @@ function compileGPT(ir, lang = "zh") {
   section(
     "场景、动作与镜头",
     "Scene, action and framing",
-    [ir.ratio, ...sceneParts(ir, k), g?.hand?.[k], g?.sleeveHint?.[k]]
-      .filter((x) => x != null)
-      .join(sep),
+    [
+      template?.scene,
+      [ir.ratio, ...sceneParts(ir, k), g?.hand?.[k], g?.sleeveHint?.[k]]
+        .filter((x) => x != null)
+        .join(sep),
+    ].filter(Boolean).join("\n"),
   );
-  section("光影与色温控制", "Lighting and color temperature", combine(ir.lighting, "；", "; ")[k]);
-  section("画风红线", "Visual constraints", redLines(ir, k));
+  const lighting = combine(ir.lighting, "；", "; ")[k];
+  section("光影与色温控制", "Lighting and color temperature",
+    [template?.lighting, lighting].filter(Boolean).join("\n"));
+  section("画风红线", "Visual constraints", template?.redLines ?? redLines(ir, k));
   if (ir.extra) section("最高优先级额外要求", "Highest-priority user requirements", ir.extra);
   return { positive: parts.join("\n\n"), negative: ir.negative[k].join(", ") };
 }

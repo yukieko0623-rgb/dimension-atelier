@@ -1,17 +1,17 @@
 # Dimension Atelier (次元工坊)
 
-[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v5.0.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v5.0.0)
+[**Open the live studio**](https://dimension-atelier.pages.dev) · [Download v5.1.0](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v5.1.0)
 
 [English](./README.md) · [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md)
 
-Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 198 styles in five interface languages. No account, API key or backend is required.
+Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 202 styles in five interface languages. No account, API key or backend is required.
 
-## v5.0.0
+## v5.1.0
 
-- Seven archived styles return. All 190 Free Director styles and 8 Curated Layouts now have covers. The library uses original character art and a purple crystal question mark for Freeform, with no third-party imagery. Freeform stays last and invites you to let your model get creative.
-- Browse eight Steam-inspired sections or search the entire library. CSS combines existing covers with diagonal cuts, tinted gradients and centered pill labels. Lite uses gradients when images are unavailable. One click restores the full list.
-- Every build checks all 198 WebP covers for a width of 512 px and a maximum of 80,000 bytes each. Re-encoding older covers reduces the Full file and cover pack. Shared dictionary keys, deduplicated strings and build-time compression keep Lite below 1,500,000 bytes while preserving readable source files.
-- All five languages now describe Flat White with a loose, curly bob just above the collarbone and a miniature hat by her right ear. The former French clear-line comic style is now called **Subculture Sweet-Goth Illustration** across locales.
+- All 202 styles have covers, including 194 Free Director styles and 8 Curated Layouts. Three new styles support ChatGPT and Nano Banana — Gritty Fisheye 2D Photo-Overlay, Morning Backlit Airy Anime and Glossy Luminous POV Anime.
+- Glossy Luminous POV uses a female first-person viewpoint. The hand matches the side it enters from, with the thumb pointing inward. The 2D Chibi Photo-Overlay Snapshot style keeps expressions subtle, with nearly straight lashes for closed or smiling eyes.
+- Free Director adds 18 independent choices across 4 wide-angle, fisheye and POV camera setups, 7 urban and everyday scenes, 6 interactive poses and 1 weary, half-lidded expression.
+- Star styles, draw from favorites and share a favorites code. Recent remembers the last 8 styles you copied prompts for on this device.
 
 ## Choose a download
 
@@ -22,13 +22,13 @@ Compose prompts locally for ChatGPT, Nano Banana and Midjourney V9. Choose from 
 | Lite + optional covers | `Atelier_Lite.html` and optionally `Atelier_Covers_Pack.zip` | Double-click the small offline file. It includes all styles and languages. It embeds nine 96×96 avatars only. Built-in styles use name cards until you add the cover pack. Old image overrides stay in your backup. |
 | Full | `Atelier_Full.html` | Double-click to use the entire library offline, including covers, gallery examples and character sheets. This replaces `Atelier_Public.html`. |
 
-Get the files and `SHA256SUMS.txt` from the [v5.0.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v5.0.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
+Get the files from the [v5.1.0 release](https://github.com/yukieko0623-rgb/dimension-atelier/releases/tag/v5.1.0). Back up your settings before switching editions. Local storage is specific to the browser and location.
 
 **Avatar prompts** — Choose Chinese or English for solo and paired portraits. The default follows the interface language until you choose a language. Character Studio saves an optional English description with each character file. If it is empty, the prompt uses the Chinese description and shows a reminder.
 
-**Restore missing styles and characters** in **Backup / Help** adds missing built-ins by ID. It keeps custom entries and edits to existing styles and characters. The counters track the 198 built-in styles and 9 characters separately.
+**Restore missing styles and characters** in **Backup / Help** adds missing built-ins by ID. It keeps custom entries and edits to existing styles and characters. The counters track the 202 built-in styles and 9 characters separately.
 
-**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides all 198 covers. **Show style names only** hides all style previews and remembers the setting locally.
+**Lite covers** — Extract the pack beside the HTML file so the files are in `./covers/*.webp`, then reload. You can also select the extracted folder in **Backup / Help** for the current session. The pack provides all 202 covers. **Show style names only** hides all style previews and remembers the setting locally.
 
 ### Load the side panel in three steps
 
@@ -43,7 +43,7 @@ Get the files and `SHA256SUMS.txt` from the [v5.0.0 release](https://github.com/
 
 ## Highlights
 
-* **Dual-Zone Style Library (198 Styles):** Choose from 190 Free Director styles and 8 Curated Layout styles. Lock individual slots or use Roll All to randomize unlocked choices.
+* **Dual-Zone Style Library (202 Styles):** Choose from 194 Free Director styles and 8 Curated Layout styles. Lock individual slots or use Roll All to randomize unlocked choices.
 * **New layouts** — Four-Season Prism Split keeps one face aligned across four strips of seasonal light. Beverage Gijinka Street Poster offers six drink presets and custom headlines and themes. Keep the character’s original hair and eye colors or match them to the drink.
 * **Style Transfer** — Lock the reference image’s structure or allow moderate reshaping, then keep the original palette or use the target style’s colors. The studio compiles separate prompts for ChatGPT, Nano Banana, and Midjourney V9. Nano Banana uses only positive descriptions and filters out negations in both English and Chinese.
 * **3-Platform Prompt Compilers:** Tailored prompt compilation for **ChatGPT** (Chinese / English), **Nano Banana** (pure positive narrative), and **Midjourney V9**.

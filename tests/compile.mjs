@@ -46,6 +46,15 @@ export function compileAll(frozen = {}) {
     }
     if (details?.mjVersion === 9) {
       const zh = outputs[0].positive;
+      if (details.gpt) {
+        for (const [key, label] of Object.entries({
+          scene: "场景、动作与镜头", lighting: "光影与色温控制", redLines: "画风红线"
+        })) {
+          const expected = details.gpt[key];
+          const section = zh.split("【" + label + "】")[1]?.split("【")[0];
+          if (expected && !section?.includes(expected)) throw Error(style.id + " missing " + label);
+        }
+      }
       const sections = ["画风与视觉语言","主体与穿搭","场景、动作与镜头","光影与色温控制","画风红线"];
       if (!zh.startsWith("本次独立创作") ||
           zh.match(/^【.+】$/gm)?.join("") !== sections.map(x => "【"+x+"】").join(""))
@@ -67,7 +76,10 @@ export function compileAll(frozen = {}) {
       if(!outputs[3].positive.includes(style.e))
         throw Error("Expected positive English DNA for "+style.id);
       if (style.ratio) {
-        if(!outputs[2].positive.includes(style.z)||!outputs[0].positive.includes(style.z.replace(/。$/,""))||
+        const nanoZh = style.id === "chibi_photo_overlay"
+          ? style.z.replace("波澜不惊", "平静从容").replace("（弧度平淡，绝不画成夸张弯曲的弯月笑眼）", "，弧度极浅")
+          : style.id === "gritty_fisheye_overlay" ? style.z.replace("无缝合成", "自然合成") : style.z;
+        if(!outputs[2].positive.includes(nanoZh)||!outputs[0].positive.includes(style.z.replace(/。$/,""))||
            !outputs[1].positive.includes(style.e.replace(/[.]$/,""))||!outputs[4].includes("--ar 2:3"))
           throw Error("New style DNA or aspect ratio missing: "+style.id);
         for (const lang of ["zh","en"]) {
@@ -79,6 +91,36 @@ export function compileAll(frozen = {}) {
       }
       if (!outputs[4].startsWith(details.mj)) throw Error("MJ keywords missing for "+style.id);
       s.values.outfit = "现代休闲装";
+      if (style.id === "glossy_luminous_pov") {
+        const zh = outputs[0].positive, en = outputs[3].positive;
+        if (!zh.includes("女友/少女同伴视角") || !zh.includes("女性 POV 手部必须纤细自然") ||
+            !zh.includes(style.profile.camera) || !zh.includes(style.profile.action) ||
+            !en.includes("tender girl-to-girl POV immersion") ||
+            !zh.includes("从画面右侧伸入必为右手、从左侧伸入必为左手") ||
+            !zh.includes("左侧伸入为左手，大拇指朝向内侧") ||
+            !en.includes("thumb oriented inward toward the viewer's centerline") ||
+            !en.includes("foreground hand entering from the matching side with thumb oriented inward") ||
+            !en.includes("matching side (thumb oriented inward) gently ruffling her hair"))
+          throw Error("Female POV template or director selection missing");
+      }
+      if (style.id === "chibi_photo_overlay") {
+        const expression = "expr:mido";
+        s.locks[expression] = true;
+        for (const face of ["闭眼安静微笑", "闭眼开怀笑"]) {
+          s.values[expression] = face;
+          const closed = arbitrateAndBuildIR(resolveContext(s));
+          const gpt = compileGPT(closed, "zh").positive;
+          const redLines = gpt.split("【画风红线】")[1];
+          if (!gpt.includes(face) || !gpt.includes("弧度平淡，绝不画成夸张弯曲的弯月笑眼") ||
+              !redLines?.includes("严守 2.5 头身、麻薯脸与极简慵懒呆萌神态") || redLines.includes("半睁眼"))
+            throw Error("Chibi closed-eye expression: " + face);
+          const en = compileNanoBanana(closed, "en");
+          checkNano(en, style.id);
+          if (!en.positive.includes(style.e) || !en.positive.includes("nearly flat, gently sloped thick horizontal lash lines") ||
+              !en.positive.includes(s.pools.exprM.find(x => x.z === face).e))
+            throw Error("Chibi lash geometry or expression: " + face);
+        }
+      }
       const mj = () => compileMJ(arbitrateAndBuildIR(resolveContext(s)));
       if (!mj().startsWith(details.mj)) throw Error("MJ wardrobe override lost style "+style.id);
       s.styles.find(x=>x.id===style.id).e = "Custom brushwork";

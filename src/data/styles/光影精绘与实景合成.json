@@ -328,5 +328,151 @@
       "action": "双手捧纸杯小口喝热饮",
       "expression": "安静自然的神情"
     }
+  },
+  {
+    "id": "chibi_photo_overlay",
+    "name": "实景旅拍 Q 版二次元",
+    "en": "2D Chibi Photo-Overlay Snapshot",
+    "category": "现实融合",
+    "z": "手机竖幅旅拍，极简扁平的 2D 赛璐璐 Q 版动漫角色自然融入高度写实的生活照片。角色为 2.5 至 3 头身，头大身小，四肢短软，麻薯脸圆润微扁。深灰紫色闭合轮廓线纤细均匀、平顺干净，低饱和灰调平涂，只铺一层硬边赛璐璐阴影，发丝高光用几笔细白弧线点出。五官极简，鼻梁留白。睁眼时，平直微粗的上睫毛轻轻下斜，慵懒半睁的眼睛透着呆萌感，饱满椭圆瞳孔呈低饱和、上深下浅的通透渐变，高光克制，眼角微露眼白。全表情幅度极克制，喜怒哀乐均自带呆萌、波澜不惊的松弛感；闭眼或笑眼时睫毛呈近乎平直微倾的微粗横线（弧度平淡，绝不画成夸张弯曲的弯月笑眼），眉眼角度随情绪微调但线条始终平直克制。双颊晕开淡粉腮红，嘴形小巧似猫。实景保留手机随手拍的自然颗粒、真实景深与生活细节。",
+    "e": "A candid vertical smartphone travel snapshot blending a minimalist 2D flat cel-shaded chibi anime character seamlessly into a hyper-realistic real-life photograph. 2.5-head-tall chibi proportions with a wide soft round mochi face, clean uniform thin dark grayish-purple outlines, muted low-saturation matte flat coloring with minimal crisp cel shadows and tiny thin white hair-strand marks. A minimalist lazy, dazed, cute demeanor with soft pink cheek blush and a tiny cat-like mouth. When open, sleepy half-lidded eyes feature gently sloped thick upper lashes, large plump rounded oval irises with soft vertical gradient (deeper upper tone, softly translucent lower tone), and a small peek of white sclera at the corners. Restrained, subtly deadpan expressions across all moods; closed or smiling eyes rendered as nearly flat, gently sloped thick horizontal lash lines with minimal curve, adjusting brow and lash angles subtly while preserving a calm, dazed, relaxed charm. Authentic mobile camera grain, natural depth of field, full ambient lighting absorption matching the real-world environment color temperature, and realistic soft contact shadows grounding the character naturally in the scene.",
+    "neg": "3D characters, painterly realism, elaborate character renders, studio photography, heavy retouching",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "行驶中电车长椅与大窗",
+      "camera": "侧前方平视抓拍",
+      "shot": "坐姿全身含车窗环境",
+      "light": "阴天柔和车厢窗光",
+      "mood": "安静雪日陪伴",
+      "composition": "人物偏侧·车窗留出景物",
+      "pose": "靠背放松坐姿",
+      "action": "望向窗外风景",
+      "expression": "慵懒半睁眼"
+    }
+  },
+  {
+    "id": "gritty_fisheye_overlay",
+    "name": "暗黑鱼眼实景二次元",
+    "en": "Gritty Fisheye 2D Photo-Overlay",
+    "category": "现实融合",
+    "z": "暗黑鱼眼实景二次元（Gritty Fisheye 2D Photo-Overlay）风格：将极具独立插画感的粗粝 2D 手绘平涂动漫角色，无缝合成进带有强烈超广角/鱼眼畸变的高度写实都市实景照片中。人物为修长日系动漫比例，采用略带毛糙手绘感、有粗细顿挫的深黑色钢笔轮廓线，在发梢、衣褶、鞋带与阴影处保留大量细碎杂乱的手绘排线笔触；上色为极低饱和灰暗平涂，搭配粗犷利落的硬边色块阴影，极少平滑渐变，高光克制硬朗。五官极简精致，眼部为标志性的厌世倦怠半垂眼（上眼睑微垂、带细碎下睫毛、瞳孔色调极淡且高光克制）。最具特色的是将真实相机光学景深施加在 2D 角色身上：极度贴近镜头的前景手部或鞋底明显放大并呈现柔和的光学失焦虚化，形成极强的破次元空间纵深。背景为 100% 真实的深夜手机/胶片广角纪实照片，保留明显的鱼眼/广角镜头畸变、四周圆形黑边暗角、高感光度颗粒噪点与边缘轻微红蓝色散。",
+    "e": "A gritty, candid low-angle 180-degree circular fisheye night photograph framed by heavy dark circular corner vignetting, seamlessly blending a raw underground 2D ink-drawn flat-shaded anime character into a hyper-realistic urban real-life photo. The character has slender anime proportions, drawn in rough, gritty indie-manga style with sketchy broken black pen outlines and dense crosshatched ink shading in hair tips, clothing folds, laces, and shadows, colored in heavily muted, dark desaturated flat cel tones with bold, crisp, hard-edged block shadows. Minimalist weary face features detached, half-lidded eyes with delicate spiky lower eyelashes, dark under-eye shadows, and very faint specular highlights, looking with a sleepy, unbothered, cool demeanor. Extreme wide-angle perspective foreshortening drastically enlarges foreground elements (extended hands, kicking boots, or leaning limbs) closest to the lens, capturing authentic optical foreground lens blur while distant elements bend heavily in fisheye barrel distortion. The background is a 100% authentic, grainy, low-light night photograph of gritty urban spaces featuring peeling graffiti stickers, scuffed walls, glowing vending machines, or tangled overhead wires, complete with natural wide-angle lens curvature, dark vignetting, and slight chromatic aberration along the edges. The 2D flat-shaded character deeply absorbs the dim cool night environment, matching the dark underexposed ambient lighting with subtle hard-edged rim light on silhouettes and heavy dark contact shadows grounding them realistically onto the real surfaces.",
+    "neg": "polished 3D figure, painterly backdrop, evenly sharp foreground",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "毛糙黑线与细密排线刻画发梢，发缘承接微弱环境光",
+        "e": "rough black pen contours with fine crosshatching at the tips and a dim rim light"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "亮起冷光贴纸自动贩卖机前",
+      "camera": "极低角度广角仰拍",
+      "shot": "全身",
+      "light": "冷色荧光灯",
+      "mood": "疏离安静的暗色氛围",
+      "composition": "前景物件放大·主角在中景",
+      "pose": "随动作自然决定",
+      "action": "贩卖机前抱膝低蹲",
+      "expression": "厌世倦怠半垂眼（细碎下睫毛）"
+    }
+  },
+  {
+    "id": "morning_backlit_airy",
+    "name": "晨光柔雾清透插画",
+    "en": "Morning Backlit Airy Anime",
+    "category": "清透街拍",
+    "z": "晨光柔雾清透插画（Morning Backlit Airy Anime）风格：极度温柔治愈的高明度、低饱和日系空气感插画。采用极细的灰褐色柔和线条，在强逆光边缘线条几乎融化在光晕中；上色融合透明水彩的通透薄涂与轻厚涂质感，暗部偏清冷淡灰蓝，受光面带有淡淡的奶白暖光，整体笼罩在一层轻盈通透的晨间柔雾光晕中。发丝刻画轻盈蓬松，带有大量被强逆光打亮的极细飘逸碎发（Halation Bloom）；画面具有真实大光圈镜头（f/1.0-1.2）的强烈浅景深虚化，前景物品与远景均自然柔焦为大片奶油光斑。",
+    "e": "A dreamy, heavily backlit Japanese anime illustration filtered through strong soft-focus Pro-Mist diffusion, flooded with radiant overexposed white morning window light and lush luminous halation bloom. Rendered with whisper-thin, delicate pale silver-gray contours that softly dissolve into bright white rim light, using translucent watercolor-like soft painterly shading, a low-contrast misty pastel palette, and cool pale slate-blue shadows contrasting gently with bright warm creamy highlights. Hair is rendered light, airy, and tousled, featuring hundreds of wispy backlit flyaway hair strands haloed in bright white halation glow. Face features delicate, soft-shaded features, translucent luminous eyes with tender highlights, and gentle rosy cheek blush. The lighting features overwhelming overexposed morning sunlight streaming through sheer curtains, creating glowing white rim lighting, soft sunbeams, and floating dust motes. Captured with an ultra-shallow f/1.0-1.2 depth of field where close foreground objects and background kitchen/room details dissolve into large, creamy, abstract bokeh blur, enveloping the entire scene in serene, delicate morning warmth and milky atmospheric clarity.",
+    "neg": "hard black contours, heavy shadows, flat cel planes",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "轻盈蓬松的发束，细碎发丝在晨光中泛起柔白光晕",
+        "e": "airy locks with fine flyaways glowing in soft white morning light"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "咖啡馆窗边",
+      "camera": "侧前方平视",
+      "shot": "半身中近景",
+      "light": "清晨薄雾与柔和晨光",
+      "mood": "清晨清爽生活抓拍",
+      "composition": "窗光侧逆光叙事构图",
+      "pose": "侧身坐在窗边桌前",
+      "action": "双手捧杯看向镜头",
+      "expression": "温柔安静浅笑"
+    }
+  },
+  {
+    "id": "glossy_luminous_pov",
+    "name": "水光轻厚涂 POV 插画",
+    "en": "Glossy Luminous POV Anime",
+    "category": "精致肖像",
+    "z": "水光轻厚涂 POV 插画（Glossy Luminous POV Anime）风格：极度精致透亮的半厚涂日系二次元插画，融合细腻的轻 2.5D 立体光影与水润光泽质感。人物线条纤细柔和且融入色彩，发丝一根根清晰蓬松、带有强烈的丝绸般水光镜面高光；服饰布料呈现湿润油亮的缎面反光与饱满立体褶皱；肌肤白皙细腻、带有温暖的次表面散射红晕；眼睛极大且如水晶宝石般通透闪耀，泛着层次丰富的微光。画面带有柔和明亮的室内/户外自然空气光晕与浓郁的大光圈奶油虚化背景。",
+    "e": "An ultra-detailed, glossy luminous semi-painterly Japanese anime illustration captured from an intimate high-angle first-person POV looking down, blending delicate 2.5D dimensional shading with rich wet-sheen highlights and atmospheric bloom. Rendered with rich dimensional airbrushed shading, soft blended contours, luminous porcelain skin with warm rosy subsurface cheek blush, and huge sparkling crystalline jewel-like translucent eyes filled with rich reflections and moisture. Hair exhibits silky, ultra-glossy texture gleaming with bright liquid-like specular highlights and fine luminous flyaway strands. Costumes feature satin-like glossy material with specular wet-sheen highlights, voluminous folds, and polished surfaces. The composition features a steep downward wide-angle first-person female POV where the viewer's own anatomically accurate, slender, delicate feminine outstretched hand with graceful fingers and a soft sleeve cuff enters naturally from the matching side of the frame (with the thumb oriented inward toward the viewer's centerline), gently petting the character's head or gesturing in soft, creamy optical foreground lens blur, creating intimate, tender girl-to-girl POV immersion. The character looks upward toward the camera with expressive, tender, flushed emotions such as shy blushing, a flustered pout, or a bashful smile, with tiny glistening sweat drops. Bathed in bright, warm natural window or outdoor light with creamy shallow f/1.4 depth-of-field bokeh, with glossy reflections on surfaces, hair, eyes, and environment.",
+    "neg": "flat cel shading, coarse outlines, lettering and comic panels",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "细密分明的柔顺发丝带有丝绸般水光",
+        "e": "silky individual strands with liquid specular highlights"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "女仆咖啡厅桌旁",
+      "camera": "贴脸广角少女第一人称手部虚化",
+      "shot": "中近景",
+      "light": "傍晚金橙窗光",
+      "mood": "安静羞涩心动",
+      "composition": "眼睛锐利与前景手部虚焦",
+      "pose": "随动作自然决定",
+      "action": "少女第一人称揉头杀（纤细手部前置虚焦）",
+      "expression": "害羞微笑与泛红脸颊"
+    }
   }
 ]

@@ -224,7 +224,7 @@
     avatarRender();
   };
   $3("avCopy30").onclick = async () => {
-    $3("avStatus30").textContent = (await copyText($3("avPrompt30").value)) ? "已复制" : "请手动复制";
+    $3("avStatus30").textContent = (await copyStylePrompt($3("avPrompt30").value, av().style)) ? "已复制" : "请手动复制";
   };
   $3("avExport30").onclick = () => download("头像提示词.txt", $3("avPrompt30").value);
   $3("avRefs30").onclick = () => {
@@ -608,7 +608,7 @@
     persist();
   }
   $3("pairCopy302").onclick = async () => {
-    $3("pairStatus302").textContent = (await copyText($3("pairPrompt302").value))
+    $3("pairStatus302").textContent = (await copyStylePrompt($3("pairPrompt302").value, pairState().v.style))
       ? "已复制"
       : "请手动复制";
   };

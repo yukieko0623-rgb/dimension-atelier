@@ -21,7 +21,7 @@ function nanoCore4(ir, lang) {
 }
 
 function nanoVisualText(raw) {
-  return nanoClean4(raw)
+  return nanoClean4(nanoAnchors.get(raw) ?? raw)
     .replace("整体不是普通梦幻萌系插画，而是", "整体采用")
     .replace("，不幼态化不过度夸张", "，比例克制")
     .replace("，不能满头碎发乱飞", "，整体轮廓干净")

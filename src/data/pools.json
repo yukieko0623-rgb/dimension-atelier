@@ -1324,6 +1324,34 @@
       {
         "z": "深夜电车站台，疾驰而过的电车拉出强烈动态拖影",
         "e": "Late-night platform with pronounced motion streaks from a speeding train"
+      },
+      {
+        "z": "贴满涂鸦贴纸的深夜暗巷",
+        "e": "gritty late-night narrow back alley plastered with graffiti stickers"
+      },
+      {
+        "z": "亮起冷光贴纸自动贩卖机前",
+        "e": "glowing sticker-bombed Japanese vending machine corner at night"
+      },
+      {
+        "z": "深夜老旧自助洗衣房",
+        "e": "quiet late-night vintage coin laundromat lit by pale greenish fluorescent tubes"
+      },
+      {
+        "z": "深夜公园秋千架",
+        "e": "dim late-night neighborhood park playground swings under dark trees"
+      },
+      {
+        "z": "老旧瓷砖浴缸内部",
+        "e": "weathered vintage tiled bathroom inside a peeling old bathtub"
+      },
+      {
+        "z": "黄昏夕阳教室窗边",
+        "e": "golden hour sunset high school classroom by the window"
+      },
+      {
+        "z": "女仆咖啡厅桌旁",
+        "e": "sunlit maid cafe interior with treats and wooden tables"
       }
     ],
     "camera": [
@@ -1854,6 +1882,22 @@
       {
         "z": "高机位倾斜广角俯拍（Dutch Angle）",
         "e": "High-angle wide shot with a pronounced Dutch angle"
+      },
+      {
+        "z": "极端鱼眼俯拍（带黑边暗角）",
+        "e": "extreme circular fisheye high-angle shot with dark corner vignetting and barrel distortion"
+      },
+      {
+        "z": "极低角度广角仰拍",
+        "e": "extreme low-angle ultra-wide worm's-eye view with dramatic foreshortening"
+      },
+      {
+        "z": "贴脸广角少女第一人称手部虚化",
+        "e": "close-up high-angle first-person female POV shot with a softly blurred, anatomically accurate slender feminine foreground hand entering from the matching side with thumb oriented inward"
+      },
+      {
+        "z": "高空失重俯拍",
+        "e": "vertigo-inducing downward wide-angle high-rise perspective"
       }
     ],
     "shot": [
@@ -3704,6 +3748,30 @@
       {
         "z": "与茶具互动",
         "e": "Interact naturally with tea set"
+      },
+      {
+        "z": "少女第一人称揉头杀（纤细手部前置虚焦）",
+        "e": "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur"
+      },
+      {
+        "z": "双手胸前比心",
+        "e": "forming a heart gesture with both hands in front of chest"
+      },
+      {
+        "z": "暗巷撑墙比嘘（前手指尖虚焦）",
+        "e": "leaning against an alley wall, pressing an index finger to lips in a \"shh\" gesture"
+      },
+      {
+        "z": "贩卖机前抱膝低蹲",
+        "e": "squatting low in front of vending machines with arms resting between knees"
+      },
+      {
+        "z": "秋千向前踢腿（鞋底透视放大）",
+        "e": "swinging on playground swings, kicking one foot toward the low-angle lens"
+      },
+      {
+        "z": "浴缸内蜷缩抱膝",
+        "e": "curling up inside a bathtub holding knees"
       }
     ],
     "elumi": [
@@ -4598,6 +4666,30 @@
       {
         "z": "与茶具互动",
         "e": "Interact naturally with tea set"
+      },
+      {
+        "z": "少女第一人称揉头杀（纤细手部前置虚焦）",
+        "e": "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur"
+      },
+      {
+        "z": "双手胸前比心",
+        "e": "forming a heart gesture with both hands in front of chest"
+      },
+      {
+        "z": "暗巷撑墙比嘘（前手指尖虚焦）",
+        "e": "leaning against an alley wall, pressing an index finger to lips in a \"shh\" gesture"
+      },
+      {
+        "z": "贩卖机前抱膝低蹲",
+        "e": "squatting low in front of vending machines with arms resting between knees"
+      },
+      {
+        "z": "秋千向前踢腿（鞋底透视放大）",
+        "e": "swinging on playground swings, kicking one foot toward the low-angle lens"
+      },
+      {
+        "z": "浴缸内蜷缩抱膝",
+        "e": "curling up inside a bathtub holding knees"
       }
     ],
     "single": [
@@ -5448,6 +5540,30 @@
       {
         "z": "与茶具互动",
         "e": "Interact naturally with tea set"
+      },
+      {
+        "z": "少女第一人称揉头杀（纤细手部前置虚焦）",
+        "e": "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur"
+      },
+      {
+        "z": "双手胸前比心",
+        "e": "forming a heart gesture with both hands in front of chest"
+      },
+      {
+        "z": "暗巷撑墙比嘘（前手指尖虚焦）",
+        "e": "leaning against an alley wall, pressing an index finger to lips in a \"shh\" gesture"
+      },
+      {
+        "z": "贩卖机前抱膝低蹲",
+        "e": "squatting low in front of vending machines with arms resting between knees"
+      },
+      {
+        "z": "秋千向前踢腿（鞋底透视放大）",
+        "e": "swinging on playground swings, kicking one foot toward the low-angle lens"
+      },
+      {
+        "z": "浴缸内蜷缩抱膝",
+        "e": "curling up inside a bathtub holding knees"
       }
     ],
     "duo": [
@@ -6586,6 +6702,10 @@
       {
         "z": "微微一笑",
         "e": "Subtle smile"
+      },
+      {
+        "z": "厌世倦怠半垂眼（细碎下睫毛）",
+        "e": "weary detached half-lidded eyes with fine lower eyelashes and dim highlights"
       }
     ],
     "exprE": [
@@ -6988,6 +7108,10 @@
       {
         "z": "微微一笑",
         "e": "Subtle smile"
+      },
+      {
+        "z": "厌世倦怠半垂眼（细碎下睫毛）",
+        "e": "weary detached half-lidded eyes with fine lower eyelashes and dim highlights"
       }
     ],
     "expr": [
@@ -7386,6 +7510,10 @@
       {
         "z": "微微一笑",
         "e": "Subtle smile"
+      },
+      {
+        "z": "厌世倦怠半垂眼（细碎下睫毛）",
+        "e": "weary detached half-lidded eyes with fine lower eyelashes and dim highlights"
       }
     ],
     "mood": [

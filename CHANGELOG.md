@@ -1,5 +1,19 @@
 # 更新日志 / Changelog
 
+## v5.1.0 · 2026-12-28
+
+- 画风库共 202 套，含 194 套自由导演画风和 8 套精装版式，全部配有封面。新增 3 套支持 ChatGPT 与 Nano Banana 的画风，分别为暗黑鱼眼实景二次元（Gritty Fisheye 2D Photo-Overlay）、晨光柔雾清透插画（Morning Backlit Airy Anime）和水光轻厚涂 POV 插画（Glossy Luminous POV Anime）。
+- 水光轻厚涂采用少女第一人称视角。手从哪一侧入镜，就使用同侧的手，拇指朝向画面中线。实景旅拍 Q 版二次元支持闭眼和笑眼，睫毛保持平缓，表情更克制。
+- 自由导演区新增 18 个独立元素，包括 4 个广角、鱼眼与 POV 机位，7 个都市与日常实景，6 个镜头互动姿态和 1 个厌世倦怠半垂眼神态。
+- 点击星标即可收藏画风，支持仅从收藏中抽卡、导入和导出收藏码。复制提示词后，可在「最近使用」找回最近 8 套画风。
+- 相比 v5.0.0 的 198 套，本版还收入了此前本地验证的「实景旅拍 Q 版二次元」。三套新画风使用实测封面，旧存档自动更新未修改的 POV 模板与选项。
+
+- All 202 styles have covers, including 194 Free Director styles and 8 Curated Layouts. Three new styles support ChatGPT and Nano Banana — Gritty Fisheye 2D Photo-Overlay, Morning Backlit Airy Anime and Glossy Luminous POV Anime.
+- Glossy Luminous POV uses a female first-person viewpoint. The hand matches the side it enters from, with the thumb pointing inward. The 2D Chibi Photo-Overlay Snapshot style keeps expressions subtle, with nearly straight lashes for closed or smiling eyes.
+- Free Director adds 18 independent choices across 4 wide-angle, fisheye and POV camera setups, 7 urban and everyday scenes, 6 interactive poses and 1 weary, half-lidded expression.
+- Star styles, draw from favorites and share a favorites code. Recent remembers the last 8 styles you copied prompts for on this device.
+- This release also includes 2D Chibi Photo-Overlay Snapshot from the local preview, bringing the public catalog from 198 to 202. The three new styles use tested sample images. Existing saves receive the updated POV defaults while retaining custom text.
+
 ## v5.0.0 · 2026-12-25
 
 - 恢复 7 套归档画风。190 套自由导演与 8 套精装版式现已全部配图，使用原创 OC 示范图与自由画风专属的紫色水晶问号卡，无第三方图片。自由画风固定排在末尾，提示「让您的模型自由发挥！」。

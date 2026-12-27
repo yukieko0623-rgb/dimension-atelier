@@ -7,6 +7,7 @@ const sectionBrowser = (() => {
   let active = null;
 
   function choose(group) {
+    styleLibrary.reset();
     active = group;
     zones.dataset.zone = "director";
     $("styleSearch").value = "";
@@ -39,7 +40,8 @@ const sectionBrowser = (() => {
   }
 
   function update() {
-    root.hidden = zones.dataset.zone === "kit";
+    styleLibrary.update();
+    root.hidden = !!styleLibrary.ids || zones.dataset.zone === "kit";
     if (root.hidden) return;
     $("sectionPrev").ariaLabel = t("上一组分区");
     $("sectionNext").ariaLabel = t("下一组分区");
@@ -70,7 +72,7 @@ const sectionBrowser = (() => {
 
   return {
     update,
-    reset() { active = null; },
+    reset() { active = null; styleLibrary.reset(); },
     matches(st) { return !active || active.ids.has(st.id); },
   };
 })();

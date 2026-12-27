@@ -27,12 +27,36 @@ function getStyleMeta(style) {
 // passes through the standard clause splitter and all exclusion checks.
 const punctuatedAnchors = new Set(styles0.filter(st => st.meta?.positiveOnly)
   .flatMap(st => [st.z, st.e, st.z.replace(/。$/, ""), st.e.replace(/[.]$/, "")]));
+// Preserve supplied punctuation in built-in visual descriptions. Nano uses a
+// positive Chinese equivalent where GPT explicitly describes an exclusion.
+const nanoAnchors = new Map();
+const artworkAnchors = new Set();
+const directorEnglish = new Set();
+for (const style of styles0) {
+  if (style.id !== "chibi_photo_overlay" && !ATELIER.directorDetails[style.id]?.gpt) continue;
+  artworkAnchors.add(style.id);
+  if (ATELIER.directorDetails[style.id]?.gpt) directorEnglish.add(style.e);
+  for (const text of [style.z, style.z.slice(0, -1)]) {
+    const positive = text
+      .replace("呆萌、波澜不惊的松弛感", "呆萌、平静从容的松弛感")
+      .replace("（弧度平淡，绝不画成夸张弯曲的弯月笑眼）", "，弧度极浅")
+      .replace("无缝合成", "自然合成");
+    nanoAnchors.set(text, positive);
+    punctuatedAnchors.add(text);
+    punctuatedAnchors.add(positive);
+  }
+  punctuatedAnchors.add(style.e);
+  punctuatedAnchors.add(style.e.slice(0, -1));
+}
 function visualParts(input, lang) {
   const en = lang === "en",
     guards = [];
   let text = String(input || "")
     .replace(/\d*\.?\d+::([\s\S]*?)::/g, "$1")
     .replace(/\(([^()]+?):\s*[\d.]+\)/g, "$1");
+  // These exact factory sentences describe anatomy and gaze, including clauses
+  // beginning with “The character”. Edited text still uses the regular filters.
+  if (en && directorEnglish.has(text)) return { text: text.replace(/[.]$/, ""), guards };
   const admin =
     /^冲突时|^若.*覆盖|^除明确|^按需选择|^指定换装|^发生冲突|^如有冲突|^以实际|^in case of conflict|^if (?:specified|there is a conflict)|^actual selections|^fixed rendering|明确选择优先|按用户锁定|明确授权|检查人体|仅授权时|明确提供的文字|(?:镜头|服装|动作|场景|表情|配色|装饰密度|人数|道具|角色).{0,30}独立(?:选择|输入)?$|(?:服装|服饰)(?:按|可按|可为|可选)|文字由用户|仅按用户指定|按用户指定|仅在用户指定|明确要求|只按指定|不把某一配色|具体场景、|由所选参数|保留参考角色|未授权|^explicit choices|respect locked|check anatomy|identity is|change (?:the )?(?:clothes|clothing|outfit)|(?:character )?identity,|use selected |only (?:as|when) specified|are independent|explicitly authorized|^preserve simplified|only with explicit|^never inherit|^do not inherit|^no fixed setting|再安放人物|见下方选项|实际选项优先|原设身份|参考场景|不可改变标志|^不继承|explicit controls|^reference setting|^then place|^subject and props|^telephones belong|以下方|为准|优先(?:遵循|于|执行)|若指定换装|具体模块|分支仅|仅作参考|仅复现本分支|兔耳非必需|不复制|不复刻|(?:保留|保持|锁定|不改变|不改动|禁止改变|不替换)(?:简化的)?(?:角色|原设|原有|原角色|标志|原瞳|星空眼)|原设服|原装|身份(?:是|、|独立)|(?:参考图|示例图|角色图)|可选主题|默认保留|特殊瞳孔|仅在选|^(?:开放|允许广角|构图与视觉创意|按实际选项|保留海风棱光|不固定|不继承|不强制|严格遵循)|下方选项|锁定项|明确授权|独立输入|不预设|自由选择|(?:发型|瞳色|发色).*(?:饰品|配件|头饰)|take[s]? precedence|reference (?:image|character|subject|person|gallery)|(?:preserve|retain|keep|lock|maintain) (?:the |each )?(?:character|signature|original|identity|hair|iris|starry)|actual choices|below|optional themes|eye symbols only|by default|explicit(?:ly)? (?:select|cho|lock|change)|selected (?:outfit|clothes)|^allow wide|^composition and visual|^retain the seaside|blind.box|^do not copy|^never copy|^only reproduce|independent input|not mandatory|unless (?:explicit|specified)|(?:reference|selected) (?:outfit|costume|only)|original clothing/i;
   const neg =

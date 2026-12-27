@@ -8,6 +8,7 @@ import {existsSync,statSync} from "node:fs";
 import {at,build,read,json,catalog} from "../scripts/project.mjs";
 import {compileAll} from "./compile.mjs";
 import {checkTransfer} from "./transfer.mjs";
+import {checkStyleLibrary} from "./style-library.mjs";
 import {checkMeta} from "./meta.mjs";
 
 // Browser-only regression run against a prebuilt web bundle, without source data or image I/O.
@@ -16,8 +17,9 @@ const glass="patisserieGlassOrnateFrame";
 const restored = Object.keys(json("tests/restored305.json"));
 const v490 = Object.keys(json("tests/v490.json"));
 const v480 = Object.keys(json("tests/v480.json"));
+const trio = ["gritty_fisheye_overlay", "morning_backlit_airy", "glossy_luminous_pov"];
 const newStyles = [
-  ...v480, ...v490,
+  ...v480, ...v490, "chibi_photo_overlay", ...trio,
   "mist_blue_ink_wash",
   "vintage_crimson_doll_impasto",
   "starlight_flat_gouache",
@@ -46,12 +48,12 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored]);
-  assert.equal(styles.length,198);
-  assert.equal(styles.filter(st=>st.zone==="director").length,190);
+  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored,"chibi_photo_overlay",...trio]);
+  assert.equal(styles.length,202);
+  assert.equal(styles.filter(st=>st.zone==="director").length,194);
   assert.equal(styles.filter(st=>st.zone==="kit").length,8);
-  assert.equal(styles.filter(st=>covers[st.id]).length,198);
-  assert.equal(Object.keys(covers).length,198);
+  assert.equal(styles.filter(st=>covers[st.id]).length,202);
+  assert.equal(Object.keys(covers).length,202);
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
@@ -82,6 +84,10 @@ if(!builtWeb){
   }
 }
 const dailyPools={scene:[324,7],camera:[128,4],light:[177,4],pose:[78,1],composition:[157,5]};
+const directorPools = {
+  scene: [331,7], camera: [132,4], single: [212,6], mido: [223,6], elumi: [223,6],
+  expr: [99,1], exprM: [101,1], exprE: [100,1],
+};
 if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.json"))){
   let source=read(file).replaceAll("\r\n","\n");
   if (file === "src/data/styles/通用扩展.json") {
@@ -125,7 +131,7 @@ if(!builtWeb)for(const [file,hash] of Object.entries(json("tests/data-hashes.jso
       }
       delete pools.stylePools[id];
     }
-    for(const [key,[start,count]] of Object.entries(dailyPools)){
+    for(const [key,[start,count]] of [...Object.entries(directorPools), ...Object.entries(dailyPools)]){
       const pool=pools.general[key];
       assert.equal(pool.length,start+count);
       for(let i=start;i<pool.length;i++){
@@ -158,8 +164,8 @@ async function checkBrowser(){
   assert.equal(Object.keys(frozenHashes).length,152);
   assert.equal(Object.keys(baseline).length,191);
   assert.equal(restored.length,7);
-  Object.assign(baseline,json("tests/restored305.json"));
-  assert.equal(Object.keys(baseline).length,198);
+  Object.assign(baseline,json("tests/restored305.json"),json("tests/chibi-photo.json"),json("tests/director-trio.json"));
+  assert.equal(Object.keys(baseline).length,202);
   const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
@@ -299,7 +305,7 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const removed=lang==="zh-TW"?[...v480,...v490,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
+        const removed=lang==="zh-TW"?[...v480,...v490,"chibi_photo_overlay",...trio,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
           lang==="ja"?[...newDirectors,...newStyles]:addedIds;
         const priorCount=lang==="zh-TW"?176:lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
         legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id) && !restored.includes(x.id));
@@ -340,6 +346,7 @@ async function checkBrowser(){
       }
       await checkTransfer(page,backup);
       await checkMeta(page,backup);
+      await checkStyleLibrary(page);
       if(!online)assert.equal(requests.length,0);
       assert.equal(errors.length,0,errors.join("; "));
       await page.context().close();
@@ -379,7 +386,10 @@ async function checkDirectors(page,labels){
           for(const lang of ["zh","en"]){
             const dna=(lang==="zh"?style.z:style.e).slice(0,-1);
             const nano=compileNanoBanana(ir,lang);
-            if(nano.negative||nanoExcluded(nano.positive)||!nano.positive.includes(dna)||
+            const nanoDNA = id === "chibi_photo_overlay" && lang === "zh"
+              ? dna.replace("波澜不惊", "平静从容").replace("（弧度平淡，绝不画成夸张弯曲的弯月笑眼）", "，弧度极浅")
+              : id === "gritty_fisheye_overlay" ? dna.replace("无缝合成", "自然合成") : dna;
+            if(nano.negative||nanoExcluded(nano.positive)||!nano.positive.includes(nanoDNA)||
                 !compileGPT(ir,lang).positive.includes(dna))
               throw Error(id+" "+mode+" "+lang+" DNA or Nano exclusion");
           }
@@ -433,26 +443,29 @@ async function checkDirectors(page,labels){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/198.*198/);
+  assert.match(await page.textContent("#count42"),/202.*202/);
 }
 
 async function checkDailyShots(page){
-  await page.evaluate(ranges=>{
-    const legacy=clone(s);
-    delete legacy.dailyShotsAdded;
-    for(const [key,[start,count]] of Object.entries(ranges))legacy.pools[key].splice(start,count);
-    const edited={z:defaults.scene[324].z,e:"Personal edit"};
-    legacy.pools.scene.push(edited);
-    upgrade(legacy);
-    for(const [key,[start,count]] of Object.entries(ranges)){
-      for(const item of defaults[key].slice(start,start+count)){
-        const matches=legacy.pools[key].filter(x=>x.z===item.z);
-        if(matches.length!==1||matches[0].e!==(item.z===edited.z?edited.e:item.e))throw Error(key+" migration "+item.z);
+  for (const [ranges, flag] of [[directorPools, "directorElementsAdded"], [dailyPools, "dailyShotsAdded"]]) {
+    await page.evaluate(({ranges, flag}) => {
+      const legacy = clone(s);
+      delete legacy[flag];
+      for(const [key,[start,count]] of Object.entries(ranges))legacy.pools[key].splice(start,count);
+      const edited={z:defaults.scene[ranges.scene[0]].z,e:"Personal edit"};
+      legacy.pools.scene.push(edited);
+      upgrade(legacy);
+      for(const [key,[start,count]] of Object.entries(ranges)){
+        for(const item of defaults[key].slice(start,start+count)){
+          const matches=legacy.pools[key].filter(x=>x.z===item.z);
+          if(matches.length!==1||matches[0].e!==(item.z===edited.z?edited.e:item.e))throw Error(key+" migration "+item.z);
+        }
       }
-    }
-    legacy.pools.scene=legacy.pools.scene.filter(x=>x.z!==edited.z);
-    if(upgrade(legacy).pools.scene.some(x=>x.z===edited.z))throw Error("Deleted option restored");
-
+      legacy.pools.scene=legacy.pools.scene.filter(x=>x.z!==edited.z);
+      if(upgrade(legacy).pools.scene.some(x=>x.z===edited.z))throw Error("Deleted option restored");
+    }, {ranges, flag});
+  }
+  await page.evaluate(() => {
     const previous=s;
     try{
       s=clone(previous);
@@ -484,7 +497,7 @@ async function checkDailyShots(page){
         }
       }
     }finally{s=previous}
-  },dailyPools);
+  });
 }
 
 async function checkStyleOrder(page){

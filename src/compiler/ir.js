@@ -153,6 +153,8 @@ function arbitrateAndBuildIR(ctx) {
   }
   if (core && !strict && (wardrobe !== "classic" || id === "mutedEmotion"))
     for (const k of ["z", "e"]) {
+      // “Uniform” line weight and satin clothing folds are rendering instructions.
+      if (artworkAnchors.has(id) && ctx.source[k] === builtins.get(id)?.[k]) continue;
       core[k] = core[k]
         .split(k === "z" ? /[，。]/ : /, |\.\s+/)
         .filter((c) => !clothingIR.test(c) || /服装细节|garment detail|fabric detail/.test(c))
@@ -528,6 +530,9 @@ function arbitrateAndBuildIR(ctx) {
     if (textmode === "none" && !ir.lettering)
       ir.lettering = irPair("画面以图形符号叙事", "Tell the story through graphic symbols");
   }
+  if (details?.gpt && ctx.source.z === builtins.get(id)?.z) ir.gpt = details.gpt;
+  if (details?.lighting && ctx.source.z === builtins.get(id)?.z && ctx.source.e === builtins.get(id)?.e)
+    ir.lighting.unshift(details.lighting);
   if (details?.avoid) {
     for (const k of ["z", "e"]) {
       if (ctx.source[k] === builtins.get(id)?.[k]) guards[k].unshift(details.avoid[k]);

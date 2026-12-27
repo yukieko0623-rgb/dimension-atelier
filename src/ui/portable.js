@@ -97,7 +97,7 @@
       const copy = btn(
         "复制示例",
         async () => {
-          if (await copyText(input.value)) status("已复制完整示例。");
+          if (await copyStylePrompt(input.value)) status("已复制完整示例。");
           else {
             input.focus();
             input.select();

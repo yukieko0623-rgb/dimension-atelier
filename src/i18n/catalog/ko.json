@@ -236,7 +236,11 @@
     "softFeatherLight229": "흰 깃털 · 부드러운 환상",
     "mistyPaperPortrait229": "안갯빛 종이 그림 · 고전 소녀",
     "emotiveAnimeFrame229": "감정 폭발 · 역동적인 만화",
-    "windGouacheVista229": "바람 부는 들판 · 과슈 영화"
+    "windGouacheVista229": "바람 부는 들판 · 과슈 영화",
+    "chibi_photo_overlay": "실사 여행 스냅 SD 캐릭터 합성풍",
+    "gritty_fisheye_overlay": "다크 어안 실사 애니 합성",
+    "morning_backlit_airy": "아침 역광과 옅은 안개의 투명한 일러스트",
+    "glossy_luminous_pov": "물빛 반무테 1인칭 일러스트"
   },
   "subtitles": {
     "retroPixelLife": "픽셀 아트",
@@ -436,7 +440,11 @@
     "softFeatherLight229": "판타지와 고전",
     "mistyPaperPortrait229": "그림책과 공예",
     "emotiveAnimeFrame229": "애니메이션과 만화",
-    "windGouacheVista229": "시네마와 여행 일상"
+    "windGouacheVista229": "시네마와 여행 일상",
+    "chibi_photo_overlay": "실사 · 찹쌀떡 얼굴",
+    "gritty_fisheye_overlay": "어안 · 골목",
+    "morning_backlit_airy": "아침 안개 · 역광",
+    "glossy_luminous_pov": "윤광 · 머리 쓰다듬기"
   },
   "pools": {
     "scene.0": "일본의 옛 상점가와 좁은 골목",
@@ -3687,7 +3695,39 @@
     "action.15": "작은 주제 객체를 제시",
     "action.16": "문자 중심의 동작",
     "action.17": "자연스럽게 트램을 기다립니다",
-    "action.18": "자연스러운 자발적인 표현"
+    "action.18": "자연스러운 자발적인 표현",
+    "camera.132": "검은 비네팅이 있는 극단적 원형 어안 부감",
+    "camera.133": "지면에서 올려다보는 초광각 앙각",
+    "camera.134": "소녀의 1인칭 광각 클로즈업과 부드럽게 흐려진 가녀린 손",
+    "camera.135": "높은 곳에서 내려다본 무중력 광각 시점",
+    "scene.331": "그래피티 스티커로 가득한 심야의 뒷골목",
+    "scene.332": "차가운 빛을 내는 스티커 가득한 자판기 앞",
+    "scene.333": "한밤중의 낡은 셀프 빨래방",
+    "scene.334": "한밤중 공원의 그네",
+    "scene.335": "낡은 타일 욕조 안",
+    "scene.336": "노을빛 교실 창가",
+    "scene.337": "메이드 카페 테이블 옆",
+    "mido.223": "소녀의 1인칭 시점으로 머리 쓰다듬기 (앞쪽의 가느다란 손은 부드럽게 흐림)",
+    "mido.224": "가슴 앞에서 양손으로 하트 만들기",
+    "mido.225": "골목 벽을 짚고 검지를 입술에 대기와 손끝 흐림",
+    "mido.226": "자판기 앞에 무릎을 안고 쪼그려 앉기",
+    "mido.227": "그네에서 앞으로 발차기와 원근감으로 커진 신발 밑창",
+    "mido.228": "욕조 안에서 무릎을 안고 웅크리기",
+    "elumi.223": "소녀의 1인칭 시점으로 머리 쓰다듬기 (앞쪽의 가느다란 손은 부드럽게 흐림)",
+    "elumi.224": "가슴 앞에서 양손으로 하트 만들기",
+    "elumi.225": "골목 벽을 짚고 검지를 입술에 대기와 손끝 흐림",
+    "elumi.226": "자판기 앞에 무릎을 안고 쪼그려 앉기",
+    "elumi.227": "그네에서 앞으로 발차기와 원근감으로 커진 신발 밑창",
+    "elumi.228": "욕조 안에서 무릎을 안고 웅크리기",
+    "single.212": "소녀의 1인칭 시점으로 머리 쓰다듬기 (앞쪽의 가느다란 손은 부드럽게 흐림)",
+    "single.213": "가슴 앞에서 양손으로 하트 만들기",
+    "single.214": "골목 벽을 짚고 검지를 입술에 대기와 손끝 흐림",
+    "single.215": "자판기 앞에 무릎을 안고 쪼그려 앉기",
+    "single.216": "그네에서 앞으로 발차기와 원근감으로 커진 신발 밑창",
+    "single.217": "욕조 안에서 무릎을 안고 웅크리기",
+    "exprM.101": "나른하고 시큰둥한 반쯤 감긴 눈과 섬세한 아래 속눈썹",
+    "exprE.100": "나른하고 시큰둥한 반쯤 감긴 눈과 섬세한 아래 속눈썹",
+    "expr.99": "나른하고 시큰둥한 반쯤 감긴 눈과 섬세한 아래 속눈썹"
   },
   "branches": {
     "雨后街头 · 心动俯拍": "비가 내린 후 / 마음 깊은 부담",
@@ -4029,7 +4069,11 @@
     "cobalt_pastel_grain_poster": "짙은 코발트색 바탕에 연분홍과 얼음빛 푸른 백합이 옆얼굴을 감싼다.",
     "sweet_die_cut_sticker_sheet": "무늬를 새긴 은수저 주위에 분홍 테두리를 두른 꼬마 캐릭터와 케이크를 배치한다.",
     "ivory_porcelain_flash_cel": "직광 플래시가 레이스를 밝히고 유리알 같은 눈 위로 무지갯빛이 번진다.",
-    "ligne": "가느다란 선으로 겹겹의 프릴을 그리고 검정과 연보라 위에 은빛 체인이 빛난다."
+    "ligne": "가느다란 선으로 겹겹의 프릴을 그리고 검정과 연보라 위에 은빛 체인이 빛난다.",
+    "chibi_photo_overlay": "눈 덮인 숲이 차창 밖으로 스쳐 가고, 졸린 눈의 SD 캐릭터가 전철 좌석에 폭 파묻혀 있다.",
+    "gritty_fisheye_overlay": "자판기 불빛이 검은 빗금을 스치고 렌즈 앞 신발 밑창이 흐려진다.",
+    "morning_backlit_airy": "아침 햇살이 잔머리를 비추고 가까운 꽃은 부드러운 빛망울로 번진다.",
+    "glossy_luminous_pov": "화면 가장자리에서 손이 머리로 다가오고 올려다보는 눈에 창빛이 반짝인다."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "역광 · 셀 채색 · 유리",
@@ -4065,6 +4109,10 @@
     "cobalt_pastel_grain_poster": "코발트 · 파스텔",
     "sweet_die_cut_sticker_sheet": "다이컷 · 디저트",
     "ivory_porcelain_flash_cel": "도자기 인형 · 직광",
-    "ligne": "스위트 고스 · 은장식"
+    "ligne": "스위트 고스 · 은장식",
+    "chibi_photo_overlay": "실사 · 찹쌀떡 얼굴",
+    "gritty_fisheye_overlay": "어안 · 골목",
+    "morning_backlit_airy": "아침 안개 · 역광",
+    "glossy_luminous_pov": "윤광 · 머리 쓰다듬기"
   }
 }

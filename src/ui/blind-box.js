@@ -368,10 +368,10 @@
       cfg().secret = e.target.checked;
       render();
     };
-    node("bbDraw221").onclick = () => roll();
+    node("bbDraw221").onclick = () => $("favoritesOnly").checked ? $("drawStyle").click() : roll();
     node("bbCopy221").onclick = async () =>
       status(
-        (await copyText($("prompt").value))
+        (await copyStylePrompt($("prompt").value))
           ? cfg().mode === "experiment"
             ? "已复制实验提示词。"
             : "已复制盲盒提示词。"
@@ -506,7 +506,7 @@
     return old.applyPreset();
   };
   $("stylePreset").onclick = () => applyPreset();
-  $("reroll").onclick = () => roll();
+  $("reroll").onclick = () => isOpen() ? node("bbDraw221").click() : roll();
   (function installModules223({ cfg, draw, seed }) {
     const previous = { roll, render, roles, fields, choose27, makeRecord, applyPreset };
     const slots = ["identity", "scene", "composition", "action", "prop", "decor"];
@@ -656,6 +656,10 @@
     function randomSlot(k) {
       if (locked(k)) return;
       let candidates = entries(k);
+      if (k === "dna" && $("favoritesOnly").checked) {
+        const pool = new Set(styleLibrary.pool().map(st => st.id));
+        candidates = candidates.filter(x => pool.has(x.id));
+      }
       let current = k === "dna" ? s.style : state()[k];
       if (k === "identity") {
         candidates = candidates.filter((x) => x.id !== nativeSelection);
@@ -916,6 +920,7 @@
           copied = document.execCommand("copy");
         } catch {}
       }
+      if (copied) styleLibrary.remember(s.style);
       $("mjStatus").textContent = copied ? "已复制 MJ 提示词。" : "提示词已选中，可手动复制。";
     };
 

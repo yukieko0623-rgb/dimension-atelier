@@ -6,7 +6,7 @@
     <meta name="author" content="StarryYuki (@yukieko0623-rgb)" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <link rel="icon" href="data:," />
-    <title>次元工坊 v5.0.0 · 三端工作台</title>
+    <title>次元工坊 v5.1.0 · 三端工作台</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -23,9 +23,9 @@
         </select>
       </label>
       <small id="languageIssue" hidden role="alert">语言包加载失败 / Language pack unavailable</small>
-      <div class="eyebrow">DIMENSION ATELIER / 5.0.0</div>
+      <div class="eyebrow">DIMENSION ATELIER / 5.1.0</div>
       <h1>次元工坊</h1>
-      <p>v5.0.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
+      <p>v5.1.0 · 三端工作台 · ChatGPT / Nano Banana / Midjourney V9</p>
       <div class="public-credit">
         © 2026 StarryYuki ·
         <a class="repo" href="https://github.com/yukieko0623-rgb/dimension-atelier" data-repo>GitHub</a>
@@ -66,6 +66,28 @@
                 <input id="styleSearch" placeholder="搜索画风名称 / 关键词" aria-label="搜索画风" />
                 <select id="styleCategory" aria-label="画风分类"></select>
               </div>
+              <div id="libraryFilters" class="actions">
+                <button class="small" id="favoriteStyles"></button>
+                <button class="small" id="recentStyles"></button>
+                <button class="small" id="drawStyle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#c8a8ff" d="M6 3h12l5 7-11 12L1 10Z"/>
+                    <path fill="#9865ed" d="m1 10 11 12 11-12Z"/>
+                    <path fill="#6637ae" d="M7 10h10l-5 12Z"/>
+                    <path fill="white" d="m7 10 5-7 5 7Z"/>
+                  </svg>
+                  画风盲盒
+                </button>
+              </div>
+              <div id="favoriteActions" hidden>
+                <label class="checkboxline">
+                  <input type="checkbox" id="favoritesOnly" />
+                  仅在收藏夹内随机抽卡
+                </label>
+                <button class="small" id="exportFavorites">导出收藏码</button>
+                <button class="small" id="importFavorites">导入收藏码</button>
+              </div>
+              <div id="libraryNotice" role="status" class="muted" data-original></div>
               <div id="browseSections" data-original>
                 <div class="section-controls">
                   <button id="allDirectors"></button>
@@ -441,7 +463,7 @@
         </div>
       </section>
       <div class="footer">
-        DIMENSION ATELIER · v5.0.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
+        DIMENSION ATELIER · v5.1.0 · 三端工作台 · 本地处理 / 无账户 / 无 API 密钥
       </div>
       <div class="public-credit footer-credit">
         © 2026 StarryYuki (@yukieko0623-rgb) ·

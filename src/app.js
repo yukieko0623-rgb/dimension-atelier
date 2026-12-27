@@ -52,7 +52,7 @@ function zones42() {
   const bar = $("zones42");
   for (const b of bar.querySelectorAll("button")) {
     const z = b.dataset.zone;
-    b.setAttribute("aria-pressed", String(z === bar.dataset.zone));
+    b.setAttribute("aria-pressed", String(!styleLibrary.ids && z === bar.dataset.zone));
     b.querySelector("span").textContent = s.styles.filter(
       (st) => z === "all" || zone42(st) === z,
     ).length;
@@ -391,9 +391,65 @@ function prepareStyle(st) {
     if (st.name === "法式清线漫画") st.name = current.name;
     if (st.en === "French Ligne Claire") st.en = current.en;
   }
+  // Upgrade the previous built-in prompts independently, preserving user edits.
+  if (st.id === "chibi_photo_overlay") {
+    const current = byId.get(st.id);
+    const previousZh = current.z.replace(
+      /鼻梁留白。睁眼时，.*?平直克制。/,
+      "鼻梁留白，平直微粗的上睫毛轻轻下斜，慵懒半睁的眼睛透着呆萌感。饱满椭圆瞳孔呈低饱和、上深下浅的通透渐变，高光克制，眼角微露眼白，",
+    );
+    const previousEn = current.e.replace(
+      /A minimalist lazy,.*?relaxed charm\. /,
+      "Minimalist face featuring sleepy half-lidded eyes with gently sloped thick upper lashes, large plump rounded oval irises with soft vertical gradient (deeper upper tone, softly translucent lower tone), a small peek of white sclera at the corners, soft pink cheek blush, and a tiny cat-like mouth. ",
+    );
+    if (st.z === previousZh) st.z = current.z;
+    if (st.e === previousEn) st.e = current.e;
+  }
   if (st.id === laceId421 && !st.laceVersion) upgradeLace421(st);
   st.zone = zone42(st);
   st.meta = getStyleMeta(st);
+}
+// Stored selections use Chinese labels, including locked fields and saved recipes.
+function migratePovHands(p) {
+  const current = byId.get("glossy_luminous_pov");
+  const style = p.styles.find(st => st.id === current.id);
+  // Only upgrade intact factory text from either previous POV template.
+  const compositions = [
+    "The composition features a steep downward wide-angle first-person POV where the viewer's own outstretched hand enters the frame (such as petting the character's head or gesturing in the foreground) with soft, creamy optical foreground lens blur, creating intimate POV immersion.",
+    "The composition features a steep downward wide-angle first-person female POV where the viewer's own slender, delicate feminine outstretched hand with graceful fingers and a soft sleeve cuff enters the frame (such as gently petting the character's head or gesturing in the foreground) with soft, creamy optical foreground lens blur, creating intimate, tender girl-to-girl POV immersion.",
+  ];
+  if (style && compositions.some(line => style.e === current.e.replace(/The composition features .*?immersion\./, line)))
+    style.e = current.e;
+
+  const camera = {
+    z: "贴脸广角第一人称手部虚化",
+    anchors: [
+      "close-up high-angle first-person POV shot with softly blurred foreground hand",
+      "close-up high-angle first-person female POV shot with a softly blurred slender feminine foreground hand",
+    ],
+  };
+  const action = {
+    z: "第一人称揉头杀（手部前置虚焦）",
+    anchors: [
+      "first-person POV headpatting gesture ruffling her hair with foreground soft blur",
+      "first-person female POV headpatting gesture with a delicate slender feminine hand gently ruffling her hair in soft foreground blur",
+    ],
+  };
+  const configs = [p, ...(p.history || []).map(r => r.config), ...(p.favorites || []).map(r => r.config)];
+  for (const key of ["camera", "mido", "elumi", "single"]) {
+    const field = key === "camera" ? "camera" : "action";
+    const old = field === "camera" ? camera : action;
+    const label = current.profile[field];
+    const pool = p.pools[key];
+    const row = pool.find(item => item.z === label) || pool.find(item => item.z === old.z);
+    if (row) {
+      row.z = label;
+      if (old.anchors.includes(row.e)) row.e = defaults[key].find(item => item.z === label).e;
+    }
+    if (style?.profile?.[field] === old.z) style.profile[field] = label;
+    for (const config of configs)
+      if (config?.values?.[key] === old.z) config.values[key] = label;
+  }
 }
 function migrateIR(p) {
   Object.assign(p, workbenchOptions(p));
@@ -464,6 +520,20 @@ function migrateIR(p) {
         if (!pool.some((x) => x.z === item.z)) pool.push(clone(item));
     }
     p.dailyShotsAdded = true;
+  }
+  migratePovHands(p);
+  // Saved libraries may already include the earlier daily-shot rows.
+  if (!p.directorElementsAdded) {
+    const starts = {
+      camera: 132, scene: 331, mido: 223, elumi: 223, single: 212,
+      exprM: 101, exprE: 100, expr: 99,
+    };
+    for (const [key, start] of Object.entries(starts)) {
+      const pool = p.pools[key];
+      for (const item of defaults[key].slice(start))
+        if (!pool.some(x => x.z === item.z)) pool.push(clone(item));
+    }
+    p.directorElementsAdded = true;
   }
   for (const rec of [...(p.history || []), ...(p.favorites || [])])
     if (rec.config) {
@@ -604,6 +674,7 @@ function fresh() {
     styles: clone(styles0),
     pools: clone(defaults),
     dailyShotsAdded: true,
+    directorElementsAdded: true,
     selected: ["mido", "elumi"],
     style: featuredStyleId,
     values: {
@@ -1343,8 +1414,10 @@ function renderStyleChoices() {
   );
   category.value = cats.includes(old) ? old : "全部分类";
   let q = $("styleSearch").value.trim().toLowerCase();
+  const ids = styleLibrary.ids;
   let list = s.styles.filter(
     (st) =>
+      (!ids || ids.includes(st.id)) &&
       zoneFilter42(st) && sectionBrowser.matches(st) &&
       (category.value === "全部分类" || styleCategory(st) === category.value) &&
       (!q ||
@@ -1373,23 +1446,25 @@ function renderStyleChoices() {
   const coverCount = list.filter((st) => covers.get(st)).length;
   $("count42").textContent = list.length + " 套 · " + coverCount + " 张封面";
   list.sort((a, b) => {
+    if (ids) return ids.indexOf(a.id) - ids.indexOf(b.id);
     if (a.id === "custom" || b.id === "custom") return Number(a.id === "custom") - Number(b.id === "custom");
     if (Boolean(covers.get(a)) !== Boolean(covers.get(b))) return covers.get(a) ? -1 : 1;
     return priority(b) - priority(a);
   });
   $("styles").replaceChildren(
     ...list.map((x, index) => {
-      let b = btn(
-        "",
-        () => {
-          s.style = x.id;
-          if (s.mode === "create") specialPreset();
-          render();
-        },
-        "choice" + (s.style === x.id ? " active" : ""),
-      );
-      // Covered styles sort first, even when the preview toggle is off.
-      b.append(coverCards.preview(x, covers.get(x), index < 9));
+      const b = el("div", null, "choice" + (s.style === x.id ? " active" : ""));
+      const pickStyle = el("button", null, "style-pick");
+      pickStyle.ariaLabel = tStyleName(x);
+      pickStyle.ariaPressed = s.style === x.id;
+      b.onclick = () => {
+        s.style = x.id;
+        if (s.mode === "create") specialPreset();
+        render();
+      };
+      const frame = coverCards.preview(x, covers.get(x), index < 9);
+      frame.append(pickStyle, styleLibrary.star(x));
+      b.append(frame);
       if (x.id === laceId421) b.classList.add("lace421");
       if (x.stylePools) {
         b.classList.add("cover41");
@@ -1410,7 +1485,7 @@ function renderStyleChoices() {
       return b;
     }),
   );
-  if (!list.length) $("styles").append(el("p", "没有匹配的画风", "muted"));
+  if (!list.length) $("styles").append(el("p", styleLibrary.empty(), "muted"));
   let st = s.styles.find((x) => x.id === s.style);
   $("copySourcePrompt").hidden = !st.raw;
   $("copySourcePrompt").textContent = [...STUDY_STYLES, ...TEN_STYLES, ...BRANCH_STYLES].some(
@@ -1679,7 +1754,7 @@ $("hasCharRef").onchange = (e) => {
   render();
 };
 $("copy").onclick = async () => {
-  let ok = await copyText($("prompt").value);
+  let ok = await copyStylePrompt($("prompt").value);
   status(
     ok
       ? s.mode === "meta" ? "已复制元提示词。" : "已复制 " + platforms4[s.targetPlatform][0] + " 提示词。"
@@ -1688,7 +1763,7 @@ $("copy").onclick = async () => {
 };
 $("chat").onclick = async () => {
   let w = window.open("https://chatgpt.com/", "_blank", "noopener");
-  let ok = await copyText($("prompt").value);
+  let ok = await copyStylePrompt($("prompt").value);
   status(
     ok ? "已复制提示词，请在 ChatGPT 粘贴并上传参考图。" : "已尝试打开 ChatGPT；请手动复制提示词。",
   );
@@ -1785,7 +1860,7 @@ function renderRecords() {
           status("已恢复参数；若数据库后来有修改，提示词将按当前数据库更新。");
         }),
         btn("复制原词", async () => {
-          let ok = await copyText(full(rec[s.lang]));
+          let ok = await copyStylePrompt(full(rec[s.lang]), rec.config?.style ?? null);
           if (!ok) AtelierI18n.alert("复制失败，请恢复后手动复制。");
         }),
         btn("删除", () => {
@@ -2083,6 +2158,7 @@ $("importFile").onchange = async () => {
 $("resetAll").onclick = () => {
   if (AtelierI18n.confirm("恢复默认设置将删除自定义角色、画风、收藏与历史，是否继续？")) {
     unreadableState = false;
+    styleLibrary.clear();
     s = fresh();
     render();
     tab("studio");
@@ -2126,7 +2202,7 @@ function showImage(g) {
 }
 $("copyExamplePrompt").onclick = async () => {
   if (currentGallery?.raw) {
-    const ok = await copyText(currentGallery.raw);
+    const ok = await copyStylePrompt(currentGallery.raw, currentGallery.style);
     $("copyExamplePrompt").textContent = ok ? "已复制本图提示词" : "复制失败，请手动复制下方文本";
     if (!ok) AtelierI18n.prompt("本图提示词", currentGallery.raw);
   }
@@ -2215,7 +2291,7 @@ $("copySourcePrompt").onclick = async () => {
   let st = s.styles.find((x) => x.id === s.style);
   if (st.raw)
     status(
-      (await copyText(st.raw))
+      (await copyStylePrompt(st.raw))
         ? STUDY_STYLES.some((x) => x.id === st.id)
           ? "已复制归纳提示词与复现建议。"
           : "已复制原始提示词与选项。"
@@ -2223,7 +2299,7 @@ $("copySourcePrompt").onclick = async () => {
     );
 };
 $("styleSearch").oninput = () => {
-  sectionBrowser.reset();
+  if (!styleLibrary.ids) sectionBrowser.reset();
   $("zones42").dataset.zone = "all";
   $("styleCategory").selectedIndex = 0;
   renderStyleChoices();

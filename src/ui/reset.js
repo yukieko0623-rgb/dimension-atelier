@@ -159,18 +159,27 @@
   function pickCompatibleRandomStyle() {
     const count = roles().length;
     const singleOnly = new Set(["chekiDraw", "crimsonCalligraphy", "candyDecora"]);
-    let candidates = s.styles.filter((st) => {
-      if (st.id === s.style) return false;
-      if (count > 1 && (st.hard303 || singleOnly.has(st.id))) return false;
-      return true;
-    });
-    if (!candidates.length) candidates = s.styles.filter((st) => st.id !== s.style);
-    if (!candidates.length) return null;
-    const picked = candidates[Math.floor(Math.random() * candidates.length)];
-    s.style = picked.id;
-    if (picked.stylePools?.length) specialPreset();
-    return picked;
+    const pool = styleLibrary.pool();
+    const compatible = pool.filter(st => count <= 1 || !(st.hard303 || singleOnly.has(st.id)));
+    const others = compatible.filter(st => st.id !== s.style);
+    const choices = others.length ? others : compatible;
+    return choices[Math.floor(Math.random() * choices.length)];
   }
+
+  $("drawStyle").onclick = () => {
+    const picked = pickCompatibleRandomStyle();
+    if (!picked) {
+      $("libraryNotice").textContent = t("当前人数没有匹配的收藏画风。");
+      return;
+    }
+    s.style = picked.id;
+    $("libraryNotice").textContent = "✦ " + tStyleName(picked);
+    if (s.mode === "create") {
+      normalize();
+      specialPreset();
+      roll();
+    } else render();
+  };
 
   function clearOnlyAction() {
     if (s.mode !== "create") {
@@ -194,10 +203,14 @@
   function freshStartAndRoll() {
     if (s.mode !== "create") return;
     const pref = prefState();
+    const switchedStyle = pref.randomStyle && pickCompatibleRandomStyle();
+    if (pref.randomStyle && !switchedStyle && $("favoritesOnly").checked)
+      return status(t("当前人数没有匹配的收藏画风。"));
     const cleared = resetCreativeState({ toDirector: true, outfit: pref.outfit });
-
-    let switchedStyle = null;
-    if (pref.randomStyle) switchedStyle = pickCompatibleRandomStyle();
+    if (switchedStyle) {
+      s.style = switchedStyle.id;
+      if (switchedStyle.stylePools?.length) specialPreset();
+    }
 
     // 对齐并刷新原生参数池（优先 scene → light → 其余），避免之后切回混搭/复现模式残留旧选项
     normalize();

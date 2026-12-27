@@ -2,6 +2,8 @@
   {
     "name": "现实破壁与胶片摄影",
     "ids": [
+      "gritty_fisheye_overlay",
+      "chibi_photo_overlay",
       "fisheye_peephole_composite",
       "sunny_anime_travel",
       "nightSnapRoughInkWide",
@@ -74,6 +76,8 @@
   {
     "name": "日系赛璐璐与清透二次元",
     "ids": [
+      "morning_backlit_airy",
+      "glossy_luminous_pov",
       "ivory_porcelain_flash_cel",
       "twilight_sakura_closeup",
       "iridescent_prism_bubble",
