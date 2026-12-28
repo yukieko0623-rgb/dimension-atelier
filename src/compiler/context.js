@@ -40,7 +40,8 @@ for (const style of styles0) {
     const positive = text
       .replace("呆萌、波澜不惊的松弛感", "呆萌、平静从容的松弛感")
       .replace("（弧度平淡，绝不画成夸张弯曲的弯月笑眼）", "，弧度极浅")
-      .replace("无缝合成", "自然合成");
+      .replace("无缝合成", "自然合成")
+      .replace("柔和克制而不发白洗灰", "柔和克制，色阶饱满通透");
     nanoAnchors.set(text, positive);
     punctuatedAnchors.add(text);
     punctuatedAnchors.add(positive);

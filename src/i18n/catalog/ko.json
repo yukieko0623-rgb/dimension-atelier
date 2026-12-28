@@ -240,7 +240,14 @@
     "chibi_photo_overlay": "실사 여행 스냅 SD 캐릭터 합성풍",
     "gritty_fisheye_overlay": "다크 어안 실사 애니 합성",
     "morning_backlit_airy": "아침 역광과 옅은 안개의 투명한 일러스트",
-    "glossy_luminous_pov": "물빛 반무테 1인칭 일러스트"
+    "glossy_luminous_pov": "물빛 반무테 1인칭 일러스트",
+    "soft_bloom_pastel_pov": "은은한 빛과 말랑한 질감의 파스텔 1인칭 일러스트",
+    "starry_night_white_outline_indie_pv": "별밤의 흰 테두리 손그림 PV",
+    "sunlit_photo_overlay_anime": "겨울 햇살 실사 합성 애니",
+    "night_flash_2d_photo_overlay": "심야 플래시 서브컬처 실사 합성 2D",
+    "grid_locked_retro_chibi_pixel_art": "직교 격자 레트로 SD 픽셀 아트",
+    "summer_dewy_high_bloom_anime": "한여름 물빛 강한 역광 만화풍",
+    "backlit_film_2d_photo_fusion": "역광 필름 실사 합성 2D"
   },
   "subtitles": {
     "retroPixelLife": "픽셀 아트",
@@ -444,7 +451,14 @@
     "chibi_photo_overlay": "실사 · 찹쌀떡 얼굴",
     "gritty_fisheye_overlay": "어안 · 골목",
     "morning_backlit_airy": "아침 안개 · 역광",
-    "glossy_luminous_pov": "윤광 · 머리 쓰다듬기"
+    "glossy_luminous_pov": "윤광 · 머리 쓰다듬기",
+    "soft_bloom_pastel_pov": "부드러운 빛 · 건네기",
+    "starry_night_white_outline_indie_pv": "별밤 · 흰 테두리",
+    "sunlit_photo_overlay_anime": "겨울빛 · 얼룩진 햇살",
+    "night_flash_2d_photo_overlay": "직광 · 빗금",
+    "grid_locked_retro_chibi_pixel_art": "격자 · 은은한 빛",
+    "summer_dewy_high_bloom_anime": "한여름 · 물빛",
+    "backlit_film_2d_photo_fusion": "금빛 역광 · 필름"
   },
   "pools": {
     "scene.0": "일본의 옛 상점가와 좁은 골목",
@@ -4073,7 +4087,14 @@
     "chibi_photo_overlay": "눈 덮인 숲이 차창 밖으로 스쳐 가고, 졸린 눈의 SD 캐릭터가 전철 좌석에 폭 파묻혀 있다.",
     "gritty_fisheye_overlay": "자판기 불빛이 검은 빗금을 스치고 렌즈 앞 신발 밑창이 흐려진다.",
     "morning_backlit_airy": "아침 햇살이 잔머리를 비추고 가까운 꽃은 부드러운 빛망울로 번진다.",
-    "glossy_luminous_pov": "화면 가장자리에서 손이 머리로 다가오고 올려다보는 눈에 창빛이 반짝인다."
+    "glossy_luminous_pov": "화면 가장자리에서 손이 머리로 다가오고 올려다보는 눈에 창빛이 반짝인다.",
+    "soft_bloom_pastel_pov": "해 질 녘 서점의 따뜻한 빛이 머리끝에 닿고, 앞에서 건네는 딸기 우유가 부드럽게 흐려진다.",
+    "starry_night_white_outline_indie_pv": "굵은 먹선과 흰 테두리가 별밤에 선명하게 떠오르는 손그림 뮤직비디오의 한 장면.",
+    "sunlit_photo_overlay_anime": "차가운 겨울 햇살이 가는 선의 셀 애니 캐릭터와 실사 배경에 함께 내려앉는다.",
+    "night_flash_2d_photo_overlay": "정면의 차가운 플래시가 거친 펜선을 밝히고 실사 야경은 어둠에 잠긴다.",
+    "grid_locked_retro_chibi_pixel_art": "반듯한 정사각 픽셀로 그린 2등신 캐릭터를 계단 모양의 빛이 감싼다.",
+    "summer_dewy_high_bloom_anime": "한여름의 강한 역광이 머리끝을 감싸고 맑은 눈과 작은 땀방울에 햇살이 맺힌다.",
+    "backlit_film_2d_photo_fusion": "얇은 옷감 사이로 금빛이 비치고 따뜻한 회색 필름 사진에 섬세한 셀 작화가 어우러진다."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "역광 · 셀 채색 · 유리",
@@ -4113,6 +4134,13 @@
     "chibi_photo_overlay": "실사 · 찹쌀떡 얼굴",
     "gritty_fisheye_overlay": "어안 · 골목",
     "morning_backlit_airy": "아침 안개 · 역광",
-    "glossy_luminous_pov": "윤광 · 머리 쓰다듬기"
+    "glossy_luminous_pov": "윤광 · 머리 쓰다듬기",
+    "soft_bloom_pastel_pov": "부드러운 빛 · 건네기",
+    "starry_night_white_outline_indie_pv": "별밤 · 흰 테두리",
+    "sunlit_photo_overlay_anime": "겨울빛 · 얼룩진 햇살",
+    "night_flash_2d_photo_overlay": "직광 · 빗금",
+    "grid_locked_retro_chibi_pixel_art": "격자 · 은은한 빛",
+    "summer_dewy_high_bloom_anime": "한여름 · 물빛",
+    "backlit_film_2d_photo_fusion": "금빛 역광 · 필름"
   }
 }

@@ -51,7 +51,7 @@ function nanoVisualText(raw) {
 }
 // Screen both editable DNA and notes. Drop an exclusion as a clause, never turn it into a request.
 function nanoExcluded(value) {
-  const enExclusion = /\b(?:no|not|never|without|none|nothing|neither|nor|nobody|nowhere|cannot|avoid\w*|omit\w*|exclud\w*|exclusion\w*|remov\w*|forbid\w*|prohibit\w*|eliminat\w*|negative\w*|lack\w*|non|zero|free of|rather than|instead of|except|unless|absen[ct]\w*|prevent\w*|discard\w*|restrict\w*|reject\w*|ban(?:ned|ning)?|ignore\w*|skip\w*|minus|missing)\b|n['’]t\b|-free\b/i;
+  const enExclusion = /\b(?:no|not|never|without|none|nothing|neither|nor|nobody|nowhere|cannot|avoid\w*|omit\w*|exclud\w*|exclusion\w*|remov\w*|forbid\w*|prohibit\w*|eliminat\w*|negative\w*|lack\w*|non|zero|free of|rather than|instead of|except|unless|absen[ct]\w*|prevent\w*|discard\w*|restrict\w*|reject\w*|ban(?:ned|ning)?|ignore\w*|skip\w*|minus|missing)\b|n['’]t\b|-(?:free|less)\b/i;
   const zhExclusion = /[不无無勿非禁忌没沒甭]|未(?!来|來)|莫(?!兰迪|蘭迪)|(?<!识|識|分|区|區|特|个|個|性|类|類)[别別]|避免|拒[绝絕]|排除|去除|去掉|移除|省略|消除|防止|杜[绝絕]|远离|遠離|[负負][面向]|取消|舍弃|捨棄/;
   // In these phrases 别 describes fastening a pin, not a prohibition.
   const wording = value.replace(/密密麻麻别满|小别针/g, "饰");

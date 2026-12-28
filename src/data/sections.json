@@ -34,7 +34,10 @@
       "overcast_alley_photo_cel",
       "liquid_chrome_dusk_photo",
       "rooftop_grayscale_pencil",
-      "golden_reed_film_bloom"
+      "golden_reed_film_bloom",
+      "sunlit_photo_overlay_anime",
+      "night_flash_2d_photo_overlay",
+      "backlit_film_2d_photo_fusion"
     ]
   },
   {
@@ -78,6 +81,7 @@
     "ids": [
       "morning_backlit_airy",
       "glossy_luminous_pov",
+      "soft_bloom_pastel_pov",
       "ivory_porcelain_flash_cel",
       "twilight_sakura_closeup",
       "iridescent_prism_bubble",
@@ -118,7 +122,9 @@
       "pastel_blue_comic_doodle",
       "overexposed_mist_concept",
       "dappledCinematicClose229",
-      "emotiveAnimeFrame229"
+      "emotiveAnimeFrame229",
+      "starry_night_white_outline_indie_pv",
+      "summer_dewy_high_bloom_anime"
     ]
   },
   {
@@ -172,7 +178,8 @@
       "candySticker220",
       "pixelLuminousCinema",
       "warm_sepia_moe_card",
-      "gouachePaperDream229"
+      "gouachePaperDream229",
+      "grid_locked_retro_chibi_pixel_art"
     ]
   },
   {

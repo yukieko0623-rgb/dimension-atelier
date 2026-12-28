@@ -417,6 +417,7 @@ function migratePovHands(p) {
   const compositions = [
     "The composition features a steep downward wide-angle first-person POV where the viewer's own outstretched hand enters the frame (such as petting the character's head or gesturing in the foreground) with soft, creamy optical foreground lens blur, creating intimate POV immersion.",
     "The composition features a steep downward wide-angle first-person female POV where the viewer's own slender, delicate feminine outstretched hand with graceful fingers and a soft sleeve cuff enters the frame (such as gently petting the character's head or gesturing in the foreground) with soft, creamy optical foreground lens blur, creating intimate, tender girl-to-girl POV immersion.",
+    "The composition features a steep downward wide-angle first-person female POV where the viewer's own anatomically accurate, slender, delicate feminine outstretched hand with graceful fingers and a soft sleeve cuff enters naturally from the matching side of the frame (with the thumb oriented inward toward the viewer's centerline), gently petting the character's head or gesturing in soft, creamy optical foreground lens blur, creating intimate, tender girl-to-girl POV immersion.",
   ];
   if (style && compositions.some(line => style.e === current.e.replace(/The composition features .*?immersion\./, line)))
     style.e = current.e;
@@ -426,6 +427,7 @@ function migratePovHands(p) {
     anchors: [
       "close-up high-angle first-person POV shot with softly blurred foreground hand",
       "close-up high-angle first-person female POV shot with a softly blurred slender feminine foreground hand",
+      "close-up high-angle first-person female POV shot with a softly blurred, anatomically accurate slender feminine foreground hand entering from the matching side with thumb oriented inward",
     ],
   };
   const action = {
@@ -433,6 +435,7 @@ function migratePovHands(p) {
     anchors: [
       "first-person POV headpatting gesture ruffling her hair with foreground soft blur",
       "first-person female POV headpatting gesture with a delicate slender feminine hand gently ruffling her hair in soft foreground blur",
+      "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur",
     ],
   };
   const configs = [p, ...(p.history || []).map(r => r.config), ...(p.favorites || []).map(r => r.config)];

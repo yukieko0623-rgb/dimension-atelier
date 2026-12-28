@@ -240,7 +240,14 @@
     "chibi_photo_overlay": "實景旅拍 Q 版二次元",
     "gritty_fisheye_overlay": "暗黑魚眼實景二次元",
     "morning_backlit_airy": "晨光柔霧清透插畫",
-    "glossy_luminous_pov": "水光輕厚塗 POV 插畫"
+    "glossy_luminous_pov": "水光輕厚塗 POV 插畫",
+    "soft_bloom_pastel_pov": "柔霧軟萌膠感 POV",
+    "starry_night_white_outline_indie_pv": "星夜白邊手繪 PV",
+    "sunlit_photo_overlay_anime": "冬日強光實景日系",
+    "night_flash_2d_photo_overlay": "深夜閃光亞文化實景 2D",
+    "grid_locked_retro_chibi_pixel_art": "正交復古低像素 Q 版",
+    "summer_dewy_high_bloom_anime": "盛夏水光強逆光輕漫",
+    "backlit_film_2d_photo_fusion": "逆光底片實景 2D"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -444,7 +451,14 @@
     "chibi_photo_overlay": "實景 · 麻糬臉",
     "gritty_fisheye_overlay": "魚眼 · 暗巷",
     "morning_backlit_airy": "晨霧 · 逆光",
-    "glossy_luminous_pov": "水光 · 摸頭"
+    "glossy_luminous_pov": "水光 · 摸頭",
+    "soft_bloom_pastel_pov": "柔霧 · 遞物",
+    "starry_night_white_outline_indie_pv": "星夜 · 白邊",
+    "sunlit_photo_overlay_anime": "冷日光 · 斑影",
+    "night_flash_2d_photo_overlay": "冷閃 · 排線",
+    "grid_locked_retro_chibi_pixel_art": "方格 · 柔光",
+    "summer_dewy_high_bloom_anime": "盛夏 · 水光",
+    "backlit_film_2d_photo_fusion": "暖金 · 底片"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -4073,7 +4087,14 @@
     "chibi_photo_overlay": "窗外雪林一閃而過，半睜著眼的小人窩在電車座位裡。",
     "gritty_fisheye_overlay": "販賣機的冷光擦過黑色排線，鞋底在魚眼鏡頭前失焦。",
     "morning_backlit_airy": "窗邊的晨光點亮細碎髮絲，近處的花朵化成柔和光斑。",
-    "glossy_luminous_pov": "手從鏡頭邊緣伸向髮頂，抬起的眼眸映著細碎窗光。"
+    "glossy_luminous_pov": "手從鏡頭邊緣伸向髮頂，抬起的眼眸映著細碎窗光。",
+    "soft_bloom_pastel_pov": "傍晚書店的暖光落在髮梢，鏡頭前遞來的草莓牛奶微微失焦。",
+    "starry_night_white_outline_indie_pv": "粗黑筆線與純白貼紙邊讓角色在星夜中格外醒目，宛如手繪 PV 的一幀。",
+    "sunlit_photo_overlay_anime": "清冽冬日的光斑穿過髮絲，映在細線賽璐璐人物與實拍街景上。",
+    "night_flash_2d_photo_overlay": "直打冷閃照亮隨性的交叉排線，遠處夜色迅速暗下。",
+    "grid_locked_retro_chibi_pixel_art": "兩頭身像素精靈站在階梯狀光池中，邊緣泛起柔光。",
+    "summer_dewy_high_bloom_anime": "盛夏強逆光漫過髮梢，水晶瞳與細小汗珠映著陽光。",
+    "backlit_film_2d_photo_fusion": "金色逆光透過輕薄衣料，細線平塗的動漫臉映在暖灰底片景深中。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -4113,6 +4134,13 @@
     "chibi_photo_overlay": "實景 · 麻糬臉",
     "gritty_fisheye_overlay": "魚眼 · 暗巷",
     "morning_backlit_airy": "晨霧 · 逆光",
-    "glossy_luminous_pov": "水光 · 摸頭"
+    "glossy_luminous_pov": "水光 · 摸頭",
+    "soft_bloom_pastel_pov": "柔霧 · 遞物",
+    "starry_night_white_outline_indie_pv": "星夜 · 白邊",
+    "sunlit_photo_overlay_anime": "冷日光 · 斑影",
+    "night_flash_2d_photo_overlay": "冷閃 · 排線",
+    "grid_locked_retro_chibi_pixel_art": "方格 · 柔光",
+    "summer_dewy_high_bloom_anime": "盛夏 · 水光",
+    "backlit_film_2d_photo_fusion": "暖金 · 底片"
   }
 }

@@ -444,7 +444,7 @@
     "en": "Glossy Luminous POV Anime",
     "category": "精致肖像",
     "z": "水光轻厚涂 POV 插画（Glossy Luminous POV Anime）风格：极度精致透亮的半厚涂日系二次元插画，融合细腻的轻 2.5D 立体光影与水润光泽质感。人物线条纤细柔和且融入色彩，发丝一根根清晰蓬松、带有强烈的丝绸般水光镜面高光；服饰布料呈现湿润油亮的缎面反光与饱满立体褶皱；肌肤白皙细腻、带有温暖的次表面散射红晕；眼睛极大且如水晶宝石般通透闪耀，泛着层次丰富的微光。画面带有柔和明亮的室内/户外自然空气光晕与浓郁的大光圈奶油虚化背景。",
-    "e": "An ultra-detailed, glossy luminous semi-painterly Japanese anime illustration captured from an intimate high-angle first-person POV looking down, blending delicate 2.5D dimensional shading with rich wet-sheen highlights and atmospheric bloom. Rendered with rich dimensional airbrushed shading, soft blended contours, luminous porcelain skin with warm rosy subsurface cheek blush, and huge sparkling crystalline jewel-like translucent eyes filled with rich reflections and moisture. Hair exhibits silky, ultra-glossy texture gleaming with bright liquid-like specular highlights and fine luminous flyaway strands. Costumes feature satin-like glossy material with specular wet-sheen highlights, voluminous folds, and polished surfaces. The composition features a steep downward wide-angle first-person female POV where the viewer's own anatomically accurate, slender, delicate feminine outstretched hand with graceful fingers and a soft sleeve cuff enters naturally from the matching side of the frame (with the thumb oriented inward toward the viewer's centerline), gently petting the character's head or gesturing in soft, creamy optical foreground lens blur, creating intimate, tender girl-to-girl POV immersion. The character looks upward toward the camera with expressive, tender, flushed emotions such as shy blushing, a flustered pout, or a bashful smile, with tiny glistening sweat drops. Bathed in bright, warm natural window or outdoor light with creamy shallow f/1.4 depth-of-field bokeh, with glossy reflections on surfaces, hair, eyes, and environment.",
+    "e": "An ultra-detailed, glossy luminous semi-painterly Japanese anime illustration captured from an intimate high-angle first-person POV looking down, blending delicate 2.5D dimensional shading with rich wet-sheen highlights and atmospheric bloom. Rendered with rich dimensional airbrushed shading, soft blended contours, luminous porcelain skin with warm rosy subsurface cheek blush, and huge sparkling crystalline jewel-like translucent eyes filled with rich reflections and moisture. Hair exhibits silky, ultra-glossy texture gleaming with bright liquid-like specular highlights and fine luminous flyaway strands. Costumes feature satin-like glossy material with specular wet-sheen highlights, voluminous folds, and polished surfaces. The composition features a steep downward wide-angle first-person female POV where the viewer's own anatomically accurate, five-fingered slender, delicate feminine outstretched hand with graceful fingers and a soft sleeve cuff enters naturally from the matching side of the frame (with the thumb and four fingers naturally aligned to the palm orientation and gesture), gently petting the character's head or gesturing in soft, creamy optical foreground lens blur, creating intimate, tender girl-to-girl POV immersion. The character looks upward toward the camera with expressive, tender, flushed emotions such as shy blushing, a flustered pout, or a bashful smile, with tiny glistening sweat drops. Bathed in bright, warm natural window or outdoor light with creamy shallow f/1.4 depth-of-field bokeh, with glossy reflections on surfaces, hair, eyes, and environment.",
     "neg": "flat cel shading, coarse outlines, lettering and comic panels",
     "zone": "director",
     "meta": {
@@ -473,6 +473,43 @@
       "pose": "随动作自然决定",
       "action": "少女第一人称揉头杀（纤细手部前置虚焦）",
       "expression": "害羞微笑与泛红脸颊"
+    }
+  },
+  {
+    "id": "soft_bloom_pastel_pov",
+    "name": "柔雾软萌胶感 POV",
+    "en": "Soft-Bloom Pastel Gloss POV Anime",
+    "category": "精致肖像",
+    "z": "柔雾软萌胶感 POV（Soft-Bloom Pastel Gloss POV Anime）风格：极具日常轻漫代入感的柔和半厚涂日系插画。画面保持自然清晰的色阶与通透对比度，暗部保留温润沉稳的深灰绿、深灰棕与藏蓝压重，同时在受光边缘与光源处笼罩一层轻薄通透的柔光晕染（约 15%-20% 柔焦光晕），色彩柔和克制而不发白洗灰。人物采用幼态软萌的微圆脸型，面部肌肤白皙细腻、光影过渡平柔圆润，搭配散开的粉嫩腮红与极轻的鼻尖红晕；线条极细且呈柔和浅灰褐色，眼线清淡，标志性的大眼为半透明“水雾浅瞳”，瞳孔清澈水润、带有轻盈微光。发丝纤细轻盈、发梢呈半透明状飘散，头顶带有柔和连贯的奶白色水光高光；服饰布料呈现圆润偏厚的软胶雾面微反光质感，褶皱平滑饱满。背景为生活化、光影真实的日常室内或傍晚街头实景，带有自然的暖光晕染与柔和浅景深虚化。",
+    "e": "A dreamy soft-bloom pastel soft-gloss semi-painterly Japanese anime illustration in an intimate high-angle first-person female POV, balancing rich everyday tonal depth and grounded dark shadows with a delicate, thin Pro-Mist glow around light sources. Rendered with smooth airbrushed color-blended edges, soft luminous volumetric shading, a tender juvenile round anime face with gentle flat cheek shading and diffused rosy blush, and huge translucent mist-veiled pastel eyes with fine delicate lashes and shimmering watery highlights. Hair features ultra-fine airy strands, semi-translucent tips, and a soft milky-white crown sheen with luminous backlit flyaway strands. Clothing features rounded, plump, smooth soft-vinyl matte-gloss painterly folds with soft diffused highlights. The composition uses a gentle downward wide-angle first-person female POV where the viewer's own anatomically accurate five-fingered slender feminine hand with a soft sleeve cuff enters naturally from the matching side of the frame (fingers and thumb positioned naturally for the palm orientation and gesture), heavily softened with creamy optical foreground lens blur. The character looks upward toward the camera with tender, bashful, flustered emotions, warm flushed cheeks, and tiny glistening sweat droplets. Captured with an ultra-shallow f/1.2 depth of field where everyday indoor or dusk street backgrounds melt into lush, creamy bokeh light orbs and soft warm atmospheric haze.",
+    "neg": "washed-out colors, heavy fog, hard CG edges, lettering, speech bubbles and panel borders",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "轻盈半透明的细碎发梢与连贯奶白色水光",
+        "e": "airy translucent hair tips and soft milky crown sheen"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "书店临街橱窗",
+      "camera": "贴脸广角少女第一人称手部虚化",
+      "shot": "中近景",
+      "light": "傍晚金橙窗光",
+      "mood": "安静羞涩心动",
+      "composition": "眼睛锐利与前景手部虚焦",
+      "pose": "随动作自然决定",
+      "action": "抬头看镜头略显慌张",
+      "expression": "微微害羞"
     }
   }
 ]

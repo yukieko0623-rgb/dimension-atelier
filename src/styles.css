@@ -1557,6 +1557,11 @@ dialog :is(label,button,summary) { white-space:normal; overflow-wrap:anywhere; }
   opacity:0; transition:opacity .24s ease;
 }
 #styles .type-card img.ready { opacity:1; }
+/* Keep both the pointing hand and the star in the wide PV frame. */
+#styles [data-style-id="starry_night_white_outline_indie_pv"] .type-card img {
+  object-fit: contain;
+  background: #000;
+}
 #styles .choice { justify-content:flex-start; }
 #styles .choice .name { width:100%; }
 #styles .choice:not(:has(img)) { align-self:start; }

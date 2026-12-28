@@ -34,7 +34,7 @@ export function compileAll(frozen = {}) {
     if (!outputs[4].includes(" --v 9 --raw")) throw Error("Expected MJ V9 for "+style.id);
     for (const result of outputs.slice(2,4)) checkNano(result,style.id);
     if (style.id === "harajuku_decora_pop_cel") {
-      if (ir.version !== 1 || !nanoExcluded("别画水印") || !nanoExcluded("小别针，别画文字"))
+      if (ir.version !== 1 || !nanoExcluded("text-less") || !nanoExcluded("别画水印") || !nanoExcluded("小别针，别画文字"))
         throw Error("PromptIR version or exclusion screening changed");
       for (const result of outputs.slice(0, 4)) {
         if (result.negative || nanoExcluded(result.positive) || /馥芮白|Flat White/i.test(result.positive))
@@ -78,9 +78,10 @@ export function compileAll(frozen = {}) {
       if (style.ratio) {
         const nanoZh = style.id === "chibi_photo_overlay"
           ? style.z.replace("波澜不惊", "平静从容").replace("（弧度平淡，绝不画成夸张弯曲的弯月笑眼）", "，弧度极浅")
-          : style.id === "gritty_fisheye_overlay" ? style.z.replace("无缝合成", "自然合成") : style.z;
+          : style.id === "gritty_fisheye_overlay" ? style.z.replace("无缝合成", "自然合成")
+          : style.id === "soft_bloom_pastel_pov" ? style.z.replace("柔和克制而不发白洗灰", "柔和克制，色阶饱满通透") : style.z;
         if(!outputs[2].positive.includes(nanoZh)||!outputs[0].positive.includes(style.z.replace(/。$/,""))||
-           !outputs[1].positive.includes(style.e.replace(/[.]$/,""))||!outputs[4].includes("--ar 2:3"))
+           !outputs[1].positive.includes(style.e.replace(/[.]$/,""))||!outputs[4].includes("--ar " + style.ratio))
           throw Error("New style DNA or aspect ratio missing: "+style.id);
         for (const lang of ["zh","en"]) {
           const edited=compileNanoBanana({...ir,extra:"soft glow, avoid grain, no lettering, without text, 禁止水印，不要模糊"},lang);
@@ -91,17 +92,25 @@ export function compileAll(frozen = {}) {
       }
       if (!outputs[4].startsWith(details.mj)) throw Error("MJ keywords missing for "+style.id);
       s.values.outfit = "现代休闲装";
-      if (style.id === "glossy_luminous_pov") {
+      if (["glossy_luminous_pov", "soft_bloom_pastel_pov"].includes(style.id)) {
         const zh = outputs[0].positive, en = outputs[3].positive;
-        if (!zh.includes("女友/少女同伴视角") || !zh.includes("女性 POV 手部必须纤细自然") ||
+        if (!zh.includes("从画面右侧伸入必为右手、从左侧伸入必为左手，五指自然清晰") ||
+            !zh.includes("左侧伸入为左手，大拇指随掌心朝向自然分布") ||
             !zh.includes(style.profile.camera) || !zh.includes(style.profile.action) ||
-            !en.includes("tender girl-to-girl POV immersion") ||
-            !zh.includes("从画面右侧伸入必为右手、从左侧伸入必为左手") ||
-            !zh.includes("左侧伸入为左手，大拇指朝向内侧") ||
-            !en.includes("thumb oriented inward toward the viewer's centerline") ||
-            !en.includes("foreground hand entering from the matching side with thumb oriented inward") ||
-            !en.includes("matching side (thumb oriented inward) gently ruffling her hair"))
-          throw Error("Female POV template or director selection missing");
+            !en.includes("five-fingered slender feminine foreground hand entering from the matching side with natural finger and thumb alignment") ||
+            !en.includes("palm orientation and gesture") ||
+            /拇指[^。；]*内侧|thumb oriented inward|viewer's centerline/i.test(zh + en))
+          throw Error("Same-side POV hand or camera missing: " + style.id);
+        if (style.id === "glossy_luminous_pov" &&
+            (!zh.includes("女友/少女同伴视角") || !zh.includes("女性 POV 手部必须纤细自然") ||
+             !en.includes("tender girl-to-girl POV immersion") ||
+             !en.includes("thumb and four fingers naturally aligned") ||
+             !en.includes("natural finger and thumb alignment for a downward palm")))
+          throw Error("Glossy POV headpat gesture");
+        if (style.id === "soft_bloom_pastel_pov" &&
+            (!zh.includes("抓握/承接动作自然分布") || !en.includes("fingers and thumb positioned naturally") ||
+             en.includes("downward palm")))
+          throw Error("Soft-bloom POV palm orientation");
       }
       if (style.id === "chibi_photo_overlay") {
         const expression = "expr:mido";

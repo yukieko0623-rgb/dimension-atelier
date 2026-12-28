@@ -240,7 +240,14 @@
     "chibi_photo_overlay": "実写旅撮りちびキャラ合成風",
     "gritty_fisheye_overlay": "ダーク魚眼・実写アニメ合成",
     "morning_backlit_airy": "朝光の逆光と淡い霧の透明感イラスト",
-    "glossy_luminous_pov": "みずみずしい薄厚塗りの一人称イラスト"
+    "glossy_luminous_pov": "みずみずしい薄厚塗りの一人称イラスト",
+    "soft_bloom_pastel_pov": "柔らかな光とマットな艶のパステル一人称イラスト",
+    "starry_night_white_outline_indie_pv": "星夜の白フチ手描き PV",
+    "sunlit_photo_overlay_anime": "冬の強い日差しと実写合成アニメ",
+    "night_flash_2d_photo_overlay": "深夜の直射フラッシュとサブカル実写合成 2D",
+    "grid_locked_retro_chibi_pixel_art": "直交グリッドのレトロちびドット絵",
+    "summer_dewy_high_bloom_anime": "真夏の強い逆光とみずみずしい漫画風イラスト",
+    "backlit_film_2d_photo_fusion": "逆光フィルム実写合成 2D"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -444,7 +451,14 @@
     "chibi_photo_overlay": "実写・もちもち顔",
     "gritty_fisheye_overlay": "魚眼・路地裏",
     "morning_backlit_airy": "朝霧・逆光",
-    "glossy_luminous_pov": "艶・頭なで"
+    "glossy_luminous_pov": "艶・頭なで",
+    "soft_bloom_pastel_pov": "淡い光・手渡し",
+    "starry_night_white_outline_indie_pv": "星空・白フチ",
+    "sunlit_photo_overlay_anime": "冬光・木漏れ日",
+    "night_flash_2d_photo_overlay": "直射フラッシュ・斜線",
+    "grid_locked_retro_chibi_pixel_art": "正方形・光だまり",
+    "summer_dewy_high_bloom_anime": "真夏・きらめき",
+    "backlit_film_2d_photo_fusion": "金色の逆光・フィルム"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -4073,7 +4087,14 @@
     "chibi_photo_overlay": "雪の林が車窓を流れ、眠そうなちびキャラが座席に身をうずめる。",
     "gritty_fisheye_overlay": "自販機の光が黒い斜線をかすめ、魚眼レンズの手前で靴底がぼける。",
     "morning_backlit_airy": "窓の朝日が後れ毛を照らし、手前の花が淡い光の玉に溶ける。",
-    "glossy_luminous_pov": "画面の端から頭に手が伸び、見上げる瞳に窓の光が映る。"
+    "glossy_luminous_pov": "画面の端から頭に手が伸び、見上げる瞳に窓の光が映る。",
+    "soft_bloom_pastel_pov": "夕暮れの書店の明かりが毛先を照らし、手前で差し出すいちごミルクがふんわりぼける。",
+    "starry_night_white_outline_indie_pv": "太い墨線と白いフチが星空に映える、手描き音楽映像のひとコマ。",
+    "sunlit_photo_overlay_anime": "冬の澄んだ日差しと木漏れ日が、細い線のセル画と実写の風景をつなぐ。",
+    "night_flash_2d_photo_overlay": "冷たい正面フラッシュがざらついたペンの斜線を照らし、実写の夜景が暗く沈む。",
+    "grid_locked_retro_chibi_pixel_art": "水平にそろえたドットで描く二頭身のキャラクターを、段階的な光が包む。",
+    "summer_dewy_high_bloom_anime": "真夏の強い逆光が髪にあふれ、澄んだ瞳と小さな汗の粒が輝く。",
+    "backlit_film_2d_photo_fusion": "薄い布を透かす金色の逆光と暖かなグレーのフィルム写真に、繊細なセル画を重ねる。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -4113,6 +4134,13 @@
     "chibi_photo_overlay": "実写・もちもち顔",
     "gritty_fisheye_overlay": "魚眼・路地裏",
     "morning_backlit_airy": "朝霧・逆光",
-    "glossy_luminous_pov": "艶・頭なで"
+    "glossy_luminous_pov": "艶・頭なで",
+    "soft_bloom_pastel_pov": "淡い光・手渡し",
+    "starry_night_white_outline_indie_pv": "星空・白フチ",
+    "sunlit_photo_overlay_anime": "冬光・木漏れ日",
+    "night_flash_2d_photo_overlay": "直射フラッシュ・斜線",
+    "grid_locked_retro_chibi_pixel_art": "正方形・光だまり",
+    "summer_dewy_high_bloom_anime": "真夏・きらめき",
+    "backlit_film_2d_photo_fusion": "金色の逆光・フィルム"
   }
 }

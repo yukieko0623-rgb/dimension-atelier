@@ -430,9 +430,87 @@
     "tags": "水光 · 摸头",
     "mj": "Glossy luminous Japanese anime painting, high-angle first-person POV, softly blurred viewer hand patting the head, upturned crystalline eyes, shy blush, silky hair, luminous satin folds, warm window light and creamy f/1.4 bokeh",
     "gpt": {
-      "scene": "全视角严格采用女性第一人称亲密视角（POV，女友/少女同伴视角）微俯拍广角中近景，镜头高度略高于人物。画面边缘（如前景上方或侧下方）自然伸入一只被镜头柔和虚化的纤细白皙女性手部（手指修长细腻、带着温柔的少女手腕与衣袖，严格遵循第一人称解剖逻辑：从画面右侧伸入必为右手、从左侧伸入必为左手，大拇指始终自然朝向画面中线内侧，如轻揉发顶、轻抚脸颊、递出小物），与人物形成强烈的面对面亲密贴贴交互感。人物常略带害羞、傲娇、微嗔或羞涩笑意，迎着镜头仰视或抬眼，极具情绪代入感。",
+      "scene": "全视角严格采用女性第一人称亲密视角（POV，女友/少女同伴视角）微俯拍广角中近景，镜头高度略高于人物。画面边缘（如前景上方或侧下方）自然伸入一只被镜头柔和虚化的纤细白皙女性手部（手指修长细腻、带着温柔的少女手腕与衣袖，严格遵循第一人称同侧五指解剖逻辑：从画面右侧伸入必为右手、从左侧伸入必为左手，五指自然清晰，大拇指与四指随掌心朝向及互动动作自然分布，如轻揉发顶、轻抚脸颊、递出小物），与人物形成强烈的面对面亲密贴贴交互感。人物常略带害羞、傲娇、微嗔或羞涩笑意，迎着镜头仰视或抬眼，极具情绪代入感。",
       "lighting": "明亮饱满的自然散射光、窗光或黄昏夕阳暖光。在发丝、瞳孔、缎面衣褶边缘勾勒出晶莹剔透的水润高光，面部与指尖透出暖粉微光，阴影过渡饱满立体，光影质感油润饱满。",
-      "redLines": "严禁画成扁平赛璐璐、粗糙黑线或暗沉粗糙风格，必须严格保持水润高光、立体缎面褶皱与宝石通透眼眸的精良半厚涂质感；前景伸入的女性 POV 手部必须纤细自然、符合同侧左右手解剖逻辑（右侧伸入为右手、左侧伸入为左手，大拇指朝向内侧）并带有光学柔焦，严禁反手、畸形或生硬；严禁生成任何文字、台词或漫画分栏。"
+      "redLines": "严禁画成扁平赛璐璐、粗糙黑线或暗沉粗糙风格，必须严格保持水润高光、立体缎面褶皱与宝石通透眼眸的精良半厚涂质感；前景伸入的女性 POV 手部必须纤细自然、符合同侧五指解剖逻辑（右侧伸入为右手、左侧伸入为左手，大拇指随掌心朝向自然分布）并带有光学柔焦，严禁多指、反手、畸形或生硬；严禁生成任何文字、台词或漫画分栏。"
+    },
+    "mjVersion": 9
+  },
+  "soft_bloom_pastel_pov": {
+    "subtitle": "柔雾 · 递物",
+    "description": "傍晚书店的暖光落在发梢，镜头前递来的草莓牛奶微微虚焦。",
+    "tags": "柔雾 · 递物",
+    "mj": "Soft-bloom pastel gloss Japanese anime illustration, high-angle first-person female POV, softly blurred five-fingered hand entering from the matching side with fingers aligned to the palm and gesture, translucent misty eyes, shy upturned gaze, milky hair sheen, rounded soft-vinyl folds, deep green and navy shadows, delicate warm halation and creamy f/1.2 bokeh",
+    "gpt": {
+      "scene": "采用女性第一人称亲密视角（POV）微俯拍广角中近景。画面边缘自然伸入一只被镜头柔和虚化的纤细白皙女性手部（带着柔和衣袖，严格遵循第一人称同侧五指解剖逻辑：从画面右侧伸入必为右手、从左侧伸入必为左手，五指自然清晰，大拇指与四指随掌心朝向及抓握/承接动作自然分布），与人物产生日常递物、轻抚等面对面互动。人物常略带害羞、傲娇或微微慌张的神态仰视镜头，眼角或脸颊旁可点缀极小的透明羞涩汗珠，生活代入感极强。",
+      "lighting": "自然通透的室内漫射光、台灯暖光或傍晚橱窗暖光交织。温暖光线从侧后方洒出，在发丝、头饰与衣物边缘晕出细腻透亮的暖白光边；画面明暗层次分明且过渡柔和，既有暗部色彩压重，又有轻薄梦幻的柔光空气感。",
+      "redLines": "严禁整张画面过度发白、蒙厚重白雾或洗淡成灰白一片，必须保留清晰的暗部色阶与真实环境光线；同时严禁画成高饱和高反差的商业 2.5D 硬厚涂 CG，必须严格保持轻薄柔光晕染、平柔幼态软萌脸、清澈水雾浅瞳与圆润软胶雾面衣褶；前景女性手部必须符合同侧五指解剖逻辑（右侧伸入为右手、左侧伸入为左手，大拇指随掌心朝向自然分布）且柔和虚焦，严禁多指、反手或畸形；严禁生成任何文字、气泡框、漫画分格边框或水印。"
+    },
+    "mjVersion": 9
+  },
+  "starry_night_white_outline_indie_pv": {
+    "subtitle": "星夜 · 白边",
+    "description": "粗黑笔线和纯白贴纸边把角色从星夜中托起，像手书 PV 暂停的一帧。",
+    "tags": "星夜 · 白边",
+    "mj": "Indie hand-drawn anime PV keyframe, lively bold black ink strokes, limited flat cel palette, continuous pure white sticker rim, deep starry contrast, hand-drawn sparkles and emotion marks",
+    "gpt": {
+      "lighting": "深色背景与纯白外描边形成强反差。星光只用短线与小色块提亮，角色明暗以利落分界的平涂色阶表现。",
+      "redLines": "保留粗黑手绘线、限色平涂和环绕完整剪影的纯白外描边。严禁写实质感、3D 渲染或平滑厚涂，星光与情绪符号不得遮挡五官。"
+    },
+    "mjVersion": 9
+  },
+  "sunlit_photo_overlay_anime": {
+    "subtitle": "冷日光 · 斑影",
+    "description": "清冷冬日的光斑穿过发丝，落在细线赛璐璐人物和实拍街景上。",
+    "tags": "冷日光 · 斑影",
+    "mj": "Brisk high-key winter daylight photo overlay, fine gray-brown anime ink, transparent cel shading, crisp dappled sunlight, cool clean shadows, blown hair rim highlights, photographic f/1.8 bokeh",
+    "gpt": {
+      "lighting": "高调冬日冷光直射，脸颊、发缘与衣褶上分布清脆斑驳的亮斑。发丝迎光处局部过曝，背光处是干净的冷色阴影，斑驳光影与实景光源方向一致。",
+      "redLines": "背景必须是有真实光学景深的日光实拍，严禁纯手绘背景。人物严守极细线透明赛璐璐与平面动漫五官，严禁 3D 渲染、真人化或用暖灰胶片雾削弱斑驳直射光。"
+    },
+    "mjVersion": 9
+  },
+  "night_flash_2d_photo_overlay": {
+    "subtitle": "冷闪 · 排线",
+    "description": "直打冷闪照亮随性的交叉排线，远处的夜色迅速暗下去。",
+    "tags": "冷闪 · 排线",
+    "mj": "Raw subculture anime over late-night smartphone photography, scratchy black outlines, dense crosshatching, desaturated cool gray cel tones, direct cold-white front flash, flash falloff and grain",
+    "gpt": {
+      "lighting": "正面机顶冷白闪光灯直打人物，近处轮廓和排线清楚，亮度随距离迅速衰减。背景沉入深夜暗部，画幅边缘形成自然柔暗角，局部反光与闪光方向一致。",
+      "redLines": "严守粗糙黑线、密集排线与冷灰平涂，严禁圆润萌系厚涂。使用常规矩形实拍画幅与自然闪光衰减，严禁圆形鱼眼黑边、桶形畸变和环形遮罩。"
+    },
+    "mjVersion": 9
+  },
+  "grid_locked_retro_chibi_pixel_art": {
+    "subtitle": "方格 · 柔光",
+    "description": "两头身像素精灵站在阶梯状光池中，边缘泛起柔光。",
+    "tags": "方格 · 柔光",
+    "mj": "Orthogonal retro chibi pixel art, level 0-degree square pixel grid, chunky staircase edges, round two-head sprite, two-tone rectangular eyes, solid color clusters, stepped light pool and gentle bloom",
+    "gpt": {
+      "lighting": "随所选场景的光源位置和色温调整柔和光束与地面阶梯光池。暖光用相邻色阶向外递减，灯源与精灵边缘轻覆克制的 Bloom，方形像素边界清楚。",
+      "redLines": "严守 0° 网格、两头身与整格阶梯边缘，严禁斜向或旋转脏像素、混用网格尺度、抗锯齿糊边、写实描摹和高清矢量图。光晕不得抹平色块。"
+    },
+    "mjVersion": 9
+  },
+  "summer_dewy_high_bloom_anime": {
+    "subtitle": "盛夏 · 水光",
+    "description": "盛夏强逆光漫过发梢，水晶瞳与细小汗珠映着阳光。",
+    "tags": "盛夏 · 水光",
+    "mj": "High-key summer anime illustration, dewy semi-painterly shading, tiny translucent sweat beads, crystalline eyes, windblown fine hair, intense milky overexposed halation, single full-frame f/1.8 bokeh",
+    "gpt": {
+      "lighting": "盛夏户外强逆光从发梢、肩线和脸颊漫溢出大片过曝乳白色光晕。汗珠与瞳孔保留清透的点状高光，发缘亮白，背景高明度，暗面以通透反光托起。",
+      "redLines": "严守盛夏强逆光、水晶亮瞳与微汗水光半厚涂，保持完整单幅构图。严禁输出文字、旁白框、对话气泡、漫画分格边框或水印。"
+    },
+    "mjVersion": 9
+  },
+  "backlit_film_2d_photo_fusion": {
+    "subtitle": "暖金 · 胶片",
+    "description": "金色逆光透过轻薄衣料，细线平涂的动漫脸映在暖灰胶片景深中。",
+    "tags": "暖金 · 胶片",
+    "mj": "Low-contrast warm-gray 35mm photograph, flat hand-drawn 2D anime face, original youthful proportions, fine brown cel linework, golden-hour rim light, translucent fabric glow, organic grain and soft haze",
+    "gpt": {
+      "lighting": "低角度暖金强逆光沿发缘、配饰与人物外轮廓切出金白色亮边。薄纱等轻薄材质按实际衣料透出柔和暖光，正面由环境反光托起，维持清楚的二维平涂暗面与地面接触影。",
+      "redLines": "保持所选角色原始少女/少年比例与纯正 2D 扁平动漫脸，严禁 3D 写实/真人 Cosplay 化、严禁擅自画熟。胶片颗粒与光学散景属于实拍环境，严禁把人物五官做成摄影人像或把背景改为手绘。"
     },
     "mjVersion": 9
   }

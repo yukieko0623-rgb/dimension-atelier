@@ -5,7 +5,7 @@ export async function checkCards(page, context, withImages = true) {
     const cards = [...document.querySelectorAll("#styles .choice")];
     const issues = [];
     const bad = (id, problem) => issues.push(id + " " + problem);
-    if (cards.length !== 202) bad("catalog", cards.length);
+    if (cards.length !== 209) bad("catalog", cards.length);
     if (cards.at(-1)?.dataset.styleId !== "custom") bad("custom", "last");
     if (cards.at(-1)?.querySelector(".sub")?.textContent !== t("让您的模型自由发挥！")) bad("custom", "subtitle");
     let covers = 0;
@@ -35,7 +35,7 @@ export async function checkCards(page, context, withImages = true) {
       if (!img || img.loading !== (eager ? "eager" : "lazy") || img.decoding !== "async" ||
           img.getAttribute("fetchpriority") !== (eager ? "high" : "auto")) bad(id,"priority");
     }
-    if (withImages && covers !== 202) bad("covers",covers);
+    if (withImages && covers !== 209) bad("covers",covers);
     return issues;
   }, withImages);
   assert.deepEqual(issues, [], context + " " + issues.slice(0, 8).join(", "));
@@ -64,9 +64,9 @@ export async function checkSections(page) {
         seen.add(id);
       }
     }
-    check(seen.size === 194, "coverage");
+    check(seen.size === 201, "coverage");
     $("allDirectors").click();
-    check(ids().length === 194, "reset");
+    check(ids().length === 201, "reset");
     check(ids().at(-1) === "custom", "freeform last");
     cards[0].click();
     $("styleSearch").value = "Subculture Sweet-Goth Illustration";
@@ -76,6 +76,6 @@ export async function checkSections(page) {
     zone("kit");
     check($("browseSections").hidden && ids().length === 8, "kit isolation");
     zone("all");
-    check(!$("browseSections").hidden && ids().length === 202, "restore");
+    check(!$("browseSections").hidden && ids().length === 209, "restore");
   });
 }

@@ -1,0 +1,228 @@
+[
+  {
+    "id": "starry_night_white_outline_indie_pv",
+    "name": "星夜白边手绘 PV",
+    "en": "Starry Night White-Outline Indie PV",
+    "category": "动画与漫画",
+    "z": "星夜白边手绘 PV（Starry Night White-Outline Indie PV）风格：以独立手书 PV 的单帧原画呈现。粗黑钢笔勾线，笔锋起落、线宽变化和细微错位保留逐帧手绘的抖动感。以少量纯色作大块赛璐璐平涂，沿角色完整外轮廓紧贴一圈清晰连续的纯白贴纸边。所选场景以深邃星夜色调铺开，点缀疏密有致的手绘星光和简洁情绪符号，突出明快剪影。",
+    "e": "Indie hand-drawn animated PV illustration aesthetic, bold expressive black ink pen linework with subtle frame-by-frame hand-drawn stroke energy, minimalist limited-palette flat cel shading, crisp pure-white sticker-style outer outline hugging the entire character silhouette for strong contrast against a deep atmospheric starry backdrop tinted to the selected scene mood, accented with scattered hand-drawn starlight sparkles and playful minimal anime emotion marks, authentic 2D music video keyframe finish.",
+    "neg": "photorealism, 3D rendering, smooth impasto",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "border"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "粗黑笔线勾出整束发形，白边沿外缘连续收拢",
+        "e": "bold ink hair shapes with a continuous white outer rim"
+      }
+    },
+    "ratio": "16:9",
+    "profile": {
+      "scene": "城市夜景观景平台",
+      "camera": "正面平视横幅近摄",
+      "shot": "上半身",
+      "light": "深蓝环境光与玫粉侧光",
+      "mood": "元气甜萌贴纸感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "一手食指指向镜头",
+      "expression": "惊喜大笑或俏皮眨眼"
+    }
+  },
+  {
+    "id": "sunlit_photo_overlay_anime",
+    "name": "冬日强光实景日系",
+    "en": "Sunlit Photo-Overlay Anime",
+    "category": "现实融合",
+    "z": "冬日强光实景日系（Sunlit Photo-Overlay Anime）风格：将极细深灰褐色勾线的日系 2D 人物自然融入所选场景的真实冬日日光照片。面部维持扁平动漫比例与清亮通透的眼眸，透明赛璐璐色块边缘略带柔和笔触。实景保留清冽空气、真实材质与镜头眩光，背景呈现 f/1.8 大光圈的浅景深散景。",
+    "e": "Cross-dimensional sunlit photo-overlay 2D anime illustration, blending a delicate hand-drawn 2D Japanese anime character seamlessly into an authentic real-world daylight photograph matching the selected scene, ultra-fine dark grey-brown ink lineart, clean transparent cel shading with gentle painterly softness, luminous clear 2D anime eyes, flat stylized anime facial proportions, sharp bright patches of direct sunlight casting crisp sunlit dappled highlights across the face, hair edges, and clothing folds alongside cool clean shadows, bright overexposed sunlit rim highlights along hair strands, real optical f/1.8 shallow depth-of-field bokeh photography background, airy natural lens flare, brisk high-key photographic daylight realism.",
+    "neg": "illustrated background, 3D portrait, live-action face",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "极细发丝承接斑驳直射光与明亮过曝边缘",
+        "e": "fine strands with dappled sun patches and bright overexposed edges"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "林荫街道与安静路牌背景",
+      "camera": "侧前方平视抓拍",
+      "shot": "半身肖像",
+      "light": "清晨斑驳日光与冷蓝反射",
+      "mood": "清晨清爽生活抓拍",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "抬手遮挡刺眼阳光",
+      "expression": "温柔安静浅笑"
+    }
+  },
+  {
+    "id": "night_flash_2d_photo_overlay",
+    "name": "深夜闪光亚文化实景 2D",
+    "en": "Night Flash 2D Photo-Overlay",
+    "category": "现实融合",
+    "z": "深夜闪光亚文化实景 2D（Night Flash 2D Photo-Overlay）风格：粗糙随性的黑色钢笔线和密集交叉排线勾出带亚文化气质的 2D 人物。发梢、眼周、衣物转折保留碎笔与线头，极低饱和的冷灰赛璐璐平涂衬出清冷疏离感。所选环境呈现深夜手机随拍的真实材质、颗粒噪点和零星镜面反光。",
+    "e": "Gritty stylish subculture night-flash anime-over-photo illustration, compositing a raw sketchy 2D hand-drawn anime character seamlessly into an authentic late-night candid smartphone flash photograph matching the selected scene, expressive rough black ink pen linework with dense hand-drawn cross-hatching details, ultra-low-saturation muted cool-greyish 2D flat cel coloring, cool pale aloof indie subculture atmosphere, harsh direct cold-white front smartphone flash illuminating the 2D character cleanly against deep dark nighttime ambient shadows, authentic photographic grain, natural flash falloff vignetting, raw real-world textures and nighttime specular reflections across the photographic background.",
+    "neg": "rounded impasto, circular fisheye border, barrel distortion",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "碎笔黑线和交叉排线刻画受闪光照亮的发梢",
+        "e": "scratchy black strands and dense crosshatching in direct flash"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "深夜湿润街道",
+      "camera": "正面近距离肖像",
+      "shot": "胸像至半身近景",
+      "light": "冷色荧光灯",
+      "mood": "疏离安静的暗色氛围",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "肩膀轻转歪头看镜头",
+      "expression": "厌世倦怠半垂眼（细碎下睫毛）"
+    }
+  },
+  {
+    "id": "grid_locked_retro_chibi_pixel_art",
+    "name": "正交复古低像素 Q 版",
+    "en": "Grid-Locked Retro Chibi Pixel Art",
+    "category": "像素艺术",
+    "z": "正交复古低像素 Q 版（Grid-Locked Retro Chibi Pixel Art）风格：全画面 100% 锁定 0° 水平垂直正交方形像素网格。每个像素都是等大、水平对齐的清晰正方块，轮廓由逐格阶梯组成。角色为 2 头身圆润团子比例的复古游戏精灵，短小的手用连指手套形色块概括，纯色块边缘紧密相接。极简竖长方块眼分两阶色，点入细小白色高光，搭配横向像素腮红与单像素点嘴。场景简化为低细节暗色剪影。",
+    "e": "Authentic low-resolution retro indie game chibi pixel art illustration locked cleanly to a strict 0-degree horizontal-and-vertical orthogonal square pixel grid, every single pixel rendered as a crisp level axis-aligned square block forming clean stepped staircase contours across the entire frame, adorable plump 2-head-tall rounded chibi sprite proportions with simple stubby mitten-like pixel hands, pure solid flat color-block pixel sprites meeting cleanly edge to edge, charming minimalist cute vertical rectangular two-tone pixel eyes with tiny crisp white highlight dots, soft horizontal pixel blush marks, tiny single-pixel dot mouth, low-detail muted dusky silhouette background adapted to the selected scene, illuminated cleanly by an ambient pooled light cone and stepped ground glow adaptive to the selected scene lighting, gentle restrained modern bloom halo radiating softly along light sources and sprite rims, serene cozy retro indie game aesthetic.",
+    "neg": "rotated pixels, mixed grid sizes, photorealism, vector curves",
+    "zone": "director",
+    "meta": {
+      "medium": "pixel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "发型以整格色块和阶梯轮廓概括",
+        "e": "square pixel hair clusters with crisp stepped contours"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "复古书店",
+      "camera": "正面平视",
+      "shot": "Q版全身小人",
+      "light": "暖琥珀局部灯光",
+      "mood": "温馨怀旧的像素生活感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "自然站立展示服饰",
+      "expression": "微微害羞"
+    }
+  },
+  {
+    "id": "summer_dewy_high_bloom_anime",
+    "name": "盛夏水光强逆光轻漫",
+    "en": "Summer Dewy High-Bloom Anime",
+    "category": "清透街拍",
+    "z": "盛夏水光强逆光轻漫（Summer Dewy High-Bloom Anime）风格：高调明亮的盛夏日系轻漫单幅插画。精细线条融入水光半厚涂，肌肤泛着轻薄光泽，细小透明汗珠折射日光。衣物褶皱有流动的亮面反光，水晶般的大眼睛盛满清澈倒影与细碎高光。极细的发丝迎风飞扬，空气中漂浮闪亮微尘。所选场景铺展成明亮的 f/1.8 大光圈浅景深背景，整幅画面连贯完整。",
+    "e": "Radiant high-key summer dewy semi-painterly anime illustration bathed in intense overexposed milky-white sunlight bloom and breezy youthful energy, delicate fine anime linework, glossy luminous semi-painterly shading, soft dewy skin sheen with glistening tiny translucent sweat droplets, smooth glossy fabric folds catching bright daylight highlights, huge sparkling crystal-clear jewel anime eyes brimming with watery reflections, ultra-fine dynamic backlit hair strands glowing softly at the edges, brilliant high-key outdoor backlighting pouring halation bloom across hair, shoulders, and cheeks, floating sparkling dust motes and airy light particles, single cohesive full-frame composition with a brightly lit f/1.8 shallow depth-of-field background adapted to the selected scene.",
+    "neg": "lettering, captions, speech bubbles, panel dividers, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "飞扬的极细发丝被盛夏强逆光勾出亮白轮廓",
+        "e": "windblown fine strands edged in brilliant summer backlight"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "花田",
+      "camera": "正面略俯视",
+      "shot": "半身中近景",
+      "light": "太阳直射银白轮廓光",
+      "mood": "盛夏元气",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "一手挥手打招呼",
+      "expression": "俏皮元气笑"
+    }
+  },
+  {
+    "id": "backlit_film_2d_photo_fusion",
+    "name": "逆光胶片实景 2D",
+    "en": "Backlit Film 2D Photo-Fusion",
+    "category": "现实融合",
+    "z": "逆光胶片实景 2D（Backlit Film 2D Photo-Fusion）风格：纯正 2D 手绘日系人物融入所选场景的真实 35mm 复古胶片照片。深棕细线勾勒轮廓，赛璐璐平涂塑造扁平动漫脸、细腻眼神和小点鼻，延续所选角色原有的青春比例。整束发形与轻盈发丝相间。实拍背景呈现低反差暖灰调、自然胶片颗粒、薄薄空气雾与真实浅景深散景。",
+    "e": "Cinematic cross-dimensional backlit film 2D anime-over-photo illustration, seamlessly compositing a pure hand-drawn 2D Japanese anime character into an authentic 35mm vintage film real-world photograph matching the selected scene, crisp fine dark-brown anime ink lineart, clean flat 2D cel-shading, stylized anime hair clumps with airy backlit flyaway strands, flat simplified 2D anime facial structure with delicate expressive anime eyes and tiny dot nose, preserving the selected character's original youthful anime proportions, strong low-angle golden-hour backlighting slicing brilliant warm-white golden rim light across hair edges, accessories, and silhouette contours, luminous translucent sunlight glow diffusing gently through lightweight fabric layers while the front rests softly in balanced 2D shaded ambient light, authentic 35mm film photographic background featuring subtle organic film grain, low-contrast muted warm-vintage color grading, soft atmospheric haze, and shallow depth-of-field bokeh.",
+    "neg": "3D facial modeling, live-action cosplay, aged-up proportions, painted background",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "细线发束间透出低角度暖金轮廓光",
+        "e": "fine brown ink hair clumps and backlit flyaways edged in gold"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "高地草坡俯瞰城市与湖湾",
+      "camera": "侧前方平视",
+      "shot": "自然全身",
+      "light": "黄昏橙金逆光",
+      "mood": "怀旧旅行电影静帧",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "迎风回头",
+      "expression": "温柔安静浅笑"
+    }
+  }
+]

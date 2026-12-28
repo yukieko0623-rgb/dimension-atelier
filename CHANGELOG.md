@@ -1,5 +1,19 @@
 # 更新日志 / Changelog
 
+## v5.2.0 · 2026-12-28
+
+- 画风库现有 209 套，含 201 套自由导演画风和 8 套精装版式，每套均有封面。六款新画风支持自由更换角色、穿搭、场景与动作。
+- 「星夜白边手绘 PV」用粗黑钢笔线和白色贴纸边勾出星夜剪影。「正交复古低像素 Q 版」将两头身精灵对齐到 0° 方格，随场景光源调整阶梯光池。
+- 三款实景画风各有不同的用光。「冬日强光实景日系」强调清冷日光和斑驳亮斑，「深夜闪光亚文化实景 2D」用冷白直闪照亮手绘排线，「逆光胶片实景 2D」把扁平动漫脸与暖灰 35mm 胶片、金色轮廓光结合。
+- 「盛夏水光强逆光轻漫」以大面积乳白色逆光、微汗和水晶瞳表现夏日活力。此前预览的「柔雾软萌胶感 POV」也随本版收录，保留深色层次和轻薄柔光。两款 POV 画风的手指随掌心方向和动作调整。
+- 从 v5.1.0 的 202 套到本版的 209 套，包括上次本地预览的 1 套与本次新增的 6 套。六张实测 OC 封面按原比例压制为 512 像素宽的 WebP，已补齐五语名称、标签、简介和编译快照。
+
+- All 209 styles have covers, with 201 in Free Director and 8 Curated Layouts. Choose your own character, outfit, scene and action in each of the six new styles.
+- Starry Night White-Outline Indie PV frames lively ink strokes in white. Grid-Locked Retro Chibi Pixel Art aligns two-head-tall sprites and stepped pools of light to a level square grid.
+- Sunlit Photo-Overlay Anime uses crisp winter light. Night Flash 2D Photo-Overlay pairs cold frontal flash with rough crosshatching. Backlit Film 2D Photo-Fusion preserves flat anime faces against warm-gray 35mm grain and golden rim light.
+- Summer Dewy High-Bloom Anime pairs milky summer backlight with sparkling eyes and tiny sweat droplets. The preview style Soft-Bloom Pastel Gloss POV Anime joins the catalog with gentler glow and deeper shadows. Both POV styles adapt finger placement to palm orientation and gesture.
+- The 202 styles in v5.1.0, one local preview and six new entries bring the total to 209. All six include original OC covers, localized names, tags and descriptions in five languages, and compiler snapshots.
+
 ## v5.1.0 · 2026-12-28
 
 - 画风库共 202 套，含 194 套自由导演画风和 8 套精装版式，全部配有封面。新增 3 套支持 ChatGPT 与 Nano Banana 的画风，分别为暗黑鱼眼实景二次元（Gritty Fisheye 2D Photo-Overlay）、晨光柔雾清透插画（Morning Backlit Airy Anime）和水光轻厚涂 POV 插画（Glossy Luminous POV Anime）。

@@ -32,13 +32,16 @@ export async function checkStyleLibrary(page) {
     window.prompt = () => "wrong:pop";
     $("importFavorites").click();
     check(ids().join() === id, "prefix");
-    window.prompt = () => "DA-FAV:pop, pop,missing,__proto__,custom," + id;
+    window.prompt = () => "DA-FAV:pop, pop,missing,__proto__,custom,soft_bloom_pastel_pov," + id;
     $("importFavorites").click();
-    check(ids().join() === id + ",pop,custom", "validated union");
+    check(ids().join() === id + ",pop,custom,soft_bloom_pastel_pov", "validated union");
     star("custom").click();
-    check(ids().join() === id + ",pop", "remove in place");
+    check(ids().join() === id + ",pop,soft_bloom_pastel_pov", "remove in place");
+    star("soft_bloom_pastel_pov").click();
     $("drawStyle").click();
     check(s.style === "pop", "draw from two favorites");
+    window.prompt = () => "DA-FAV:soft_bloom_pastel_pov";
+    $("importFavorites").click();
     $("recentStyles").click();
     check(!ids().length && $("styles").textContent.trim(), "recent empty");
     const history = ["pop","reality","story","gothic","custom","summer","ligne","cyber",id,"custom"];
@@ -57,6 +60,9 @@ export async function checkStyleLibrary(page) {
   await page.evaluate(() => window.atelierReady);
   await page.evaluate(() => {
     $("favoriteStyles").click();
+    const bloom = $("styles").querySelector('[data-style-id="soft_bloom_pastel_pov"] .style-star');
+    if (!bloom || bloom.ariaPressed !== "true") throw Error("Soft-bloom favorite reload");
+    bloom.click();
     if ($("styles").children.length !== 2 || !$("styles").querySelector('[data-style-id="chibi_photo_overlay"]'))
       throw Error("Favorites reload");
     $("favoritesOnly").click();

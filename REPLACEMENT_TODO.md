@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 202 套，封面与例图均已覆盖 52 套，待补 150 套。
-已有封面 202 套，缺封面 0 套。已有例图 52 套，缺例图 150 套。
+共 209 套，封面与例图均已覆盖 52 套，待补 157 套。
+已有封面 209 套，缺封面 0 套。已有例图 52 套，缺例图 157 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -157,3 +157,10 @@
 | gritty_fisheye_overlay | 暗黑鱼眼实景二次元 | 现实融合 | 自由导演区 | 例图 |
 | morning_backlit_airy | 晨光柔雾清透插画 | 清透街拍 | 自由导演区 | 例图 |
 | glossy_luminous_pov | 水光轻厚涂 POV 插画 | 精致肖像 | 自由导演区 | 例图 |
+| soft_bloom_pastel_pov | 柔雾软萌胶感 POV | 精致肖像 | 自由导演区 | 例图 |
+| starry_night_white_outline_indie_pv | 星夜白边手绘 PV | 动画与漫画 | 自由导演区 | 例图 |
+| sunlit_photo_overlay_anime | 冬日强光实景日系 | 现实融合 | 自由导演区 | 例图 |
+| night_flash_2d_photo_overlay | 深夜闪光亚文化实景 2D | 现实融合 | 自由导演区 | 例图 |
+| grid_locked_retro_chibi_pixel_art | 正交复古低像素 Q 版 | 像素艺术 | 自由导演区 | 例图 |
+| summer_dewy_high_bloom_anime | 盛夏水光强逆光轻漫 | 清透街拍 | 自由导演区 | 例图 |
+| backlit_film_2d_photo_fusion | 逆光胶片实景 2D | 现实融合 | 自由导演区 | 例图 |

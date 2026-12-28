@@ -201,7 +201,14 @@
     "chibi_photo_overlay": "assets/covers/chibi_photo_overlay.webp",
     "gritty_fisheye_overlay": "assets/covers/gritty_fisheye_overlay.webp",
     "morning_backlit_airy": "assets/covers/morning_backlit_airy.webp",
-    "glossy_luminous_pov": "assets/covers/glossy_luminous_pov.webp"
+    "glossy_luminous_pov": "assets/covers/glossy_luminous_pov.webp",
+    "soft_bloom_pastel_pov": "assets/covers/soft_bloom_pastel_pov.webp",
+    "starry_night_white_outline_indie_pv": "assets/covers/starry_night_white_outline_indie_pv.webp",
+    "sunlit_photo_overlay_anime": "assets/covers/sunlit_photo_overlay_anime.webp",
+    "night_flash_2d_photo_overlay": "assets/covers/night_flash_2d_photo_overlay.webp",
+    "grid_locked_retro_chibi_pixel_art": "assets/covers/grid_locked_retro_chibi_pixel_art.webp",
+    "summer_dewy_high_bloom_anime": "assets/covers/summer_dewy_high_bloom_anime.webp",
+    "backlit_film_2d_photo_fusion": "assets/covers/backlit_film_2d_photo_fusion.webp"
   },
   "gallery": [
     {

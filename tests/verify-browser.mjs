@@ -17,9 +17,12 @@ const glass="patisserieGlassOrnateFrame";
 const restored = Object.keys(json("tests/restored305.json"));
 const v490 = Object.keys(json("tests/v490.json"));
 const v480 = Object.keys(json("tests/v480.json"));
+const v520 = Object.keys(json("tests/v520.json"));
+assert.equal(v520.length, 6);
+const softBloom = "soft_bloom_pastel_pov";
 const trio = ["gritty_fisheye_overlay", "morning_backlit_airy", "glossy_luminous_pov"];
 const newStyles = [
-  ...v480, ...v490, "chibi_photo_overlay", ...trio,
+  ...v480, ...v490, "chibi_photo_overlay", ...trio, softBloom, ...v520,
   "mist_blue_ink_wash",
   "vintage_crimson_doll_impasto",
   "starlight_flat_gouache",
@@ -48,12 +51,19 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored,"chibi_photo_overlay",...trio]);
-  assert.equal(styles.length,202);
-  assert.equal(styles.filter(st=>st.zone==="director").length,194);
+  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored,"chibi_photo_overlay",...trio, softBloom, ...v520]);
+  assert.equal(styles.length,209);
+  assert.equal(styles.filter(st=>st.zone==="director").length,201);
   assert.equal(styles.filter(st=>st.zone==="kit").length,8);
-  assert.equal(styles.filter(st=>covers[st.id]).length,202);
-  assert.equal(Object.keys(covers).length,202);
+  assert.equal(styles.filter(st=>covers[st.id]).length,209);
+  assert.equal(Object.keys(covers).length,209);
+  for (const id of v520) {
+    const style = styles.find(st => st.id === id);
+    const details = json("src/data/director-details.json")[id];
+    assert(!/\b(?:no|not|never|zero|none|without|negative)\b|-(?:less|free)\b/i.test(style.e), id);
+    const definition = [style.z, style.e, details.mj, ...Object.values(details.gpt)].join(" ");
+    assert(!/米朵|馥芮白|女仆装|泳装|运动服|厨房|出租车|操场|甲板|\b(?:Miduo|Mido|Flat White|maid uniform|swimsuit|sportswear|kitchen|taxi|playground|deck)\b/i.test(definition), id);
+  }
   const require=createRequire(import.meta.url);
   let sharp;
   try { sharp=require("sharp") } catch { sharp=createRequire(process.execPath)("sharp") }
@@ -164,8 +174,8 @@ async function checkBrowser(){
   assert.equal(Object.keys(frozenHashes).length,152);
   assert.equal(Object.keys(baseline).length,191);
   assert.equal(restored.length,7);
-  Object.assign(baseline,json("tests/restored305.json"),json("tests/chibi-photo.json"),json("tests/director-trio.json"));
-  assert.equal(Object.keys(baseline).length,202);
+  Object.assign(baseline,json("tests/restored305.json"),json("tests/chibi-photo.json"),json("tests/director-trio.json"),json("tests/soft-bloom.json"),json("tests/v520.json"));
+  assert.equal(Object.keys(baseline).length,209);
   const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
@@ -305,7 +315,7 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const removed=lang==="zh-TW"?[...v480,...v490,"chibi_photo_overlay",...trio,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
+        const removed=lang==="zh-TW"?[...v480,...v490,"chibi_photo_overlay",...trio, softBloom, ...v520,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
           lang==="ja"?[...newDirectors,...newStyles]:addedIds;
         const priorCount=lang==="zh-TW"?176:lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
         legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id) && !restored.includes(x.id));
@@ -388,7 +398,8 @@ async function checkDirectors(page,labels){
             const nano=compileNanoBanana(ir,lang);
             const nanoDNA = id === "chibi_photo_overlay" && lang === "zh"
               ? dna.replace("波澜不惊", "平静从容").replace("（弧度平淡，绝不画成夸张弯曲的弯月笑眼）", "，弧度极浅")
-              : id === "gritty_fisheye_overlay" ? dna.replace("无缝合成", "自然合成") : dna;
+              : id === "gritty_fisheye_overlay" ? dna.replace("无缝合成", "自然合成")
+              : id === "soft_bloom_pastel_pov" ? dna.replace("柔和克制而不发白洗灰", "柔和克制，色阶饱满通透") : dna;
             if(nano.negative||nanoExcluded(nano.positive)||!nano.positive.includes(nanoDNA)||
                 !compileGPT(ir,lang).positive.includes(dna))
               throw Error(id+" "+mode+" "+lang+" DNA or Nano exclusion");
@@ -443,7 +454,7 @@ async function checkDirectors(page,labels){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/202.*202/);
+  assert.match(await page.textContent("#count42"),/209.*209/);
 }
 
 async function checkDailyShots(page){

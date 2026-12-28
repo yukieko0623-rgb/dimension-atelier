@@ -240,7 +240,14 @@
     "chibi_photo_overlay": "2D Chibi Photo-Overlay Snapshot",
     "gritty_fisheye_overlay": "Gritty Fisheye 2D Photo-Overlay",
     "morning_backlit_airy": "Morning Backlit Airy Anime",
-    "glossy_luminous_pov": "Glossy Luminous POV Anime"
+    "glossy_luminous_pov": "Glossy Luminous POV Anime",
+    "soft_bloom_pastel_pov": "Soft-Bloom Pastel Gloss POV Anime",
+    "starry_night_white_outline_indie_pv": "Starry Night White-Outline Indie PV",
+    "sunlit_photo_overlay_anime": "Sunlit Photo-Overlay Anime",
+    "night_flash_2d_photo_overlay": "Night Flash 2D Photo-Overlay",
+    "grid_locked_retro_chibi_pixel_art": "Grid-Locked Retro Chibi Pixel Art",
+    "summer_dewy_high_bloom_anime": "Summer Dewy High-Bloom Anime",
+    "backlit_film_2d_photo_fusion": "Backlit Film 2D Photo-Fusion"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -444,7 +451,14 @@
     "chibi_photo_overlay": "Photo · Mochi cheeks",
     "gritty_fisheye_overlay": "Fisheye · Alley",
     "morning_backlit_airy": "Morning · Halation",
-    "glossy_luminous_pov": "Gloss · Head pat"
+    "glossy_luminous_pov": "Gloss · Head pat",
+    "soft_bloom_pastel_pov": "Bloom · Offering",
+    "starry_night_white_outline_indie_pv": "Ink · Starry sky",
+    "sunlit_photo_overlay_anime": "Winter · Dappled light",
+    "night_flash_2d_photo_overlay": "Flash · Crosshatching",
+    "grid_locked_retro_chibi_pixel_art": "Grid · Glow",
+    "summer_dewy_high_bloom_anime": "Summer · Dew",
+    "backlit_film_2d_photo_fusion": "Film · Golden hour"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -3698,7 +3712,7 @@
     "action.18": "Natural spontaneous expression",
     "camera.132": "extreme circular fisheye high-angle shot with dark corner vignetting and barrel distortion",
     "camera.133": "extreme low-angle ultra-wide worm's-eye view with dramatic foreshortening",
-    "camera.134": "close-up high-angle first-person female POV shot with a softly blurred, anatomically accurate slender feminine foreground hand entering from the matching side with thumb oriented inward",
+    "camera.134": "close-up high-angle first-person female POV shot with a softly blurred, anatomically accurate five-fingered slender feminine foreground hand entering from the matching side with natural finger and thumb alignment",
     "camera.135": "vertigo-inducing downward wide-angle high-rise perspective",
     "scene.331": "gritty late-night narrow back alley plastered with graffiti stickers",
     "scene.332": "glowing sticker-bombed Japanese vending machine corner at night",
@@ -3707,19 +3721,19 @@
     "scene.335": "weathered vintage tiled bathroom inside a peeling old bathtub",
     "scene.336": "golden hour sunset high school classroom by the window",
     "scene.337": "sunlit maid cafe interior with treats and wooden tables",
-    "mido.223": "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur",
+    "mido.223": "first-person female POV headpatting gesture with an anatomically accurate, five-fingered delicate slender feminine hand entering from the matching side (natural finger and thumb alignment for a downward palm) gently ruffling her hair in soft foreground blur",
     "mido.224": "forming a heart gesture with both hands in front of chest",
     "mido.225": "leaning against an alley wall, pressing an index finger to lips in a \"shh\" gesture",
     "mido.226": "squatting low in front of vending machines with arms resting between knees",
     "mido.227": "swinging on playground swings, kicking one foot toward the low-angle lens",
     "mido.228": "curling up inside a bathtub holding knees",
-    "elumi.223": "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur",
+    "elumi.223": "first-person female POV headpatting gesture with an anatomically accurate, five-fingered delicate slender feminine hand entering from the matching side (natural finger and thumb alignment for a downward palm) gently ruffling her hair in soft foreground blur",
     "elumi.224": "forming a heart gesture with both hands in front of chest",
     "elumi.225": "leaning against an alley wall, pressing an index finger to lips in a \"shh\" gesture",
     "elumi.226": "squatting low in front of vending machines with arms resting between knees",
     "elumi.227": "swinging on playground swings, kicking one foot toward the low-angle lens",
     "elumi.228": "curling up inside a bathtub holding knees",
-    "single.212": "first-person female POV headpatting gesture with an anatomically accurate, delicate slender feminine hand entering from the matching side (thumb oriented inward) gently ruffling her hair in soft foreground blur",
+    "single.212": "first-person female POV headpatting gesture with an anatomically accurate, five-fingered delicate slender feminine hand entering from the matching side (natural finger and thumb alignment for a downward palm) gently ruffling her hair in soft foreground blur",
     "single.213": "forming a heart gesture with both hands in front of chest",
     "single.214": "leaning against an alley wall, pressing an index finger to lips in a \"shh\" gesture",
     "single.215": "squatting low in front of vending machines with arms resting between knees",
@@ -4073,7 +4087,14 @@
     "chibi_photo_overlay": "A sleepy chibi curls up in a train seat as snowy trees rush past.",
     "gritty_fisheye_overlay": "Vending machine light grazes rough ink while a shoe blurs near the lens.",
     "morning_backlit_airy": "Morning light catches the flyaways as nearby flowers soften into bokeh.",
-    "glossy_luminous_pov": "A hand reaches in from the edge of the frame. Window light glints in upturned eyes."
+    "glossy_luminous_pov": "A hand reaches in from the edge of the frame. Window light glints in upturned eyes.",
+    "soft_bloom_pastel_pov": "Warm bookshop light catches her hair at dusk. A carton of strawberry milk blurs softly in the foreground.",
+    "starry_night_white_outline_indie_pv": "Bold ink and a white sticker edge pop against a starry sky in a hand-drawn music video frame.",
+    "sunlit_photo_overlay_anime": "Crisp patches of winter sunlight connect a fine-lined cel character to a real daylight photograph.",
+    "night_flash_2d_photo_overlay": "Cold frontal flash picks out loose ink hatching as the night photograph falls into shadow.",
+    "grid_locked_retro_chibi_pixel_art": "A two-head-tall sprite stands in a pool of stepped light with a gentle glow around its square pixels.",
+    "summer_dewy_high_bloom_anime": "Milky summer backlight spills over fine hair, sparkling eyes and glistening beads of sweat.",
+    "backlit_film_2d_photo_fusion": "Golden light filters through fabric against warm-gray film grain. The face retains its flat cel shapes."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -4113,6 +4134,13 @@
     "chibi_photo_overlay": "Photo · Mochi cheeks",
     "gritty_fisheye_overlay": "Fisheye · Alley",
     "morning_backlit_airy": "Morning · Halation",
-    "glossy_luminous_pov": "Gloss · Head pat"
+    "glossy_luminous_pov": "Gloss · Head pat",
+    "soft_bloom_pastel_pov": "Bloom · Offering",
+    "starry_night_white_outline_indie_pv": "Ink · Starry sky",
+    "sunlit_photo_overlay_anime": "Winter · Dappled light",
+    "night_flash_2d_photo_overlay": "Flash · Crosshatching",
+    "grid_locked_retro_chibi_pixel_art": "Grid · Glow",
+    "summer_dewy_high_bloom_anime": "Summer · Dew",
+    "backlit_film_2d_photo_fusion": "Film · Golden hour"
   }
 }
