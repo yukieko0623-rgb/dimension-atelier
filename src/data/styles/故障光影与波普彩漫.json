@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fisheye_glitch_warp_subculture",
+    "name": "鱼眼故障撕裂亚文化",
+    "en": "Fisheye Glitch Warp Subculture",
+    "category": "潮流亚文化与平面肖像",
+    "z": "鱼眼故障撕裂亚文化（Fisheye Glitch Warp Subculture）风格：极端超广角鱼眼俯拍，画面边缘向外鼓起。锋利纤细的冷色素描暗线配低饱和、苍白冷灰的赛璐璐厚涂。背景和四周出现像素块错位（datamosh）、液态波浪撕裂（wave warp）与青红 RGB 重影。少量故障碎片叠过发梢和衣物外缘，五官与眼神始终清晰锐利。人物沿用所选角色原始的 5.5–6 头身少女或少年比例和原本瞳色。",
+    "e": "Extreme wide-angle fisheye high-angle 2D anime illustration in a gritty glitch-warp subculture style. Fine razor-sharp dark sketch-like anime lineart paired with pale, low-saturation cool-grey cel-painterly shading. Intense digital datamosh pixel blocks, liquid wave-warp distortion ripples, and bold cyan-and-red RGB chromatic aberration tear through the gritty atmospheric backdrop and subtly overlap outer hair and clothing edges, while the character's face, original eye color, and youthful anime proportions remain crisp and clearly readable. Dim overcast cool-grey ambient lighting with subtle neon cyan and magenta glitch pixel accents, keeping background surfaces clean and plain. The figure retains the original anime proportions at 5.5–6 heads tall.",
+    "neg": "photorealistic face, 3D character, graffiti, blurred eyes",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "锋利细线勾出发束，青红重影掠过发缘",
+        "e": "fine sharp hair strokes with cyan-red echoes along the outer edges"
+      }
+    },
+    "ratio": "1:1",
+    "profile": {
+      "scene": "灰白雨后斑驳街道",
+      "camera": "极端鱼眼俯拍（带黑边暗角）",
+      "shot": "大脸与上半身特写",
+      "light": "阴天自然漫射光",
+      "mood": "颓废压抑与叛逆感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "抬眼望向镜头",
+      "expression": "阴郁冷淡的半垂眼"
+    }
+  },
+  {
+    "id": "dim_cyan_motion_photo_overlay",
+    "name": "冷青暗调动感实景 2D",
+    "en": "Dim Cyan Motion Photo Overlay",
+    "category": "现实融合",
+    "z": "冷青暗调动感实景 2D（Dim Cyan Motion Photo Overlay）风格：混合媒介实景 2D 插画。所选场景采用极低曝光的暗青灰真实照片，四角压入深暗。慢门把高速掠过的背景元素拉成丝滑的横向动态拖影。人物以极细柔和暗线勾勒，铺上低明度、低饱和冷灰哑光赛璐璐色块，融入暗青环境。人物沿用所选角色原始的 5.5–6 头身少女或少年比例和原本瞳色。",
+    "e": "Mixed-media 2D anime illustration composited onto a deeply shadowed, heavily underexposed dark teal-cyan real-world photographic environment with heavy dark corner vignetting. Expressive fast-moving background elements dissolve into long sweeping horizontal streaks of silky motion blur and smeared metallic light trails captured with a slow shutter speed. The character is rendered strictly as a 100% 2D flat cel-shaded anime drawing preserving youthful anime head-body proportions and original eye color, drawn with ultra-fine delicate dark ink outlines and low-brightness desaturated cool-grey matte shading that sinks naturally into the moody dark teal-blue shadows. Very dim low-key cinematic lighting, deep dark teal ambient atmosphere, plain bare architectural surfaces, and a faint cool rim sheen along hair and silhouette edges. The figure retains the original anime proportions at 5.5–6 heads tall.",
+    "neg": "live-action face, 3D character, cosplay, mature proportions, signage, digits",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "极细暗线勾勒静止清晰的发丝，发梢泛出微弱冷光",
+        "e": "fine dark hair lines held sharp against moving lights, faint cool sheen at the tips"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "城市高架桥下安全步道",
+      "camera": "侧前方平视抓拍",
+      "shot": "自然全身",
+      "light": "极低照度微弱侧光",
+      "mood": "疏离安静的暗色氛围",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "侧肩回头看镜头",
+      "expression": "清冷平静微表情"
+    }
+  },
+  {
+    "id": "pink_line_halftone_moe_manga",
+    "name": "粉线网点萌系彩漫",
+    "en": "Pink Line Halftone Moe Manga",
+    "category": "动画与漫画",
+    "z": "粉线网点萌系彩漫（Pink Line Halftone Moe Manga）风格：高明度日系萌系彩漫。全图以纤细的玫瑰粉与桃红彩线勾勒，奶油白、樱花粉与浅天蓝的马卡龙赛璐璐色层轻盈通透。眼下点缀粉红斜线腮红。夸张的前倾广角透视让近景向观者伸展，大片洁白纸面上散开淡粉半调网点渐变和手绘小闪星。人物沿用所选角色原始的 5.5–6 头身少女或少年比例和原本瞳色。",
+    "e": "Bright high-key pastel Japanese moe manga color illustration featuring delicate rose-pink and warm peach-pink colored ink lineart throughout the entire artwork. Playful exaggerated wide-angle foreshortened perspective preserving youthful anime head-body proportions and original eye color, with sparkling expressive eyes and cute pink diagonal cheek-blush hatch marks. Airy marshmallow pastel cel shading in creamy white, sakura pink, and soft sky blue with crisp glossy highlights in the eyes and hair. Expansive open clean white paper background decorated with gentle pale-pink halftone dot gradient patterns and cute hand-drawn pastel comic sparkle accents. Even bright studio pastel lighting with soft rosy bounce light and clean wholesome everyday presentation. The figure retains the original anime proportions at 5.5–6 heads tall. Each visible hand has five distinct, anatomically accurate fingers.",
+    "neg": "black outlines, brown ink, weapons, logos, watermark, malformed hands",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "玫瑰粉细线沿发束舒展，亮处留出晶莹白色高光",
+        "e": "fine rose-pink hair lines with crisp white glints"
+      }
+    },
+    "ratio": "1:1",
+    "profile": {
+      "scene": "纯白涂鸦纸面",
+      "camera": "略高机位广角前倾近摄",
+      "shot": "半身中近景",
+      "light": "柔和粉彩漫射光",
+      "mood": "清透元气甜酷",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "伸手邀请观众",
+      "expression": "俏皮元气笑"
+    }
+  },
+  {
+    "id": "cobalt_amber_dusk_cinema_anime",
+    "name": "蓝橘晚霞电影感动画",
+    "en": "Cobalt Amber Dusk Cinema Anime",
+    "category": "电影感与光学幻想",
+    "z": "蓝橘晚霞电影感动画（Cobalt Amber Dusk Cinema Anime）风格：纯 2D 剧场版动画电影美术。深钴蓝与靛青暮空衬着炽烈的金橘火烧云，云块由厚实的块面笔触堆叠。高速掠过的景物拉出斜向暖金光轨，雨后湿润地面像镜子一样映出橘金与深蓝。精致的手绘赛璐璐人物自然融入大气透视。人物沿用所选角色原始的 5.5–6 头身少女或少年比例和原本瞳色。",
+    "e": "Pure 2D high-saturation theatrical anime film illustration with rich painterly background brushwork and crisp cel-shaded character art preserving youthful anime proportions and original eye color. Dramatic complementary color contrast between a vivid deep cobalt-indigo twilight sky and fiery orange-gold sunset clouds painted in expressive chunky dabs. Dynamic fast-moving background elements streak past in diagonal motion blur, stretching glowing golden-amber lights into luminous ribbons. Rain-slicked glossy ground surfaces mirror intense molten orange and deep royal blue reflections. Dramatic intense golden sunset rim backlighting blazes along hair and clothing edges against rich deep cobalt ambient shadows, keeping architectural backdrops clean and streamlined. The figure retains the original anime proportions at 5.5–6 heads tall.",
+    "neg": "photographic background, 3D render, hidden face, twisted wrists, intersecting limbs, signage",
+    "zone": "director",
+    "meta": {
+      "medium": "cel",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "暖金逆光穿透发梢，内侧发束以钴蓝冷影分层",
+        "e": "fine hair tips edged in gold against layered cobalt shadows"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "暮色海边堤岸与远处城市",
+      "camera": "侧前方平视",
+      "shot": "自然全身",
+      "light": "黄昏橙金逆光",
+      "mood": "安静旅途电影感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "侧肩回头看镜头",
+      "expression": "温柔安静浅笑"
+    }
+  },
+  {
+    "id": "acid_neon_radial_doodle_chibi",
+    "name": "荧光酸性放射涂鸦 Q 版",
+    "en": "Acid Neon Radial Doodle Chibi",
+    "category": "波普与装饰图形艺术",
+    "z": "荧光酸性放射涂鸦 Q 版（Acid Neon Radial Doodle Chibi）风格：圆润的 2–2.5 头身涂鸦 Q 版，四肢极简，表情夸张俏皮。极粗实心纯黑马克笔外框叠上青红错位的 RGB 重影。电光洋红、荧光毒绿、高亮冰青与纯白色块平涂。彩色霓虹速度线从身后爆发，向四边放射，电视雪花般的彩色颗粒带出粗砺的孔版印刷质感。标志性饰品、发型、发色与瞳色清晰可辨。",
+    "e": "Hyper-saturated acid-pop chibi doodle illustration featuring chunky 2-to-2.5 head-tall super-deformed cartoon proportions and bold thick solid black marker outlines. Expressive comedic cartoon character styling with simplified rounded limbs and exaggerated playful facial energy while preserving the character's signature hairstyle, ornaments, and eye color. Rendered in flat pop-art graphic color fills of blinding electric hot magenta, toxic neon lime green, bright ice cyan, and stark white, surrounded by intense offset RGB cyan-and-red chromatic aberration outlines. The entire backdrop is packed with dense rainbow-neon radial speedlines bursting outward from behind the character across a heavily stippled colorful analog static grain and crunchy risograph noise texture. Pure graphic pop-doodle artwork filled exclusively with the chibi character, radiant neon burst lines, and vibrant textured grain. The original hair color stays distinct within the graphic palette.",
+    "neg": "photorealistic shadows, dimensional modeling, typography, letters, numbers, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "flatColor": true
+    },
+    "ratio": "1:1",
+    "profile": {
+      "scene": "霓虹纹样背景",
+      "camera": "正面平视",
+      "shot": "Q版全身小人",
+      "light": "均匀平面高亮光",
+      "mood": "俏皮电玩波普",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "双手举高",
+      "expression": "半睁眼小猫嘴"
+    }
+  },
+  {
+    "id": "flat_vector_street_pop_chibi",
+    "name": "黑粉撞色扁平矢量 Q 版",
+    "en": "Flat Vector Street Pop Chibi",
+    "category": "潮流平面",
+    "z": "黑粉撞色扁平矢量 Q 版（Flat Vector Street Pop Chibi）风格：日系亚文化 MV 撞色海报，3 头身潮酷 Q 版。精致大头、慵懒半睁眼、纤细小腿，所选鞋款的轮廓夸张放大，鞋底厚实。中等偏细的均匀黑色实线利落勾边，衣缝用细密虚线，发梢与轮廓旁散落断线和圆点。清透明快的单色平涂，左侧电光玫红竖条与右侧纯黑底满出血拼接，点缀白色四角星、圆点、竖向细光纹与右下角玫红几何城市剪影。标志性饰品、发型、发色与瞳色清晰可辨。",
+    "e": "Sleek Japanese subculture music-video flat-color chibi illustration in a full-bleed edge-to-edge vertical poster composition. Stylish 3-head-tall Japanese anime chibi proportions featuring a refined expressive anime head, slender legs, and a prominently oversized platform silhouette adapted to the selected footwear while preserving the character's signature hairstyle, ornaments, and original eye color. Cool, languid half-lidded Japanese anime eyes lined with a refined medium-weight black upper lash line, clear white sclera, and crisp flat irises. Drawn strictly with crisp medium-fine uniform solid black Japanese anime ink lines, tiny floating dot-and-dash graphic accents near the silhouette, dashed garment stitching details, and ultra-clean flat single-tone matte cel fills. Set against a striking vertical split-panel poster background with a saturated hot-magenta left band and a deep jet-black right expanse decorated with crisp white four-point stars, tiny white dots, thin vertical white light streaks, and a flat hot-magenta minimalist geometric city skyline silhouette along the bottom right corner. The original hair color stays distinct within the graphic palette.",
+    "neg": "thick comic outlines, block eyebrows, vinyl figure, frame, gradient, typography, watermark",
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "flatColor": true
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "简洁图形空间",
+      "camera": "正面平视海报视角",
+      "shot": "Q版全身小人",
+      "light": "明亮平涂",
+      "mood": "冷萌甜酷街头",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "单手在眼旁比俏皮手势",
+      "expression": "冷萌半睁眼"
+    }
+  }
+]

@@ -21,10 +21,12 @@ const v520 = Object.keys(json("tests/v520.json"));
 assert.equal(v520.length, 6);
 const v530 = Object.keys(json("tests/v530.json"));
 assert.equal(v530.length, 6);
+const v540 = Object.keys(json("tests/v540.json"));
+assert.equal(v540.length, 6);
 const softBloom = "soft_bloom_pastel_pov";
 const trio = ["gritty_fisheye_overlay", "morning_backlit_airy", "glossy_luminous_pov"];
 const newStyles = [
-  ...v480, ...v490, "chibi_photo_overlay", ...trio, softBloom, ...v520, ...v530,
+  ...v480, ...v490, "chibi_photo_overlay", ...trio, softBloom, ...v520, ...v530, ...v540,
   "mist_blue_ink_wash",
   "vintage_crimson_doll_impasto",
   "starlight_flat_gouache",
@@ -53,13 +55,13 @@ const illustrated=[
 ];
 if(!builtWeb){
   const styles=catalog(), {covers}=json("src/data/assets.json");
-  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored,"chibi_photo_overlay",...trio, softBloom, ...v520, ...v530]);
-  assert.equal(styles.length,215);
-  assert.equal(styles.filter(st=>st.zone==="director").length,207);
+  assert.deepEqual(styles.slice(177).map(st=>st.id),[...v480,...v490,...restored,"chibi_photo_overlay",...trio, softBloom, ...v520, ...v530, ...v540]);
+  assert.equal(styles.length,221);
+  assert.equal(styles.filter(st=>st.zone==="director").length,213);
   assert.equal(styles.filter(st=>st.zone==="kit").length,8);
   assert.equal(styles.filter(st=>covers[st.id]).length,styles.length);
   assert.equal(Object.keys(covers).length,styles.length);
-  for (const id of [...v520, ...v530]) {
+  for (const id of [...v520, ...v530, ...v540]) {
     const style = styles.find(st => st.id === id);
     const details = json("src/data/director-details.json")[id];
     assert(!/\b(?:no|not|never|zero|none|without|negative)\b|-(?:less|free)\b/i.test(style.e), id);
@@ -84,6 +86,10 @@ if(!builtWeb){
     assert.equal(format,"webp");
     assert(width>0 && height>0 && Math.max(width,height)<=2400);
     if (v530.includes(id)) assert.deepEqual([width, height], [512, 768], id);
+    if (v540.includes(id)) {
+      assert.equal(width, 512, id);
+      assert(statSync(at(covers[id])).size <= 80000, id);
+    }
     await image.raw().toBuffer();
   }
   for(const id of illustrated){
@@ -179,8 +185,8 @@ async function checkBrowser(){
   assert.equal(restored.length,7);
   Object.assign(baseline,json("tests/restored305.json"),json("tests/chibi-photo.json"),json("tests/director-trio.json"),json("tests/soft-bloom.json"),json("tests/v520.json"));
   assert.equal(Object.keys(baseline).length,209);
-  Object.assign(baseline, json("tests/v530.json"));
-  assert.equal(Object.keys(baseline).length,215);
+  Object.assign(baseline, json("tests/v530.json"), json("tests/v540.json"));
+  assert.equal(Object.keys(baseline).length,221);
   const addedIds=[...Object.keys(additions),...newDirectors,...newStyles];
   const browser=await chromium.launch(existsSync(chromium.executablePath()) ? {channel:"chromium"} :
     process.platform==="win32" ? {channel:"msedge"} : {});
@@ -213,7 +219,7 @@ async function checkBrowser(){
       });
       assert.deepEqual(frozen,[true,true]);
       await checkDailyShots(page);
-      await checkStyleOverrides(page, v530);
+      await checkStyleOverrides(page, [...v530, ...v540]);
       await checkStyleOrder(page);
       if(!builtWeb){
         const dimensions=await page.evaluate(async ids=>Promise.all(ids.map(async id=>{
@@ -321,7 +327,7 @@ async function checkBrowser(){
         });
         const expected=await backup();
         const legacy=JSON.parse(expected);
-        const removed=lang==="zh-TW"?[...v480,...v490,"chibi_photo_overlay",...trio, softBloom, ...v520, ...v530,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
+        const removed=lang==="zh-TW"?[...v480,...v490,"chibi_photo_overlay",...trio, softBloom, ...v520, ...v530, ...v540,"harajuku_decora_pop_cel"]:lang==="ko"?newStyles:lang==="en"?[...illustrated,...newStyles]:
           lang==="ja"?[...newDirectors,...newStyles]:addedIds;
         const priorCount=lang==="zh-TW"?176:lang==="ko"?163:lang==="en"?152:lang==="ja"?158:149;
         legacy.styles=legacy.styles.filter(x=>!removed.includes(x.id) && !restored.includes(x.id));
@@ -371,7 +377,7 @@ async function checkBrowser(){
 }
 
 async function checkStyleOverrides(page, ids) {
-  await page.evaluate(ids => {
+  await page.evaluate(({ ids, v540 }) => {
     const original = s;
     try {
       const legacy = clone(s);
@@ -382,13 +388,24 @@ async function checkStyleOverrides(page, ids) {
       upgrade(legacy);
       if (JSON.stringify(legacy.styles.slice(0, -ids.length)) !== prior ||
           legacy.styles.slice(-ids.length).map(st => st.id).join() !== ids.join())
-        throw Error("v5.2 backup: expected only the six missing styles, once");
+        throw Error("Legacy backup should append each missing style exactly once");
 
       for (const id of ids) {
         const style = styles0.find(st => st.id === id);
-        const chibi = id === "retro_pop_ink_hatch_chibi";
+        const proportions = {
+          retro_pop_ink_hatch_chibi: ["2.5 头身", "2.5-head-tall"],
+          acid_neon_radial_doodle_chibi: ["2–2.5 头身", "2-to-2.5 head-tall"],
+          flat_vector_street_pop_chibi: ["3 头身", "3-head-tall"],
+        };
+        const chibi = Object.hasOwn(proportions, id);
+        const [zhRatio, enRatio] = proportions[id] ?? (v540.includes(id)
+          ? ["5.5–6 头身", "5.5–6 heads tall"]
+          : ["少女或少年头身比例", "anime proportions"]);
         const { gpt, ...details } = ATELIER.directorDetails[id];
         const definition = JSON.stringify([style, details, gpt.scene, gpt.lighting]);
+        if (v540.includes(id) &&
+            /风衣|卫衣|潮靴|围巾|斧头|光环|齿轮|小幽灵|站牌|地铁站|小巷|东京塔|\b(?:trench coat|hoodie|boots|scarf|axe|halo|gear|ghost|tired|subway station|alley|Tokyo Tower)\b/i.test(definition + gpt.redLines))
+          throw Error(id + " contains fixed example details");
         if (nanoExcluded(style.e) || nanoExcluded(style.z) ||
             /米朵|馥芮白|兔子|寿司|火锅|香烟|烟雾|水手服|运动外套|开衫|咖啡馆|阶梯|书房|窄巷|Miduo|Mido|Flat White|rabbit|sushi|hot pot|cigarette|smoke|sailor uniform|track jacket|cardigan|café|cafe|staircase|study room|narrow alley/i.test(definition))
           throw Error(id + " exclusion or example content in style");
@@ -410,16 +427,15 @@ async function checkStyleOverrides(page, ids) {
           if (![role.name, "日式浴衣", "电车车厢", "迎风回头", style.z, gpt.redLines].every(x => zh.includes(x)) ||
               ![role.en, "Japanese yukata", "Local train interior", "turn back into the wind", style.e].every(x => en.positive.includes(x)) ||
               en.negative || nanoExcluded(en.positive) || style.meta.simplifyRole !== chibi ||
-              !(chibi ? zh.includes("2.5 头身") && en.positive.includes("2.5-head-tall") :
-                zh.includes("少女或少年头身比例") && en.positive.includes("anime proportions")))
+              !zh.includes(zhRatio) || !en.positive.includes(enRatio))
             throw Error(id + " lost style or selection for " + role.id);
           if (chibi && role.id === "lisette" && (!zh.includes("翡翠绿瞳") || !en.positive.includes("emerald eyes")))
             throw Error(id + " changed iris color");
         }
       }
     } finally { s = original; }
-  }, ids);
-  console.log("v5.2 backup · six positive anchors · character, outfit, scene and action overrides ✓");
+  }, { ids, v540 });
+  console.log("Legacy backup · twelve positive anchors · character, outfit, scene and action overrides ✓");
 }
 
 async function checkDirectors(page,labels){
@@ -512,7 +528,7 @@ async function checkDirectors(page,labels){
     assert.equal(tags,labels?.tags[id]??info.tags);
     assert.equal(description,labels?.descriptions[id]??info.description);
   }
-  assert.match(await page.textContent("#count42"),/215.*215/);
+  assert.match(await page.textContent("#count42"),/221.*221/);
 }
 
 async function checkDailyShots(page){

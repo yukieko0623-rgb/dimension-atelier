@@ -23,8 +23,9 @@ const bytes = name => fs.readFileSync(at("dist/" + name));
 const baseline = {
   ...json("tests/v421.json"), ...json("tests/director-additions.json"), ...json("tests/nano-positive.json"), ...json("tests/v480.json"), ...json("tests/v490.json"), ...json("tests/restored305.json"), ...json("tests/chibi-photo.json"), ...json("tests/director-trio.json"), ...json("tests/soft-bloom.json"), ...json("tests/v520.json"),
   ...json("tests/v530.json"),
+  ...json("tests/v540.json"),
 };
-assert.equal(Object.keys(baseline).length,215);
+assert.equal(Object.keys(baseline).length,221);
 const names = ["Atelier_Full.html", "Atelier_Lite.html", "Atelier_Covers_Pack.zip",
   "Dimension-Atelier-i18n-web.zip", "Dimension-Atelier-Extension.zip"];
 assert.equal(read("dist/SHA256SUMS.txt"), names.map(name =>
@@ -178,7 +179,7 @@ async function checkOffline(tmp) {
     await checkLegacyAvatars(auto);
     await checkRestoreBuiltins(auto);
     autoOK();
-    console.log("Full file:// × 215 · Lite file:// × 215 snapshots × 5 locales · no covers / folder × 2 / automatic × 215 ✓");
+    console.log("Full file:// × 221 · Lite file:// × 221 snapshots × 5 locales · no covers / folder × 2 / automatic × 221 ✓");
   } finally { await browser.close(); }
 }
 

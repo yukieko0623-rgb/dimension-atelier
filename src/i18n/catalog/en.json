@@ -253,7 +253,13 @@
     "retro_film_magazine_photo_overlay": "Retro Film Magazine Photo-Overlay",
     "late_night_teal_amber_photo_overlay": "Late-Night Teal-Amber Photo-Overlay",
     "impasto_night_street_photo_overlay": "Impasto Night-Street Photo-Overlay",
-    "retro_pop_ink_hatch_chibi": "Retro Pop Ink-Hatch Chibi"
+    "retro_pop_ink_hatch_chibi": "Retro Pop Ink-Hatch Chibi",
+    "fisheye_glitch_warp_subculture": "Fisheye Glitch Warp Subculture",
+    "dim_cyan_motion_photo_overlay": "Dim Cyan Motion Photo Overlay",
+    "pink_line_halftone_moe_manga": "Pink Line Halftone Moe Manga",
+    "cobalt_amber_dusk_cinema_anime": "Cobalt Amber Dusk Cinema Anime",
+    "acid_neon_radial_doodle_chibi": "Acid Neon Radial Doodle Chibi",
+    "flat_vector_street_pop_chibi": "Flat Vector Street Pop Chibi"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -470,7 +476,13 @@
     "retro_film_magazine_photo_overlay": "Deep focus · Cutouts",
     "late_night_teal_amber_photo_overlay": "Teal & amber · Bokeh",
     "impasto_night_street_photo_overlay": "Impasto · Neon",
-    "retro_pop_ink_hatch_chibi": "Hatching · Retro print"
+    "retro_pop_ink_hatch_chibi": "Hatching · Retro print",
+    "fisheye_glitch_warp_subculture": "Fisheye · Glitch",
+    "dim_cyan_motion_photo_overlay": "Dark teal · Motion blur",
+    "pink_line_halftone_moe_manga": "Rose ink · Halftone",
+    "cobalt_amber_dusk_cinema_anime": "Cobalt · Amber trails",
+    "acid_neon_radial_doodle_chibi": "Neon rays · Bold ink",
+    "flat_vector_street_pop_chibi": "Split colors · Vector"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -4112,7 +4124,13 @@
     "retro_film_magazine_photo_overlay": "Charcoal outlines and hard-edged colors stand out like magazine cutouts against a faded daylight photo, sharp from front to back.",
     "late_night_teal_amber_photo_overlay": "Warm amber light traces the hair against teal shadows. Eyes stay sharp as the night lights dissolve into soft bokeh.",
     "impasto_night_street_photo_overlay": "Neon reflects off wet pavement. Thick strokes build up on hair and fabric, with soft pink blush beneath the eyes.",
-    "retro_pop_ink_hatch_chibi": "A low, wide lens enlarges the foreground. Paper grain shows through muted inks between dense layers of black hatching."
+    "retro_pop_ink_hatch_chibi": "A low, wide lens enlarges the foreground. Paper grain shows through muted inks between dense layers of black hatching.",
+    "fisheye_glitch_warp_subculture": "Blocks of pixels and ripples of cyan and red tear at the edges of a fisheye view while the eyes stay sharp.",
+    "dim_cyan_motion_photo_overlay": "A slow shutter draws distant lights into horizontal streaks behind a finely inked figure in a dark teal photograph.",
+    "pink_line_halftone_moe_manga": "Fine pink lines bring the figure close to the lens as pale halftone dots fade into white paper.",
+    "cobalt_amber_dusk_cinema_anime": "Gold clouds reflect in wet pavement as diagonal light trails sweep past a hand-drawn figure at dusk.",
+    "acid_neon_radial_doodle_chibi": "Cyan and red echoes trace a chunky marker outline against a burst of neon rays and speckled TV static.",
+    "flat_vector_street_pop_chibi": "Fine black lines define half-lidded eyes and oversized shoes. A magenta skyline rises at the lower right."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -4165,6 +4183,12 @@
     "retro_film_magazine_photo_overlay": "Deep focus · Cutouts",
     "late_night_teal_amber_photo_overlay": "Teal & amber · Bokeh",
     "impasto_night_street_photo_overlay": "Impasto · Neon",
-    "retro_pop_ink_hatch_chibi": "Hatching · Retro print"
+    "retro_pop_ink_hatch_chibi": "Hatching · Retro print",
+    "fisheye_glitch_warp_subculture": "Fisheye · Glitch",
+    "dim_cyan_motion_photo_overlay": "Dark teal · Motion blur",
+    "pink_line_halftone_moe_manga": "Rose ink · Halftone",
+    "cobalt_amber_dusk_cinema_anime": "Cobalt · Amber trails",
+    "acid_neon_radial_doodle_chibi": "Neon rays · Bold ink",
+    "flat_vector_street_pop_chibi": "Split colors · Vector"
   }
 }

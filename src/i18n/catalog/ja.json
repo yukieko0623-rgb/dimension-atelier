@@ -253,7 +253,13 @@
     "retro_film_magazine_photo_overlay": "レトロフィルムの雑誌風コラージュ 2D",
     "late_night_teal_amber_photo_overlay": "深夜の青緑と琥珀色のボケ実写合成 2D",
     "impasto_night_street_photo_overlay": "荒い厚塗りと夜の街の実写合成 2D",
-    "retro_pop_ink_hatch_chibi": "レトロポップな密線のちびキャラ"
+    "retro_pop_ink_hatch_chibi": "レトロポップな密線のちびキャラ",
+    "fisheye_glitch_warp_subculture": "魚眼グリッチ・サブカル",
+    "dim_cyan_motion_photo_overlay": "暗い青緑の流し撮り実写合成 2D",
+    "pink_line_halftone_moe_manga": "ピンクの線と網点の萌え系カラー漫画",
+    "cobalt_amber_dusk_cinema_anime": "コバルトブルーと橙の夕焼け劇場アニメ",
+    "acid_neon_radial_doodle_chibi": "蛍光アシッドポップの落書きちびキャラ",
+    "flat_vector_street_pop_chibi": "黒とピンクのフラットなベクターちびキャラ"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -470,7 +476,13 @@
     "retro_film_magazine_photo_overlay": "パンフォーカス · 切り抜き",
     "late_night_teal_amber_photo_overlay": "青緑と琥珀色 · 夜のボケ",
     "impasto_night_street_photo_overlay": "厚塗り · ネオン",
-    "retro_pop_ink_hatch_chibi": "かけあみ · レトロ版画"
+    "retro_pop_ink_hatch_chibi": "かけあみ · レトロ版画",
+    "fisheye_glitch_warp_subculture": "魚眼 · グリッチ",
+    "dim_cyan_motion_photo_overlay": "青緑 · 流し撮り",
+    "pink_line_halftone_moe_manga": "ピンクの線 · 網点",
+    "cobalt_amber_dusk_cinema_anime": "コバルト · 金の光跡",
+    "acid_neon_radial_doodle_chibi": "蛍光の集中線 · 太い黒線",
+    "flat_vector_street_pop_chibi": "黒とピンク · ベクター"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -4112,7 +4124,13 @@
     "retro_film_magazine_photo_overlay": "奥までくっきり写った色あせた昼の写真に、墨色の輪郭と鮮やかなベタ塗りが雑誌の切り抜きのように映えます。",
     "late_night_teal_amber_photo_overlay": "青緑の影に髪を縁取る琥珀色の光が浮かびます。背景の灯りは丸くぼけ、瞳は澄んだままです。",
     "impasto_night_street_photo_overlay": "濡れた路面にネオンが映り、髪や服には太い筆跡が残ります。目の下には淡いピンクがにじみます。",
-    "retro_pop_ink_hatch_chibi": "広角のあおりで手前を大きく描きます。黒いかけあみの間から、くすんだインクと紙の粒子がのぞきます。"
+    "retro_pop_ink_hatch_chibi": "広角のあおりで手前を大きく描きます。黒いかけあみの間から、くすんだインクと紙の粒子がのぞきます。",
+    "fisheye_glitch_warp_subculture": "画面の縁をピクセルの塊と赤とシアンの波が引き裂いても、瞳はくっきり。",
+    "dim_cyan_motion_photo_overlay": "暗い青緑の写真に細い線で描いた人物を重ね、遠くの光をスローシャッターで横に流します。",
+    "pink_line_halftone_moe_manga": "レンズに迫る姿をローズピンクの線で描き、白い紙に淡いピンクの網点を散らします。",
+    "cobalt_amber_dusk_cinema_anime": "雨上がりの地面に茜雲が映り、青い夕闇の中で手描きの人物のそばを金の光が斜めに走ります。",
+    "acid_neon_radial_doodle_chibi": "太いマーカーの輪郭に赤とシアンの色ずれを重ね、蛍光色の集中線と砂嵐で丸い姿を引き立てます。",
+    "flat_vector_street_pop_chibi": "半開きの目と大きな靴を細めの黒線で描き、右下にマゼンタの街並みを配します。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -4165,6 +4183,12 @@
     "retro_film_magazine_photo_overlay": "パンフォーカス · 切り抜き",
     "late_night_teal_amber_photo_overlay": "青緑と琥珀色 · 夜のボケ",
     "impasto_night_street_photo_overlay": "厚塗り · ネオン",
-    "retro_pop_ink_hatch_chibi": "かけあみ · レトロ版画"
+    "retro_pop_ink_hatch_chibi": "かけあみ · レトロ版画",
+    "fisheye_glitch_warp_subculture": "魚眼 · グリッチ",
+    "dim_cyan_motion_photo_overlay": "青緑 · 流し撮り",
+    "pink_line_halftone_moe_manga": "ピンクの線 · 網点",
+    "cobalt_amber_dusk_cinema_anime": "コバルト · 金の光跡",
+    "acid_neon_radial_doodle_chibi": "蛍光の集中線 · 太い黒線",
+    "flat_vector_street_pop_chibi": "黒とピンク · ベクター"
   }
 }

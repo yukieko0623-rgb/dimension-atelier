@@ -1562,6 +1562,18 @@ dialog :is(label,button,summary) { white-space:normal; overflow-wrap:anywhere; }
   object-fit: contain;
   background: #000;
 }
+#styles [data-style-id="fisheye_glitch_warp_subculture"] .type-card img {
+  object-fit: contain;
+  background: #413845;
+}
+#styles [data-style-id="pink_line_halftone_moe_manga"] .type-card img {
+  object-fit: contain;
+  background: #fff;
+}
+#styles [data-style-id="acid_neon_radial_doodle_chibi"] .type-card img {
+  object-fit: contain;
+  background: #fa259a;
+}
 #styles .choice { justify-content:flex-start; }
 #styles .choice .name { width:100%; }
 #styles .choice:not(:has(img)) { align-self:start; }

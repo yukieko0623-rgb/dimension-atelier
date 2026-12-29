@@ -253,7 +253,13 @@
     "retro_film_magazine_photo_overlay": "레트로 필름 잡지 콜라주 2D",
     "late_night_teal_amber_photo_overlay": "한밤의 청록과 주황빛 보케 실사 합성 2D",
     "impasto_night_street_photo_overlay": "거친 붓질의 거리 야경 실사 합성 2D",
-    "retro_pop_ink_hatch_chibi": "레트로 팝 교차 해칭 SD 캐릭터"
+    "retro_pop_ink_hatch_chibi": "레트로 팝 교차 해칭 SD 캐릭터",
+    "fisheye_glitch_warp_subculture": "어안 렌즈 글리치 서브컬처",
+    "dim_cyan_motion_photo_overlay": "어두운 청록빛 잔상 실사 합성 2D",
+    "pink_line_halftone_moe_manga": "분홍 선과 망점의 모에 컬러 만화",
+    "cobalt_amber_dusk_cinema_anime": "코발트블루와 주황빛 노을의 극장판 애니",
+    "acid_neon_radial_doodle_chibi": "형광 애시드 팝 방사형 낙서 치비",
+    "flat_vector_street_pop_chibi": "블랙과 핑크의 플랫 벡터 치비"
   },
   "subtitles": {
     "retroPixelLife": "픽셀 아트",
@@ -470,7 +476,13 @@
     "retro_film_magazine_photo_overlay": "깊은 심도 · 잡지 콜라주",
     "late_night_teal_amber_photo_overlay": "청록과 주황 · 야간 보케",
     "impasto_night_street_photo_overlay": "두꺼운 붓질 · 네온",
-    "retro_pop_ink_hatch_chibi": "교차 해칭 · 레트로 판화"
+    "retro_pop_ink_hatch_chibi": "교차 해칭 · 레트로 판화",
+    "fisheye_glitch_warp_subculture": "어안 렌즈 · 글리치",
+    "dim_cyan_motion_photo_overlay": "청록빛 · 수평 잔상",
+    "pink_line_halftone_moe_manga": "장밋빛 선 · 망점",
+    "cobalt_amber_dusk_cinema_anime": "코발트블루 · 금빛 궤적",
+    "acid_neon_radial_doodle_chibi": "형광 집중선 · 굵은 검은 선",
+    "flat_vector_street_pop_chibi": "블랙과 핑크 · 벡터"
   },
   "pools": {
     "scene.0": "일본의 옛 상점가와 좁은 골목",
@@ -4112,7 +4124,13 @@
     "retro_film_magazine_photo_overlay": "멀리까지 또렷한 빛바랜 낮 사진 위로 짙은 먹색 윤곽과 경계가 선명한 색면이 잡지 오려 붙이기처럼 돋보입니다.",
     "late_night_teal_amber_photo_overlay": "청록빛 그늘을 배경으로 머리카락 가장자리에 주황빛이 감돕니다. 불빛은 부드럽게 번지고 눈동자는 또렷합니다.",
     "impasto_night_street_photo_overlay": "젖은 길에 네온이 비치고 머리카락과 옷 주름에 두툼한 붓 자국이 남습니다. 눈 밑에는 연분홍빛이 번집니다.",
-    "retro_pop_ink_hatch_chibi": "낮은 광각 시점으로 가까운 부분을 과장합니다. 촘촘히 교차하는 검은 선 사이로 차분한 잉크색과 종이 결이 드러납니다."
+    "retro_pop_ink_hatch_chibi": "낮은 광각 시점으로 가까운 부분을 과장합니다. 촘촘히 교차하는 검은 선 사이로 차분한 잉크색과 종이 결이 드러납니다.",
+    "fisheye_glitch_warp_subculture": "픽셀 조각과 청록색·빨간색 물결이 화면 가장자리를 일그러뜨려도 눈매는 또렷하게 남아요.",
+    "dim_cyan_motion_photo_overlay": "셔터를 오래 열어 멀리 있는 빛을 가로로 늘이고, 어두운 청록빛 사진 위에 인물을 가는 선으로 그려요.",
+    "pink_line_halftone_moe_manga": "렌즈 쪽으로 다가오는 모습을 장밋빛 선으로 그리고 흰 종이 위에 연분홍 망점을 흩뿌려요.",
+    "cobalt_amber_dusk_cinema_anime": "비에 젖은 바닥에 노을이 비치고 푸른 저녁빛 속 손으로 그린 인물 곁을 빛이 비스듬히 스쳐요.",
+    "acid_neon_radial_doodle_chibi": "굵은 마커 선에 빨강과 청록을 어긋나게 겹치고 형광 집중선과 자글자글한 입자로 동글동글한 인물을 살려요.",
+    "flat_vector_street_pop_chibi": "가느다란 검은 선으로 반쯤 뜬 눈과 큼직한 신발을 그리고 오른쪽 아래에 진분홍 도시 실루엣을 배치해요."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "역광 · 셀 채색 · 유리",
@@ -4165,6 +4183,12 @@
     "retro_film_magazine_photo_overlay": "깊은 심도 · 잡지 콜라주",
     "late_night_teal_amber_photo_overlay": "청록과 주황 · 야간 보케",
     "impasto_night_street_photo_overlay": "두꺼운 붓질 · 네온",
-    "retro_pop_ink_hatch_chibi": "교차 해칭 · 레트로 판화"
+    "retro_pop_ink_hatch_chibi": "교차 해칭 · 레트로 판화",
+    "fisheye_glitch_warp_subculture": "어안 렌즈 · 글리치",
+    "dim_cyan_motion_photo_overlay": "청록빛 · 수평 잔상",
+    "pink_line_halftone_moe_manga": "장밋빛 선 · 망점",
+    "cobalt_amber_dusk_cinema_anime": "코발트블루 · 금빛 궤적",
+    "acid_neon_radial_doodle_chibi": "형광 집중선 · 굵은 검은 선",
+    "flat_vector_street_pop_chibi": "블랙과 핑크 · 벡터"
   }
 }

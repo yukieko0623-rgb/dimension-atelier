@@ -69,5 +69,5 @@ export async function checkRestoreBuiltins(page) {
         white.references30.sheet !== (paths["assets/roles/flatwhite.webp"] || ""))
       throw Error("Restore: reload");
   });
-  console.log("Restore ✓ 211 + 4 built-ins + 7 custom · 9 roles · 5 locales · quota · repeat · reload");
+  console.log("Restore ✓ 217 + 4 built-ins + 7 custom · 9 roles · 5 locales · quota · repeat · reload");
 }

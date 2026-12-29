@@ -445,7 +445,12 @@ function arbitrateAndBuildIR(ctx) {
   const cold = /冷调|低饱和|低照|暗色|低明度|冷灰|冷蓝|深紫暗|暗黑|深靛蓝|冷影|暗调|午夜蓝|炭黑/.test(
     style.name + style.z,
   );
-  if (!strict) {
+  if (meta.flatColor) {
+    add(
+      irPair("用边界清晰的纯色色块区分形体", "Define forms with crisp edges between solid colors"),
+      lights,
+    );
+  } else if (!strict) {
     if (!lights.length)
       add(
         flat

@@ -594,5 +594,77 @@
       "redLines": "严守 2.5 头身 Q 版和手工密线纸纹，禁止光滑 3D 渲染或常规高清矢量图。严禁改变角色原始瞳色或丢失标志性发型、配饰与身份特征。"
     },
     "mjVersion": 9
+  },
+  "fisheye_glitch_warp_subculture": {
+    "subtitle": "鱼眼 · 故障撕裂",
+    "description": "像素块与青红波纹撕开鱼眼画面的边缘，视线仍然锐利清晰。",
+    "tags": "鱼眼 · 故障撕裂",
+    "mj": "Extreme overhead fisheye anime, gritty subculture, razor-thin ink and pale cool grey cel painting, datamosh blocks, liquid wave warp, cyan-red RGB separation at the edges, sharp expressive eyes, youthful 5.5–6 head proportions and original eye color",
+    "gpt": {
+      "scene": "用弯曲的环境线条和四角暗角强化近大远小的透视，畸变从面部外围逐渐向画框边缘加重。",
+      "lighting": "阴沉的城市漫射光压低整体亮度。肤色苍白通透，冷灰青暗部只在边缘透出少量冷青与洋红荧光。",
+      "redLines": "保持所选角色原有比例、发色、瞳色与专属饰品。背景表面保持素净，禁止文字、涂鸦与水印。脸部严格采用纯 2D 动漫手绘和清晰线稿，严禁 3D 化、写实化或让故障块遮住眼睛。"
+    },
+    "mjVersion": 9
+  },
+  "dim_cyan_motion_photo_overlay": {
+    "subtitle": "暗青 · 横向拖影",
+    "description": "慢门把远处的光拉成横向长线，暗青色实景中，人物的细线轮廓依然清楚。",
+    "tags": "暗青 · 横向拖影",
+    "mj": "Heavily underexposed teal-cyan photograph, dark corner vignette, slow-shutter horizontal light streaks, sharp flat 2D anime figure, fine dark ink and low-value matte cel colors, faint cold rim light, youthful 5.5–6 head proportions and original eye color",
+    "gpt": {
+      "scene": "焦点停在人物身上，背景动线横向延伸，慢门光带沿真实空间的透视逐渐收窄。",
+      "lighting": "环境漫射光极暗，色温偏冷青蓝。四周暗角厚重，只在发丝与肩部边缘勾出一线冷白微光。",
+      "redLines": "锁定纯 2D 扁平动漫脸、纤细手绘线、所选角色原始头身比例与瞳色。严禁真人化、3D 化、Cosplay 质感或擅自画成熟。实拍背景保持简洁，禁止任何文字、数字与标识。"
+    },
+    "mjVersion": 9
+  },
+  "pink_line_halftone_moe_manga": {
+    "subtitle": "玫瑰粉线 · 网点",
+    "description": "玫瑰粉线勾出向镜头靠近的轮廓，淡粉网点在白纸上逐渐散开。",
+    "tags": "玫瑰粉线 · 网点",
+    "mj": "High-key Japanese moe manga, fine rose and peach-pink ink, bright pastel cel shading, playful wide-angle foreshortening, accurate five-finger hands, pale pink halftone gradients and sparkles on open white paper, youthful 5.5–6 head proportions and original eye color",
+    "gpt": {
+      "scene": "把所选场景概括成纸面上的疏密网点，前景透视顺着所选动作展开。手部入镜时，每只手五指纤细完整，拇指方向与掌心朝向一致。",
+      "lighting": "明亮均匀的棚拍粉彩漫射光，极浅的暖粉紫阴影托起面部。瞳孔与发丝点上晶莹的白色高光。",
+      "redLines": "全图保持玫瑰粉和桃红彩线，禁止黑线或灰棕线替代。保持角色原始比例、发色与瞳色。氛围健康可爱，严禁擦边元素、武器、角落标志或水印。双手入镜时须各有五指，避免粘连或重复。"
+    },
+    "mjVersion": 9
+  },
+  "cobalt_amber_dusk_cinema_anime": {
+    "subtitle": "钴蓝 · 金橘光轨",
+    "description": "金橘云块映在雨后的地面上，斜向光轨掠过钴蓝暮色中的手绘人物。",
+    "tags": "钴蓝 · 金橘光轨",
+    "mj": "Pure 2D theatrical anime, crisp cel figure, chunky painterly cobalt-indigo clouds lit by fiery orange-gold sunset, diagonal amber motion trails, mirrored wet ground, blazing rim light and cobalt fill, youthful 5.5–6 head proportions and original eye color",
+    "gpt": {
+      "scene": "人物面部保持清晰可辨。侧背视角下，手腕沿前臂自然延伸，肢体与衣物遮挡关系准确，斜向拖影集中在运动的背景元素上。",
+      "lighting": "炽热的金橘日落逆光勾亮发丝和衣缘，背光面填入通透的深钴蓝冷影，地面倒影与天空的冷暖分布一致。",
+      "redLines": "严格保持纯 2D 手绘人物和厚涂动画背景，严禁实拍照片或 3D 渲染。保留角色原始比例与瞳色。避免纯背影遮住整张脸，禁止肢体穿模、手腕扭曲和带文字的招牌。"
+    },
+    "mjVersion": 9
+  },
+  "acid_neon_radial_doodle_chibi": {
+    "subtitle": "荧光放射 · 粗黑线",
+    "description": "极粗的马克笔轮廓错开青红两层，满屏荧光射线和雪花颗粒衬出圆滚滚的小人。",
+    "tags": "荧光放射 · 粗黑线",
+    "mj": "Rounded 2-to-2.5 head-tall chibi doodle, thick solid black marker, cyan-red RGB offset, flat electric magenta, neon lime, ice cyan and white, radial speedlines, gritty risograph static, signature hair color and hairstyle, original eye color and accessories",
+    "gpt": {
+      "scene": "将场景动势转成从人物身后向外铺满画面的放射线，靠线条的长短和疏密衬托动作。",
+      "lighting": "扁平波普色块边缘溢出刺眼荧光，青红通道错位，粗颗粒均匀铺过亮色与暗色。",
+      "redLines": "严格保持 2–2.5 头身和角色标志性发型、发色、瞳色与饰品。禁止写实立体光影。背景仅用荧光放射速度线和彩色颗粒，严禁单词、字母、数字、文字及水印。"
+    },
+    "mjVersion": 9
+  },
+  "flat_vector_street_pop_chibi": {
+    "subtitle": "黑粉分屏 · 矢量",
+    "description": "中细黑线勾出半睁的眼睛与放大的鞋形，玫红天际线从黑色海报右下角升起。",
+    "tags": "黑粉分屏 · 矢量",
+    "mj": "Japanese MV street pop, 3-head-tall chibi with languid half-lidded eyes, fine black outlines and dashed seams, flat matte vector fills, full-bleed magenta and black split, white stars, abstract lower-right skyline, signature hair color and hairstyle, original eye color and accessories",
+    "gpt": {
+      "scene": "用黑粉满出血分屏承接所选场景，城市剪影保持抽象，白色星芒与细光纹分散在人物周围。",
+      "lighting": "以边缘锐利的纯色平涂划分形体，色块内部明度完全一致。",
+      "redLines": "保持 3 头身、精致半睁眼、中等偏细的黑线及角色原本发型、发色、瞳色与饰品。禁止美漫粗边贴纸、实心黑块眉毛、盲盒手办质感、高光渐变、立体阴影、噪点与色差。满出血无白框。严禁假名、汉字、字母、数字、现实地标和签名水印。"
+    },
+    "mjVersion": 9
   }
 }

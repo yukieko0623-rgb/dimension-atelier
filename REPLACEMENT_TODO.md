@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 215 套，封面与例图均已覆盖 52 套，待补 163 套。
-已有封面 215 套，缺封面 0 套。已有例图 52 套，缺例图 163 套。
+共 221 套，封面与例图均已覆盖 52 套，待补 169 套。
+已有封面 221 套，缺封面 0 套。已有例图 52 套，缺例图 169 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -170,3 +170,9 @@
 | late_night_teal_amber_photo_overlay | 深夜青橘散景实景 2D | 现实融合 | 自由导演区 | 例图 |
 | impasto_night_street_photo_overlay | 街头厚笔触夜拍 2D | 现实融合 | 自由导演区 | 例图 |
 | retro_pop_ink_hatch_chibi | 复古怪诞密线波普 Q 版 | 波普与装饰图形艺术 | 自由导演区 | 例图 |
+| fisheye_glitch_warp_subculture | 鱼眼故障撕裂亚文化 | 潮流亚文化与平面肖像 | 自由导演区 | 例图 |
+| dim_cyan_motion_photo_overlay | 冷青暗调动感实景 2D | 现实融合 | 自由导演区 | 例图 |
+| pink_line_halftone_moe_manga | 粉线网点萌系彩漫 | 动画与漫画 | 自由导演区 | 例图 |
+| cobalt_amber_dusk_cinema_anime | 蓝橘晚霞电影感动画 | 电影感与光学幻想 | 自由导演区 | 例图 |
+| acid_neon_radial_doodle_chibi | 荧光酸性放射涂鸦 Q 版 | 波普与装饰图形艺术 | 自由导演区 | 例图 |
+| flat_vector_street_pop_chibi | 黑粉撞色扁平矢量 Q 版 | 潮流平面 | 自由导演区 | 例图 |

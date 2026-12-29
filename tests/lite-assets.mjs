@@ -94,5 +94,5 @@ export async function checkLiteAssets(page) {
     tab("studio");
   },retained);
   await noStyleImages(page,"Lite after workshop, editor and gallery");
-  console.log("Lite ✓ 9 avatars × 5 locales · 215 text cards · clean / import / restore · zero broken images");
+  console.log("Lite ✓ 9 avatars × 5 locales · 221 text cards · clean / import / restore · zero broken images");
 }

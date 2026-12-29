@@ -253,7 +253,13 @@
     "retro_film_magazine_photo_overlay": "復古底片雜誌拼貼 2D",
     "late_night_teal_amber_photo_overlay": "深夜青橘散景實景 2D",
     "impasto_night_street_photo_overlay": "街頭厚筆觸夜拍 2D",
-    "retro_pop_ink_hatch_chibi": "復古怪誕密線普普風 Q 版"
+    "retro_pop_ink_hatch_chibi": "復古怪誕密線普普風 Q 版",
+    "fisheye_glitch_warp_subculture": "魚眼故障撕裂亞文化",
+    "dim_cyan_motion_photo_overlay": "冷青暗調動感實景 2D",
+    "pink_line_halftone_moe_manga": "粉線網點萌系彩漫",
+    "cobalt_amber_dusk_cinema_anime": "藍橘晚霞電影感動畫",
+    "acid_neon_radial_doodle_chibi": "螢光酸性放射塗鴉 Q 版",
+    "flat_vector_street_pop_chibi": "黑粉撞色扁平向量 Q 版"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -470,7 +476,13 @@
     "retro_film_magazine_photo_overlay": "深景深 · 雜誌拼貼",
     "late_night_teal_amber_photo_overlay": "青橘 · 夜間散景",
     "impasto_night_street_photo_overlay": "排刷厚塗 · 霓虹",
-    "retro_pop_ink_hatch_chibi": "密線 · 復古版印"
+    "retro_pop_ink_hatch_chibi": "密線 · 復古版印",
+    "fisheye_glitch_warp_subculture": "魚眼 · 故障撕裂",
+    "dim_cyan_motion_photo_overlay": "暗青 · 橫向殘影",
+    "pink_line_halftone_moe_manga": "玫瑰粉線 · 網點",
+    "cobalt_amber_dusk_cinema_anime": "鈷藍 · 金橘光軌",
+    "acid_neon_radial_doodle_chibi": "螢光放射 · 粗黑線",
+    "flat_vector_street_pop_chibi": "黑粉分割 · 向量"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -4112,7 +4124,13 @@
     "retro_film_magazine_photo_overlay": "炭灰墨線與硬邊色塊像雜誌剪貼，褪色的日景照片從近處到遠處都很清晰。",
     "late_night_teal_amber_photo_overlay": "青藍暗部襯出髮緣的暖橘燈光，身後的實景化成柔和光斑，瞳孔依然清亮。",
     "impasto_night_street_photo_overlay": "溼漉漉的路面映出霓虹，衣褶和髮絲上堆起粗厚的筆觸，眼下暈開一片柔粉。",
-    "retro_pop_ink_hatch_chibi": "仰拍廣角拉大近景，黑墨排線密密交疊，紙紋從低彩度的套色中透出來。"
+    "retro_pop_ink_hatch_chibi": "仰拍廣角拉大近景，黑墨排線密密交疊，紙紋從低彩度的套色中透出來。",
+    "fisheye_glitch_warp_subculture": "像素塊與青紅波紋撕開魚眼畫面的邊緣，眼神依然銳利清晰。",
+    "dim_cyan_motion_photo_overlay": "慢速快門把遠處的光拉成橫向長線，暗青色實景中，人物的細線輪廓依然清楚。",
+    "pink_line_halftone_moe_manga": "玫瑰粉線勾出朝鏡頭靠近的輪廓，淡粉網點在白紙上逐漸散開。",
+    "cobalt_amber_dusk_cinema_anime": "金橘雲塊映在雨後的地面上，斜向光軌掠過鈷藍暮色中的手繪人物。",
+    "acid_neon_radial_doodle_chibi": "粗黑麥克筆輪廓錯開青紅兩層，放射狀螢光線和雪花雜點襯出圓滾滾的小人。",
+    "flat_vector_street_pop_chibi": "中細黑線勾出半睜的眼睛與放大的鞋形，玫紅天際線從黑色海報右下角升起。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -4165,6 +4183,12 @@
     "retro_film_magazine_photo_overlay": "深景深 · 雜誌拼貼",
     "late_night_teal_amber_photo_overlay": "青橘 · 夜間散景",
     "impasto_night_street_photo_overlay": "排刷厚塗 · 霓虹",
-    "retro_pop_ink_hatch_chibi": "密線 · 復古版印"
+    "retro_pop_ink_hatch_chibi": "密線 · 復古版印",
+    "fisheye_glitch_warp_subculture": "魚眼 · 故障撕裂",
+    "dim_cyan_motion_photo_overlay": "暗青 · 橫向殘影",
+    "pink_line_halftone_moe_manga": "玫瑰粉線 · 網點",
+    "cobalt_amber_dusk_cinema_anime": "鈷藍 · 金橘光軌",
+    "acid_neon_radial_doodle_chibi": "螢光放射 · 粗黑線",
+    "flat_vector_street_pop_chibi": "黑粉分割 · 向量"
   }
 }

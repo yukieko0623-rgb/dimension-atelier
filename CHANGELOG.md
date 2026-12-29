@@ -1,5 +1,42 @@
 # 更新日志 / Changelog
 
+## v5.4.0 · 2026-12-29
+
+### 简体中文
+
+- 自由导演区新增 6 套画风，现有 213 套。加上 8 套精装版式，共 221 套，全部配有封面。新画风均可更换角色、穿搭、场景和动作。
+- 「鱼眼故障撕裂亚文化」让青红波纹扭曲画面边缘，眼神依然锐利。「冷青暗调动感实景 2D」把慢门光带拉成长线，衬出暗青照片上的手绘人物。
+- 「粉线网点萌系彩漫」用玫瑰粉线、渐淡的网点和广角透视把人物拉近。「蓝橘晚霞电影感动画」让金橘云光落在雨后的钴蓝倒影里。这四款都沿用角色原有的 5.5–6 头身比例。
+- 「荧光酸性放射涂鸦 Q 版」以粗黑线和荧光射线画出 2–2.5 头身小人。「黑粉撞色扁平矢量 Q 版」用中细黑线、纯色色块和满出血分屏表现 3 头身造型。两款都保留原有发型、发色、瞳色和饰品。
+
+### 繁體中文
+
+- 自由導演區新增 6 套畫風，現有 213 套。加上 8 套精裝版式，共 221 套，全部附有封面。新畫風都能自由搭配角色、穿搭、場景與動作。
+- 「魚眼故障撕裂亞文化」讓青紅波紋扭曲畫面邊緣，眼神依然銳利。「冷青暗調動感實景 2D」以慢速快門拉出橫向光軌，襯托暗青照片上的手繪人物。
+- 「粉線網點萌系彩漫」用玫瑰粉線、漸淡的網點和廣角透視拉近人物。「藍橘晚霞電影感動畫」將金橘霞光映入雨後的鈷藍倒影。這四款都沿用角色原有的 5.5–6 頭身比例。
+- 「螢光酸性放射塗鴉 Q 版」用粗黑線和螢光射線畫出 2–2.5 頭身小人。「黑粉撞色扁平向量 Q 版」用中細黑線、純色色塊和滿版分割構圖呈現 3 頭身造型。兩款都保留原有髮型、髮色、瞳色與飾品。
+
+### English
+
+- Six new styles bring Free Director to 213 styles. With 8 Curated Layouts, all 221 styles now have covers. Choose the character, outfit, scene and action in each new style.
+- Fisheye Glitch Warp Subculture bends the edges of the frame with red and cyan ripples while keeping the eyes sharp. Dim Cyan Motion Photo Overlay pairs a finely inked figure with slow-shutter streaks of light in a dark teal photograph.
+- Pink Line Halftone Moe Manga brings the figure close with wide-angle perspective, rose ink and fading dots. Cobalt Amber Dusk Cinema Anime reflects fiery clouds in rain-slick cobalt shadows. These four styles keep the character’s original proportions at 5.5–6 heads tall.
+- Acid Neon Radial Doodle Chibi frames a figure 2–2.5 heads tall with bold marker strokes and neon rays. Flat Vector Street Pop Chibi uses finer lines and a full-bleed black and magenta split for a figure 3 heads tall. Both retain the character’s hairstyle, hair and eye colors, and accessories.
+
+### 日本語
+
+- 自由演出に6種を追加し、全213種になりました。レイアウト8種を含む全221種にカバーがあります。新しい画風ではキャラクター、衣装、背景、動作を自由に選べます。
+- 「魚眼グリッチ・サブカル」は瞳を鮮明に保ったまま、赤とシアンの波で画面の縁をゆがめます。「暗い青緑の流し撮り実写合成 2D」は横に流れる光を背景に、手描きの人物を際立たせます。
+- 「ピンクの線と網点の萌え系カラー漫画」は広角で人物を手前に引き寄せます。「コバルトブルーと橙の夕焼け劇場アニメ」は雨上がりの地面に夕焼けを映します。以上の4種は元の5.5～6頭身を保ちます。
+- 「蛍光アシッドポップの落書きちびキャラ」は太い黒線と集中線で2～2.5頭身に。「黒とピンクのフラットなベクターちびキャラ」は細めの線と裁ち落としの構図で3頭身に仕上げます。どちらも髪型、髪と瞳の色、アクセサリーを引き継ぎます。
+
+### 한국어
+
+- 자유 연출에 6종을 추가해 213종이 되었습니다. 레이아웃 8종을 포함한 전체 221종에 표지가 있습니다. 새 화풍에서는 캐릭터와 의상, 배경, 동작을 자유롭게 조합할 수 있습니다.
+- ‘어안 렌즈 글리치 서브컬처’는 선명한 눈매를 살리면서 청록색과 빨간색 물결로 화면 가장자리를 왜곡합니다. ‘어두운 청록빛 잔상 실사 합성 2D’는 길게 흐르는 빛을 배경으로 손으로 그린 인물을 돋보이게 합니다.
+- ‘분홍 선과 망점의 모에 컬러 만화’는 광각 원근법으로 인물을 가까이 당깁니다. ‘코발트블루와 주황빛 노을의 극장판 애니’는 비에 젖은 바닥에 노을을 비춥니다. 이 네 화풍은 원래의 5.5~6등신 비율을 유지합니다.
+- ‘형광 애시드 팝 방사형 낙서 치비’는 굵은 선과 형광 집중선으로 2~2.5등신을, ‘블랙과 핑크의 플랫 벡터 치비’는 얇은 윤곽선과 화면을 꽉 채운 분할 구도로 3등신을 표현합니다. 두 화풍 모두 헤어스타일과 머리색, 눈동자 색, 장신구를 유지합니다.
+
 ## v5.3.0 · 2026-12-29
 
 - 全部 215 套画风均有封面，其中自由导演区 207 套，精装版式区 8 套。六款新画风都可更换角色、穿搭、场景与动作。
