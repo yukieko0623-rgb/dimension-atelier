@@ -19,6 +19,13 @@ ChatGPT、Nano Banana、Midjourney V9 向けの画像生成プロンプトを端
 - Chrome または Edge の拡張機能管理画面でデベロッパーモードを有効にし、Dimension-Atelier-Extension.zip を展開したフォルダーを読み込みます。自分で配信する場合は Dimension-Atelier-i18n-web.zip を静的サーバーに展開します。
 - 切り替え前に JSON を書き出してください。バックアップ画面から不足分だけを復元でき、既存の編集や自作データは保持されます。
 
+## 画面プレビュー
+
+![メイン画面と自由演出・レイアウトの2つに分かれた画風ライブラリ](docs/preview-main.png)
+![3つのプラットフォームに対応したプロンプトスタジオとランダム生成機能](docs/preview-workbench.png)
+
+---
+
 ## ビルドと検証（Node.js 22.14 以上）
 
 ```sh

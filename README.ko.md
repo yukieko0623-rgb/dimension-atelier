@@ -19,6 +19,13 @@ ChatGPT, Nano Banana, Midjourney V9용 이미지 프롬프트를 기기에서 �
 - Chrome 또는 Edge의 확장 프로그램 관리 화면에서 개발자 모드를 켜고 Dimension-Atelier-Extension.zip을 푼 폴더를 로드합니다. 직접 호스팅하려면 Dimension-Atelier-i18n-web.zip을 정적 서버에 풉니다.
 - 버전을 전환하기 전에 JSON 백업을 내보내세요. 백업 메뉴에서 누락된 기본 항목만 복원할 수 있으며 편집 내용과 직접 만든 항목은 유지됩니다.
 
+## 화면 미리 보기
+
+![메인 화면과 자유 연출 및 레이아웃으로 나뉜 화풍 라이브러리](docs/preview-main.png)
+![세 가지 플랫폼을 지원하는 프롬프트 스튜디오와 무작위 생성 기능](docs/preview-workbench.png)
+
+---
+
 ## 빌드 및 검증 (Node.js 22.14 이상)
 
 ```sh
