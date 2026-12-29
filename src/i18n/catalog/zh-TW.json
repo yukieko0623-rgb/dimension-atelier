@@ -247,7 +247,13 @@
     "night_flash_2d_photo_overlay": "深夜閃光亞文化實景 2D",
     "grid_locked_retro_chibi_pixel_art": "正交復古低像素 Q 版",
     "summer_dewy_high_bloom_anime": "盛夏水光強逆光輕漫",
-    "backlit_film_2d_photo_fusion": "逆光底片實景 2D"
+    "backlit_film_2d_photo_fusion": "逆光底片實景 2D",
+    "muted_matte_slice_of_life_painterly": "灰調日常霧面厚塗",
+    "overcast_slate_fine_strand_anime": "陰天冷灰細絲素描",
+    "retro_film_magazine_photo_overlay": "復古底片雜誌拼貼 2D",
+    "late_night_teal_amber_photo_overlay": "深夜青橘散景實景 2D",
+    "impasto_night_street_photo_overlay": "街頭厚筆觸夜拍 2D",
+    "retro_pop_ink_hatch_chibi": "復古怪誕密線普普風 Q 版"
   },
   "subtitles": {
     "reality": "現實融合",
@@ -458,7 +464,13 @@
     "night_flash_2d_photo_overlay": "冷閃 · 排線",
     "grid_locked_retro_chibi_pixel_art": "方格 · 柔光",
     "summer_dewy_high_bloom_anime": "盛夏 · 水光",
-    "backlit_film_2d_photo_fusion": "暖金 · 底片"
+    "backlit_film_2d_photo_fusion": "暖金 · 底片",
+    "muted_matte_slice_of_life_painterly": "暖灰 · 霧面水粉",
+    "overcast_slate_fine_strand_anime": "冷灰 · 羽化髮絲",
+    "retro_film_magazine_photo_overlay": "深景深 · 雜誌拼貼",
+    "late_night_teal_amber_photo_overlay": "青橘 · 夜間散景",
+    "impasto_night_street_photo_overlay": "排刷厚塗 · 霓虹",
+    "retro_pop_ink_hatch_chibi": "密線 · 復古版印"
   },
   "pools": {
     "scene.0": "日本老街與狹窄巷弄",
@@ -4094,7 +4106,13 @@
     "night_flash_2d_photo_overlay": "直打冷閃照亮隨性的交叉排線，遠處夜色迅速暗下。",
     "grid_locked_retro_chibi_pixel_art": "兩頭身像素精靈站在階梯狀光池中，邊緣泛起柔光。",
     "summer_dewy_high_bloom_anime": "盛夏強逆光漫過髮梢，水晶瞳與細小汗珠映著陽光。",
-    "backlit_film_2d_photo_fusion": "金色逆光透過輕薄衣料，細線平塗的動漫臉映在暖灰底片景深中。"
+    "backlit_film_2d_photo_fusion": "金色逆光透過輕薄衣料，細線平塗的動漫臉映在暖灰底片景深中。",
+    "muted_matte_slice_of_life_painterly": "深棕細線融入暖灰水粉，衣褶深處透出橄欖褐，髮梢只留一點霧面光澤。",
+    "overcast_slate_fine_strand_anime": "陰天的漫射光落在瓷白臉頰上，纖細的髮絲在石板灰的霧裡逐漸淡去。",
+    "retro_film_magazine_photo_overlay": "炭灰墨線與硬邊色塊像雜誌剪貼，褪色的日景照片從近處到遠處都很清晰。",
+    "late_night_teal_amber_photo_overlay": "青藍暗部襯出髮緣的暖橘燈光，身後的實景化成柔和光斑，瞳孔依然清亮。",
+    "impasto_night_street_photo_overlay": "溼漉漉的路面映出霓虹，衣褶和髮絲上堆起粗厚的筆觸，眼下暈開一片柔粉。",
+    "retro_pop_ink_hatch_chibi": "仰拍廣角拉大近景，黑墨排線密密交疊，紙紋從低彩度的套色中透出來。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · 賽璐璐 · 琉璃",
@@ -4141,6 +4159,12 @@
     "night_flash_2d_photo_overlay": "冷閃 · 排線",
     "grid_locked_retro_chibi_pixel_art": "方格 · 柔光",
     "summer_dewy_high_bloom_anime": "盛夏 · 水光",
-    "backlit_film_2d_photo_fusion": "暖金 · 底片"
+    "backlit_film_2d_photo_fusion": "暖金 · 底片",
+    "muted_matte_slice_of_life_painterly": "暖灰 · 霧面水粉",
+    "overcast_slate_fine_strand_anime": "冷灰 · 羽化髮絲",
+    "retro_film_magazine_photo_overlay": "深景深 · 雜誌拼貼",
+    "late_night_teal_amber_photo_overlay": "青橘 · 夜間散景",
+    "impasto_night_street_photo_overlay": "排刷厚塗 · 霓虹",
+    "retro_pop_ink_hatch_chibi": "密線 · 復古版印"
   }
 }

@@ -247,7 +247,13 @@
     "night_flash_2d_photo_overlay": "深夜の直射フラッシュとサブカル実写合成 2D",
     "grid_locked_retro_chibi_pixel_art": "直交グリッドのレトロちびドット絵",
     "summer_dewy_high_bloom_anime": "真夏の強い逆光とみずみずしい漫画風イラスト",
-    "backlit_film_2d_photo_fusion": "逆光フィルム実写合成 2D"
+    "backlit_film_2d_photo_fusion": "逆光フィルム実写合成 2D",
+    "muted_matte_slice_of_life_painterly": "暖灰色の日常を描くマットな厚塗り",
+    "overcast_slate_fine_strand_anime": "曇り空の青灰色と繊細な髪の素描",
+    "retro_film_magazine_photo_overlay": "レトロフィルムの雑誌風コラージュ 2D",
+    "late_night_teal_amber_photo_overlay": "深夜の青緑と琥珀色のボケ実写合成 2D",
+    "impasto_night_street_photo_overlay": "荒い厚塗りと夜の街の実写合成 2D",
+    "retro_pop_ink_hatch_chibi": "レトロポップな密線のちびキャラ"
   },
   "subtitles": {
     "retroPixelLife": "ドット絵",
@@ -458,7 +464,13 @@
     "night_flash_2d_photo_overlay": "直射フラッシュ・斜線",
     "grid_locked_retro_chibi_pixel_art": "正方形・光だまり",
     "summer_dewy_high_bloom_anime": "真夏・きらめき",
-    "backlit_film_2d_photo_fusion": "金色の逆光・フィルム"
+    "backlit_film_2d_photo_fusion": "金色の逆光・フィルム",
+    "muted_matte_slice_of_life_painterly": "暖灰色 · ガッシュ",
+    "overcast_slate_fine_strand_anime": "青灰色 · 細い髪の線",
+    "retro_film_magazine_photo_overlay": "パンフォーカス · 切り抜き",
+    "late_night_teal_amber_photo_overlay": "青緑と琥珀色 · 夜のボケ",
+    "impasto_night_street_photo_overlay": "厚塗り · ネオン",
+    "retro_pop_ink_hatch_chibi": "かけあみ · レトロ版画"
   },
   "pools": {
     "scene.0": "日本の古い商店街と路地",
@@ -4094,7 +4106,13 @@
     "night_flash_2d_photo_overlay": "冷たい正面フラッシュがざらついたペンの斜線を照らし、実写の夜景が暗く沈む。",
     "grid_locked_retro_chibi_pixel_art": "水平にそろえたドットで描く二頭身のキャラクターを、段階的な光が包む。",
     "summer_dewy_high_bloom_anime": "真夏の強い逆光が髪にあふれ、澄んだ瞳と小さな汗の粒が輝く。",
-    "backlit_film_2d_photo_fusion": "薄い布を透かす金色の逆光と暖かなグレーのフィルム写真に、繊細なセル画を重ねる。"
+    "backlit_film_2d_photo_fusion": "薄い布を透かす金色の逆光と暖かなグレーのフィルム写真に、繊細なセル画を重ねる。",
+    "muted_matte_slice_of_life_painterly": "暖かな灰色のガッシュに焦げ茶の細い線が溶け込み、服のひだにオリーブ褐色の影が落ちます。",
+    "overcast_slate_fine_strand_anime": "薄曇りの光が白磁のような頬を包み、一本ずつ描いた髪が青灰色の霧に溶けていきます。",
+    "retro_film_magazine_photo_overlay": "奥までくっきり写った色あせた昼の写真に、墨色の輪郭と鮮やかなベタ塗りが雑誌の切り抜きのように映えます。",
+    "late_night_teal_amber_photo_overlay": "青緑の影に髪を縁取る琥珀色の光が浮かびます。背景の灯りは丸くぼけ、瞳は澄んだままです。",
+    "impasto_night_street_photo_overlay": "濡れた路面にネオンが映り、髪や服には太い筆跡が残ります。目の下には淡いピンクがにじみます。",
+    "retro_pop_ink_hatch_chibi": "広角のあおりで手前を大きく描きます。黒いかけあみの間から、くすんだインクと紙の粒子がのぞきます。"
   },
   "tags": {
     "backlitCrushedGoldGlaze": "逆光 · セル塗り · ガラス",
@@ -4141,6 +4159,12 @@
     "night_flash_2d_photo_overlay": "直射フラッシュ・斜線",
     "grid_locked_retro_chibi_pixel_art": "正方形・光だまり",
     "summer_dewy_high_bloom_anime": "真夏・きらめき",
-    "backlit_film_2d_photo_fusion": "金色の逆光・フィルム"
+    "backlit_film_2d_photo_fusion": "金色の逆光・フィルム",
+    "muted_matte_slice_of_life_painterly": "暖灰色 · ガッシュ",
+    "overcast_slate_fine_strand_anime": "青灰色 · 細い髪の線",
+    "retro_film_magazine_photo_overlay": "パンフォーカス · 切り抜き",
+    "late_night_teal_amber_photo_overlay": "青緑と琥珀色 · 夜のボケ",
+    "impasto_night_street_photo_overlay": "厚塗り · ネオン",
+    "retro_pop_ink_hatch_chibi": "かけあみ · レトロ版画"
   }
 }

@@ -247,7 +247,13 @@
     "night_flash_2d_photo_overlay": "Night Flash 2D Photo-Overlay",
     "grid_locked_retro_chibi_pixel_art": "Grid-Locked Retro Chibi Pixel Art",
     "summer_dewy_high_bloom_anime": "Summer Dewy High-Bloom Anime",
-    "backlit_film_2d_photo_fusion": "Backlit Film 2D Photo-Fusion"
+    "backlit_film_2d_photo_fusion": "Backlit Film 2D Photo-Fusion",
+    "muted_matte_slice_of_life_painterly": "Muted Matte Slice-of-Life Painterly",
+    "overcast_slate_fine_strand_anime": "Overcast Slate Fine-Strand Anime",
+    "retro_film_magazine_photo_overlay": "Retro Film Magazine Photo-Overlay",
+    "late_night_teal_amber_photo_overlay": "Late-Night Teal-Amber Photo-Overlay",
+    "impasto_night_street_photo_overlay": "Impasto Night-Street Photo-Overlay",
+    "retro_pop_ink_hatch_chibi": "Retro Pop Ink-Hatch Chibi"
   },
   "subtitles": {
     "retroPixelLife": "Pixel art",
@@ -458,7 +464,13 @@
     "night_flash_2d_photo_overlay": "Flash · Crosshatching",
     "grid_locked_retro_chibi_pixel_art": "Grid · Glow",
     "summer_dewy_high_bloom_anime": "Summer · Dew",
-    "backlit_film_2d_photo_fusion": "Film · Golden hour"
+    "backlit_film_2d_photo_fusion": "Film · Golden hour",
+    "muted_matte_slice_of_life_painterly": "Warm gray · Matte gouache",
+    "overcast_slate_fine_strand_anime": "Slate gray · Fine strands",
+    "retro_film_magazine_photo_overlay": "Deep focus · Cutouts",
+    "late_night_teal_amber_photo_overlay": "Teal & amber · Bokeh",
+    "impasto_night_street_photo_overlay": "Impasto · Neon",
+    "retro_pop_ink_hatch_chibi": "Hatching · Retro print"
   },
   "pools": {
     "scene.0": "Nostalgic narrow Japanese shopping alley",
@@ -4094,7 +4106,13 @@
     "night_flash_2d_photo_overlay": "Cold frontal flash picks out loose ink hatching as the night photograph falls into shadow.",
     "grid_locked_retro_chibi_pixel_art": "A two-head-tall sprite stands in a pool of stepped light with a gentle glow around its square pixels.",
     "summer_dewy_high_bloom_anime": "Milky summer backlight spills over fine hair, sparkling eyes and glistening beads of sweat.",
-    "backlit_film_2d_photo_fusion": "Golden light filters through fabric against warm-gray film grain. The face retains its flat cel shapes."
+    "backlit_film_2d_photo_fusion": "Golden light filters through fabric against warm-gray film grain. The face retains its flat cel shapes.",
+    "muted_matte_slice_of_life_painterly": "Fine brown lines blend into warm gray gouache. Olive shadows fill fabric folds, with a soft matte sheen at the hair tips.",
+    "overcast_slate_fine_strand_anime": "Cloudy daylight softens porcelain cheeks as individual strands of hair fade into slate-gray mist.",
+    "retro_film_magazine_photo_overlay": "Charcoal outlines and hard-edged colors stand out like magazine cutouts against a faded daylight photo, sharp from front to back.",
+    "late_night_teal_amber_photo_overlay": "Warm amber light traces the hair against teal shadows. Eyes stay sharp as the night lights dissolve into soft bokeh.",
+    "impasto_night_street_photo_overlay": "Neon reflects off wet pavement. Thick strokes build up on hair and fabric, with soft pink blush beneath the eyes.",
+    "retro_pop_ink_hatch_chibi": "A low, wide lens enlarges the foreground. Paper grain shows through muted inks between dense layers of black hatching."
   },
   "tags": {
     "backlitCrushedGoldGlaze": "Backlight · Cel shading · Glass",
@@ -4141,6 +4159,12 @@
     "night_flash_2d_photo_overlay": "Flash · Crosshatching",
     "grid_locked_retro_chibi_pixel_art": "Grid · Glow",
     "summer_dewy_high_bloom_anime": "Summer · Dew",
-    "backlit_film_2d_photo_fusion": "Film · Golden hour"
+    "backlit_film_2d_photo_fusion": "Film · Golden hour",
+    "muted_matte_slice_of_life_painterly": "Warm gray · Matte gouache",
+    "overcast_slate_fine_strand_anime": "Slate gray · Fine strands",
+    "retro_film_magazine_photo_overlay": "Deep focus · Cutouts",
+    "late_night_teal_amber_photo_overlay": "Teal & amber · Bokeh",
+    "impasto_night_street_photo_overlay": "Impasto · Neon",
+    "retro_pop_ink_hatch_chibi": "Hatching · Retro print"
   }
 }

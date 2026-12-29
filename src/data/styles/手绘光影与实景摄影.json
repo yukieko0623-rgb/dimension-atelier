@@ -224,5 +224,221 @@
       "action": "迎风回头",
       "expression": "温柔安静浅笑"
     }
+  },
+  {
+    "id": "muted_matte_slice_of_life_painterly",
+    "name": "灰调生活感哑光厚涂",
+    "en": "Muted Matte Slice-of-Life Painterly",
+    "category": "都市与生活",
+    "z": "灰调生活感哑光厚涂（Muted Matte Slice-of-Life Painterly）风格：低饱和、低反差的数字水粉哑光厚涂。深棕与暗灰的极细线融进色层，刘海边缘散出轻盈细碎的发丝。人物沿用所选角色原始少女或少年头身比例，与所选场景一起笼在暖灰薄雾里，保留日常生活的温度。",
+    "e": "Muted matte slice-of-life painterly anime illustration featuring soft digital gouache brushwork, low saturation, gentle low contrast, and a dusty warm-grey atmospheric haze. Ultra-fine dark-brown and muted-grey linework blends softly into the surrounding colors, paired with delicate wispy hair strands along the bangs, restrained matte highlights, and rich warm-grey and olive-brown shadows. Character and selected scene share a cohesive unified environmental tone with cozy everyday painterly warmth while preserving the selected character's original anime proportions.",
+    "neg": "plastic gloss, harsh saturation, thick black outlines, chibi proportions",
+    "zone": "director",
+    "meta": {
+      "medium": "semi_impasto",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "用细碎的水粉笔触轻扫刘海，发缘融入暖灰底色",
+        "e": "wispy fringe strokes blending into the warm grey ground"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "暖灰简约室内",
+      "camera": "侧前方平视",
+      "shot": "半身生活特写",
+      "light": "均匀柔和的室内散射光",
+      "mood": "日常陪伴感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "微微侧首倾听，肩膀放松，一只手停在身前。",
+      "expression": "放松浅笑"
+    }
+  },
+  {
+    "id": "overcast_slate_fine_strand_anime",
+    "name": "阴天冷灰细丝素描",
+    "en": "Overcast Slate Fine-Strand Anime",
+    "category": "精致肖像",
+    "z": "阴天冷灰细丝素描（Overcast Slate Fine-Strand Anime）风格：阴天石板灰调的日系细线素描，低对比的冷灰层次中带着淡淡忧郁。逐根勾出羽毛般轻细的发丝，发梢渐淡。瓷白肌肤上只留极轻的睫毛与五官细线，雾感眼眸透出所选角色本来的瞳色。身形沿用角色原始少女或少年头身比例。",
+    "e": "Overcast slate-grey fine-strand anime portrait illustration in a quiet, melancholic, low-contrast cool atmosphere. Rendered with ultra-fine individually drawn feathery hair strands, delicate porcelain-pale skin shading, whisper-light eyelash and facial linework, soft misty cool-grey shadows, and subdued hazy eyes retaining the selected character's natural eye color. Even diffused overcast daylight wraps the character and selected scene in calm foggy blue-grey and light charcoal tones, preserving slender youthful anime proportions.",
+    "neg": "warm sepia filter, strong backlight, lens flare, hard cel blocks",
+    "zone": "director",
+    "meta": {
+      "medium": "sketch",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "高架列车站台",
+      "camera": "微侧面平视",
+      "shot": "半身肖像",
+      "light": "阴天自然漫射光",
+      "mood": "安静独处",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "微低头安静直视镜头",
+      "expression": "清冷平静微表情"
+    }
+  },
+  {
+    "id": "retro_film_magazine_photo_overlay",
+    "name": "复古胶片杂志拼贴 2D",
+    "en": "Retro Film Magazine Photo-Overlay",
+    "category": "现实融合",
+    "z": "复古胶片杂志拼贴 2D（Retro Film Magazine Photo-Overlay）风格：中粗利落的深炭灰墨线勾出纯 2D 赛璐璐人物，硬边平涂色块形成鲜明撞色。复古格纹顺着所选衣料的裁片走向点缀，简洁明快的五官配合杂志剪贴感。人物维持所选角色原始少女或少年头身比例，叠在所选场景的真实日间胶片照片上。",
+    "e": "Retro film magazine photo-overlay 2D anime illustration placing a crisp flat 2D cel-shaded anime character naturally onto an authentic, sharp, faded vintage daylight real-world photograph matching the selected scene. Medium-bold clean dark-charcoal ink linework, crisp hard-edged flat color blocks, charming retro Citywalk fabric pattern details, simplified cheerful editorial anime facial styling, and playful graphic cutout contrast. The realistic photographic background keeps clear deep focus, soft faded teal-green and warm beige vintage film color grading, subtle analog grain, and diffused natural daylight harmonized with the flat 2D character.",
+    "neg": "defocused backdrop, painted scenery, 3D portrait, live-action face, soft impasto gradients",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "中粗炭灰线勾出利落发束，发色以硬边色块分层",
+        "e": "crisp charcoal outlines and hard-edged flat hair shapes"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "高楼之间的步行广场",
+      "camera": "正面平视街拍",
+      "shot": "自然全身",
+      "light": "暖日光、柔和投影",
+      "mood": "复古杂志质感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "一手挥手打招呼",
+      "expression": "俏皮元气笑"
+    }
+  },
+  {
+    "id": "late_night_teal_amber_photo_overlay",
+    "name": "深夜青橘散景实景 2D",
+    "en": "Late-Night Teal-Amber Photo-Overlay",
+    "category": "现实融合",
+    "z": "深夜青橘散景实景 2D（Late-Night Teal-Amber Photo-Overlay）风格：极细暖褐线条勾画干净的 2D 赛璐璐人物，明暗折面边界清晰。发光感虹膜保有所选角色的原始瞳色，身形维持原始少女或少年头身比例。所选环境以深夜室内实拍的曝光和质感呈现，f/1.4 浅景深把远处的光源化作大片青蓝与暖橘散景。",
+    "e": "Late-night teal-amber photo-overlay 2D anime illustration integrating a clean hand-drawn 2D cel-shaded anime character naturally into a heavily blurred dark nighttime indoor real-world photograph matching the selected scene. Fine warm-brown anime ink linework, crisp planar cel shading with clear shadow boundaries, luminous glowing anime irises preserving the selected character's original eye color, strong split-tone cool teal ambient shadows paired with bright warm amber lamp rim highlights along hair and clothing edges, and subtle restrained optical lens flare glint. The realistic nighttime background melts into rich f/1.4 shallow depth-of-field bokeh filled with glowing warm and cool ambient light pools.",
+    "neg": "glossy impasto, 3D portrait, live-action face, high-key daylight, painted scenery, intersecting limbs and furniture",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "暖褐细线勾画发束，发缘分别映出青蓝与暖橘光",
+        "e": "fine warm-brown hair lines with teal and amber rim light"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "旧电影院的玻璃大厅",
+      "camera": "正面平视中近景",
+      "shot": "胸像至半身近景",
+      "light": "冷蓝夜景、暖灯散景",
+      "mood": "安静陪伴",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "抬眼望向镜头",
+      "expression": "温柔安静浅笑"
+    }
+  },
+  {
+    "id": "impasto_night_street_photo_overlay",
+    "name": "街头厚笔触夜拍 2D",
+    "en": "Impasto Night-Street Photo-Overlay",
+    "category": "现实融合",
+    "z": "街头厚笔触夜拍 2D（Impasto Night-Street Photo-Overlay）风格：粗豪的油画与水粉排刷笔触顺着衣褶和发束堆出厚实颜料脊，边缘露出杂乱的黑墨线。高反差的白皙动漫脸带亚文化妆感，浓密下睫毛映着大面积眼下柔雾粉腮红，俏皮的亮瞳呈现所选角色原本的瞳色。人物保持原始少女或少年头身比例，与所选场景的真实暗夜抓拍自然合成。",
+    "e": "Impasto night-street photo-overlay 2D anime illustration combining bold expressive rough oil-and-gouache impasto brushstrokes and scratchy black ink contours across clothing and hair with a stark pale high-contrast subculture anime face composited onto a candid nighttime real-world photograph matching the selected scene. Heavy tactile paint ridges across fabric folds, dense spidery lower eyelashes, wide soft rosy under-eye blush, cheeky playful expression, and vivid glossy subculture anime eyes preserving the selected character's original eye color. Realistic dark nighttime urban photographic background featuring wet reflective surfaces, glowing neon shopfront bokeh, and cool-warm streetlamp highlights catching the textured painted edges.",
+    "neg": "smooth flat cel fill, painted backdrop, airbrushed fabric",
+    "zone": "director",
+    "meta": {
+      "medium": "photo_hybrid",
+      "fidelityMode": "standard",
+      "negExempt": [],
+      "simplifyRole": false,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ],
+      "hairGuard": {
+        "z": "大排刷顺着发束留下厚色脊和断续的黑色飞线",
+        "e": "broad impasto ridges and scratchy black strokes along the hair"
+      }
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "雨夜现代街道",
+      "camera": "侧前方平视抓拍",
+      "shot": "三分之二身",
+      "light": "雨夜霓虹与倒影",
+      "mood": "冷静俏皮",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "侧肩回头看镜头",
+      "expression": "俏皮坏笑"
+    }
+  },
+  {
+    "id": "retro_pop_ink_hatch_chibi",
+    "name": "复古怪诞密线波普 Q 版",
+    "en": "Retro Pop Ink-Hatch Chibi",
+    "category": "波普与装饰图形艺术",
+    "z": "复古怪诞密线波普 Q 版（Retro Pop Ink-Hatch Chibi）风格：独立地下漫画与复古孔版、丝网印刷结合的怪诞波普插画。粗细错落的黑墨轮廓内铺满高密度手工交叉排线，线条顺着发束、衣褶与环境结构转折。人物压缩为敦实的 2.5 头身 Q 版，深色眼框内保有所选角色的原始瞳色，眼下用红色斜线画出俏皮的红晕。低机位鱼眼广角夸大近处形体，层叠的涂鸦纹样呼应所选场景。",
+    "e": "Retro pop ink-hatch chibi illustration rendered in an underground indie manga and risograph screenprint aesthetic. Varied expressive black ink outlines packed with intricate hand-drawn cross-hatching across hair strands, clothing folds, footwear treads, and background architecture, paired with a muted vintage print color palette of dusty blue, sage green, mustard yellow, warm cream, and muted coral pink overlaid with tactile grainy paper print texture. Chunky adorable 2.5-head-tall chibi proportions framed from an exaggerated low-angle wide fisheye perspective, bold dark-rimmed expressive eyes retaining the selected character's original eye color, red-hatched under-eye blush, cheeky playful expression, and richly detailed layered doodle patches and playful motifs adapted to the selected scene.",
+    "neg": "smooth 3D render, clean vector art, altered iris color, missing signature features",
+    "zone": "director",
+    "meta": {
+      "medium": "chibi",
+      "fidelityMode": "standard",
+      "negExempt": [
+        "perspective"
+      ],
+      "simplifyRole": true,
+      "allowDirectorOverride": [
+        "scene",
+        "pose",
+        "expression"
+      ]
+    },
+    "ratio": "2:3",
+    "profile": {
+      "scene": "哥特建筑前广场",
+      "camera": "低机位夸张广角",
+      "shot": "Q版全身小人",
+      "light": "柔和纸面漫反射光",
+      "mood": "甜美复古印刷感",
+      "composition": "中心人物构图",
+      "pose": "随动作自然决定",
+      "action": "站着回头一笑，一只手向身旁示意。",
+      "expression": "得意坏笑"
+    }
   }
 ]

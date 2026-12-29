@@ -1,5 +1,19 @@
 # 更新日志 / Changelog
 
+## v5.3.0 · 2026-12-29
+
+- 全部 215 套画风均有封面，其中自由导演区 207 套，精装版式区 8 套。六款新画风都可更换角色、穿搭、场景与动作。
+- 「灰调生活感哑光厚涂」把深棕细线融进暖灰水粉。「阴天冷灰细丝素描」用冷调漫射光衬出逐根描绘的发丝。
+- 「复古胶片杂志拼贴 2D」让日间实景从近到远都清晰。「深夜青橘散景实景 2D」将远处灯光虚化，青蓝暗部衬出暖橘轮廓。「街头厚笔触夜拍 2D」让霓虹反光落在衣褶与发丝的厚涂笔触上。
+- 以上五款沿用角色原始头身比例。「复古怪诞密线波普 Q 版」改用 2.5 头身与低机位广角，以黑墨交叉排线表现明暗，保留角色原本的瞳色。
+- 新增六张 512 像素宽的原创 OC 实测封面，补齐五语名称、标签和简介。旧版 209 套编译快照保持不变。
+
+- All 215 styles have covers, with 207 in Free Director and 8 in Curated Layouts. Choose your character, outfit, scene and action in each of the six new styles.
+- Muted Matte Slice-of-Life Painterly blends fine brown lines into warm gray gouache. Overcast Slate Fine-Strand Anime picks out individual strands of hair in cool, diffuse light.
+- Retro Film Magazine Photo-Overlay keeps the daylight photo sharp from front to back. Late-Night Teal-Amber Photo-Overlay sets a warm rim light against cool shadows and soft bokeh. Impasto Night-Street Photo-Overlay catches neon reflections on thick strokes of paint.
+- Those five styles keep the character’s original proportions. Retro Pop Ink-Hatch Chibi uses a 2.5-head figure, a low wide-angle view and dense cross-hatching while preserving the original eye color.
+- Added six original OC covers at 512 pixels wide and localized names, tags and descriptions in five languages. All 209 previous compiler snapshots are unchanged.
+
 ## v5.2.0 · 2026-12-28
 
 - 画风库现有 209 套，含 201 套自由导演画风和 8 套精装版式，每套均有封面。六款新画风支持自由更换角色、穿搭、场景与动作。

@@ -2,7 +2,7 @@
 export function compileAll(frozen = {}) {
   const prohibited = /\b(no|not|zero|never|without|avoid\w*|omit\w*|none|neither|nor|negative|cannot|exclude\w*|remove\w*|forbid\w*)\b|n['’]t\b|不|无|勿|非|没|禁止|避免|拒绝|去除|移除|负面/i;
   const checkNano = (result,id) => {
-    if (!result.positive.trim() || result.negative || prohibited.test(result.positive))
+    if (!result.positive.trim() || result.negative || prohibited.test(result.positive) || nanoExcluded(result.positive))
       throw Error("Expected positive-only Nano output for "+id);
   };
   const previous=s;
@@ -59,8 +59,6 @@ export function compileAll(frozen = {}) {
       if (!zh.startsWith("本次独立创作") ||
           zh.match(/^【.+】$/gm)?.join("") !== sections.map(x => "【"+x+"】").join(""))
         throw Error("ChatGPT structure: "+style.id);
-      if (outputs.slice(2,4).some(result => nanoExcluded(result.positive)))
-        throw Error("Nano exclusion: "+style.id);
       for (const mode of ["transfer","meta"]) {
         const mj = compileMJ(arbitrateAndBuildIR(resolveContext({...s,mode})));
         if (!mj.includes(" --v 9")) throw Error("MJ V9 "+mode+": "+style.id);

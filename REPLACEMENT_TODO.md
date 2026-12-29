@@ -2,8 +2,8 @@
 
 由 node scripts/sync-assets.mjs 自动更新。只计入已归档图片，文字研究不计入例图。
 
-共 209 套，封面与例图均已覆盖 52 套，待补 157 套。
-已有封面 209 套，缺封面 0 套。已有例图 52 套，缺例图 157 套。
+共 215 套，封面与例图均已覆盖 52 套，待补 163 套。
+已有封面 215 套，缺封面 0 套。已有例图 52 套，缺例图 163 套。
 
 | ID | 名称 | 分类 | 分区 | 待补 |
 |---|---|---|---|---|
@@ -164,3 +164,9 @@
 | grid_locked_retro_chibi_pixel_art | 正交复古低像素 Q 版 | 像素艺术 | 自由导演区 | 例图 |
 | summer_dewy_high_bloom_anime | 盛夏水光强逆光轻漫 | 清透街拍 | 自由导演区 | 例图 |
 | backlit_film_2d_photo_fusion | 逆光胶片实景 2D | 现实融合 | 自由导演区 | 例图 |
+| muted_matte_slice_of_life_painterly | 灰调生活感哑光厚涂 | 都市与生活 | 自由导演区 | 例图 |
+| overcast_slate_fine_strand_anime | 阴天冷灰细丝素描 | 精致肖像 | 自由导演区 | 例图 |
+| retro_film_magazine_photo_overlay | 复古胶片杂志拼贴 2D | 现实融合 | 自由导演区 | 例图 |
+| late_night_teal_amber_photo_overlay | 深夜青橘散景实景 2D | 现实融合 | 自由导演区 | 例图 |
+| impasto_night_street_photo_overlay | 街头厚笔触夜拍 2D | 现实融合 | 自由导演区 | 例图 |
+| retro_pop_ink_hatch_chibi | 复古怪诞密线波普 Q 版 | 波普与装饰图形艺术 | 自由导演区 | 例图 |

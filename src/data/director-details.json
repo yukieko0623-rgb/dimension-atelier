@@ -513,5 +513,86 @@
       "redLines": "保持所选角色原始少女/少年比例与纯正 2D 扁平动漫脸，严禁 3D 写实/真人 Cosplay 化、严禁擅自画熟。胶片颗粒与光学散景属于实拍环境，严禁把人物五官做成摄影人像或把背景改为手绘。"
     },
     "mjVersion": 9
+  },
+  "muted_matte_slice_of_life_painterly": {
+    "subtitle": "暖灰 · 哑光水粉",
+    "description": "深棕细线融进暖灰水粉，衣褶深处透出橄榄褐，发梢只留一点哑光。",
+    "tags": "暖灰 · 哑光水粉",
+    "mj": "Muted matte digital gouache anime, original youthful proportions, fine brown lines lost in dusty warm grey, wispy bangs, olive-brown shadows, subdued highlights, gentle everyday atmosphere",
+    "gpt": {
+      "lighting": "暖灰环境光柔和地铺过人物和背景，橄榄褐与暖灰层层压深衣褶和发束暗面。亮部留出细薄的干笔肌理，高光柔哑。",
+      "redLines": "严禁塑料油光、高饱和刺眼色彩和粗黑硬描边。保持角色原始头身比例，禁止擅自缩成幼态 Q 版。"
+    },
+    "mjVersion": 9
+  },
+  "overcast_slate_fine_strand_anime": {
+    "subtitle": "冷灰 · 羽化发丝",
+    "description": "阴天的漫射光落在瓷白脸颊上，纤细的发丝在石板灰的雾里逐渐淡去。",
+    "tags": "冷灰 · 羽化发丝",
+    "mj": "Overcast slate-grey anime portrait, original youthful proportions, individual feathery hair strands, porcelain skin, faint lashes, misty eyes in the original iris color, diffuse cool daylight and low-contrast blue-grey shadows",
+    "gpt": {
+      "lighting": "均匀的阴天漫射天光包裹人物与所选场景。雾蓝灰与浅炭灰渐次叠出柔软阴影，面部亮度均匀，眼线和细丝发梢仍然可辨。",
+      "redLines": "严禁暖黄复古滤镜、强逆光眩光和粗硬的赛璐璐块面。保留原瞳色与逐根羽化的发丝，避免把发束涂成整片色块。"
+    },
+    "mjVersion": 9
+  },
+  "retro_film_magazine_photo_overlay": {
+    "subtitle": "深焦 · 杂志拼贴",
+    "description": "炭灰墨线与硬边色块像杂志剪贴，褪色的日景照片从近处到远处都很清晰。",
+    "tags": "深焦 · 杂志拼贴",
+    "mj": "Retro magazine cutout over a sharp deep-focus daylight photograph, original youthful anime proportions, medium-bold charcoal ink, hard cel color blocks, plaid accents, faded teal and warm beige film grain",
+    "gpt": {
+      "scene": "用大景深保留前后景的真实材质和远处细节，人物脚下或接触面的投影与实拍透视对齐。",
+      "lighting": "漫射日光统一人物和实景的明暗方向。照片带着轻微褪色的青绿与暖米色、细小的胶片颗粒，人物保留清晰的硬边色阶。",
+      "redLines": "严禁大光圈将背景虚化成一团，禁止纯手绘背景。人物禁止 3D 渲染、真人化和柔和厚涂渐变，保留明快的平面剪贴轮廓。"
+    },
+    "mjVersion": 9,
+    "lighting": {
+      "z": "按实景透视安排人物的大小与落影，平涂轮廓保持清晰",
+      "e": "Match the scale and contact shadows of the selected scene while preserving the selected character’s original anime proportions"
+    }
+  },
+  "late_night_teal_amber_photo_overlay": {
+    "subtitle": "青橘 · 夜间散景",
+    "description": "青蓝暗部衬出发缘的暖橘灯光，身后的实景化成柔软光斑，瞳孔依然清亮。",
+    "tags": "青橘 · 夜间散景",
+    "mj": "Late-night indoor photograph with deep f/1.4 bokeh, original youthful anime proportions, fine warm brown lines, crisp planar cel shadows, luminous original iris color, teal fill and amber lamp rim light, subtle flare",
+    "gpt": {
+      "scene": "对焦眼睛与人物轮廓，背景重度虚化。肢体与家具的轮廓清楚分离，接触点、受力和前后遮挡随所选动作安排。",
+      "lighting": "大面积青蓝色环境光压低暗部，暖橘灯晕沿发梢与衣缘切出明亮轮廓。镜头眩光只在局部轻轻闪现，眼中高光映出冷暖光源。",
+      "redLines": "严禁油亮的商业厚涂、3D 渲染或真人化。禁止高明度白昼和纯手绘背景。手臂、手指和腿部不得穿过家具或与家具粘连。"
+    },
+    "mjVersion": 9,
+    "lighting": {
+      "z": "沿人物外缘分开冷暖色光，肢体与周围物件之间留出清楚的轮廓",
+      "e": "Keep the selected character’s original anime proportions, with distinct silhouettes and accurate contact shadows where limbs meet furniture"
+    }
+  },
+  "impasto_night_street_photo_overlay": {
+    "subtitle": "排刷厚涂 · 霓虹",
+    "description": "湿漉漉的路面映出霓虹，衣褶和发丝上堆起粗厚的笔触，眼下晕开一片柔粉。",
+    "tags": "排刷厚涂 · 霓虹",
+    "mj": "Candid urban night photograph, wet neon reflections, original youthful 2D anime proportions, ridged oil and gouache impasto on hair and fabric, scratchy black ink, pale face, dense lower lashes, rosy under-eye blush, glossy eyes in their original color",
+    "gpt": {
+      "lighting": "取真实夜街的低照度与湿润反光，霓虹在远处散成光斑。冷暖路灯擦亮颜料凸起的边缘，脸上保留白皙亮面与柔雾腮红的反差。",
+      "redLines": "保留粗粝厚涂与真实夜拍的材质反差，禁止常规光滑萌系平涂和纯手绘背景。严禁生成香烟、烟雾或相关道具。"
+    },
+    "mjVersion": 9,
+    "lighting": {
+      "z": "用湿润表面的反光衔接手绘人物与所选实景",
+      "e": "Match the painted figure to the reflected light in the selected scene while preserving the selected character’s original anime proportions"
+    }
+  },
+  "retro_pop_ink_hatch_chibi": {
+    "subtitle": "密线 · 复古版印",
+    "description": "仰拍广角拉大近景，黑墨排线密密交叠，纸纹从低饱和的套色中透出来。",
+    "tags": "密线 · 复古版印",
+    "mj": "Underground indie manga risograph screenprint, chunky 2.5-head-tall chibi, original iris color and signature features, exaggerated low-angle wide fisheye, dense black cross-hatching, red hatched blush, muted dusty blue, sage, mustard, cream and coral inks on grainy paper",
+    "gpt": {
+      "scene": "从低机位以夸张广角仰拍，靠近镜头的形体放大，远处层层收小。四肢随所选动作自然透视，露出的手指结构清楚。",
+      "lighting": "以雾霾蓝、灰绿、芥末黄、暖奶油和脏粉组成低饱和印刷色盘。亮面露出纸张颗粒，暗面靠交叉排线的疏密与油墨叠色压深。",
+      "redLines": "严守 2.5 头身 Q 版和手工密线纸纹，禁止光滑 3D 渲染或常规高清矢量图。严禁改变角色原始瞳色或丢失标志性发型、配饰与身份特征。"
+    },
+    "mjVersion": 9
   }
 }
